@@ -6,6 +6,7 @@ import { USES, bands, leadHtml } from '../public/list.mjs';
 import { T, href, uses } from '../public/i18n.mjs';
 import { SITE, reportUrl, shell, subAfter, subButton, tipAfter } from './shell.mjs';
 import { figureHtml, figureProblems } from '../public/figure.mjs';
+import { SIMS, TRY } from '../public/sims/list.mjs';
 
 const md = new Marked({ gfm: true });
 md.use({ renderer: { html: (token) => escape(token.text ?? '') } });
@@ -148,7 +149,8 @@ const toc = (target, html, cls = '') => `<li><a href="#${target}" data-t="${targ
 
 // `siblings` are the cards of the same discipline in rank order, for the previous and next links. An English page
 // (`lang: 'en'`) takes the years from the Chinese card and index entry (`zh`), where they are written as dates.
-export function cardPage(card, { cards, index, lang = 'zh', zh = null }) {
+// `sim` is the line over the card's hands-on simulation (public/sims/list.mjs); null leaves the block out.
+export function cardPage(card, { cards, index, lang = 'zh', zh = null, sim = SIMS[card.id] ?? null }) {
   const t = T[lang];
   const at = (path) => href(lang, path);
   const USE_NAME = Object.fromEntries(uses(lang));
@@ -188,6 +190,7 @@ ${toc('s-quiz', `<span class="tq" aria-label="${t.questionsCount(use.questions.l
 <div class="col plain">${markdown(shallow.plain)}</div>
 ${card.figure ? figureHtml(card.figure, { live: true, id: card.id, lang }) : ''}
 </section>
+${sim ? simBlock(card.id, sim, lang) : ''}
 
 <section class="why">
 <div class="main">${mechanism}<div class="limits">${markdown(deep.limits)}</div></div>
@@ -227,7 +230,8 @@ ${lang === 'zh' ? `${subAfter('card')}\n` : ''}${tipAfter(lang, { last: !next })
 <a class="sq" href="#s-quiz" aria-label="${t.toQuestions}"><span class="tq" aria-hidden="true">${use.questions.map(() => '<i></i>').join('')}</span></a></div>
 <div class="scrim" data-scrim hidden></div>`;
   const math = /\$/.test([shallow.scene, shallow.plain, deep.mechanism, deep.origin, deep.limits, ...use.examples.map((e) => e.text), ...use.uses.map((u) => u.text), ...use.with.map((w) => w.sees)].join(''));
-  const script = card.figure?.kind === 'demo' ? '<script type="module" src="/figs.js"></script>' : '';
+  const script = (card.figure?.kind === 'demo' ? '<script type="module" src="/figs.js"></script>' : '')
+    + (sim ? '<script type="module" src="/sims.js"></script>' : '');
   // Where the card sits, for search results: site › discipline › card.
   const crumbs = [[t.site, at('/')], [discipline.title, at(`/d/${discipline.id}`)], [card.name, at(`/m/${card.id}`)]];
   const head = `<script type="application/ld+json">${JSON.stringify({
@@ -236,6 +240,13 @@ ${lang === 'zh' ? `${subAfter('card')}\n` : ''}${tipAfter(lang, { last: !next })
   }).replace(/</g, '\\u003c')}</script>\n`;
   return shell({ title: t.cardTitle(card.name), description: card.one_line, body, total: index.cards.length, math, script, report: reportUrl(card.id), tab: null, head, lang, path: `/m/${card.id}` });
 }
+
+// A card's hands-on simulation, after the opening story. It needs scripts, so it stays hidden until /sims.js fills it.
+const simBlock = (id, sim, lang) => `<section class="sim" id="s-sim" data-sim="${escape(id)}" aria-labelledby="s-sim-h" hidden>
+<h2 class="sh" id="s-sim-h"><span>${TRY[lang]}</span>${escape(sim[lang])}</h2>
+<div class="sb" data-stage></div>
+</section>
+`;
 
 const DICE = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r=".9"/><circle cx="15" cy="15" r=".9"/><circle cx="15" cy="9" r=".9"/><circle cx="9" cy="15" r=".9"/></svg>';
 const SEARCH_ICON = '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="m13 13 4 4"/></svg>';

@@ -515,6 +515,67 @@ h3{scroll-margin-top:24px}
   .fig .fdemo .fv{padding:12px 10px 6px 4px}
 }
 
+/* ---- the hands-on simulation (public/sims/): one screen on a phone, few words, colours from the tokens ---- */
+.sim{max-width:680px;margin:0 0 56px}
+.sim .sh{font-size:var(--fs-15);font-weight:500;margin:0 0 12px;padding-left:12px;border-left:3px solid var(--accent);line-height:1.5}
+.sim .sh span{color:var(--accent);font-weight:600;margin-right:.7em}
+.sim .sb{border:1px solid var(--rule);border-radius:8px;padding:14px 16px 12px;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+.sim .sv{display:block;width:100%;max-width:540px;height:auto;margin:0 auto;overflow:visible;font-family:var(--font);letter-spacing:normal}
+.sim .sv.drag{touch-action:pan-y;cursor:ew-resize}
+.sim .sc{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:10px}
+.sim .sc .grow{flex:1 1 160px;min-width:0}
+.sim button{min-height:36px;padding:0 14px;border:1px solid var(--rule);border-radius:999px;background:var(--paper);color:var(--ink2);font-size:var(--fs-14);line-height:1;cursor:pointer;white-space:nowrap;transition:color var(--dur-1),border-color var(--dur-1),background var(--dur-1)}
+.sim button:hover{color:var(--ink);border-color:var(--ink3)}
+.sim button.go{background:var(--accent);border-color:var(--accent);color:var(--paper);font-weight:600}
+.sim button.go:hover{color:var(--paper);filter:brightness(1.08)}
+.sim button[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600}
+.sim button:disabled{opacity:.45;cursor:default}
+.sim .chips{display:inline-flex;flex-wrap:wrap;gap:6px}
+.sim .chips button{padding:0 11px}
+.sim .sl{display:block;flex:1 1 150px;min-width:0;font-size:var(--fs-13);color:var(--ink2);line-height:1.4}
+.sim .sl .lv{display:flex;justify-content:space-between;gap:8px}
+.sim .sl output{font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+.sim .sl input{width:100%;margin:4px 0 0;accent-color:var(--accent);height:24px;cursor:pointer}
+.sim .rd{display:flex;flex-wrap:wrap;gap:4px 18px;margin:10px 0 0;padding:10px 0 0;border-top:1px solid var(--rule);font-size:var(--fs-13);color:var(--ink2);line-height:1.5}
+.sim .rd b{font-size:var(--fs-17);font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums;margin-left:6px}
+.sim .rd .acc b{color:var(--accent)}
+.sim .rd .warn b{color:var(--wrong)}
+.sim .sw{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px}
+.sim .sw.f-acc{background:var(--accent)}.sim .sw.f-ink2{background:var(--ink2)}.sim .sw.f-mut{background:var(--ink3)}.sim .sw.f-warn{background:var(--wrong)}.sim .sw.f-ink{background:var(--ink)}.sim .sw.f-rule{background:var(--rule)}
+.sim .sp{display:grid;grid-template-columns:auto 1fr 1fr;gap:2px 14px;align-items:baseline}
+.sim .sp .tr{display:contents}
+.sim .sp .th span{color:var(--ink3)}
+.sim .sp b{margin:0;font-size:var(--fs-15);font-weight:500;color:var(--ink2)}
+.sim .sp b.win{font-weight:600;color:var(--accent)}
+.sim .sp .flip span,.sim .sp .sum span{font-weight:600;color:var(--ink)}
+.sim .sp .flip b.win{color:var(--wrong)}
+.sim .sp .note{grid-column:1 / -1;margin:4px 0 0;color:var(--wrong);font-weight:500}
+.sim .vh{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* inside the stage */
+.sim text{font-family:var(--font);font-size:11px;fill:var(--ink2)}
+.sim text.big{font-size:15px;font-weight:600;fill:var(--ink)}
+.sim text.mid{text-anchor:middle}
+.sim text.end{text-anchor:end}
+.sim text.t-acc{fill:var(--accent)}.sim text.t-warn{fill:var(--wrong)}.sim text.t-mut{fill:var(--ink3)}
+.sim .f-acc{fill:var(--accent)}.sim .f-soft{fill:var(--accent-soft)}.sim .f-ink{fill:var(--ink)}.sim .f-ink2{fill:var(--ink2)}.sim .f-mut{fill:var(--ink3)}
+.sim .f-rule{fill:var(--rule)}.sim .f-blk{fill:var(--block)}.sim .f-warn{fill:var(--wrong)}.sim .f-wsoft{fill:var(--wrong-soft)}.sim .f-paper{fill:var(--paper)}
+.sim .k-acc{stroke:var(--accent)}.sim .k-ink{stroke:var(--ink)}.sim .k-mut{stroke:var(--ink3)}.sim .k-rule{stroke:var(--rule)}.sim .k-warn{stroke:var(--wrong)}.sim .k-ink2{stroke:var(--ink2)}
+.sim .ln{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.sim .thin{stroke-width:1}
+.sim .dash{stroke-dasharray:4 4}
+.sim .fade{opacity:.18}
+.sim .ease{transition:opacity var(--dur-2),transform var(--dur-2)}
+.sim .handle{fill:var(--paper);stroke:var(--accent);stroke-width:2}
+.sim .handle:focus{outline:none}
+.sim .handle:focus-visible{stroke-width:4;stroke:var(--ink)}
+@media (max-width:720px){
+  .sim{margin:0 0 48px}
+  .sim .sb{margin:0 -4px;padding:12px 12px 10px}
+  .sim button{min-height:44px;font-size:var(--fs-15)}
+  .sim .chips button{padding:0 12px}
+  .sim .sl input{height:44px;margin:-4px 0 -10px}
+}
+
 /* ---- why it works ---- */
 .why{background:var(--block);border-radius:8px;padding:44px 44px 48px;display:grid;grid-template-columns:minmax(0,1fr) 230px;column-gap:44px;max-width:984px}
 .why .main{min-width:0;max-width:640px}

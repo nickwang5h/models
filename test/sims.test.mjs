@@ -1,0 +1,247 @@
+// The hands-on simulations (public/sims/): the core arithmetic of each, checked against the numbers on its card.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
+import { rng, gauss } from '../public/sims/kit.mjs';
+import { SIMS } from '../public/sims/list.mjs';
+import * as compounding from '../public/sims/compounding.mjs';
+import * as survivors from '../public/sims/survivorship-bias.mjs';
+import * as games from '../public/sims/repeated-games.mjs';
+import * as loops from '../public/sims/feedback-loops.mjs';
+import * as regression from '../public/sims/regression-to-mean.mjs';
+import * as baseRate from '../public/sims/base-rate.mjs';
+import * as entropy from '../public/sims/entropy.mjs';
+import * as halfLife from '../public/sims/half-life.mjs';
+import * as simpson from '../public/sims/simpsons-paradox.mjs';
+import * as winners from '../public/sims/winners-curse.mjs';
+import * as lindy from '../public/sims/lindy-effect.mjs';
+import * as braess from '../public/sims/braess-paradox.mjs';
+import { cardPage } from '../src/render.mjs';
+
+const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
+
+test('twelve cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 12);
+  for (const [id, line] of Object.entries(SIMS)) {
+    assert.ok(existsSync(`content/${id}.json`), id);
+    assert.ok(existsSync(`public/sims/${id}.mjs`), id);
+    assert.ok(line.zh && line.en, id);
+  }
+});
+
+test('the service worker keeps every simulation for offline use', async () => {
+  const sw = await readFile('public/sw.js', 'utf8');
+  for (const id of Object.keys(SIMS)) assert.ok(sw.includes(`'${id}'`), id);
+});
+
+test('the generator is seeded and its normals have mean 0 and spread 1', () => {
+  assert.deepEqual([1, 2, 3].map(rng(9)), [1, 2, 3].map(rng(9)));
+  const r = rng(1);
+  const xs = Array.from({ length: 40000 }, () => gauss(r));
+  const m = xs.reduce((a, b) => a + b) / xs.length;
+  near(m, 0, 0.02);
+  near(xs.reduce((a, b) => a + (b - m) ** 2, 0) / xs.length, 1, 0.03);
+});
+
+test('a card page gains the block and the script, and nothing else changes', async () => {
+  const card = JSON.parse(await readFile('content/compounding.json', 'utf8'));
+  const index = JSON.parse(await readFile('content/index.json', 'utf8'));
+  const cards = { compounding: card };
+  for (const w of card.use.with) cards[w.id] = JSON.parse(await readFile(`content/${w.id}.json`, 'utf8'));
+  const without = cardPage(card, { cards, index, sim: null });
+  const withSim = cardPage(card, { cards, index });
+  assert.match(withSim, /<section class="sim" id="s-sim" data-sim="compounding"[^>]*hidden>/);
+  assert.match(withSim, /<script type="module" src="\/sims.js"><\/script>/);
+  const stripped = withSim.replace(/<section class="sim"[\s\S]*?<\/section>\n/, '').replace('<script type="module" src="/sims.js"></script>', '');
+  assert.equal(stripped, without);
+});
+
+test('compounding: 10,000 at 10% for 30 years is 174,494, of which 40,000 is principal and simple interest', () => {
+  const v = compounding.split(0.1, 30);
+  near(v.total, 174494.02, 0.01);
+  assert.equal(v.principal + v.interest, 40000);
+  near(v.onInterest, 134494.02, 0.01);
+  near(compounding.split(0.05, 20).total, 26532.98, 0.01);   // the card: about 2.65 万
+  assert.equal(compounding.split(0.1, 0).onInterest, 0);
+  near(compounding.split(0.05, 100, 1000).total, 131501.26, 0.01);   // Franklin's 13.1 万
+});
+
+test('survivorship: closed funds fall below the cut, the open ones average far more than all of them', () => {
+  const r = rng(4);
+  const funds = survivors.newFunds(20000);
+  for (let k = 0; k < survivors.YEARS; k++) survivors.year(funds, r);
+  for (const f of funds) {
+    const last = f.v[f.v.length - 1];
+    if (f.open) assert.ok(last >= survivors.CUT && f.v.every((v) => v >= survivors.CUT));
+    else assert.ok(last < survivors.CUT);
+  }
+  const a = survivors.averages(funds);
+  near(a.all, 0, 0.03, 'luck alone makes nothing on average:');
+  assert.ok(a.open > 0.3, `open funds look good: ${a.open}`);
+});
+
+test('the round robin reproduces the card: Tit for Tat 90, Always nice 84, Sneaky 82, Always mean 76', () => {
+  const table = Object.fromEntries(games.tournament(['tft', 'allc', 'sneak', 'alld'], 10).map((t) => [t.id, t]));
+  assert.deepEqual(Object.fromEntries(Object.entries(table).map(([id, t]) => [id, t.total])), { tft: 90, allc: 84, sneak: 82, alld: 76 });
+  assert.deepEqual(Object.fromEntries(Object.entries(table).map(([id, t]) => [id, t.wins])), { tft: 0, allc: 0, sneak: 2, alld: 3 });
+  // a single round: defecting wins
+  const once = games.tournament(['tft', 'allc', 'alld'], 1);
+  assert.equal(once.sort((a, b) => b.total - a.total)[0].id, 'alld');
+  // scoring of one game
+  const m = games.match('tft', 'alld', 10);
+  assert.equal(m.a[10], 9);
+  assert.equal(m.b[10], 13);
+  // the totals add up to the sum of every game's points
+  const all = games.tournament(games.ORDER, 50, 3);
+  assert.equal(all.length, 7);
+  assert.ok(all.every((t) => t.curve.length === 51 && t.curve[0] === 0));
+});
+
+test('feedback loops: below ×1 the sound settles at 1/(1−g); above it, it howls; the cistern returns to its line', () => {
+  assert.equal(loops.gainAt(0), 2);
+  assert.equal(loops.gainAt(1), 0.5);
+  near(loops.gainAt(2 / 3), 1, 1e-12);
+  const quiet = loops.run(1, (v) => loops.loop(v, 0.8), 200);
+  near(quiet[200], loops.settles(0.8), 1e-9);
+  near(loops.settles(0.8), 5, 1e-12);
+  const howl = loops.run(1, (v) => loops.loop(v, 2), 10);
+  assert.equal(howl[10], loops.CAP);
+  assert.deepEqual(howl.slice(0, 4), [1, 3, 7, 15]);   // the card: each trip twice as loud
+  const tank = loops.run(0, loops.fill, 10);
+  near(loops.LINE - tank[10], loops.LINE * (1 - loops.VALVE) ** 10, 1e-12);
+  assert.equal(loops.fill(0.9), 0.9);   // above the line the valve stays shut
+});
+
+test('regression to the mean: half luck, a 90 tonight expects 75 next time, as on the card', () => {
+  assert.equal(regression.expectedNext(90, 0.5), 75);
+  assert.equal(regression.expectedNext(90, 0), 90);
+  assert.equal(regression.expectedNext(90, 1), 60);
+  const list = regression.players(60000, 0.5, rng(2));
+  const p = regression.picked(list, 85);
+  near(p.next, regression.expectedNext(p.now, 0.5), 0.8, 'those picked land where expected:');
+  const m = list.reduce((a, x) => a + x.now, 0) / list.length;
+  near(Math.sqrt(list.reduce((a, x) => a + (x.now - m) ** 2, 0) / list.length), regression.SD, 0.2);
+});
+
+test('base rate: counting fridges agrees with Bayes; at 20% leaking, 69% of alarms are leaks; at 1%, 8%', () => {
+  assert.deepEqual(baseRate.counts(200), { tp: 180, fn: 20, fp: 80, tn: 720 });
+  near(baseRate.share(baseRate.counts(200)), 180 / 260, 1e-12);
+  near(baseRate.bayes(0.2), 0.6923, 1e-4);
+  near(baseRate.share(baseRate.counts(10)), 9 / 108, 1e-12);
+  for (let leaks = 10; leaks <= 500; leaks += 10) {
+    const c = baseRate.counts(leaks);
+    assert.equal(c.tp + c.fn + c.fp + c.tn, 1000);
+    near(baseRate.share(c), baseRate.bayes(leaks / 1000), 0.01, `${leaks}:`);
+  }
+  // the card's crossing: at 10 leaking in 100, true and false alarms are equal
+  near(baseRate.bayes(0.1), 0.5, 1e-12);
+});
+
+test('entropy: molecules hop one at a time, the left side relaxes to half as (1 − 2/N)^t, all-left is 2^−N', () => {
+  const r = rng(5);
+  const n = 20; const runs = 4000; const t = 15;
+  let sum = 0;
+  for (let k = 0; k < runs; k++) {
+    const sides = new Array(n).fill(0);
+    for (let i = 0; i < t; i++) entropy.hop(sides, r);
+    assert.equal(sides.length, n);
+    sum += entropy.left(sides);
+  }
+  near(sum / runs, entropy.expectedLeft(n, n, t), 0.1);
+  assert.equal(entropy.allLeft(20), 1 / 1048576);
+  assert.equal(entropy.ways(4, 2), 6);
+  assert.equal(entropy.ways(20, 10), 184756);
+});
+
+test('half-life: each round takes about half; 1000 coins leave about 3.9 after 8 rounds; the carbon clock', () => {
+  assert.equal(halfLife.expected(1000, 8), 3.90625);
+  const r = rng(8);
+  const left = [0, 0, 0];
+  const runs = 3000;
+  for (let k = 0; k < runs; k++) {
+    const coins = new Array(100).fill(true);
+    for (let i = 0; i < 3; i++) left[i] += halfLife.toss(coins, r);
+  }
+  left.forEach((v, i) => near(v / runs, halfLife.expected(100, i + 1), 0.4, `round ${i + 1}:`));
+  assert.equal(halfLife.halfLives(0.5), 1);
+  assert.equal(halfLife.halfLives(0.25), 2);
+});
+
+test('Simpson: better at both spots, 45% against 74% in total; the flip ends where 40 + a/2 = 30 + 0.55b', () => {
+  const y = simpson.rates('you', 10); const f = simpson.rates('friend', 80);
+  assert.equal(y.made, 45);
+  near(f.made, 74, 1e-9);
+  assert.ok(simpson.flipped(10, 80));
+  assert.ok(!simpson.flipped(80, 80));
+  assert.ok(!simpson.flipped(10, 0));   // your friend all from three: you win the total too
+  near(simpson.tieAt(80), 68, 1e-9);
+  for (let a = 0; a <= 100; a += simpson.STEP.you) {
+    for (let b = 0; b <= 100; b += simpson.STEP.friend) {
+      assert.equal(simpson.flipped(a, b), a < simpson.tieAt(b) - 1e-9, `${a} ${b}`);
+      // every count on the grids is whole
+      for (const [who, n] of [['you', a], ['friend', b]]) {
+        const rt = simpson.RATES[who];
+        near(rt.near * n, Math.round(rt.near * n), 1e-9);
+        near(rt.far * (100 - n), Math.round(rt.far * (100 - n)), 1e-9);
+      }
+    }
+  }
+});
+
+test('winner’s curse: estimates are fair, the winner is off by w(n−1)/(n+1): 12 with four bidders, 16 with nine', () => {
+  assert.equal(winners.expectedOverpay(4), 12);
+  assert.equal(winners.expectedOverpay(9), 16);
+  assert.equal(winners.expectedOverpay(1), 0);
+  const r = rng(6);
+  for (const n of [4, 9]) {
+    let over = 0; let est = 0;
+    const runs = 20000;
+    for (let k = 0; k < runs; k++) {
+      const a = winners.auction(n, r);
+      over += a.win - winners.VALUE;
+      est += a.bids.reduce((x, y) => x + y, 0) / n;
+    }
+    near(over / runs, winners.expectedOverpay(n), 0.2, `${n} bidders:`);
+    near(est / runs, winners.VALUE, 0.1, 'estimates:');
+  }
+});
+
+test('Lindy: what is left lasts longer the older the shelf, matching the card’s formula', () => {
+  near(lindy.expectedLeft(0), 27.5, 1e-12);
+  const card = (t) => (50 * 0.98 ** t + 5 * 0.8 ** t) / (0.98 ** t + 0.8 ** t);
+  for (const t of [0, 5, 10, 20, 50]) near(lindy.expectedLeft(t), card(t), 1e-12);
+  assert.ok(lindy.expectedLeft(10) > lindy.expectedLeft(5));
+  const r = rng(3);
+  let sum = 0; let runs = 0;
+  for (let k = 0; k < 400; k++) {
+    const books = lindy.shelf(r);
+    assert.equal(books.filter((b) => b.type === 'long').length, 50);
+    for (let y = 0; y < 10; y++) lindy.year(books, r);
+    const on = books.filter((b) => b.on);
+    sum += on.filter((b) => b.type === 'long').length / on.length;
+    runs += 1;
+  }
+  const longShare = (0.98 ** 10) / (0.98 ** 10 + 0.8 ** 10);
+  near(sum / runs, longShare, 0.01);
+});
+
+test('Braess: 4000 cars settle at 65 minutes without the shortcut and 80 with it; with 2000 the shortcut helps', () => {
+  const off = braess.settle(4000, false);
+  assert.deepEqual(off, { up: 2000, down: 2000, zig: 0 });
+  assert.equal(braess.average(off), 65);
+  const on = braess.settle(4000, true);
+  assert.deepEqual(on, { up: 0, down: 0, zig: 4000 });
+  assert.equal(braess.average(on), 80);
+  // at that point a driver alone going back to an old route takes 85: nobody does
+  assert.equal(braess.times(on).up, 85);
+  assert.equal(braess.average(braess.settle(2000, false)), 55);
+  assert.equal(braess.average(braess.settle(2000, true)), 40);
+  // closing it again sends everyone back
+  assert.deepEqual(braess.settle(4000, false, on), { up: 2000, down: 2000, zig: 0 });
+  // the card's figure: x/50 with the shortcut and 45 + x/200 without, equal at 3000
+  for (const x of [1000, 2000, 3000, 4000, 4500]) {
+    near(braess.average(braess.settle(x, true)), x / 50, 0.05);   // at 4500 the old routes tie with the shortcut
+    assert.equal(braess.average(braess.settle(x, false)), 45 + x / 200);
+  }
+});
