@@ -67,9 +67,9 @@
   ],
   "questions": [
    {
-    "stem": "When your local trade union was founded, its officials all came from the front line as workers, and the rules said officials would get no more allowance than ordinary members. Ten years later, the secretariat is still the same few people, every newly added official was trained and recommended by them, and few ordinary members put themselves forward. The people in the secretariat have taken no extra benefits over the years, and see themselves as working for the members.",
+    "stem": "When your local trade union was founded, its officials all came from the front line as workers, and the rules said officials would get no more allowance than ordinary members. Ten years later, the secretariat is still the same few people, every newly added official was trained and recommended by them, and few ordinary members put themselves forward.",
     "question": "What best explains why the secretariat hasn't changed for so long?",
-    "explain": "The division of work let the secretariat build up experience, documents and contacts that no one else had, and when successors were recommended, these became the conditions for being chosen. Even people with no selfish motives can, along this path, turn their posts into lasting control.",
+    "explain": "The secretariat handles union business every day and has built up experience, records and contacts that ordinary members lack. New officials depend on them for training and recommendation, so the ones chosen are naturally those who know their way of working and have worked under them; ordinary members lack all this and rarely put themselves forward. So the same people, and the people they bring on, stay in place, and nobody needs selfish motives: when those who do the work hold what others don't and also control the next slate of names, power stays in a few hands.",
     "options": [
      {
       "text": "The union is big and members have no interest in the secretariat's work, so nobody puts themselves forward and the posts are left to them.",
@@ -79,7 +79,7 @@
      {
       "text": "They wanted to hold power for a long time from the start, and only pretended to be selfless until their positions were secure.",
       "correct": false,
-      "feedback": "This treats the result as a plot. The question says they took no extra benefits and genuinely did the work, so there's no need to explain it with pretending."
+      "feedback": "No plot is needed. The experience and contacts built up over years of doing the work, plus their recommending every new official, are enough to keep the same people in place without anyone acting from self-interest."
      },
      {
       "text": "Years of doing the work built up experience and contacts nobody else had, and these became the conditions for choosing successors.",
@@ -89,7 +89,7 @@
      {
       "text": "The allowance is low, so the reason to stay must be some other benefit; scrap the allowance and they'll leave.",
       "correct": false,
-      "feedback": "This puts staying on down to money. The officials in the question get no extra benefits; what keeps them there is experience, contacts and knowing the organization."
+      "feedback": "The rules keep their allowance no higher than an ordinary member's, so there's no extra money to be had. What keeps them in place is the experience, contacts and power to recommend that nobody else has."
      }
     ]
    },

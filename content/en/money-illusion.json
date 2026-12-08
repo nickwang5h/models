@@ -68,22 +68,22 @@
     "explain": "A's 3,000 yuan never changes, and with prices rising 4% a year, it buys less every year. B rises with prices, and by the fifth year it's about 3,040 yuan a month, more than A even in amount. Measured by what it buys, B doesn't shrink by a cent from the first year on. Comparing only the amounts, you can't see this.",
     "options": [
      {
-      "text": "B's money will be eaten up by inflation, and A's won't.",
+      "text": "B's money will be eaten up by inflation, while A's amount is fixed, which makes it safer.",
       "correct": false,
       "feedback": "It's the other way around. B is raised every year in line with prices, so what it buys stays the same; it's the fixed A that inflation eats away year after year."
      },
      {
-      "text": "What A's 3,000 yuan buys shrinks every year, while B rises with prices and from the fifth year is bigger in amount too.",
+      "text": "A's 3,000 yuan buys less every year, while B rises with prices and from the fifth year is bigger in amount too.",
       "correct": true,
       "feedback": "2,600 yuan multiplied by 1.04 each year, four times over, is about 3,040 yuan. A's number doesn't move, but its purchasing power shrinks by about 4% a year."
      },
      {
-      "text": "Nothing: A pays more every month, so of course it's the better deal.",
+      "text": "Nothing: A pays 400 yuan more every month, so it's the better deal however you count.",
       "correct": false,
       "feedback": "It pays more only for the first few years. As prices rise year after year, A's 3,000 yuan goes less and less far, and after a few years B overtakes it even in amount."
      },
      {
-      "text": "Income tax: the bigger pension means paying more tax.",
+      "text": "Income tax: whoever gets the bigger pension pays more tax every month.",
       "correct": false,
       "feedback": "Tax is a separate matter. Even if neither pension were taxed, his reasoning would still have a hole: he's comparing today's amounts with money paid in every future year."
      }
@@ -119,7 +119,7 @@
    {
     "stem": "A works in a country with fairly high inflation. A's yearly pay rose 9%, and local prices rose 8% over the same period. B works in a country where prices are steady. B's yearly pay rose 3%, and local prices rose 1%.",
     "question": "Compared with last year, whose pay this year buys more extra?",
-    "explain": "Divide each person's pay increase by local prices: for A it's 1.09 ÷ 1.08, for B 1.03 ÷ 1.01. B can buy more extra.",
+    "explain": "What you want to compare is how much more each can buy, so divide the rise in pay by the rise in prices. A's pay is 1.09 times last year's and things cost 1.08 times as much, so A can buy only 1.09 ÷ 1.08 as much, about 0.9% more. For B it is 1.03 ÷ 1.01, about 2% more. A's 9% looks big, but local prices eat most of it; B's 3% looks small, yet more of it is left.",
     "options": [
      {
       "text": "A: yearly pay rose 9%, 6 points more than B's.",

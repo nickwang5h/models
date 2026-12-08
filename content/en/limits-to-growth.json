@@ -67,29 +67,29 @@
   ],
   "questions": [
    {
-    "stem": "The three of you make an interview podcast with 1 episode a week. To grab more listeners, you switch to 3 episodes a week, with the same three people still booking guests and editing the audio. Downloads rise for the first three weeks. From the sixth week, guest quality drops, audio mistakes increase, and the share of people who listen to a whole episode falls along with the number of subscribers.",
-    "question": "What most likely caused the later fall in downloads?",
-    "explain": "The extra episodes used up all the time for booking guests and editing, the quality of each episode got squeezed, and listeners left because of it. To get growth back, you first need more production capacity, or to cut back to as many episodes as the team can handle.",
+    "stem": "The three of you make an interview podcast, one episode a week. Booking guests, recording and editing are all done by the three of you, and it just about fills your week. To chase more listeners, you plan to go to three episodes a week with the same three people.",
+    "question": "A few months after the change, what are you most likely to see?",
+    "explain": "The three of you had just enough time each week for one episode: booking a guest, recording, editing. Switch to three, and for the first few weeks more episodes bring more downloads. But each episode now gets only a third of the time: guests are booked in a rush, editing gets no polish, mistakes multiply, and listeners stop finishing episodes and stop subscribing. What held up the growth was the three people's time; past that line, the extra episodes push listeners away.",
     "options": [
      {
-      "text": "3 episodes a week feels too frequent to listeners; moving release days to the weekend would fix it.",
+      "text": "Downloads roughly triple, since there are three times as many episodes.",
       "correct": false,
-      "feedback": "Moving the days doesn't add any production time, so the shortfall in guests and editing is still there."
+      "feedback": "Three times the episodes means each gets only a third of the time. Once quality falls apart, the extra episodes can't hold listeners."
      },
      {
-      "text": "The rise in the first three weeks raised listeners' expectations, and now no content could live up to them.",
+      "text": "Downloads stay about the same, since listeners only listen to one episode a week.",
       "correct": false,
-      "feedback": "There's no way to check a change in listeners' expectations. Weaker guests and more mistakes are changes in the content that are right in front of you."
+      "feedback": "With more episodes to hear, downloads usually rise for the first few weeks. The trouble comes later: quality you can't keep up drives people away."
      },
      {
-      "text": "Interview shows have gone out of fashion, and every show like this is losing listeners.",
+      "text": "Downloads rise, and as the three of you get practiced, quality slowly catches up.",
       "correct": false,
-      "feedback": "Nothing in the question suggests similar shows are falling at the same time; the change came after you added episodes."
+      "feedback": "Practice saves a little time, not two extra episodes' worth of work. Three people's time is a hard ceiling, and past it the mistakes keep piling up."
      },
      {
-      "text": "The extra episodes used up all the time for booking and editing, quality dropped, and listeners were driven away.",
+      "text": "Up at first, then down: weaker guests, more mistakes, and completions and subscriptions fall together.",
       "correct": true,
-      "feedback": "After adding episodes, the three people's time was full, and the drop in quality lines up with the fall in completion rate and subscribers."
+      "feedback": "Three people's time was just enough to make one good episode. Squeezing three into the same time rushes the booking and editing, quality drops, and listeners leave."
      }
     ]
    },
@@ -123,17 +123,17 @@
    {
     "stem": "A car wash on a street corner has washed a steady 600 cars a month for two years, with the same equipment and staff. Since March this year, the road in front has been closed for construction, and washes have dropped to about 380 a month; the construction sign says the work will end at the end of the year. The other two car washes on the same street have lost about the same share of customers.",
     "question": "What is the most likely cause of the drop in car washes?",
-    "explain": "Washes were steady for two years, the equipment and staff didn't change, and the business never grew first; and all three dropped at the same time. That points to a shared outside cause: the road closure that keeps cars from getting in. The cause is out front, and more equipment or more staff can't touch it.",
+    "explain": "Car washes held steady at 600 a month for two years with the same equipment and staff, so the shop never grew past what it could handle. The drop began with the road closure in March, and all three shops on the street lost about the same share, and the only thing that hits all three at once is the road out front. So the cause is that cars can't get there; it has nothing to do with the shop's size, and more equipment or staff can't touch it.",
     "options": [
      {
-      "text": "The other two car washes on the street cut their prices and took the customers.",
+      "text": "Customers left because this shop doesn't wash cars clean; the road closure is a coincidence.",
       "correct": false,
-      "feedback": "Nothing in the question mentions any price change, and all three dropping by the same share points to a shared cause."
+      "feedback": "Three shops losing customers in the same month by the same share can't all happen to wash badly at once. The only thing that hits all three together is the closed road out front."
      },
      {
-      "text": "Car washes grew too fast, the equipment and staff were stretched too thin, and customers were driven away by the growth itself.",
+      "text": "Spring brings lots of rain, so people think washing is pointless; it will pass after the rainy season.",
       "correct": false,
-      "feedback": "In the question, washes haven't grown for two years and the equipment and staff haven't changed; there's no sign of any growth first."
+      "feedback": "It rained in past springs too, and those two years stayed steady at 600 cars. The only new change this year is the closed road out front."
      },
      {
       "text": "The road closure keeps cars from reaching the door, so all three lost customers at once; it has nothing to do with the shop's own size.",

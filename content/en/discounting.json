@@ -96,34 +96,34 @@
    {
     "stem": "An injury settlement says the other side will pay you 40,000 yuan at the end of each year for 10 years. The amount is fixed and doesn't change with prices. Bank deposits earn 4% a year, and prices rise about 2% a year. You want to work out what these 10 payments are worth today in total.",
     "question": "Which yearly rate should you use to bring them back to today?",
-    "explain": "The settlement fixes each payment, so these amounts are nominal figures, with inflation included, and they go with the nominal rate of 4%. A real rate only goes with amounts that already have inflation taken out.",
+    "explain": "The 40,000 yuan is fixed, so as prices rise over ten years it buys a little less each year; that shrinkage is already built into the amount. The bank's 4% is also interest on money as written, with no adjustment for rising prices. Both are in money as written, so they go together: the payment in year n is divided by 1.04 n times. To use the 2% rate with prices taken out, you'd first have to convert each payment into today's buying power; without that, you put the settlement's value too high.",
     "options": [
      {
-      "text": "2%: future money should lose as much value as prices rise each year.",
+      "text": "6%: the 4% savings rate plus the 2% rise in prices; both have to come off.",
       "correct": false,
-      "feedback": "Inflation is only one part of the nominal rate. The other part is the return money can earn while it sits, and using only 2% leaves that out."
+      "feedback": "The 4% already includes compensation for rising prices; adding 2% counts inflation twice and puts the settlement's value too low."
      },
      {
       "text": "0: the amount is the same every year, so there's nothing to convert.",
       "correct": false,
-      "feedback": "The same amount doesn't mean the same value today. 40,000 yuan received later misses out on the savings return while you wait."
+      "feedback": "40,000 yuan received later misses out on the savings interest while you wait, so today it's worth less than 40,000."
      },
      {
-      "text": "4%: the amounts in the settlement are nominal, so they go with a nominal rate that includes inflation.",
+      "text": "4%: the payments are in money as written, so they go with a savings rate in money as written too.",
       "correct": true,
-      "feedback": "The amounts don't change with prices. Nominal figures go with a nominal rate, so the inflation in the rate matches the inflation in the amounts."
+      "feedback": "The payments and the savings rate are both in money as written, with no adjustment for rising prices, so they go together."
      },
      {
       "text": "About 2%: only the real rate, with price rises taken out, reflects true buying power.",
       "correct": false,
-      "feedback": "A real rate goes with amounts that already have inflation taken out. The 40,000 here is a fixed nominal figure, and using a real rate would put the settlement's value too high."
+      "feedback": "2% goes with amounts that already have price rises taken out. The 40,000 here is fixed, so using 2% would put the settlement's value too high."
      }
     ]
    },
    {
     "stem": "You have 20,000 yuan of spare cash and nothing else urgent to spend it on. You have a credit card balance at 18% a year; nobody will chase you if you don't pay it off right away, but it keeps charging 18%. Bank deposits pay 1% a year. A friend asks you to go in on a small project expected to return 12% a year, with about the same risk as the rest of your money. You want to judge whether the project is worth it to you.",
     "question": "In judging it, which rate should you use as the cost of waiting?",
-    "explain": "The discount rate should be the best place, at the same risk, that you could put your money. Paying off the credit card is like earning a sure 18%, and the project's expected 12% can't beat it.",
+    "explain": "If the 20,000 yuan goes into the project, it can't pay off the card. Paying off the card saves a sure 18% a year in interest, the best use of this money right now, so tying the money up in the project costs you 18%. The project is expected to make only 12%, with risk on top, so it loses to paying off the card. The 1% on savings and the project's own 12% are not what you give up for the project; comparing with them either makes the project look too good or compares it with nothing.",
     "options": [
      {
       "text": "1%: the money is sitting in deposits right now and that's all it earns.",

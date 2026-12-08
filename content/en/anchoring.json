@@ -94,56 +94,56 @@
     ]
    },
    {
-    "stem": "At an auction of old furniture, the auctioneer opens a dining table and chairs at a very high price. A dealer who carries the sale records of this month's three auctions looks through them before bidding, and in the end bids about what he usually does. A tourist there for the first time bids far more than he would normally pay for something similar.",
-    "question": "Why is the dealer pulled along less?",
-    "explain": "The dealer has recent sale records for similar furniture, so the opening price gives him no new information he needs. The tourist has no number to compare with, so the opening price becomes the only number he has.",
+    "stem": "At an auction of old furniture, the auctioneer opens a dining table and chairs at a very high starting price. Three people want to buy: a dealer who has run a used-furniture shop for twenty years and came today with nothing in hand; a tourist visiting for the first time; and an office worker who looked up what similar dining sets sold for last week and saved the prices on his phone.",
+    "question": "Whose bid is least likely to be pushed up by the starting price?",
+    "explain": "Once the starting price is called out, it becomes the nearest number in everyone's head. When people estimate, they start from the number at hand and adjust down, stopping once it seems reasonable, so they stop not far from where they began. The dealer has lots of experience, but he brought no actual number today, so his starting point is still the auctioneer's price; real estate agents get pulled along by listing prices too. The office worker has last week's sale prices, and starting from those, the auctioneer's price can't pull him.",
     "options": [
      {
-      "text": "The dealer is more stubborn and doesn't listen to numbers other people give.",
+      "text": "The dealer: after twenty years he can tell at a glance what the set is worth.",
       "correct": false,
-      "feedback": "Stubbornness doesn't explain why he isn't pulled along. A stubborn tourist would still have no sale records to use."
+      "feedback": "Experience doesn't stop the pull. Real estate agents valuing a house still follow the listing price, while saying they ignored it. The dealer has no actual number with him today, so the nearest one is still the starting price."
      },
      {
-      "text": "The dealer has recent prices for similar furniture to compare with, so the opening price is no longer his only starting point.",
+      "text": "The office worker: he has a sale price that has nothing to do with the starting price to compare against.",
       "correct": true,
-      "feedback": "With sale records to compare with, the first number he hears can't drag him along. The tourist has no other number, so the opening price becomes his starting point."
+      "feedback": "He starts his estimate from the sale prices he saved, so the starting price becomes just a number to compare with and can't pull him."
      },
      {
-      "text": "The dealer cares about saving face and won't follow someone else's number.",
+      "text": "The tourist: he knows nothing about prices, so he won't take the starting price seriously.",
       "correct": false,
-      "feedback": "That is guessing at his character. All the question tells us for certain is that the dealer looked through sale records before bidding."
+      "feedback": "Someone who knows nothing about prices has only the starting price to go on and is the most likely to start from it. He gets pulled the hardest."
      },
      {
-      "text": "The dealer has more money and doesn't mind spending a few hundred more.",
+      "text": "All three are the same; the starting price pulls on everyone equally.",
       "correct": false,
-      "feedback": "The question says the dealer bid about what he usually does. The difference is whether he had his own point of reference, not how much money he has."
+      "feedback": "How hard it pulls depends on whether you have another number. Someone with real sale prices to compare against gets pulled noticeably less."
      }
     ]
    },
    {
-    "stem": "A friend asks you how many people live in a city you've never been to. You first think of the 300,000 people in the county town you grew up in, figure this city is much bigger, go up to 500,000, feel that sounds about right, and give that answer. Later you look it up: 4 million.",
+    "stem": "A friend asks you how many people live in a city you've never been to. You first think of your hometown county seat, 300,000 people, decide this city is much bigger, raise it to 500,000, feel that sounds about right, and give that as your answer. Later you look it up: 4 million.",
     "question": "Why was your estimate so far too low?",
-    "explain": "You did adjust upward, but you stopped as soon as you reached a number that sounded plausible. The starting point was 300,000, so where you stopped wasn't far from it.",
+    "explain": "You had no number for this city, so you started from the 300,000 you had at hand and adjusted upward. While adjusting, each step you asked yourself \"is that enough?\", and at 500,000 it sounded right, so you stopped. But a whole range of numbers sounds about right, and you stopped at the end of it nearest your starting point. So your answer stayed close to 300,000, far short of 4 million.",
     "options": [
      {
-      "text": "You adjusted up to a number that sounded plausible and stopped, so the answer still sat close to the starting point.",
+      "text": "You adjusted upward until you hit a number that sounded reasonable and stopped, so the answer stayed close to where you started.",
       "correct": true,
-      "feedback": "Adjustments like this naturally fall short: every number along the way sounds plausible, so people stop at the first one they come to."
+      "feedback": "Going up from 300,000, every step felt like \"surely that's enough.\" At 500,000 it sounded right, so you stopped at the end of the reasonable range nearest your starting point."
      },
      {
-      "text": "You should have added less; going up to 500,000 was too much.",
+      "text": "You knew nothing about the city; anyone would have been that far off.",
       "correct": false,
-      "feedback": "The real number is 4 million. The problem was adding too little, not too much."
+      "feedback": "Knowing nothing would make guesses miss both high and low. Yours missed low and leaned toward the 300,000 you started from, which shows the starting point was pulling you."
      },
      {
-      "text": "You have no feel for a city you don't know, so your number had nothing to do with the starting point; it was a random guess.",
+      "text": "You're a cautious person and didn't dare give a big number.",
       "correct": false,
-      "feedback": "You started from 300,000 and added to it. The answer clearly depends on the starting point; it wasn't random."
+      "feedback": "Adjusting up from a number and not going far enough happens to everyone. A bold person starting from 300,000 would also probably stop at a number that sounds reasonable."
      },
      {
-      "text": "The 300,000 just came to mind and had no source, so it doesn't count as a starting point.",
+      "text": "The 300,000 just popped into your head with no source, so it doesn't count as a starting point.",
       "correct": false,
-      "feedback": "A number that just comes to mind can be a starting point too. What affects the estimate is that it came first; it doesn't need a source."
+      "feedback": "A number that just pops into your head can be a starting point all the same. It pulls on you because it came first; it doesn't need a source."
      }
     ]
    }

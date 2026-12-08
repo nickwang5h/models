@@ -90,56 +90,56 @@
     ]
    },
    {
-    "stem": "While studying for an exam you often go to a study room, and you usually find its ventilation a bit noisy. Today you first stood by a construction site for twenty minutes, and when you got to the study room it felt especially quiet. The attendant says the equipment settings haven't been touched, and the noise log at the door looks about the same as usual.",
-    "question": "What does this feeling of quiet tell you, and what should you do next?",
-    "explain": "Having just heard the roar of construction, the same ventilation sounds quieter; that's the foil at work. This feeling of quiet doesn't mean today is a good day for studying; that depends on how you actually do on practice questions.",
+    "stem": "You often study for exams in a study room, and you usually find its ventilation a bit noisy. Today you first stood by a construction site for twenty minutes, and when you walk into the study room it seems remarkably quiet. The ventilation is running just as it always does.",
+    "question": "After an hour in the study room, how will it most likely seem to you?",
+    "explain": "How loud a sound seems reports how much it differs from what you just heard, not how loud it is. You came straight from the construction site and used its roar as your yardstick, so the same ventilation seemed soft. After an hour the construction has long faded, the yardstick goes back to the room's usual quiet, and the ventilation seems noisy again. The machine never changed; what changed is what you compared it with.",
     "options": [
      {
-      "text": "The noise log at the door hasn't changed, so your feeling of quiet is a mistake and you can ignore it.",
+      "text": "Still very quiet: the room really is quieter today.",
       "correct": false,
-      "feedback": "The log describes the room; the feeling describes your experience. Both can be true at once, and the feeling isn't a mistake."
+      "feedback": "The ventilation is making the same noise as always. It seems quiet because you just used the roar of construction as your yardstick; once that fades, the yardstick is gone."
      },
      {
-      "text": "Standing by the construction site made you more focused, so you'll study more efficiently than usual today.",
+      "text": "Still very quiet: the construction noise has dulled your ears to small sounds.",
       "correct": false,
-      "feedback": "Feeling that it's quiet and being focused are two different things, and nothing in the question shows your focus went up."
+      "feedback": "Twenty minutes of construction dulls your ears only briefly, and they soon recover. The quiet comes from the comparison you just made, and as the comparison fades, the feeling changes."
      },
      {
-      "text": "The quiet feeling comes from the construction noise you just heard; do a set of questions for your usual length of time and check how often you get distracted and how many you get right.",
+      "text": "The ventilation will seem a bit noisy again, about as it usually does.",
       "correct": true,
-      "feedback": "The foil changed the feeling; how well you study has to be checked by how you do on the questions."
+      "feedback": "When you walked in, the construction noise was your yardstick, so the ventilation seemed soft. After a while the construction fades, the yardstick goes back to the room's usual quiet, and the ventilation seems noisy again."
      },
      {
-      "text": "The study room is better than usual today, so it's a good day to study for longer than usual.",
+      "text": "It will never bother you again: today's comparison showed you it's nothing much.",
       "correct": false,
-      "feedback": "The feeling improved because you'd just been somewhere noisier. The room hasn't improved, so there's no reason to study more."
+      "feedback": "Knowing it's nothing much doesn't stop your ears from reporting the comparison in front of them. Once the construction fades, the ventilation will seem noisy again."
      }
     ]
    },
    {
-    "stem": "A couple buy a car for 200,000 yuan. As they pay, the salesperson suggests adding 5,000 yuan of accessories. The couple feel that's nothing much and add them on the spot. Later they find the same accessories online for half the price, and they didn't really need them anyway.",
-    "question": "Why did 5,000 yuan feel like nothing much at the time?",
-    "explain": "The car's price of 200,000 yuan became the ruler, and next to it 5,000 yuan looked tiny. The comparison they should have made was to ask whether the accessories were worth it as a sum of money on their own.",
+    "stem": "A couple buy a car for 200,000 yuan. As they pay, the salesperson suggests adding accessories for 5,000 yuan. The couple feel that's nothing much and add them on the spot. Back home they find the same accessories online for half the price, and they didn't really need them anyway.",
+    "question": "Next time they make a big purchase and are offered an add-on, which approach best keeps this from happening again?",
+    "explain": "The 5,000 yuan seemed like nothing because they used the 200,000-yuan car as the yardstick: next to 200,000, it is small change. But whether the accessories are worth it has nothing to do with the car's price. Take them on their own and ask \"if I were buying only these today, are they worth 5,000 yuan?\", and the yardstick becomes the price of similar things, which also brings the online price to mind. A rule based on a percentage of the car's price keeps the car as the yardstick, so it doesn't help.",
     "options": [
      {
-      "text": "The car's price of 200,000 yuan became the ruler, and 5,000 yuan looked tiny next to it.",
+      "text": "Take the add-on on its own and ask: if I were buying only this today, is it worth the money?",
       "correct": true,
-      "feedback": "The same 5,000 yuan is a fair amount of money on its own; placed next to a large sum, it looks small."
+      "feedback": "Asked on its own, the yardstick switches from the car's price to the price of similar things, 5,000 yuan looks like real money again, and checking the online price comes to mind."
      },
      {
-      "text": "When buying something big, people have limited energy and can't be bothered to compare the small costs that follow.",
+      "text": "Set a rule: add-ons may cost no more than five percent of the main price.",
       "correct": false,
-      "feedback": "The key in the question is that the 5,000 yuan was compared with the price of the car, not that they ran out of energy."
+      "feedback": "This rule still uses the main price as the yardstick. Five percent of 200,000 yuan is 10,000 yuan, so 5,000 yuan of accessories would still get through."
      },
      {
-      "text": "They were afraid that if they missed this chance they couldn't get them later, so they rushed to decide on the spot while paying.",
+      "text": "Before paying, go out for a ten-minute walk and decide once calm.",
       "correct": false,
-      "feedback": "There's no hint of a time limit or a shortage, and the accessories can be bought online anyway."
+      "feedback": "Calm or not, 5,000 yuan next to 200,000 yuan still looks small. What needs to change is what you compare it with, and waiting doesn't change that."
      },
      {
-      "text": "The salesperson's pitch convinced them the accessories were very important for this car.",
+      "text": "Ask the salesperson to explain what the accessories do, and decide once it's clear.",
       "correct": false,
-      "feedback": "The question doesn't say the salesperson described any benefits, only that it was a suggestion."
+      "feedback": "However clearly their use is explained, the 5,000 yuan is still being compared with the car; and the salesperson won't tell you it's half price online."
      }
     ]
    }

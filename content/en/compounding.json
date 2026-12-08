@@ -68,28 +68,28 @@
   "questions": [
    {
     "stem": "Your software team writes the steps for handling common failures into automation tools. Half of the hours the tools save each week always go into building new tools. A few months later, the new tools are saving hours too. The team still has plenty of tasks that are worth automating.",
-    "question": "Over the next few months, how will the pace at which the team builds new tools change, and why?",
-    "explain": "The gain that goes into the next round is the hours the tools save. Put into building more tools, the results go on producing results. The momentum only slows as the tasks worth automating run out and the old tools need upkeep.",
+    "question": "Over the next few months, how will the pace at which the team builds new tools change?",
+    "explain": "Half of the hours the tools save each week go into building, and the new tools make the weekly savings bigger. With bigger savings, the same half means more hours of building, so new tools come faster and save even more. Each round's results become the next round's capital, so the pace keeps climbing. Only when the tasks worth automating start running out and the old tools need time for upkeep does the momentum slow.",
     "options": [
      {
-      "text": "It will keep speeding up at the current rate, as long as the team keeps putting the saved hours in.",
+      "text": "It will stay about the same: what goes into building each week is always half the saved hours.",
       "correct": false,
-      "feedback": "The tasks worth automating will run out, and the old tools take hours to maintain, so the current momentum can't go on forever."
+      "feedback": "The share is fixed, but the amount grows. The saved hours keep rising, so the same half means more and more building time."
      },
      {
-      "text": "It will speed up: half the hours the new tools save go into building more tools.",
+      "text": "It will keep getting faster: the saved hours keep growing, and so does half of them.",
       "correct": true,
-      "feedback": "The saved hours are the gains that stay, and they go into the next round of building, so each round's results raise the next round's capacity."
+      "feedback": "The saved hours go into the next round of building, the new tools save even more hours, and each round's results raise the next round's capacity."
      },
      {
-      "text": "It will stay about the same: the share they put in each week is fixed.",
+      "text": "It will speed up only for a while: once these new tools' saved hours are used, the pace goes back to normal.",
       "correct": false,
-      "feedback": "The saved hours keep growing, so the same half means more and more building time. A fixed share is not a fixed amount."
+      "feedback": "The tools save hours every week; it isn't a one-off. As long as the rule holds, half of each week's savings goes into building again."
      },
      {
       "text": "It will speed up, but because the team gets better at writing code, not because of the saved hours.",
       "correct": false,
-      "feedback": "The mechanism in the question is that half the saved hours go into building. Without that link, the pace would not speed up for this reason."
+      "feedback": "Practice may help, but the rule in the question is that half the saved hours go into building, and that link is what drives the speed-up."
      }
     ]
    },

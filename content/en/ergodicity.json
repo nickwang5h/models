@@ -69,7 +69,7 @@
    {
     "stem": "You run a neighborhood pharmacy and plan to put all your savings into expanding it. An industry report says that the 500 similar pharmacies surveyed grew their sales by 15% on average last year. You want to use it to estimate where your own shop will go over the next ten years.",
     "question": "Which missing piece of information would best answer this question?",
-    "explain": "The 500 pharmacies each went through last year once, and the average describes a group of shops in the same year. What you care about is one shop over ten years in a row, so you need to see how a single shop's yearly rises and falls stack up, one year after another.",
+    "explain": "The 15% is the average of 500 stores each going through one year: some grew a lot, some fell a lot, and on average they grew. But you have one store and it must go through ten years in a row, each year's gain or loss landing on whatever was left the year before, so the years multiply. When they multiply, up 50% and then down 50% leaves you with 75% of where you started; a one-year average across many stores can't show that. So you need single stores' records year after year, to see what ten years multiplied together actually look like.",
     "options": [
      {
       "text": "The average floor space of these 500 pharmacies, to see whether your shop is big or small.",
@@ -96,7 +96,7 @@
    {
     "stem": "You and nine other boat owners each have a fishing boat. Each year each boat's luck is its own: an even chance that its income becomes 1.8 times last year's or 0.5 times, and the boats don't affect each other. You all agree that at the end of each year the ten boats' income is pooled and split equally among the ten households, and the next year each boat carries on from the share it got.",
     "question": "Compared with each working alone, why does splitting equally improve your boat's long-run position?",
-    "explain": "The average factor hasn't changed; what has changed is the factor each boat is multiplied by each year. With ten boats pooled, good luck and bad luck cancel out within the same year, and a boat rarely gets hit with low factors again and again. That is what turns the result of multiplying the factors through from shrinking into growing.",
+    "explain": "Working alone, a boat multiplies by 1.8 in a good year and by 0.5 in a bad one, and one of each leaves only 0.9: the longer you go, the less you have. After pooling, each year you multiply by the average of ten boats: in any year some boats are lucky and some aren't, so the ten-boat average usually lands near 1.15 and seldom drops anywhere near 0.5. The average multiplier hasn't changed; what's changed is that a single 0.5 no longer cuts you in half, so year after year your income grows.",
     "options": [
      {
       "text": "Splitting equally is only fair; it doesn't change any boat's long-run growth rate.",
@@ -109,7 +109,7 @@
       "feedback": "Each boat's own average factor is 1.15, the same before and after splitting. Splitting doesn't create extra income out of nothing."
      },
      {
-      "text": "Each boat is multiplied each year by the average factor of ten boats; the swings are smaller, so multiplying through no longer shrinks the money.",
+      "text": "Each year you multiply by the ten-boat average, which swings less, so the years no longer shrink you.",
       "correct": true,
       "feedback": "Good luck and bad luck cancel out within the same year, and a boat rarely gets hit with low factors again and again, so its long-run growth rate turns positive."
      },

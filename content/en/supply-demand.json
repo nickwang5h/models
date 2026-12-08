@@ -96,25 +96,25 @@
    {
     "stem": "In a seaside city, summer prices for guesthouse rooms have risen by half in three months, while the number of tourists is the same as last year. Over the same period, the city stopped approving new guesthouses, and a batch of old guesthouses were turned into long-term rental flats.",
     "question": "To judge how long the price rise will last, what should you check first?",
-    "explain": "Tourists haven't increased; the rise comes from fewer rooms to rent. How long it lasts depends on when those rooms come back: when approvals open up again, and whether the places turned into long-term rentals go back on the market as guesthouses.",
+    "explain": "Tourist numbers are the same as last year, so no more people want guesthouse rooms; what changed is the rooms on offer: new guesthouses can't get approved, and a batch of old ones became long-term rentals. With fewer rooms and just as many people wanting them, prices get pushed up until some visitors find it too expensive and stay away. So how long the rise lasts depends on when the rooms come back: when approvals open up again, and whether the long-term rentals get listed as guesthouses again.",
     "options": [
      {
-      "text": "How hotel prices are changing in nearby cities.",
+      "text": "How hotel prices are changing in nearby cities, to see if this city is being dragged along.",
       "correct": false,
       "feedback": "Nearby hotels are only a point of comparison. The cause of the rise is fewer rooms in this city."
      },
      {
-      "text": "When approvals open up again, and whether the places turned into long-term rentals are listed as guesthouses again.",
+      "text": "When approvals open up again, and whether the long-term rentals go back to being guesthouses.",
       "correct": true,
       "feedback": "The rise comes from fewer rooms to rent. These two things decide when the rooms come back and when the gap gets filled."
      },
      {
-      "text": "Tourist bookings and how much is spent promoting tourism.",
+      "text": "Whether the hosts have quietly agreed among themselves to push prices up.",
       "correct": false,
-      "feedback": "Tourist numbers are the same as last year, so nothing new is coming from demand. Checking this won't find where the rise comes from."
+      "feedback": "A whole city's prices rising together does look like collusion. But tourists haven't changed and there are fewer rooms to rent, so hosts raise prices each on their own without talking. To judge how long it lasts, you need to know when the rooms come back."
      },
      {
-      "text": "Each guesthouse's rating and number of reviews.",
+      "text": "Each guesthouse's rating and number of reviews, to see which ones are most in demand.",
       "correct": false,
       "feedback": "Ratings can explain why one guesthouse costs more than another, but not why a whole city's prices rose by half together in three months."
      }
@@ -123,7 +123,7 @@
    {
     "stem": "In winter, a small town rules that heating coal can sell for at most 800 yuan a ton. On the wholesale market, the cost of buying coal has already risen to just over 1,000 yuan a ton.",
     "question": "A few weeks after the price cap takes effect, what are you most likely to see?",
-    "explain": "The cap holds down the price on the label, but it doesn't make any more coal appear. With the buying cost above the cap, coal dealers either stop buying or sell their coal somewhere without a cap, and shortages and pulling strings take over the job that price did.",
+    "explain": "A ton of coal costs over 1,000 yuan to buy but can only be sold for 800 yuan under the cap, so every ton sold loses over 200 yuan. Dealers won't keep losing money for long: they either buy less, or ship the coal to the neighboring town, which has no cap. With less coal in the shops, just as many people wanting it, and the price not allowed to rise, who gets coal is settled by queuing and pulling strings. The cap holds down the posted price, so the shortage shows up as queues and favors instead.",
     "options": [
      {
       "text": "Every household in town can buy enough coal at 800 yuan, and supply is about the same as before the cap.",
@@ -131,9 +131,9 @@
       "feedback": "Each ton loses the dealer over 200 yuan. No dealer will keep supplying like that for long, so supply won't stay as it was."
      },
      {
-      "text": "Demand falls, because the low price makes people think coal isn't important.",
+      "text": "The cap holds coal at 800 yuan, and the wholesale price will fall back below 800 yuan too.",
       "correct": false,
-      "feedback": "A low price makes people use more coal, not less. What's short is supply."
+      "feedback": "The wholesale price is set by buying and selling across many places. A small town's rule can't reach mines and wholesalers elsewhere, so the cost of buying coal won't fall because of it."
      },
      {
       "text": "Coal shops often run out, people have to queue and pull strings to get any, and some coal goes to the neighboring town, which has no cap.",

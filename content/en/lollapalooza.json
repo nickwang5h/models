@@ -65,7 +65,7 @@
    {
     "stem": "A university club holds a recruiting event: older students welcome newcomers with smiles, everyone gets a small souvenir, and first they fill in an \"I'm interested\" sign-up form on the spot. The club holds several of these in one term, all arranged the same way. Afterward, most of these new students are willing to put in eight hours a week over the next month, and the club keeps far more of them than in earlier years. Someone says this is the result of several factors working at once.",
     "question": "Which of these observations best supports that explanation?",
-    "explain": "The claim that several forces work as a relay has to be tested by removing one link while keeping everything else the same, and seeing whether the result changes. The other three are either just the students' own accounts, involve only one force, or point to some other cause.",
+    "explain": "To claim several forces pushed together, you have to see whether removing one of them changes the result. At a few sessions only the souvenir was missing, or only the on-the-spot sign-up form, with everything else the same, and retention was clearly lower. So no single force carried it alone; take one away and the whole push fails. The number of older students looks at one force, the survey is what people said afterward, and course load points to free time, so none of these three can test whether several forces worked together.",
     "options": [
      {
       "text": "At a few events with only the souvenir missing, or only the sign-up form missing, and everything else the same, far fewer students stayed.",
@@ -90,36 +90,36 @@
     ]
    },
    {
-    "stem": "An online-course platform's ads use three things at once: a recommendation video from a well-known teacher, a line on the page saying \"2,300 people signed up this week,\" and a 99-yuan deposit paid up front. But the deposit can be fully refunded with one click within seven days. When the seven days are up, most people ask for a refund. A colleague says, \"We used all three; people should have stayed.\"",
-    "question": "With all three in place, why did most people still get refunds?",
-    "explain": "A deposit can lock people in because once they've paid, they have to find reasons for it and don't want to lose it for nothing. With a full one-click refund, paying the deposit was just a casual try that never became a burden later on, so the push didn't carry through.",
+    "stem": "An online course platform's ad uses three things at once: a recommendation video from a famous teacher, a line on the page saying \"2,300 people signed up this week\", and a 99-yuan deposit to hold a place, which can be refunded in full with one click within seven days. Many people paid the deposit, but when the seven days were up, most asked for a refund. A colleague says: we used all three, so people should have stayed.",
+    "question": "All three were there, so why did most people leave?",
+    "explain": "The teacher and the sign-up numbers pushed people as far as paying the deposit. The deposit should have pushed next: having paid, people hate to throw the money away and want to prove they chose well, so they are more willing to stay. But the deposit could be refunded in full with one click within seven days, so paying cost nothing, and this force never appeared. Forces carry people all the way only when each link is there in turn; break one link, and the earlier push stops halfway.",
     "options": [
      {
-      "text": "The teacher's recommendation and the sign-up numbers had no effect at all on these people; the only thing that really mattered was price.",
+      "text": "The teacher and the numbers can only draw people in; whether they stay comes down to the course price.",
       "correct": false,
-      "feedback": "Nothing in the question suggests that. They may well have got people to pay the deposit; it's just that nothing carried on from there."
+      "feedback": "The price never changed, and the people who paid the deposit had accepted it. What was missing was the link that keeps them: having paid, not wanting to lose it and wanting to stand by the decision."
      },
      {
-      "text": "The three things pointed in different directions and canceled each other out, so none of them really moved users.",
+      "text": "The three things together pushed too hard; people felt sold to and got their money back out of irritation.",
       "correct": false,
-      "feedback": "They all pushed people toward signing up; they didn't cancel each other out."
+      "feedback": "People who were really irritated wouldn't have paid the deposit in the first place. They paid, so the earlier forces worked; the trouble came after they paid."
      },
      {
-      "text": "The sign-up number on the page was probably fake; once users noticed, they stopped believing it, so it lost its effect.",
+      "text": "There weren't enough forces pushing; add one more, such as a time-limited discount, and people would stay.",
       "correct": false,
-      "feedback": "Nothing in the question suggests the number was faked, and you can't add a cause out of thin air."
+      "feedback": "Stacked forces only work if every link holds. The deposit didn't hold anyone, so one more force would just pull people in, and they would still leave after seven days."
      },
      {
-      "text": "The full refund made the deposit a test that could be taken back, not a commitment that locked people in, so the chain broke at the first step.",
+      "text": "The deposit could be refunded in full at any time, so paying cost nothing and gave no reason to stay.",
       "correct": true,
-      "feedback": "An earlier investment that costs nothing can't push later choices, so the other forces never got the chance to join in."
+      "feedback": "A deposit pushes people to stay when they hate to lose it and want to stand by their decision. With a one-click full refund, paying was just a casual try, so this force never appeared."
      }
     ]
    },
    {
     "stem": "Your grandfather, in his seventies, is invited to a health talk. Everyone gets a bag of eggs at the door, the \"professor\" on stage sounds very convincing, the old people sitting nearby are pulling out money to buy health supplements one after another, and on the way in your grandfather signed a \"trial registration\" form in front of everyone. This afternoon he's planning to go back with money. You want him to think it over again.",
     "question": "Which of these does more to break up the relay of forces?",
-    "explain": "The eggs, the professor, the people sitting nearby and the registration are links in a relay. Arranging to pay the next day instead, and making clear that signing up doesn't mean having to buy, both moves him away from the pressure in the room and frees him from the tie created by signing up earlier.",
+    "explain": "Several forces are pressing on Grandpa at once: he owes a favor for the eggs, the professor on stage looks like an expert, the people next to him are all buying, and he signed a form in front of everyone. Together they push him to go back with money this afternoon. Remove just one, and the others still push. Put the payment off until tomorrow, and the favor, the professor and the neighbors all fade; tell him the form can be torn up at any time, and he no longer has to stand by what he signed. Only when several forces let go at once can he think it over for himself.",
     "options": [
      {
       "text": "Get him to return the bag of eggs, so he owes them no favor and doesn't need to go back.",
@@ -129,7 +129,7 @@
      {
       "text": "Help him put off paying until tomorrow, and explain that the registration form doesn't bind him and he can drop it at any time.",
       "correct": true,
-      "feedback": "Putting it off lets the pressure of the room fade, and explaining that the form doesn't bind him frees him from the tie of the yes he gave earlier."
+      "feedback": "Put off until tomorrow, the favor, the professor on stage and the neighbors are no longer in front of him; told that the form can be torn up, he no longer has to stand by what he signed. Several forces let go at once."
      },
      {
       "text": "Find negative news stories about this supplement, show them to him, and urge him not to go to that talk again.",

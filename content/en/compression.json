@@ -69,7 +69,7 @@
    {
     "stem": "A warehouse's goods fall into four classes. Their shares of shipments are: class A 60%, class B 20%, classes C and D 10% each. The warehouse manager wants to give each class a binary label, and no label may be the start of another label, so the scanner can read them one after another without a break.",
     "question": "Which assignment uses the fewest digits in total for the labels on a thousand items?",
-    "explain": "Give the goods that ship most the short labels and the goods that ship least the long ones. Class A gets one digit each, class B two, C and D three each, for 1,600 digits across a thousand items.",
+    "explain": "Every item gets a label, so the total is each type's count times its label length. Type A is 600 of the 1,000 items; giving it one bit instead of two saves 600 bits. The price is that C and D need three bits, but together they are only 200 items, so that costs just 200 extra bits. In all, 600 + 400 + 600 = 1,600 bits, fewer than the 2,000 bits of two bits each. The more often a type ships, the more a shorter label is worth.",
     "options": [
      {
       "text": "A 110, B 0, C 10, D 111",
@@ -96,7 +96,7 @@
    {
     "stem": "The same compression program handles two sets of data, each ten thousand lines long. One is the hourly count of people entering a subway station, and it shrinks a lot. The other is a sequence of numbers from a random number generator, and it barely changes.",
     "question": "What is the most direct explanation for why the second set hardly compresses?",
-    "explain": "Compression relies on repetition, unevenness and values that depend on what came before. A random sequence has none of these, so there is no pattern to use.",
+    "explain": "Subway entries follow a pattern: two peaks a day, and this hour looks a lot like the same hour yesterday. The software can record just how much each hour differs from yesterday, which takes much smaller numbers, so the file shrinks. Each number from a random number generator can't be guessed from the ones before it, and every value turns up about equally often. The software finds nothing to save and has to write every number down as it is, so the file barely shrinks. How far a file can be compressed depends on how much pattern is in it.",
     "options": [
      {
       "text": "The sequence has no pattern this program can use.",

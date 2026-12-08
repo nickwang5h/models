@@ -68,8 +68,8 @@
   "questions": [
    {
     "stem": "You're a salesperson with average monthly sales of 200,000 yuan. This year the market is unsteady: some months are very high and some very low, with bigger swings than in past years, but the average is still 200,000. The company offers four pay plans, and you pick one.",
-    "question": "Looking only at what you take home on average each month, which plan pays more now that the swings are bigger than when they were small?",
-    "explain": "A fixed salary has nothing to do with sales. Pure commission is a straight line, so what you gain in high months and lose in low months cancels out exactly. The plan with no commission above 200,000 cuts a piece off the good months. Only base pay plus commission on the amount above the target has a floor in low months and climbs in high months, so only it raises the average.",
+    "question": "Now that the swings are bigger, which plan pays you more on average each month than before?",
+    "explain": "Work it out over two months. With small swings, you sell 200,000 yuan in both months, and plan B pays only the base: 8,000 yuan in all. With big swings, one month is 100,000 and the other 300,000, still 200,000 on average: in the 100,000 month you still get the 4,000 base, and in the 300,000 month the 100,000 above the line pays another 10%, or 10,000 yuan, for 18,000 yuan in all. Bad months are held up by the base and can't fall further; in good months the part above the line keeps counting. So the bigger the swings, the more you take home on average.",
     "options": [
      {
       "text": "A base of 4,000 yuan plus 5% commission on sales, with no commission on anything above 200,000.",
@@ -111,7 +111,7 @@
      {
       "text": "Pay a client's full materials bill up front, and collect only a fixed service fee when the client pays on time.",
       "correct": false,
-      "feedback": "The gain is a fixed service fee, and if the client doesn't pay, you lose the whole materials bill. The shape is the opposite of what the question asks."
+      "feedback": "The gain is fixed at one service fee, but if the client doesn't pay, you lose the whole materials bill: a ceiling above and no floor below, exactly the other way round."
      },
      {
       "text": "Sign a long-term supply contract at a fixed price, with any rise in raw material costs borne by you.",
@@ -123,7 +123,7 @@
    {
     "stem": "You buy a stock at 100 yuan a share and place a stop-loss order: sell if it falls to 90, so you lose at most 10 yuan a share. One night the company announces it has faked its accounts, the next morning it opens straight at 60 yuan, and your stop-loss order is filled at that opening price.",
     "question": "What does this sale show?",
-    "explain": "The stop price is only a trigger; once triggered, the shares are sold at the market price of the moment. The price jumped straight past 90 overnight, so the only price to sell at was 60 yuan. You lost 40 yuan a share, and the cap didn't hold.",
+    "explain": "A stop-loss order only says to sell once the price falls to 90 yuan; it doesn't say you will sell at 90. Normally the price slides down step by step and the sale happens near 90, so the loss looks capped. This time the price jumped overnight from 100 straight to 60; there was never a moment at 90 to sell, so the order filled at 60, a loss of 40 yuan a share. The floor you thought you had depends on someone in the market buying near 90; when the price jumps, it isn't there.",
     "options": [
      {
       "text": "An announcement of faked accounts is extremely unlikely, so it shouldn't be used to judge stop-loss orders.",
@@ -136,9 +136,9 @@
       "feedback": "The price jumped over everything in one go overnight. It would have jumped over 95 as well, so no setting could have capped it."
      },
      {
-      "text": "Once triggered, a stop-loss sells at the market price; when the price jumps past 90 the sale price is lower, and the loss goes beyond the limit you planned.",
+      "text": "A stop-loss controls when you sell, not the price you get, so this loss wasn't capped.",
       "correct": true,
-      "feedback": "90 yuan is only the trigger price, not the sale price. When the price gaps down, the sale price is lower and the cap breaks."
+      "feedback": "90 yuan is only the price that triggers the sale, not the sale price. The price jumped past 90 overnight, so once triggered it could only sell at 60."
      },
      {
       "text": "The system made an error and should pay you the difference up to 90 yuan.",

@@ -67,83 +67,83 @@
   ],
   "questions": [
    {
-    "stem": "You run an expense-processing company that charges for checking receipts and entering them into the books by hand. A few clients have connected to a new system: after an employee pays, the receipt goes into the books automatically, and only unusual items need a person. Clients have started placing fewer data-entry orders and more orders to review unusual items. You plan to cut prices and make your staff enter data faster.",
-    "question": "How should you see this company's situation?",
-    "explain": "The new system keeps the need for bookkeeping but removes most of the manual data entry. The data-entry skill that used to bring in the income has lost its value, and reviewing unusual items has become the new paid step. The company has to turn along with the work clients are buying.",
+    "stem": "You run a bookkeeping service that charges for entering clients' receipts into their books by hand. Several clients have switched to a new system: as soon as an employee pays, the receipt goes into the books automatically, and only the few items with problems need a person to look at them. Those clients send fewer and fewer data-entry orders, while orders to check problem items are growing. You plan to cut prices and have your staff enter data faster.",
+    "question": "How should you adjust this plan?",
+    "explain": "Clients still need accurate books, but the new system does most of the entry automatically. So clients stop paying for entry and pay only for the problems the system can't handle. Cutting prices and going faster means competing on price with a system that does the entry as a matter of course, and you can't win. Your people and experience should follow the money into checking problems; data-entry income will shrink, and that is the side of a new method that pushes an old trade out.",
     "options": [
      {
-      "text": "The staff know the clients' accounts, so the company should rely on that experience to keep its data-entry business going.",
+      "text": "No change needed: your staff know the clients' books, and that experience will keep the data-entry business.",
       "correct": false,
-      "feedback": "The system has taken over routine entry. The experience of knowing the accounts should go into the review work clients still want to pay for."
+      "feedback": "The system now does the entry automatically, and no amount of experience enters data faster than it. That knowledge should go into checking problems, which clients still pay for."
      },
      {
-      "text": "The work clients pay for is moving from data entry to reviewing unusual items, so the company should move its staff and services over.",
+      "text": "Move your people and services to checking problems, and accept that data-entry income will keep falling.",
       "correct": true,
-      "feedback": "Clients still want accurate accounts, but what they pay for has shifted from entry to review. The company has to adjust its staff and services, and also take the drop in data-entry income."
+      "feedback": "Clients still want accurate books; what they pay for has just moved from entry to checking problems. Following it is how you keep that money."
      },
      {
-      "text": "Clients still need a human service, so the company can treat the new system as an add-on to its existing business.",
+      "text": "Keep data entry as the main business and treat the new system as a tool to speed your staff up.",
       "correct": false,
-      "feedback": "Data-entry orders are falling and review orders are rising, so the sources of income are already changing. Seeing the system as just an add-on misses this."
+      "feedback": "The change in orders shows clients are buying something different. Using the system to go faster still sells the part they no longer buy."
      },
      {
-      "text": "Clients mainly want to cut their costs, so the company should cut prices and speed up to keep its data-entry orders.",
+      "text": "Go ahead with cutting prices and speeding up; once entry is cheaper, clients will come back.",
       "correct": false,
-      "feedback": "Clients have already dropped most of the data-entry work. Cutting prices and speeding up can't keep pace with automatic entry; orders are falling because the service being bought has changed."
+      "feedback": "The system does the clients' entry as a matter of course, and no price you cut to beats costing nothing extra. Orders fell because clients no longer need to buy data entry."
      }
     ]
    },
    {
-    "stem": "Once streaming platforms caught on, people watched films and shows on demand at home, stopped renting discs and seldom bought single DVDs. Of the four businesses below, whose existing income does this new way replace most directly?",
-    "question": "Whose existing income is replaced most directly?",
-    "explain": "A new way that replaces income takes over the same job: letting people watch at home. A chain that charges for each disc rental sells exactly that, and the new way is cheaper and easier, so its income is replaced most directly. Of the other three, one sells the experience of going out, and demand for the other two actually grows with the platforms.",
+    "stem": "Once streaming platforms caught on, people watched films and shows on demand at home, and within a few years most of the disc rental shops in town had closed. One longtime owner sighed: \"The business of watching films is finished.\"",
+    "question": "Over these years, what most likely happened to the money people spend on watching films?",
+    "explain": "People didn't watch fewer films; they changed how they watch, from going out to rent a disc to streaming at home. So the money spent on watching films didn't vanish. It flowed from the rental shops to the platforms, the broadband providers and the people who write and make shows. The shops really did close, but the same money grew new businesses and jobs elsewhere. The owner saw the half where the old way was replaced, not the half where the new way grew.",
     "options": [
      {
-      "text": "A network provider that supplies broadband to the platforms and to homes",
+      "text": "The owner is right: as the rental shops closed, that money shrank too.",
       "correct": false,
-      "feedback": "Streaming uses data, and the more broadband is used, the more the provider sells. Its income rises with the new way."
+      "feedback": "This mistakes one way of doing business disappearing for the whole business disappearing. People still watch films; the money just moved from the rental shops to the platforms."
      },
      {
-      "text": "A cinema that sells tickets on the strength of its big screen and the night out",
+      "text": "If the rental shops halved their prices, they could win that money back.",
       "correct": false,
-      "feedback": "A cinema sells the experience of going out to see a big screen. Streaming at home can't replace that, so old and new can coexist."
+      "feedback": "This assumes they lost on price. What the platforms save people is the trip to the shop and returning discs on time, and a lower price can't make up for that."
      },
      {
-      "text": "A chain that charges for each disc rental",
+      "text": "It moved to the platforms, broadband and making shows; the business changed how it is done.",
       "correct": true,
-      "feedback": "A rental shop sells exactly watching at home, and the platforms do it cheaper and more easily, so its income is replaced most directly."
+      "feedback": "People still watch films, just in a new way. The new way takes the old way's income, and money and people follow it to where the new way needs them."
      },
      {
-      "text": "A writer who writes series scripts for the platforms",
+      "text": "Rental shops and platforms will live side by side for a long time, each taking half.",
       "correct": false,
-      "feedback": "The more content the platforms want, the more scripts are needed. Writers are upstream of the new way, and their income is growing."
+      "feedback": "This assumes the old and new ways each have their own customers. Rental shops sell watching at home, and the platforms do it cheaper and more easily; for the same job, the old way can't keep most people."
      }
     ]
    },
    {
     "stem": "You're head of operations at an established map publisher. The company has launched a free map app for phones. Its users grow every month, and orders for paper maps fall at the same pace. The sales team's bonuses are based on paper map sales. Management has made the app a top priority for the year, and the sales team has had two product trainings and knows the app's features well, yet it has hardly ever recommended the app to dealers.",
-    "question": "Why does the sales team hardly ever recommend the app?",
-    "explain": "The sales team's income follows paper map sales. The better the app does, the fewer paper orders there are, and the smaller their own bonuses. The way the old business earns its income has put the resistance to change inside the company.",
+    "question": "Management wants the sales team to really push the app. Which step works best?",
+    "explain": "Sales bonuses are based on paper map sales. The better the app does, the fewer paper maps dealers order, and the smaller the sales staff's own bonuses. So even though they know the app and know the company cares about it, they don't push it. The way the old business keeps score holds the company back from the inside. To turn, first tie the bonuses to the new business.",
     "options": [
      {
-      "text": "Management doesn't take the app seriously enough and hasn't set clear goals.",
+      "text": "Hold another training session so the sales staff can explain the app's features better.",
       "correct": false,
-      "feedback": "The question says management made the app a top priority for the year. What's missing is a reason for the sales team to push it."
+      "feedback": "They already know the app well. They don't push it because pushing it costs them money, and another session won't change that math."
      },
      {
-      "text": "The sales team doesn't understand mobile technology, and the training hasn't worked well enough.",
+      "text": "Stress again at an all-staff meeting that the app is the company's top priority this year.",
       "correct": false,
-      "feedback": "The question says they've had two trainings and know the app's features, so not understanding the technology isn't the reason."
+      "feedback": "The priority was announced long ago. With bonuses still based on paper maps, pushing the app means earning less, and no amount of shouting changes that."
      },
      {
-      "text": "The app's user growth comes from its being free; customers don't actually like it.",
+      "text": "Add more features to the app until it's so good that dealers come asking for it.",
       "correct": false,
-      "feedback": "Users grow every month, and nothing suggests customers dislike it. Being free doesn't explain the sales team's attitude either."
+      "feedback": "The app is already gaining users every month; the product isn't the problem. Sales staff don't push it because every app sale means one fewer paper order and a smaller bonus."
      },
      {
-      "text": "Recommending the app would make dealers order fewer paper maps, and the sales team's own bonuses would shrink with them.",
+      "text": "Change sales bonuses to count new app users together with paper map sales.",
       "correct": true,
-      "feedback": "Bonuses are based on paper map sales, so the app's success means their own income falls. Not recommending it is the choice that serves their own interest."
+      "feedback": "With bonuses counting only paper maps, the more the app succeeds, the less the sales staff earn. Once the app counts too, pushing it stops working against themselves."
      }
     ]
    }

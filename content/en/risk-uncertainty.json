@@ -69,34 +69,34 @@
    {
     "stem": "Before Friday's meeting, you need to put a probability on each of four things.",
     "question": "Which of these probabilities has the most behind it?",
-    "explain": "What stands behind a probability is records of similar cases that can be counted, with the conditions basically the same and many cases. The new feature, the new store and the one-off political event all lack records like that.",
+    "explain": "All four come with some numbers; the difference is whether those numbers are about the same kind of thing as what you're estimating. The bus records come from the same route at the same time of day, hundreds of rush hours under nearly the same conditions, so counting the late runs gives a share: that is risk. The numbers for the president, the new feature and the new store come from other countries, other companies' products and other cities; the conditions don't match, so much of the borrowed probability is filled in by you: that is uncertainty.",
     "options": [
      {
-      "text": "Whether a country's new president will change the constitution in the first term.",
+      "text": "Whether a new president will amend the constitution: based on the records of over a hundred past presidents.",
       "correct": false,
-      "feedback": "This is a one-off political event. There is no batch of cases under the same conditions to count."
+      "feedback": "Each president had a different country, constitution and era, so even a hundred records don't make a batch under the same conditions, and the share you count can't be applied to this one."
      },
      {
-      "text": "What share of users will be using the company's just-launched feature every week, three months from now.",
+      "text": "The share of weekly users of a new feature in three months: based on data from a rival's similar feature.",
       "correct": false,
-      "feedback": "A new feature has no records from after launch, so this share can only be filled in. There isn't enough behind it."
+      "feedback": "The rival's users, entry points and promotion all differ from yours, so its figure gives only a rough range; it isn't a record of your feature."
      },
      {
-      "text": "Whether a brand store the mall has just signed will stay open a full year.",
+      "text": "Whether a newly signed brand store will last a year: based on that brand's stores in other cities.",
       "correct": false,
-      "feedback": "This store is opening for the first time and has no records of its own. If you borrow other brands' numbers, the conditions may well not match."
+      "feedback": "Stores in other cities have different foot traffic, rents and rivals. The records exist, but the conditions don't match, so the borrowed figure deserves a question mark."
      },
      {
-      "text": "Whether bus route 12 will be more than ten minutes late in next Monday's morning rush hour, with three years of arrival records.",
+      "text": "Whether bus 12 will be over ten minutes late in Monday's morning rush: based on three years of this route's arrival records.",
       "correct": true,
-      "feedback": "The same route, the same time of day, hundreds of days of records, and the conditions have barely changed, so a rate can be counted."
+      "feedback": "The same route, the same time of day, hundreds of working days: the conditions hardly change, so you can count the share of late runs."
      }
     ]
    },
    {
     "stem": "A colleague put down \"62%\" as the chance that opening in a new market will succeed. You ask where that number came from.",
     "question": "Which answer shows that the 62% was just filled in?",
-    "explain": "Several people each guessed a number and took the average; not a single record stands behind it. The other three answers are all things that can be counted or worked out.",
+    "explain": "Whether the number was filled in depends on whether there is a batch of countable records behind it. The 40 stores in the same channel, the hundred-plus stores in the same city and the 50 trial stores all let you count how many succeeded, so the number has a source. When several colleagues each guess a number and take the average, every number is an impression, and however precise the average looks, not a single record stands behind it.",
     "options": [
      {
       "text": "Several colleagues each guessed a number, and we took the average.",
@@ -114,9 +114,9 @@
       "feedback": "Statistics on over a hundred similar stores give a rate that can be counted, so it isn't filled in."
      },
      {
-      "text": "The chance of winning a draw, worked out from its rules.",
+      "text": "Of the 50 trial stores opened in three cities last year, 31 lasted a year.",
       "correct": false,
-      "feedback": "The rules fix the proportion, so it can be worked out. It isn't filled in."
+      "feedback": "31 out of 50 stores lasting a year is exactly 62%; that is a counted share."
      }
     ]
    },

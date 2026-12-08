@@ -69,7 +69,7 @@
    {
     "stem": "A property manager suspects that night-time power cuts in her housing complex are caused by the newly installed car chargers. She goes through 30 days of records: 5 power cuts, and on 4 of those nights some resident was charging. She says, \"See, I knew it.\"",
     "question": "To test this suspicion, what is the most useful thing to check next?",
-    "explain": "Someone was charging on most nights with a power cut, but that could happen whether or not the chargers are the cause. Only by splitting all the nights into two groups, by whether anyone was charging, can you see whether the two groups had different numbers of power cuts.",
+    "explain": "If someone was charging on most of the 30 nights, then finding someone charging on a blackout night is nothing special, whether or not the chargers are to blame. She looked only at the 5 blackout nights, so she can't tell those two cases apart. Split the 30 nights into nights with and without charging, and count the blackouts in each group. If nights with charging have clearly more blackouts, the suspicion holds up; if the two groups are about the same, look for another cause.",
     "options": [
      {
       "text": "Keep records for another 30 days and see whether most nights with a power cut still had someone charging.",
@@ -82,9 +82,9 @@
       "feedback": "What residents feel gives no comparison of power-cut counts at all, and each of them has their own position too."
      },
      {
-      "text": "Have an electrician check whether the chargers' wiring meets the code and look for wiring problems.",
+      "text": "Find the residents who were charging on those 4 nights and ask how long each charged and what car it was.",
       "correct": false,
-      "feedback": "Checking the wiring is not a step that tests the suspicion with data. It looks only at the chargers, and whether power cuts and charging happen together is still not compared."
+      "feedback": "This still looks only at the 4 nights that fit. However closely you ask, you still won't know whether the power went out on nights when nobody charged."
      },
      {
       "text": "Split the 30 nights into two groups by whether anyone was charging, and count the power cuts in each.",
@@ -123,15 +123,15 @@
    {
     "stem": "Based on three large randomized controlled trials (an imagined scenario), the admin of a patient group chat considers a certain blood-pressure drug safe. A group member forwards a personal blog post: the writer says they felt dizzy after taking the drug, with no comparison group and no data. The admin says the post doesn't change his view. The group member says, \"You only believe what supports you.\"",
     "question": "What is the most reasonable judgment of how the admin handled the blog post?",
-    "explain": "Material against a view doesn't carry weight just because it is against; the weight comes from how the study was done. What to look at is whether he treats supporting material of equally low quality the same way.",
+    "explain": "If one person gets dizzy after taking a drug, the drug might be the cause, or he might get dizzy anyway; with no comparison group, you can't tell which. Randomized controlled trials compare people who take the drug with people who don't, which is exactly how you tell. So the blog carries little weight because of how it was done, whichever side it is on. To judge whether the administrator is biased, see whether he gives the same short shrift to equally uncontrolled accounts that favor the drug.",
     "options": [
      {
-      "text": "The blog and the trials should get half the weight each. Only treating both sides equally is fair, and then nobody can say he's biased.",
+      "text": "Give the blog and the trials half the weight each; treating both sides equally is the only fair way.",
       "correct": false,
-      "feedback": "Weight should be set by how the research was done. Three large trials and one uncontrolled personal account are not on the same scale, so splitting it evenly has no basis."
+      "feedback": "Weight should follow the quality of the evidence. Three large trials and one first-person account with no comparison group are not in the same league, so splitting it evenly has no basis."
      },
      {
-      "text": "No comparison group and no data means little weight. If he treats supporting material of the same quality the same way, he isn't biased.",
+      "text": "This account carries little weight; if he treats supporting material of the same quality the same way, he isn't biased.",
       "correct": true,
       "feedback": "The standard is set by quality, and material of the same quality is treated the same way. That is how evidence against a view gets a fair weight."
      },

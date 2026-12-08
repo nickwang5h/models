@@ -65,7 +65,7 @@
    {
     "stem": "At the weekly meeting, the product manager says, \"After this redesign, users will like our app more.\" The team wants to turn this into a claim that can be tested before deciding whether to keep the redesign.",
     "question": "Which of these rewrites makes the claim testable?",
-    "explain": "The right version names what it is compared with, when to look, and what counts as failing, so when the time is up the data shows whether it was right. The sign-up completion rate is only a measurable stand-in for \"liking,\" but it was agreed in advance, so nobody can pick a different one afterward. The other options either have no line for failure or just gather more opinions.",
+    "explain": "\"Users will like it more\" can't say what result would make it wrong: if the numbers rise, users like it; if not, they just haven't got used to it yet. Rewritten as \"new users' sign-up completion rate in the first month is higher than the old version's over the same period; if not, roll back\", it fixes in advance which number to watch, what to compare with, when to look and what counts as failure. When the time is up, one look settles it. The completion rate captures only part of \"liking\", but it was chosen before launch, so nobody can swap in a friendlier number afterward.",
     "options": [
      {
       "text": "Change it to \"The redesign will clearly improve the user experience,\" then ask everyone at the meeting to say how it felt to use.",
@@ -75,7 +75,7 @@
      {
       "text": "Change it to \"In the first month after launch, new users' sign-up completion rate is higher than under the old version in the same period; if it isn't higher, we roll back the redesign.\"",
       "correct": true,
-      "feedback": "What it's compared with, the time and the failure condition are all spelled out, so a look at the data when the time is up tells you whether to roll back. \"Liking\" is swapped for the sign-up completion rate to have a number that can be measured and was set in advance, not because the two are the same thing."
+      "feedback": "What it's compared with, the time and the failure condition are all spelled out, so a look at the data when the time is up tells you whether to roll back."
      },
      {
       "text": "Change it to \"The redesign will make users like it more, but it works sooner for some users and later for others,\" then watch for a while.",
@@ -90,9 +90,9 @@
     ]
    },
    {
-    "stem": "In a wellness class, the teacher says, \"If you follow my method, those it works for will get better. Those who don't get better weren't sincere enough and didn't do the method properly.\" A student asks how anyone could show that the method doesn't work. He has no answer.",
+    "stem": "In a wellness class, the teacher says, \"If you follow my method, those it works for will get better. Those who don't get better weren't sincere enough and didn't do the method properly.\"",
     "question": "What is the biggest problem with this claim?",
-    "explain": "If people get better, the method is right; if they don't, the method is still right. No result can prove it wrong, so the real world can't test it.",
+    "explain": "The teacher has an answer ready for both outcomes: if someone gets better, the method works; if someone doesn't, the student wasn't sincere. So whatever happens in the class, he can say the method is right. A claim that no result can overturn actually predicts nothing: you can't use it to know in advance who will get better. To test the method, you first have to say what result would count as it not working, such as no change after following it for three full months.",
     "options": [
      {
       "text": "Wellness has no single standard, so it shouldn't be tested against facts.",
@@ -112,7 +112,7 @@
      {
       "text": "Those who didn't get better are really only a few, and a few exceptions aren't enough to overturn the whole method.",
       "correct": false,
-      "feedback": "The question gives no proportions. The key point is that people who didn't get better are also said to \"fit the claim.\""
+      "feedback": "Majority or minority isn't the point. Those who didn't get better are said to lack sincerity, so they too count as fitting the claim, and no number of exceptions can overturn it."
      }
     ]
    },

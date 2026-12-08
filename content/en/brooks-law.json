@@ -96,7 +96,7 @@
    {
     "stem": "You own shares in an equipment company. A batch of orders is already late. Assembly is all done, and only unit-by-unit acceptance testing remains. Each unit can be tested on its own, there are plenty of test stations, and shipping has spare capacity. The company brings in certified inspectors from another factory who know this model of equipment and can finish training on this plant's procedures in half a day. There are two weeks left before the new delivery date. An analyst declares, \"Adding people after a delay will only make delivery later.\"",
     "question": "How should you judge this claim?",
-    "explain": "Whether adding people after a delay helps depends on whether the extra output can outweigh the cost of training and coordination, and move forward the work that sets the delivery date. Here the testing can run in parallel, the reinforcements know the equipment, and there's plenty of time left, so the claim doesn't hold in this case.",
+    "explain": "Adding people to a late project makes it later because newcomers need old hands to train them and have to keep in step with everyone, and those two costs eat up what the newcomers produce. Here both costs are small: the inspectors know this model of equipment and finish training in half a day; every unit is tested on its own, so each inspector works alone without coordinating. With two weeks left and enough stations, each extra person tests another batch, and shipment goes out days earlier. So the claim doesn't hold here.",
     "options": [
      {
       "text": "It doesn't hold: the inspectors are certified, so testing speed will be in direct proportion to the number of people.",
@@ -106,7 +106,7 @@
      {
       "text": "It holds: a bigger team means more pairs who need to communicate, which will cancel out the inspectors' output.",
       "correct": false,
-      "feedback": "Here every unit is tested on its own, nobody needs to align with everyone else, and the number of possible pairs isn't the actual cost."
+      "feedback": "More people does mean more people to keep in step, but that cost doesn't apply here: every unit is tested on its own, and each inspector works alone without needing to coordinate with the others."
      },
      {
       "text": "It holds: the delay shows the original plan was wrong, and adding people usually makes the work messier.",

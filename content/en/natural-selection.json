@@ -90,29 +90,29 @@
     ]
    },
    {
-    "stem": "A small island has twelve lizards of a certain species, and three of them carry a heritable white spot. A storm blows down a tree that kills four lizards, and these happen to include all three with the white spot. Where the tree fell had nothing to do with the lizards' coloring.",
-    "question": "How should you judge why the white spot disappeared from the island?",
-    "explain": "Who was killed had nothing to do with the white spot, and the white spot did not affect how many offspring any lizard left. The population changed because of where chance happened to land, not because coloring was selected.",
+    "stem": "A small island has twelve lizards of a certain species, and three of them carry a heritable white spot. One afternoon a storm blows down a big tree, which kills four lizards basking under its trunk, and these happen to include all three with the white spot.",
+    "question": "So the white spot is gone from the island. Was it weeded out?",
+    "explain": "Natural selection means individuals with a trait are more likely to survive and leave offspring because of that trait. Here, who got hit depended on who was lying under that tree, not on whether a lizard had a white spot. All three spotted lizards happened to be under it, and so the spot vanished entirely. In another storm the dead might all have been unspotted, so this is a matter of whom luck fell on, which biologists call genetic drift, not natural selection.",
     "options": [
      {
-      "text": "Chance: who died had nothing to do with the white spot; the change just happened to land on these few.",
+      "text": "No: who got hit depended on who was lying under the tree; the white spot didn't make any lizard more likely to be hit.",
       "correct": true,
-      "feedback": "Which lizards were hit had nothing to do with the white spot, and the white spot didn't change how many offspring anyone left. This is chance."
+      "feedback": "The white spot didn't change anyone's chance of surviving. All three happened to be under the tree, and so the spot was lost; that is chance."
      },
      {
-      "text": "It was selected out: lizards with the white spot stand out more and are easier for predators to find.",
+      "text": "Yes: all the spotted lizards died and the unspotted ones lived, so the spot was weeded out.",
       "correct": false,
-      "feedback": "The question makes it clear that which lizards the tree hit had nothing to do with coloring. The white spot didn't make any lizard more or less likely to die."
+      "feedback": "Selection means a trait changes the chance of living or dying. The tree hit whoever was under it, and the white spot made no lizard more likely to be hit; in another storm, the dead might all be unspotted."
      },
      {
-      "text": "The white-spot gene was suppressed by other genes and would have disappeared in the next generation anyway.",
+      "text": "Yes: the white spot must have made them more visible, which is why they died there together.",
       "correct": false,
-      "feedback": "There's no hint in the question of any gene being suppressed. The white spot disappeared because every lizard carrying it died."
+      "feedback": "A falling tree can't see colors. The three died together because they happened to be lying under that tree."
      },
      {
-      "text": "The white spot itself is bad for survival; the three dying together shows that lizards with the white spot are weaker.",
+      "text": "It depends on the next generation: only if the next generation has no white spot can you confirm it was weeded out.",
       "correct": false,
-      "feedback": "The three died together because they all happened to be under the tree. There's no evidence linking the white spot to being weaker."
+      "feedback": "Of course the next generation has no white spot; every lizard carrying it died. That only shows the spot is gone, not that it was lost because of the spot."
      }
     ]
    },

@@ -69,7 +69,7 @@
    {
     "stem": "Before buying a secondhand apartment, you hire a home inspector. He charges by the visit, 800 yuan each time, whether or not the sale goes through. Most of his clients are sent to him by a few real estate agencies nearby. His report says the water stain in the corner of the bathroom wall is an old mark and doesn't affect use.",
     "question": "Which item in this report most needs checking by someone else?",
-    "explain": "Charging by the visit looks unconnected to the sale, but if the agencies stop sending him clients, he loses his next job. That stake lands where judgment is needed, not on figures that are measured.",
+    "explain": "The inspector charges per visit, so on the face of it, whether the sale goes through makes no difference to him. But most of his clients are sent by agents, who want sales to go through; if he often writes up problems that scare buyers off, the agents stop sending clients, and he loses the next job. So he has a reason to read anything uncertain in the milder way. Dates and floor area can be measured, so they can't be bent; whether a water stain is old or still leaking is a judgment call, which is exactly where this interest pulls, so someone without that tie should look again.",
     "options": [
      {
       "text": "The inspection date and floor area he wrote down, which can be checked at once",
@@ -96,7 +96,7 @@
    {
     "stem": "The head of a research team at a drug company gets a year-end bonus that depends on whether a new drug passes internal review. The trial results come in: the measure set in advance as the main goal missed its target, and a secondary measure hit its target. He builds his report around the secondary measure and tells colleagues, \"Setting the main measure the way we did was a mistake on our part.\" He says it without any guilt at all.",
     "question": "Why does he think this way?",
-    "explain": "The review affects his bonus. After seeing the results, his view of which measure really matters shifted in the direction that helps him. This is belief being pulled off course, not made-up data.",
+    "explain": "Whether the drug passes review decides his year-end bonus. The results show the main measure missed and the secondary one hit, so now \"which measure matters more\" bears on his money. At a moment like that it is very hard to weigh things fairly again: the more he thinks, the more the secondary measure seems to tell the real story, and he sincerely feels so. So he says \"we set it wrong\" without any guilt: the interest changed what he believes, while the data stayed exactly the same.",
     "options": [
      {
       "text": "His bonus hangs on passing review, and only after seeing the results did he decide the secondary measure matters more.",
@@ -104,14 +104,14 @@
       "feedback": "The secondary measure was raised up only after he saw the results. The bonus gave him a reason to raise it, and he truly finds the reason sound."
      },
      {
-      "text": "He knows the drug doesn't work and made up the data showing the secondary measure hit its target.",
+      "text": "He knows full well he's covering up, and is just saying it with a straight face.",
       "correct": false,
-      "feedback": "In the question the secondary measure really did hit its target. What he changed was how he rates it, not the data."
+      "feedback": "He says it without any guilt. That is what makes this bias so strong: the bonus convinced him first, and he truly believes it."
      },
      {
-      "text": "He doesn't know enough statistics to tell a main measure from a secondary one.",
+      "text": "He wants the team's results to look better and is giving his colleagues a way to save face.",
       "correct": false,
-      "feedback": "In the question he knows the difference between the two kinds of measure and remembers how they were set. What he lacks isn't knowledge."
+      "feedback": "Saving face for the team doesn't explain why he believes it himself; and passing review decides his own bonus."
      },
      {
       "text": "The secondary measure was always a better sign of whether the drug works; it was just set wrong at the start.",

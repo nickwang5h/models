@@ -63,83 +63,83 @@
   ],
   "questions": [
    {
-    "stem": "Three neighboring cities are competing for the same battery factory, each offering land and tax breaks and raising the offer round after round. In the end the factory goes to one of them, and the breaks have eaten most of what that city gains from it. The province wants to stop this happening next time.",
-    "question": "Which of these would do most to cut the bidding-up next time?",
-    "explain": "Losing means losing the factory, so no city dares stop first. A single cap on incentives binds everyone at the same time, and the fear of losing out alone goes away.",
+    "stem": "Three neighboring cities compete for the same battery factory, each offering land and tax breaks and raising the stakes round after round. In the end the factory goes to one of them, and the incentives wipe out most of what that city gains from it. The province wants to stop this from happening next time.",
+    "question": "Which of these measures would do the most to cut the bidding up next time?",
+    "explain": "Every city is thinking: if I don't raise my offer, the factory goes to another city. So nobody dares stop first, all three keep raising, and even the winner sees most of its gain eaten up by the incentives. An appeal or a filing rule doesn't change that sum: whoever stops first loses. A province-wide cap stops all three at once: everyone can only offer up to the cap, stopping there doesn't make any one city lose on its own, and the bidding stops.",
     "options": [
      {
-      "text": "Reward the city that wins the factory, so the cities are more motivated.",
+      "text": "Reward the city that wins the factory, to give every city more motivation.",
       "correct": false,
-      "feedback": "A reward makes winning worth more, and the cities will only bid more."
+      "feedback": "A reward makes winning the factory worth even more, so every city will bid even harder."
      },
      {
-      "text": "Set a single cap on incentives for the whole province, and don't approve anything above it.",
+      "text": "Set a single province-wide cap on incentives and refuse to approve anything above it.",
       "correct": true,
-      "feedback": "The fear of losing the factory by falling behind goes away: every city is bound at the same time, and nobody loses out alone."
+      "feedback": "Nobody can bid past the cap, and a city that stops at the cap won't lose to the others because of it, so no one needs to bid first anymore."
      },
      {
-      "text": "Issue a call for the cities to show restraint and stop competing on incentives.",
+      "text": "Issue a call for every city to show restraint and stop competing on incentives.",
       "correct": false,
-      "feedback": "A call can't change the cost of losing the factory, and the next city that wants a factory will still bid up."
+      "feedback": "An appeal doesn't change the sums: whoever holds back first may see the factory go elsewhere, so the next city that wants a factory will still raise its bid."
      },
      {
-      "text": "Have the cities file their incentive offers with the province in advance, with no limit on the amount.",
+      "text": "Have each city file its incentive plan with the province in advance, with no limit on the amount.",
       "correct": false,
-      "feedback": "Filing doesn't limit the amount, so the cost of losing and the reason to bid up are both still there."
+      "feedback": "Filing only tells the province what each city is offering; the amounts can still go up, and whoever stops first still loses the factory."
      }
     ]
    },
    {
-    "stem": "Three home-cleaning platforms are competing for customers, and all are cutting the cleaners' training before they start work, to lower prices. Customers can't tell who has been trained, and complaints only appear three months later. You run one of the platforms and plan to bring back full training on your own, which costs more per job.",
-    "question": "Once you bring back training on your own, what is most likely to happen first?",
-    "explain": "Customers can't see the difference, so the cheaper platforms get the orders first. Only once complaints appear and the difference can be seen does sticking with training start to pay off.",
+    "stem": "Three home-cleaning platforms are competing for customers, and all of them are cutting back on cleaners' training to lower prices. Customers can't tell who has been trained, and complaints only show up three months later. You run one of the platforms and plan to bring back full training on your own; it costs more per job, so your prices will have to be a bit higher than your rivals'.",
+    "question": "After you bring back training on your own, what is most likely to happen in the first three months?",
+    "explain": "Once you bring back training, each job costs more, so your price has to be higher than your rivals'. Customers can't tell who has been trained and can only see who's cheaper, so they go to your rivals first. The benefit of training shows up as fewer complaints, but complaints take three months to appear, so for those three months you're only paying the cost. Whoever stops on their own loses first, which is exactly why none of the three dares to stop, and they all keep cutting together.",
     "options": [
      {
-      "text": "Customers soon notice your cleaners are more professional, and orders start shifting to you.",
+      "text": "Customers quickly notice your cleaners are more professional, and orders gradually move to you.",
       "correct": false,
-      "feedback": "Customers can't tell who has been trained, and complaints only appear three months later, so orders won't shift to you right away."
+      "feedback": "Customers can't tell who has been trained; the benefit only shows once complaints fall, so for the first three months all they can see is that you cost more."
      },
      {
-      "text": "All three platforms raise their prices together to protect their profits.",
+      "text": "To protect their profits, all three platforms will raise prices together.",
       "correct": false,
-      "feedback": "Your price going up doesn't make your rivals raise theirs. A low price is exactly how they win orders."
+      "feedback": "Your rivals have no reason to follow. Your price rise pushes price-sensitive customers straight to them."
      },
      {
-      "text": "Your rivals see you sticking with training, worry about their reputation, and bring back training the next month.",
+      "text": "Seeing you stick with training, your rivals worry about their reputation and bring back training next month.",
       "correct": false,
-      "feedback": "Your rivals' orders are growing precisely because of their low prices, so they have no reason to turn back."
+      "feedback": "Your rivals' orders are growing precisely because they're cheap, and any difference in reputation won't show for three months, so they have no reason to turn back."
      },
      {
-      "text": "Orders flow first to your cheaper rivals; your costs are higher, and you have to wait for complaints to appear.",
+      "text": "Orders go first to your cheaper rivals, and the extra you spend on training wins you no orders for now.",
       "correct": true,
-      "feedback": "Customers can't tell who has been trained, so the cheaper ones get the orders first. The difference only becomes visible once complaints appear."
+      "feedback": "Customers can't see a difference; all they see is the price. You pay the cost up front, and the payoff only comes once complaints reveal the difference."
      }
     ]
    },
    {
-    "stem": "You work in finance at a phone maker. The R&D budget has gone up three years in a row. Over the same period your three main rivals each raised their R&D by about the same, and each company's share of phones shipped has barely moved in three years. You want to know whether this year's budget increase buys new revenue or only holds your position.",
-    "question": "Which of these numbers answers the question most directly?",
-    "explain": "Freeze the budget at its old level, then work out from your rivals' moves how much share you'd lose. That shows directly whether this money holds your position or buys growth.",
+    "stem": "You work in finance at a phone maker. The R&D budget has gone up three years running, and over the same period the three main rivals each raised their R&D by about as much; every company's share of shipments has barely changed in three years. You want to know whether this year's extra budget buys new revenue or only holds your position.",
+    "question": "Which number answers this question most directly?",
+    "explain": "All four companies raised R&D and shares haven't moved in three years, which suggests your increase may simply cancel out your rivals'. To know what the money buys, compare two cases: you raise the budget, versus you don't while rivals keep raising theirs. The points of share you'd lose without the increase are what the money holds on to; any share you gain beyond that is the new revenue it buys.",
     "options": [
      {
-      "text": "Whether the company's patent applications kept rising over the same period.",
+      "text": "Whether the company's patent filings keep growing over the same period.",
       "correct": false,
-      "feedback": "More patents doesn't mean more share, and it says nothing about how rivals respond."
+      "feedback": "Patents can go up while market share stays put, and they don't show what happens to you once rivals step up."
      },
      {
-      "text": "Whether the R&D team's internal satisfaction survey has gone up.",
+      "text": "How much the new products from this year's R&D sold.",
       "correct": false,
-      "feedback": "Satisfaction has nothing to do with what this money bought."
+      "feedback": "However well the new products sell, they may just be replacing older products lost to rivals' new ones; that can't tell you how much share you'd lose without this money."
      },
      {
-      "text": "How many points your share would drop if your budget stayed put while your rivals kept raising theirs.",
+      "text": "How many points of share you'd lose if your budget stayed flat while rivals kept raising theirs.",
       "correct": true,
-      "feedback": "This number measures, on its own, the part of the extra budget that just holds your position."
+      "feedback": "This number measures on its own what the extra budget holds on to: the points you'd lose are what the money buys back."
      },
      {
-      "text": "Whether R&D spending as a share of revenue is above the industry average.",
+      "text": "Whether R&D as a share of revenue is above the industry average.",
       "correct": false,
-      "feedback": "The ratio only shows whether you spend a lot. It can't say whether this money bought growth or only held your position."
+      "feedback": "The ratio only says how much you spend, not whether the money bought growth or only held your position."
      }
     ]
    }

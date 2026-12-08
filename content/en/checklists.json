@@ -117,28 +117,28 @@
    },
    {
     "stem": "You're the producer on a film shoot, and you need to set a checklist of six items or fewer for before shooting starts. Last week's problem: someone formatted a memory card before the footage on it had been backed up.",
-    "question": "Of the four items below, which belongs on this list?",
-    "explain": "An item on the list has to meet two conditions: missing it is costly, and it can be confirmed with a look on the spot. Whether there's a backup can be checked by counting files and comparing numbers, while composition, morale and style can only be judged.",
+    "question": "For last week's problem, which of these items best belongs on the list?",
+    "explain": "Last week's problem happened at one moment, formatting: once a card is wiped, footage that wasn't backed up is gone for good. So the list needs an item that sits just before formatting and can be checked on the spot. Compare file counts: count both sides and you know whether the backup is complete, and if not, nobody formats. \"Confirm footage is safe\" can't be checked, an end-of-day reminder comes at the wrong moment, and a twelve-step procedure would burst a six-item list and get ticked at a glance.",
     "options": [
      {
-      "text": "The director confirms that today's shooting matches the overall style of the storyboard.",
+      "text": "Before shooting, confirm that all footage is safe.",
       "correct": false,
-      "feedback": "Whether the style matches is up to the director's judgment. It isn't a fact you can check at a glance, nor a step that causes trouble if skipped."
+      "feedback": "It sounds on point, but \"safe\" has nothing to check against; whoever ticks it can tick it from memory, and the next card can still get wiped."
      },
      {
-      "text": "The director of photography confirms that every shot today has expressive enough composition.",
+      "text": "At the end of each day, remind the whole crew to back up.",
       "correct": false,
-      "feedback": "Whether a composition is expressive can only be felt. There's nothing to check against when ticking, and ten people would tick it ten different ways."
+      "feedback": "The reminder comes at the wrong moment: the damage happens at formatting, and a word at the end of the day is forgotten by the time someone formats a card."
      },
      {
-      "text": "Once all the cast and crew have arrived, the producer confirms that morale is good and everyone is full of energy.",
+      "text": "Write out the full backup procedure as twelve steps and tick each one.",
       "correct": false,
-      "feedback": "Morale has nothing to check against, so whoever ticks it decides; writing it in just takes up a line."
+      "feedback": "The list is limited to six items, and twelve steps would burst it. With that many items people glance and tick everything, and the one step that matters gets lost."
      },
      {
       "text": "Before formatting, compare the number of files on the drive and on the card, and go ahead only if they match.",
       "correct": true,
-      "feedback": "The file count is a number you can see; count both sides and you know whether it's been backed up. The cost of skipping it is losing all the footage."
+      "feedback": "It sits at the moment just before formatting and uses a number you can see: count both sides and you know whether the backup is complete; if not, the card isn't wiped."
      }
     ]
    }

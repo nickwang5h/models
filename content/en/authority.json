@@ -67,29 +67,29 @@
   ],
   "questions": [
    {
-    "stem": "A food factory is about to ship a batch of frozen food. The quality inspector finds that the temperature log before transport was above the allowed limit for two hours straight. The factory manager says, \"The customer is pressing us, ship it first; if anything goes wrong, I'll take responsibility.\" The driver is waiting to be cleared.",
+    "stem": "A food factory is about to ship a batch of frozen food. The quality inspector finds that the temperature log before shipping was above the allowed limit for two hours straight. The factory director says, \"The customer is in a hurry, ship it now, and if anything goes wrong it's on me.\" The driver is waiting to be cleared to leave.",
     "question": "What should the quality inspector do next?",
-    "explain": "The manager's position and his \"I'll take responsibility\" can easily make the inspector swap \"is the food safe?\" for \"did I do as I was told?\" Only pausing and getting an independent check gives the over-temperature record its say in the decision again.",
+    "explain": "Two hours above the limit means this food may already have spoiled; that is the evidence in the inspector's hands. The director's \"it's on me\" doesn't make the food safe; it only swaps the question \"is it safe to eat?\" for \"who takes the blame if something goes wrong?\". If the inspector goes along, she hands her own judgment over to the director's position. So hold the shipment first, have someone independent check what the high temperature did, and let the evidence decide whether it ships.",
     "options": [
      {
-      "text": "Record the over-temperature and clear the shipment, leaving the manager to handle what follows",
+      "text": "Note the high temperature and clear the shipment, leaving the director responsible for what follows",
       "correct": false,
-      "feedback": "The manager taking responsibility hasn't made this batch any safer; the record you leave only proves the goods were shipped."
+      "feedback": "The director taking responsibility doesn't make this batch safe; the note only proves that it was shipped."
      },
      {
-      "text": "Hold the shipment and have someone independent check the effect of the over-temperature",
+      "text": "Hold the shipment and have someone independent check what the high temperature did",
       "correct": true,
-      "feedback": "The over-temperature record directly conflicts with the order to ship. Stopping to check first lets the safety evidence decide whether the goods can go."
+      "feedback": "The temperature log says this batch may be spoiled, and the director's words can't change that. Stop and check first, and let the evidence decide whether it ships."
      },
      {
       "text": "Ship first and step up spot checks on arrival, telling the customer if anything is wrong",
       "correct": false,
-      "feedback": "Shipping first hands the risk to the customer, and recalling the goods once a problem shows up is much harder."
+      "feedback": "Shipping first hands the risk to the customer, and recalling the food once a problem turns up is much harder."
      },
      {
-      "text": "Ask the manager to sign the release form, then ship as he decides",
+      "text": "Ask the director to sign the release form, then ship as he decides",
       "correct": false,
-      "feedback": "A signature can show who agreed to ship, not that the food is fine."
+      "feedback": "A signature proves who approved the shipment; it doesn't prove the food is fine."
      }
     ]
    },
@@ -121,29 +121,29 @@
     ]
    },
    {
-    "stem": "Partway up a mountain, a thunderstorm is closing in. The certified guide has seen the latest weather warning, points at the map and tells everyone to leave the ridge and descend along a route that has already been scouted. You can hear thunder and see the clouds darkening fast.",
-    "question": "What should you do now?",
-    "explain": "The guide's expertise fits the situation, and the order to descend is backed by the warning and the clouds in front of you. Following unified orders now is using your own judgment. Report any new danger you see, so the orders can adjust as things change.",
+    "stem": "The leader of your climbing group is a certified mountain guide who has led groups for more than ten years. Today he says two things. First, a thunderstorm is coming, so head down right away along the route scouted beforehand. Second, after you get down, he recommends everyone buy an investment product from a friend's company: \"8% a year, I've bought it myself.\" You can already hear thunder, and the clouds are darkening fast.",
+    "question": "How should you treat these two pieces of advice?",
+    "explain": "Whether to listen to an authority depends on whether his expertise matches the matter in front of you. Getting down in a thunderstorm is exactly a mountain guide's field, and his order matches the warning and the thunder you can hear, so following him is using your own judgment. Investing isn't his field; ten-plus years of leading climbs lends that advice no weight, and \"I've bought it myself\" says nothing about whether the return is reliable. So head down as he says, and look for other grounds on the investment.",
     "options": [
      {
-      "text": "Ask everyone to pick their own descent route first, then decide whether to move together",
+      "text": "Follow both; he has led groups for more than ten years and can be trusted.",
       "correct": false,
-      "feedback": "Everyone picking their own route slows the retreat, and with the storm closing in, the group gets harder to coordinate."
+      "feedback": "Ten-plus years of leading groups shows he knows mountains. Investing isn't his field, and that experience lends this advice no weight."
      },
      {
-      "text": "Stay on the ridge and wait for the whole group to vote before deciding whether to descend",
+      "text": "Doubt both for now; taking anyone's word as given means giving up your own judgment.",
       "correct": false,
-      "feedback": "The ridge is exactly where a thunderstorm is most dangerous, and every minute lost waiting for a vote adds to the risk."
+      "feedback": "The order to descend is backed by the warning and by the thunder and clouds in front of you; following it is using your own judgment. Doubting it on the spot only keeps the group on the ridge."
      },
      {
-      "text": "First ask the guide to show their certificate and record, and set off only once they check out",
+      "text": "Take the investment tip, but check the weather forecast yourself before heading down.",
       "correct": false,
-      "feedback": "The thunder is already rolling. Checking credentials now wastes time and doesn't answer whether descending is right."
+      "feedback": "That's exactly backward: descending is his field and the evidence is right in front of you; investing is where his word counts for nothing and you need other grounds."
      },
      {
-      "text": "Follow the guide down the scouted route, and report any new danger you see along the way",
+      "text": "Head down as he says, and judge the investment yourself on other grounds.",
       "correct": true,
-      "feedback": "The evidence and the order point the same way, so follow; reporting new dangers lets the guide adjust plans at any time."
+      "feedback": "Whether to listen to an authority depends on whether his expertise matches the matter at hand. Getting down in a thunderstorm is a guide's field; investing isn't."
      }
     ]
    }

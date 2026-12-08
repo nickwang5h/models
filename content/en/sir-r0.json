@@ -65,7 +65,7 @@
    {
     "stem": "A respiratory disease, in a population where nobody is immune, passes from each sick person to 2.5 others on average. In one city, 40% of people have already had it, with lasting immunity, and nobody else has. The city government wants to vaccinate more people so that a newly arriving case can't spread there. The vaccine works fully, and it goes to people who haven't had the disease.",
     "question": "How many more people have to be vaccinated to be just enough? (Give the answer as a share of the city's whole population.)",
-    "explain": "For the disease not to spread, the immune share of the whole city has to be above 1 minus one over 2.5, which is 60%. There is already 40%, so 20 percentage points are missing, which is 20% of the city's population.",
+    "explain": "When nobody is immune, each sick person passes it to 2.5 others on average. Once some people are immune, only those who aren't can catch it, so that number shrinks in the same proportion. For each sick person to pass it to fewer than one person on average, 2.5 times the share not immune must be below 1, so the share not immune must be under 40%, which means more than 60% must be immune. 40% already are, so 20 percentage points are missing, which is 20% of the city's population.",
     "options": [
      {
       "text": "Vaccinate another 20% of the city's population.",
@@ -92,7 +92,7 @@
    {
     "stem": "A closed fishing village has 400 people. Nobody has had a certain respiratory disease, and nobody takes any precautions. After a fisherman from outside brings the disease into the village, the number of people sick in bed at the same time rises day by day, reaches its highest on day 9, and then falls day by day.",
     "question": "Given the village as it is on day 9, how many people will a new sick person pass it to on average before getting better?",
-    "explain": "The number sick in bed at the same time peaks on this day, which means the number of sick people is neither rising nor falling right now: each new sick person produces just one new sick person, about one. Only after that is it fewer than one, and the number goes down.",
+    "explain": "Whether the number sick in bed goes up or down each day depends on whether more people fall sick or more get better: more falling sick and the number rises; more getting better and it falls. On day 9 the number peaks, which means that day as many people fell sick as got better: on average, each sick person passes it to exactly one new person to take their place before getting better. That is far below the R0 at the start, because many people have already had it, so fewer of the people a sick person meets can catch it. After that day it drops below one, and only then does the number go down.",
     "options": [
      {
       "text": "The same as the village's R0 at the start, because spread is fiercest when the most people are sick.",

@@ -69,12 +69,12 @@
    {
     "stem": "You work on a product at a software company and have counted customers' storage use. 3,200 customers use at least 10 GB, and 800 use at least 20 GB. 200 use at least 40 GB, and 50 use at least 80 GB. Suppose this pattern keeps holding at higher usage. The product manager wants to know roughly how many customers use at least 160 GB.",
     "question": "Which number is closest?",
-    "explain": "Each time usage doubles, the number of customers drops to a quarter: 3,200, 800, 200, 50. The next step is a quarter of 50, about 12 customers.",
+    "explain": "First the pattern: each time usage doubles, the number of customers falls to a quarter, 3,200, 800, 200, 50, with no exception in four levels. 160 GB is one more doubling from 80 GB, so the count is a quarter of 50, about 12. Going further works the same way: at 320 GB about 3 remain. In this kind of spread no level of usage is the end. Customers get fewer the higher you go, but they keep falling by the same proportion.",
     "options": [
      {
       "text": "None at all",
       "correct": false,
-      "feedback": "The proportion hasn't slipped at any of the four steps, so there's no reason for it to suddenly drop to zero here."
+      "feedback": "This assumes customers run out at some level. Every doubling here leaves exactly a quarter, no level starts to drop off, and the 160 GB level won't suddenly fall to zero."
      },
      {
       "text": "About 12",
@@ -84,12 +84,12 @@
      {
       "text": "About 3",
       "correct": false,
-      "feedback": "That treats 80 to 160 as two doublings and divides by 16. It is really one doubling, so the number drops to a quarter."
+      "feedback": "This assumes the numbers fall faster and faster higher up, the way heights drop off a cliff at the top. Here every doubling leaves a quarter; the fall doesn't speed up."
      },
      {
-      "text": "About 25",
+      "text": "About 40",
       "correct": false,
-      "feedback": "Each of the first four steps drops to a quarter. Counting half left at each doubling makes the answer twice too big."
+      "feedback": "This assumes customers this large are already so rare that the number hardly changes further up. Every doubling here leaves a quarter, so at 160 GB it falls to a quarter again."
      }
     ]
    },

@@ -82,14 +82,14 @@
       "feedback": "Nothing on record shows he lacked ability; the four proposals he made in Group B show that what changed was the surroundings."
      },
      {
-      "text": "The people in Group B are friendlier, so he was willing to speak.",
+      "text": "After the move he wanted to impress his new leader, so he made a point of speaking up.",
       "correct": false,
-      "feedback": "The question only says Group B's leader lets everyone finish. Nowhere does it say the people in Group B are friendlier."
+      "feedback": "Wanting to impress explains why he spoke more in Group B, not why he barely spoke for three months in Group A, whose leader was his boss too. The difference between the two is whether the leader lets people finish."
      },
      {
       "text": "He's introverted, and in Group B he just happened to hit topics that were easy to talk about.",
       "correct": false,
-      "feedback": "The same person put forward four proposals as soon as he was in Group B. Being introverted can't explain that change, and nothing points to lucky topics."
+      "feedback": "He took his introverted nature to Group B as well, and lucky topics don't come up four times in two weeks. He spoke as soon as he was in meetings where he could finish, so what changed is how the meetings are run."
      }
     ]
    },
@@ -104,9 +104,9 @@
       "feedback": "Deliveries and income show whether he was busy. They can't tell you what actually happened with this delivery."
      },
      {
-      "text": "Just claim compensation under the platform's rules and stop looking into the cause.",
+      "text": "Whether his message sounds sincere, or more like an excuse.",
       "correct": false,
-      "feedback": "Compensation only covers the loss of this box. Nobody looks into the door that wouldn't open or the call that didn't get through, so it will happen again."
+      "feedback": "How sincere he sounds can't tell you whether the door was broken that day or whether he called. Smooth talkers and honest people can both write a nice message."
      },
      {
       "text": "The entrance door's fault record for that day, and his call log.",

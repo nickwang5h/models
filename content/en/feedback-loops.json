@@ -69,7 +69,7 @@
    {
     "stem": "At an online shop's customer service center, customers who wait a long time call again and again to ask about progress, call volume rises, and the waits get longer. The manager wants to stop this loop from turning.",
     "question": "Which of these acts directly on the link \"waited long, so called again\"?",
-    "explain": "An automatic receipt and progress you can look up mean people who are waiting don't have to call again, which cuts the repeat-call link.",
+    "explain": "The loop goes like this: customers who wait long call to ask about progress; more calls keep the agents busier, so the people behind wait even longer, and more of them call. Adding staff or capping call length makes the wait a little shorter, but as long as people are waiting, they still call to ask. An automatic receipt lets customers check progress any time, so the people waiting have no need to call, calls stop rising along with the wait, and the loop can't get going.",
     "options": [
      {
       "text": "Set a maximum length for each call for every agent.",
@@ -96,12 +96,12 @@
    {
     "stem": "A rating agency downgrades a company's credit rating, the interest on its borrowing goes up as a result, and the next year its profit really does fall. Someone says the rating was spot on.",
     "question": "To tell whether the rating saw it coming or pushed the profit down, what should you check most?",
-    "explain": "If the rating saw it coming, profit and cash flow were already falling before the downgrade. If it pushed the fall, the rise in interest will account for a big part of the drop in profit.",
+    "explain": "Once the rating is cut, the company pays more interest on its borrowing, and the extra interest comes straight out of profit. So when profit falls the next year, either the company was getting worse anyway, or the downgrade itself raised its interest bill. To tell them apart, check two things: whether profit and cash flow were already falling before the downgrade, and how big a share of the next year's profit drop the extra interest makes up. The bigger that share, the more the rating pushed its own prediction into coming true.",
     "options": [
      {
-      "text": "How many reasons for the downgrade the rating report lists.",
+      "text": "Whether each reason the rating gave for the downgrade came true the next year.",
       "correct": false,
-      "feedback": "The number of reasons is about the report's length. It has nothing to do with whether the fall in profit was pushed by the downgrade."
+      "feedback": "The reasons come true either way: the downgrade raises interest and squeezes profit, so the reasons \"come true\" too. This can't tell which pushed which."
      },
      {
       "text": "The agency's overall hit rate over the past few years.",
@@ -109,9 +109,9 @@
       "feedback": "An overall hit rate can't tell you where this one company's fall in profit came from."
      },
      {
-      "text": "Profit and cash flow before the downgrade, and how much of the profit drop the interest rise accounts for.",
+      "text": "Whether profit was already falling before the downgrade, and how much of the drop the extra interest accounts for.",
       "correct": true,
-      "feedback": "The first shows how things stood before the downgrade; the second shows how big a part of the fall the higher interest makes up."
+      "feedback": "The first part shows how the company stood on its own; the second shows how much the rating itself pushed."
      },
      {
       "text": "Whether the wording of the company's annual report after the downgrade is on the gloomy side.",
@@ -123,7 +123,7 @@
    {
     "stem": "A chicken shed has automatic temperature control set to 25°C, and for three weeks the shed has stayed at 25°C. Over the same period the weather has been getting hotter, and the fans have run for 6, 10 and 15 hours in those three weeks (made-up numbers).",
     "question": "What does it mean that the shed's temperature stayed the same for three weeks?",
-    "explain": "The temperature was held, but the effort needed to hold it grew every week. If it keeps getting hotter, once the fans at full power can't keep up, the reading will suddenly go over the line.",
+    "explain": "Each week is hotter than the last, so the shed would warm up along with it. Whenever the controller sees the temperature rise, it turns on the fans, so the shed stays at 25°C. The cost is that the fans run longer each week: 6, 10, then 15 hours. A steady reading only says the control is still keeping up; once the fans run all day and still can't hold the heat, the temperature will shoot up, with no warning at all in the readings beforehand. So the thing to watch is how long the fans run.",
     "options": [
      {
       "text": "The system has plenty of spare capacity; nothing needs special attention.",
@@ -131,9 +131,9 @@
       "feedback": "The fans run longer each week, which means the spare capacity is being used up, not that there is plenty."
      },
      {
-      "text": "The temperature is held by the balancing loop, and the effort it takes is growing.",
+      "text": "The temperature holds only because the fans run longer each week, so the margin is shrinking.",
       "correct": true,
-      "feedback": "The reading is steady because the fans work a little harder each week. If the disturbance keeps growing and the effort runs out, the reading can't be held."
+      "feedback": "The reading stays put because the fans run a few more hours each week to push the heat down. If it keeps getting hotter, even fans running all day won't hold it, and the reading will jump all at once."
      },
      {
       "text": "The sensor may be broken, and the readings are fake.",

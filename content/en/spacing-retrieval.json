@@ -69,7 +69,7 @@
    {
     "stem": "You need to learn 60 drug names for an exam in a month, and you have six hours in total. You pick one of the four plans below.",
     "question": "Which plan will leave you remembering more a month from now?",
-    "explain": "With the same six hours, the plan that spreads the sessions out and starts each one with recall from memory uses both spacing and recall.",
+    "explain": "It's the same six hours; the difference is how they are used. A week later you have forgotten some of the drug names, so writing them out from memory with the book closed takes effort to dig them up, and that effort is exactly what makes the memory stick. Checking against your notes afterward fixes the mistakes on the spot. Reading six times in one day, you still remember everything each time, so it feels easy, but you never get that effort, and a month later you keep the least.",
     "options": [
      {
       "text": "Read the list six times in one day, start to finish each time.",
@@ -96,7 +96,7 @@
    {
     "stem": "For the same chapter, you close the book and try to write it out, but only manage a third and feel discouraged. You open the book and reread it, and it goes much more smoothly. You decide rereading is the easier way after all, and plan to review like this from now on.",
     "question": "What does this smoothness when rereading tell you?",
-    "explain": "The smoothness you feel with the material in front of you comes from the page in front of you. It doesn't prove the material will stay once the book is closed.",
+    "explain": "Rereading feels smooth because the words are right in front of you, and recognizing them is easy. In the exam the book is closed and you have to come up with it yourself, which is exactly what writing it out tests. So the smoothness of rereading only shows that you recognize the material; the two-thirds you couldn't write out is what you haven't learned yet. Writing it out is hard work, and that hard work is what strengthens the memory; rereading is easy but leaves little behind.",
     "options": [
      {
       "text": "It shows you've already learned the chapter well; you couldn't write it out only because you were nervous.",
@@ -123,7 +123,7 @@
    {
     "stem": "You test yourself on biology with flashcards and get a dozen or more wrong. Afraid of getting discouraged, you put those cards back in the box without turning them over to see the answers, and plan to test them again next week.",
     "question": "Which of these will do most to help you remember this material a month from now?",
-    "explain": "For the ones you got wrong, you need to see the correct answer and then retest after a shorter gap. If you just leave them, you'll most likely get them wrong again next time.",
+    "explain": "If you don't look at the answers to the cards you got wrong, what stays in your head is still the wrong answer or a blank, and next week you'll most likely get them wrong again. So turn them over on the spot and fill in the right answers. Something you've only just seen fades fast, so test yourself again tomorrow and recall it once more just as it's slipping away. Once you get it right, stretch the gap slowly to a few days, then a week.",
     "options": [
      {
       "text": "Turn them over and look at the answers right away, test again tomorrow, then gradually lengthen the gaps.",

@@ -69,7 +69,7 @@
    {
     "stem": "You have four sets of data and want to pick out first the one most likely to lean right, with an average clearly above the median.",
     "question": "Which set fits best?",
-    "explain": "Rising or falling each year by a proportion of the year before is multiplying layer on layer, and multiplied quantities trail to the right. Added quantities and random errors both form a symmetrical bell.",
+    "explain": "Each shop grows or shrinks by a share of last year's sales, so its sales are multiplied year after year. A rise by a share adds far more money to a big shop than to a small one, so the few shops that keep rising shoot far ahead; a fall can only go down toward zero. So a long tail stretches out to the right, and a few big shops pull the mean above the median. Heights, counts of heads and machining errors are sums of many small factors, and sums are symmetric.",
     "options": [
      {
       "text": "The heights of a few hundred adult men.",
@@ -94,36 +94,36 @@
     ]
    },
    {
-    "stem": "You're growing two groups of bacteria at the same time, 200 dishes in each group, all starting with the same number of bacteria. Every hour, in group A the count in each dish is multiplied at random by 1.1 or 0.9; in group B, by 1.3 or 0.7. Each dish is independent, and the two outcomes are equally likely. The average count in both groups stays the same every hour. After 24 hours you compare the two groups.",
-    "question": "Which statement is correct?",
-    "explain": "The averages are the same, but the bigger the swings, the less the median dish has left: the median dish in group A has about 90% left, in group B only about 30%, and group B's right tail is longer too.",
+    "stem": "You grow two groups of bacteria, 200 dishes each, all starting with the same count. Each hour, every dish in group A is multiplied at random by 1.1 or 0.9, and every dish in group B by 1.3 or 0.7; each outcome is equally likely, and the dishes don't affect each other. Worked out this way, the average count in both groups stays the same every hour. After 24 hours, you line up each group's dishes from smallest count to largest.",
+    "question": "Which statement is right?",
+    "explain": "The middle dish rose in about half the hours and fell in the other half. In group A, one rise and one fall give 1.1 × 0.9 = 0.99, so after 24 hours it has about nine tenths left; in group B, they give 1.3 × 0.7 = 0.91, leaving only about three tenths. The bigger the swings, the more each rise-and-fall pair loses, so most of group B's dishes keep shrinking. Yet both groups have the same average, because a few of group B's dishes that kept rising shoot very high and hold the average up.",
     "options": [
      {
-      "text": "Group A's median dish is lower than group B's, because group A rises less each step.",
+      "text": "Group A's middle dish has less than group B's, because group A rises less each time.",
       "correct": false,
-      "feedback": "Group A rises less but also falls less. The median dish rises about half the time and falls about half the time, so group A actually loses less from the multiplying."
+      "feedback": "Group A rises less, but it also falls less. One rise and one fall leave group A at 0.99 times and group B at only 0.91 times, so group A's middle dish keeps more."
      },
      {
-      "text": "Group B has a higher average count, because the group with bigger swings rises more sharply.",
+      "text": "Most of group B's dishes will end above where they started, because each rise is 30%.",
       "correct": false,
-      "feedback": "The question says the averages of both groups stay the same every hour. Group B's swings don't raise the average."
+      "feedback": "Group B rises 30% or falls 30% with equal odds, and one rise and one fall give 1.3 × 0.7 = 0.91, a loss of almost a tenth per pair. Most dishes end below where they started."
      },
      {
-      "text": "The median dishes of the two groups are about the same, because the two groups have the same average.",
+      "text": "The middle dishes of the two groups are about the same, because the two averages are the same.",
       "correct": false,
-      "feedback": "The averages are the same, but the medians are not: the bigger the swings, the further apart average and median are."
+      "feedback": "The averages can match while the middle dishes are far apart. The average is held up by a few dishes that shoot very high; the middle dish depends on how much a rise and a fall lose together."
      },
      {
-      "text": "The two groups have the same average; group B's median dish has less left, and a few dishes are far higher.",
+      "text": "The two averages are the same, group B's middle dish has less left, and a few of its dishes are far higher.",
       "correct": true,
-      "feedback": "With big swings, the dishes with half rises and half falls lose more once it is all multiplied out, and the few absurdly high dishes on the right hold up the average."
+      "feedback": "The bigger the swings, the more a rise and a fall lose together, so group B's middle dish shrinks more; a few dishes that keep rising shoot very high and hold the average up."
      }
     ]
    },
    {
     "stem": "You get a set of data. Plotted as it is, the histogram trails a long tail to the right; with the logarithm of each number plotted instead, it is almost symmetrical.",
     "question": "What does this most likely show?",
-    "explain": "Being symmetrical after taking the logarithm shows that these numbers were built by multiplying a series of effects stacked up by proportion. Multiplied numbers trail to the right, and the average is above the median.",
+    "explain": "Taking logarithms turns multiplying a string of numbers into adding their logarithms. Many small effects added together line up in a symmetric bell shape. So if the logs are symmetric, the original numbers were built by multiplying a string of proportional effects. Back on the original scale, the ones that rise by a proportion rise more and more, so a long tail stretches to the right and the mean is pulled above the median.",
     "options": [
      {
       "text": "The data contained quite a few entry errors, which were removed when taking the logarithm, so it became symmetrical.",

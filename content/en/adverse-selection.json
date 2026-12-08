@@ -59,83 +59,83 @@
   ],
   "questions": [
    {
-    "stem": "You open an all-you-can-eat barbecue restaurant in a shopping mall. Lunch is 78 yuan per person, unlimited, a price worked out from \"how much an ordinary customer eats.\" A month later, ingredient costs are well over budget. A few people now regularly come at mealtimes on an empty stomach to \"get their money's worth,\" and regulars with small appetites come less and less. The manager compared the same customers and found that each person eats about the same amount whether paying per head or ordering à la carte.",
-    "question": "Why are costs over budget?",
-    "explain": "One price is a good deal for people with big appetites and a bad one for people with small appetites. The people who come have been sorted by the price, so the average amount eaten is higher than first assumed.",
+    "stem": "You open an all-you-can-eat barbecue restaurant on an old street. Lunch is 78 yuan a person with no limit, a price worked out from how much the people in the neighborhood eat on average. After a month, the average customer is eating 30% more food than you assumed when you set the price. The faces have changed too: workers from a nearby building site and young people from the gym come often, while the tables of older women who used to come regularly come less. The manager has compared: the same regular eats about as much at the all-you-can-eat price as when ordering dish by dish.",
+    "question": "What is the main reason food costs are over budget?",
+    "explain": "The 78 yuan was based on how much people in the neighborhood eat on average. But at one price, big eaters come out ahead and light eaters lose out. So the workers and young people come more and more, and the older women, who feel it isn't worth it, stop coming. The customers have been sorted by the price, so the average appetite ends up 30% above the estimate. Regulars eat as much at the fixed price as when ordering dish by dish, which shows nobody's habits changed; what changed is who comes to eat.",
     "options": [
      {
-      "text": "78 yuan is too low, so there are too many customers, the kitchen serves slowly and more food is wasted.",
+      "text": "No limit makes everyone eat freely, so the same person eats several more plates than when ordering dish by dish.",
       "correct": false,
-      "feedback": "Nothing in the question points to serving or waste. The overspending comes from how much each customer eats, not from how many come."
+      "feedback": "Regulars eat about the same at the fixed price as when ordering dish by dish, so nobody's eating habits have changed. The extra 30% comes from who is coming in."
      },
      {
-      "text": "One price is a good deal for big eaters and a bad one for small eaters, so the people who come lean toward those who eat a lot.",
+      "text": "One price is a bargain for big eaters and a loss for light eaters, so the customers tilt toward big eaters.",
       "correct": true,
-      "feedback": "Same price, unlimited food: big eaters gain and small eaters lose. Who comes and who doesn't has been sorted by the price, so the actual average eaten is higher than the manager first assumed."
+      "feedback": "At 78 yuan, the workers come out ahead and the older women lose out. Each does the sums, the big eaters come often, the light eaters stay away, and the average appetite ends up above what the price assumed."
      },
      {
-      "text": "Opening-week discounts made every customer eat more than usual, and it will fall back once the discounts end.",
+      "text": "A group of big eaters happened to come this month, and the average will drift back down on its own.",
       "correct": false,
-      "feedback": "There are no discounts in the question. What changed is who comes: more big eaters, fewer small ones."
+      "feedback": "These customers were drawn in by the price, not by chance. As long as the price stays the same, it keeps picking out big eaters every day, so the average won't come back down."
      },
      {
-      "text": "Unlimited food makes every customer eat a few extra plates as soon as they sit down, since it's free anyway.",
+      "text": "Big eaters like to take advantage; it's a problem with the customers, and a different crowd would fix it.",
       "correct": false,
-      "feedback": "The comparison shows the same customer eats about the same whether paying per head or ordering à la carte, so individual eating hasn't changed."
+      "feedback": "Everyone is just eating where it's a good deal for them; the older women staying away are doing their sums too. Whoever comes, this price will sort them the same way."
      }
     ]
    },
    {
-    "stem": "Your company offers employees a voluntary dental plan. Everyone pays the same monthly premium, priced on \"the average dental spending of all employees.\" In the first year 30% of employees join, and many of them already knew they needed braces or fillings, so claims are far over budget. You decide to raise the premium in the second year to just cover the first year's claims.",
+    "stem": "Your company offers staff an optional dental plan. Everyone pays the same monthly premium, priced on \"the average dental spending of all staff.\" In the first year, 30% of staff join, many of whom already knew they needed braces or fillings, and claims come in far over budget. You decide to raise the premium in the second year to just cover the first year's claims.",
     "question": "After the rise, what is most likely to happen in the second year?",
-    "explain": "The rise makes people with good teeth feel even more that it isn't worth it. Once they leave, the members are even more concentrated among people who need dental work, so claims per person rise again, and the higher premium can't catch up with the gap.",
+    "explain": "The first year's premium was based on the average spending of all staff, but most of those who joined knew they needed dental work, so claims went over. In the second year the premium rises to match this group's spending, and people with healthy teeth do the sums: they'd pay far more than they could ever claim, so they leave. Those left are even more concentrated among people needing braces and fillings, so claims per person end up higher than in the first year. The new premium, set on last year's claims, falls short again by year end; raise it again and it drives out the next group.",
     "options": [
      {
-      "text": "The rise makes members more restrained about seeing the dentist, so claims per person fall back to around the budget.",
+      "text": "The higher premium makes members more restrained about seeing the dentist, and claims per person fall back near budget.",
       "correct": false,
-      "feedback": "Claims are high because members needed fillings and braces anyway. The need existed before they joined, and a price rise won't stop them going."
+      "feedback": "Claims are high because members already needed fillings and braces; the need was there before they joined, and a higher premium won't stop them going."
      },
      {
-      "text": "After the rise, new members are closer to the average of all employees, so claims fall back to the budget.",
+      "text": "After the rise, new members are closer to the staff average, and claims fall back to budget.",
       "correct": false,
-      "feedback": "The people willing to join are still those who find it a good deal. At a higher premium, people with good teeth have even less reason to join."
+      "feedback": "Those willing to join are still the ones who find it a good deal; at a higher premium, people with healthy teeth have even less reason to join."
      },
      {
-      "text": "The members stay the same, claims per person match the first year, and the rise exactly covers the gap.",
+      "text": "The same people stay in, claims per person match the first year, and the rise exactly covers the gap.",
       "correct": false,
-      "feedback": "With a higher premium, people with good teeth feel even more that it isn't worth it, and some will leave, so the members won't stay exactly the same."
+      "feedback": "With a higher premium, people with healthy teeth find it even less worthwhile and some will leave, so the group won't stay as it was."
      },
      {
-      "text": "People with good teeth leave, members lean more toward those who need dental work, and claims per person rise again.",
+      "text": "People with healthy teeth leave, members tilt further toward those who need dental work, and claims per person rise again.",
       "correct": true,
-      "feedback": "The people leaving are the low spenders, so those who stay spend more on average, and a premium set on the first year's claims will fall short again by the end of the year."
+      "feedback": "Those who leave are the low spenders, so the average spending of those left is higher, and a premium set on the first year's claims falls short again by year end."
      }
     ]
    },
    {
-    "stem": "You run a campus bookshop that buys back used textbooks. You don't look at their condition and pay a flat 8 yuan a book. Most of the books you take in are marked up or missing pages, and you make almost no profit reselling them; students with books in good condition would rather list them in a secondhand group chat for a higher price. You plan to cut the buyback price to a flat 6 yuan.",
-    "question": "Before cutting the price, what do you need to find out first?",
-    "explain": "A flat cut will make even more students with good books stop selling to you. Only by comparing the books taken in before and after the price change can you know whom the cut filters out.",
+    "stem": "You run a campus bookstore that buys back used textbooks without looking at their condition, paying a flat 8 yuan a book. Most of the books that come in are marked up or missing pages, and reselling them makes almost no profit; students with books in good condition would rather list them in the secondhand group chat at a higher price.",
+    "question": "To get better books coming in, which change works best?",
+    "explain": "A flat 8 yuan is a high price for a book missing pages and a low price for a book in good condition. So owners of good books sell them in the group chat for more, and what's left for you is mostly bad books. Cut the flat price to 6 and even middling books leave; raise it to 10 and more bad books arrive, while good books still sell for more in the chat. The bookstore can open a book and see its condition, yet it pays one price for all of them, and that is what drives the good books away. Pay by condition, and good books get a price they deserve and come back to you.",
     "options": [
      {
-      "text": "Check the buyback prices at other bookshops nearby, then decide how far to cut yours.",
+      "text": "Cut the flat price to 6 yuan, so you lose less on the bad books.",
       "correct": false,
-      "feedback": "Other shops' prices can't explain why the books you take in keep getting worse."
+      "feedback": "After the cut, even students with books in middling condition think it isn't worth it and sell in the group chat. Only the worst books are left coming in, and the problem gets worse."
      },
      {
-      "text": "Work out how many days each book sits on average between buying it in and selling it, to see how fast stock turns over.",
+      "text": "Raise the flat price to 10 yuan; more students will sell, so more good books will come in too.",
       "correct": false,
-      "feedback": "How fast stock turns over is a result; it can't point to why the books taken in are in poor condition."
+      "feedback": "A higher flat price brings in even more bad books, while good books can still fetch more in the group chat, so they still don't come."
      },
      {
-      "text": "Try buying at 6 yuan for a while, and compare the share of books in good condition among those taken in.",
+      "text": "Flip through each book when you buy it and pay by condition, up to 15 yuan for a good one.",
       "correct": true,
-      "feedback": "A price cut filters out the people who have good books. Only by comparing the share in good condition can you see whether the books coming in will get worse."
+      "feedback": "When good books get a price they deserve, there's no need to sell them in the group chat; bad books are bought at a bad-book price, so you stop losing money on them."
      },
      {
-      "text": "Count how many students sell several books at once, to see who the main sellers are.",
+      "text": "Post in the group chat asking students not to sell there and to sell to the bookstore instead.",
       "correct": false,
-      "feedback": "How many books someone sells at once has nothing to do with their condition."
+      "feedback": "Asking doesn't change the sums: good books sell for more in the chat, so students will keep selling them there."
      }
     ]
    }

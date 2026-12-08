@@ -67,36 +67,36 @@
   ],
   "questions": [
    {
-    "stem": "You were the first to set up rental power banks for phones in a county town, and all three hundred of your kiosks support only the old connector. Two years later, every phone has switched to the new connector, and the people who came in later go straight to new kiosks.",
-    "question": "This time, where did being first cost you?",
-    "explain": "Your three hundred kiosks were built for the old connector, so when the connector changed they all had to be replaced. Latecomers built for the new connector and never had that cost.",
+    "stem": "You were the first to put shared power banks into a county town: over two years you installed three hundred cabinets with the old connector that was standard then, and you learned which shops do good business. Now every new phone uses the new connector. A latecomer company arrives this month and installs cabinets with the new connector straight away. Shops can host several companies' cabinets at once, and customers scan whichever one is nearest.",
+    "question": "Who has the better deal now?",
+    "explain": "Your two-year lead bought you two things: three hundred cabinets, and a list of shops that do good business. The cabinets use the old connector, so once phones changed, that investment has to be made again in full; the latecomer goes straight to the new connector and skips that round. The list of shops is out in the open: he just picks from it, and since shops can host several companies' cabinets, you can't stop him. A lead counts only when it turns into something others can't take, and neither of these did, so this time the latecomer has the better deal.",
     "options": [
      {
-      "text": "Latecomers pay lower rent for their kiosks, so each one earns more than yours.",
+      "text": "You: you've been in these shops for two years, the owners know you and customers recognize you, so the latecomer can't get in.",
       "correct": false,
-      "feedback": "There's nothing in the question about rent. The difference comes from old versus new connectors."
+      "feedback": "Shops can host several companies' cabinets, and customers just use the nearest one; they don't care about the brand. Two years of familiarity didn't turn into anything that keeps others out."
      },
      {
-      "text": "Latecomers pushed you out of your locations, and your kiosks have nowhere to go.",
+      "text": "You: the latecomer has to find good spots and win over shops from scratch, paying for the same two years of lessons.",
       "correct": false,
-      "feedback": "Nothing in the question says your locations were taken. The cost came from the change of connector."
+      "feedback": "He doesn't have to. Which shops do good business is clear from where your cabinets stand; the lessons you paid for found the answers for him."
      },
      {
-      "text": "You bet on a connector that quickly went out of date, and all the kiosks have to be replaced.",
+      "text": "The latecomer: he picks from the good spots you found, while your old cabinets all have to be replaced.",
       "correct": true,
-      "feedback": "Three hundred kiosks only take the old connector, so once phones moved on they were no use and all had to be replaced. Latecomers went straight to new ones and saved that money."
+      "feedback": "Your two years of investment were both free for him to watch and lost to the new connector; going straight to the new connector, he saved on both."
      },
      {
-      "text": "People in the town didn't know what a power bank was, and the money spent teaching the market was wasted.",
+      "text": "About even: your old cabinets paid for themselves long ago, so you can afford new ones and start level with him.",
       "correct": false,
-      "feedback": "Nothing in the question says users didn't take to it. The cost came from the change of connector two years later."
+      "feedback": "Paying for themselves only means you didn't lose money before. Right now you must pay again to replace three hundred cabinets and he doesn't, so you don't start level."
      }
     ]
    },
    {
-    "stem": "On an island, the authorities approve only one new ferry route a year, and this year there is one license. A shipping company from a nearby city wants to wait two years: electric ferries will be cheaper by then, and it can watch how others run the route first.",
+    "stem": "An island has enough passengers for just one more ferry route, and this year the authority is issuing the only license for it. A shipping company from the neighboring city wants to wait two years before applying: by then electric ferries will be cheaper, and it can first watch how someone else runs the route.",
     "question": "What should this plan to wait worry about first?",
-    "explain": "Cheaper boats and other people's operating data save on investment, but there is only one license, and in two years it may be gone.",
+    "explain": "Waiting two years really would save money: boats will be cheaper, and the company can watch how someone else runs things. But that saving is only useful with a route. The island has room for one new route, there is only one license, and whoever gets it first keeps it. If another company takes it during those two years, however cheap the boats are, there's nowhere to sail them. Waiting pays only when the position worth holding can't be taken first; here it is the opposite.",
     "options": [
      {
       "text": "Other people's operating data won't be useful, so waiting won't teach them anything.",
@@ -104,46 +104,46 @@
       "feedback": "Operating data shows passenger numbers, breakdowns and costs, so there is something to learn by waiting. That isn't the worry."
      },
      {
-      "text": "In two years the license may have gone to someone else, and the money saved will have nothing to be spent on.",
+      "text": "In two years someone else may already hold the license, and the money saved will have nowhere to go.",
       "correct": true,
-      "feedback": "Route licenses come in a fixed number, and during the two years of waiting this one may be given out. The money saved from cheaper equipment and from watching others is only any use with a license."
+      "feedback": "There is only one license, and in those two years it may well be issued. A cheaper boat and lessons learned only pay off if you have a route to run them on."
      },
      {
-      "text": "Electric ferry technology isn't mature, and it won't be cheaper in two years either.",
+      "text": "Even if someone else gets this one, passengers will grow and another route will open sooner or later.",
       "correct": false,
-      "feedback": "The question says the ferries will be cheaper. That's a given, not a risk."
+      "feedback": "That trades the only license on offer for a chance with no sign of coming. A license that one company gets and the others then can't is exactly the kind of thing only those who come first can hold."
      },
      {
-      "text": "The company that arrives first is certain to hold the route for the long term.",
+      "text": "The first company will lack experience, run the route badly and lose the license, so waiting to take over is safer.",
       "correct": false,
-      "feedback": "Getting the license first only takes the spot. Whether it can hold it for long depends on how it runs the route, so \"certain\" goes too far."
+      "feedback": "That bets on the first company failing. As long as it keeps its boats running, the license stays in its hands, and the waiting company gets nothing."
      }
     ]
    },
    {
-    "stem": "Your driving school launched online booking a year before its rival in the same city. The system is general-purpose software rented from a third party, students can book lessons without registering, and all the data sits with the software company. Six months later, the rival rents the same software.",
-    "question": "What did this year's lead leave you that your rival can't catch up with?",
-    "explain": "The software, the data and the students' habits never became anything that belonged only to you, so the year's lead didn't build up into anything.",
+    "stem": "Your driving school is the first in town to offer online booking. The system is off-the-shelf software rented from another company: students book lessons without registering, and the booking data is all kept by the software company. You expect rivals to follow within six months.",
+    "question": "To make this six-month lead leave you something rivals can't catch up with, what should you do first?",
+    "explain": "Rivals can rent the same off-the-shelf software, so all your lead gives you is time. For that time to leave something behind, it has to turn into what rivals can't buy: students' booking and practice records. With the records in your hands, you can assign instructors and send reminders to fit each student's progress, and students don't want to start over elsewhere. Rivals start collecting six months later and can't get those months back. Advertising \"the first\", signing up a crowd or buying a year's exclusivity all stop working the day rivals follow.",
     "options": [
      {
-      "text": "Almost nothing: by renting the same software, the rival catches up straight away.",
+      "text": "Have students register, keep their booking and practice records yourself, and use them to assign instructors and remind them to catch up.",
       "correct": true,
-      "feedback": "The software is general-purpose, students aren't tied to you, and the data isn't in your hands, so the year didn't turn into anything the rival can't make up."
+      "feedback": "With the records building up in your hands, you know better and better what each student needs to practice, and students don't want to start over somewhere else; rivals start collecting six months later and can't make up those months."
      },
      {
-      "text": "Students are used to your booking process, and the rival will have to teach them all over again.",
+      "text": "While rivals haven't followed yet, advertise hard as \"the first school in town with online booking\".",
       "correct": false,
-      "feedback": "Students don't register, and it's the same software, so there are no habits to teach again."
+      "feedback": "In six months rivals will take online bookings too, and \"the first\" gives students no reason to choose you. You advertised the lead, but the lead itself didn't turn into anything."
      },
      {
-      "text": "The booking data: you have a year more of lesson records than your rival.",
+      "text": "Sign up as many students as you can and push enrollment up during these six months.",
       "correct": false,
-      "feedback": "All the data sits with the software company. Neither you nor your rival can get at it, so there's no extra year to speak of."
+      "feedback": "Students leave once they have their license, and after rivals follow, new students compare the schools again. The extra students are what these months earned, but they leave nothing rivals can't catch up with."
      },
      {
-      "text": "An exclusive system: your rival can't get the software you use.",
+      "text": "Sign a contract with the software company so it won't rent this software to rivals in town for a year.",
       "correct": false,
-      "feedback": "The question says the rival rented the same software six months later."
+      "feedback": "This isn't the only booking software around; rivals can rent another one. And after a year the door opens anyway."
      }
     ]
    }

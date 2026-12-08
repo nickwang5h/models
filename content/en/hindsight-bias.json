@@ -61,7 +61,7 @@
    {
     "stem": "A fund manager looks back at a stock he bet on wrongly last year and wants to know whether his judgment at the time was really way off.",
     "question": "To answer that, what should he get first?",
-    "explain": "Views written down afterward already have the outcome mixed in. Only the judgment and reasons recorded at the time of buying keep the information he had then.",
+    "explain": "The manager now knows the stock fell, so when he thinks back, he can't help mixing the outcome in, and the warning signs seem to have been obvious all along. Colleagues reading the material now, or his own memory now, can't escape this. Only the memo written on the day of purchase records the reasons and the confidence before anyone knew the outcome, so only by checking against it can you judge whether the decision was off the mark.",
     "options": [
      {
       "text": "Ask three colleagues to read all the material now and each write a paragraph of their views.",
@@ -88,7 +88,7 @@
    {
     "stem": "Three years ago, an editor at a publisher reviewed a manuscript. He wasn't sure about it, but in the end he agreed to publish it. The book sold very badly. When a colleague asks about it, he says, \"As soon as I read it I felt it wouldn't sell. Anyone could see that about a book like this.\" He also admits that at the time he really was hesitant.",
     "question": "Where is the bias in what he says?",
-    "explain": "He remembers that he hesitated, so his memory hasn't changed. What has changed is how obvious he thinks the clues were: he treats the later sales as if they had been on the table at the time.",
+    "explain": "He admits he hesitated, so he remembers that he wasn't sure. But once the sales came in, the doubtful points he noticed while reading all looked to him like obvious signs that it wouldn't sell, so he feels \"anyone could see that\". That is where the bias lies: the outcome makes the clues at the time look much clearer than they were. Thinking this way, next time he will believe he can judge a manuscript at a glance, and forget how hard it really was.",
     "options": [
      {
       "text": "He saw new evidence, the sales, and updated his view of the manuscript. That's normal learning.",
@@ -96,14 +96,14 @@
       "feedback": "He says \"as soon as I read it I felt,\" which describes the situation back then, not his view now."
      },
      {
-      "text": "He has raised his standards for choosing books, so his judgment then now seems too generous.",
+      "text": "The book's poor sales were pure luck; any judgment would have done the same, so there's no bias.",
       "correct": false,
-      "feedback": "Nothing in the question suggests his standards changed. He is talking about whether the clues were obvious."
+      "feedback": "Luck is a separate matter. The bias is in what he says: something he wasn't sure about at the time became, once the outcome was known, something \"anyone could see\"."
      },
      {
-      "text": "He's lying to dodge responsibility; at the time he wasn't worried at all.",
+      "text": "He saw then that it wouldn't sell, and only agreed out of deference to the author's fame.",
       "correct": false,
-      "feedback": "He admits he hesitated at the time, so you can't say he had no worries."
+      "feedback": "He admits he wasn't sure at the time; the certainty of \"I saw it as soon as I read it\" arrived only after the sales figures."
      },
      {
       "text": "He remembers hesitating, yet feels the clues were obvious enough that he should have called it.",
@@ -115,7 +115,7 @@
    {
     "stem": "A project team has held reviews after their projects for four years running. Every report concludes that \"there were early signs,\" yet the schedule forecasts for new projects keep missing.",
     "question": "With so many reviews done, what is the most likely reason the forecasts haven't improved?",
-    "explain": "Each review rearranges the result so that it looks foreseeable. The more reviews the team holds, the more predictable the world seems to them, and their estimates of uncertainty on new projects get too narrow instead.",
+    "explain": "Every review says \"there were early signs\", which amounts to saying each time: we should have seen this coming. After reading enough of them, the team feels project outcomes are always easy to see and grows more and more sure of its own forecasts. But the uncertainty at the time was real; the outcome just wiped it away. So the team leaves less and less room in new schedules, and whenever something unexpected happens, the forecast misses again.",
     "options": [
      {
       "text": "The reviews rewrite results as having been foreseeable, so the team grows more confident and leaves less and less room on new projects.",
@@ -128,9 +128,9 @@
       "feedback": "The problem in the question is that every report reaches the same \"there were early signs.\" If outsiders wrote them, they would also know the outcome first."
      },
      {
-      "text": "There still haven't been enough reviews; the sample is too small to find the real pattern.",
+      "text": "The reviews found real problems; the team just executes poorly and never acted on them.",
       "correct": false,
-      "feedback": "There have already been four years of reviews. The problem is that every conclusion is rearranged after the fact, and more reviews would be the same."
+      "feedback": "If they hadn't acted on them, the conclusion would be \"we made last time's mistake again\", not \"there were early signs\" every time. Every report saying there were early signs shows that the uncertainty at the time is being wiped out in the reviews."
      },
      {
       "text": "Every project is different, so nothing useful can be learned from past ones.",

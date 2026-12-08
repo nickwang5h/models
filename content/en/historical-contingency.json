@@ -82,9 +82,9 @@
       "feedback": "Making good money only shows B wasn't bad; it can't tell you whether A was an open path at the time."
      },
      {
-      "text": "Check how much the rents of A and B differed then; a big gap would decide which one got chosen.",
+      "text": "Check whether the broker deliberately withheld A's keys that day to steer him toward B.",
       "correct": false,
-      "feedback": "The question says both were within budget, so the price gap can't tell you how much the keys mattered."
+      "feedback": "Even if the broker did it on purpose, the question is still whether A could be rented that day and whether he would still have seen it. Without that other path, why the keys were missing changes nothing about the outcome."
      },
      {
       "text": "Whether, when he paid the deposit, A could still be rented and he still meant to go and see it.",
@@ -99,14 +99,14 @@
     "explain": "The chance meeting was the trigger; what actually did the work was that the director was short of people at the time and the coworker had a ready-made plan in hand. Working out these connecting links is how you get the conditions ready; just learning \"spend more time in elevators\" mistakes a fork in the road for a formula.",
     "options": [
      {
-      "text": "Work out what connected the chance meeting to the result, such as the director needing people and the coworker having a ready plan, then get your own version ready.",
+      "text": "Work out what turned the chance meeting into a result, such as the director needing people and the coworker having a plan ready.",
       "correct": true,
       "feedback": "The conditions behind the chance meeting are the part you can prepare, so you can catch the chance when it comes."
      },
      {
       "text": "Go to more company events: the more people you know, the more often you'll run into a chance.",
       "correct": false,
-      "feedback": "Knowing more people doesn't mean you can connect, and this doesn't answer why that chance meeting could turn into a project."
+      "feedback": "Knowing more people means more chances, but being able to take them is another matter. This doesn't answer why that chance meeting could turn into a project."
      },
      {
       "text": "Treat it as pure luck and don't learn from it, since you can't copy it anyway.",

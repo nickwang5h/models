@@ -68,8 +68,8 @@
   "questions": [
    {
     "stem": "Four of your friends each made a plan at the start of the year, and by midyear all four had changed their minds.",
-    "question": "Which one changed their mind because a reward right in front of them outweighed the original plan, with nothing else changed at all?",
-    "explain": "It's the flip from a reward landing on today only when nothing has changed, the person was willing to wait before, and they back out just as the moment arrives. For the other three, the situation or the price changed.",
+    "question": "None of the four stuck to their plan from the start of the year. Which one most counts as failing to hold himself to it?",
+    "explain": "The first three changed their minds because something new happened: the car got 30,000 yuan cheaper, a child in the hospital needed money, a doctor ordered bed rest. Changing a plan because things changed is doing a new sum. The fourth is different: Saturday is still Saturday and the thesis is still the same thesis; nothing has changed. When he made the plan at the start of the year, both the effort and the reward lay in the future, and he was willing to go. On Saturday morning the effort is right in front of him while the reward of the thesis is still far off, and the effort suddenly feels much heavier. So he says he'll go next week, and next Saturday the same thing happens.",
     "options": [
      {
       "text": "At the start of the year he planned to save for a used car; in June he saw the same model new with 30,000 yuan off, and bought the new one instead.",
@@ -123,17 +123,17 @@
    {
     "stem": "Suppose your company cafeteria lets staff order lunch for Monday to Friday of next week by Friday, or order on the day; the menu and prices are the same either way. The numbers show that salads make up 40% of the lunches ordered in advance, but only 15% of those ordered on the day. Both sets of orders come from the same staff, and everyone has used both ways.",
     "question": "Why do the same people order more salad when they order in advance?",
-    "explain": "When ordering in advance, the health of the salad and the taste of the fried chicken are both days away, and people give more weight to the long run. When ordering on the day, the taste is about to go into your mouth, so it weighs more, and the choice flips.",
+    "explain": "When people order ahead, Monday's lunch is still days away: the health of the salad lies in the future, and so does the taste of the fried chicken. With both far off, people choose by their long-term plans, and more of them pick salad. When they order on the day, the fried chicken is about to go into their mouths, and that reward right in front of them suddenly weighs a lot, while health is still in the future, so the choice flips. The same person chooses differently twice, and the only difference is how close the reward is to now.",
     "options": [
      {
       "text": "Salads are better prepared ahead; salads made on the day aren't fresh, so fewer people order them.",
       "correct": false,
-      "feedback": "The question says the menu is the same and nothing about salads being worse on the day. This reason is made up."
+      "feedback": "Whatever the freshness, both ways serve the same dishes from the same menu, so that can't explain why the same person orders differently. The difference is how close the lunch is to their mouth."
      },
      {
-      "text": "The staff who order in advance care more about health to begin with; the ones who order on the day are a different group.",
+      "text": "Ordering ahead leaves a record, and people want to look disciplined in front of the company.",
       "correct": false,
-      "feedback": "The question says it's the same staff and everyone has used both ways, not two different groups."
+      "feedback": "Ordering on the day leaves a record too, and anyone can see who ordered what, so wanting to look good applies both ways. The same person chooses differently because of how close the lunch is to now."
      },
      {
       "text": "When ordering in advance, health and taste are both days away; when ordering on the day, the taste is about to go into your mouth and weighs more.",
@@ -143,7 +143,7 @@
      {
       "text": "People who order in advance have time to study the nutrition chart; ordering on the day, they don't have that information.",
       "correct": false,
-      "feedback": "The nutrition information is just as visible both ways, and nothing in the question suggests ordering in advance gives more information."
+      "feedback": "The nutrition information is available both ways, and people ordering on the day know salad is healthier too. They know it, and still choose fried chicken when lunch is right in front of them."
      }
     ]
    }

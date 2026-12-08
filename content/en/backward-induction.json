@@ -92,7 +92,7 @@
    {
     "stem": "There are 22 matches on the table. You and your opponent take turns removing 1 to 3 matches each time, and whoever takes the last match loses. You go first, and your opponent also makes the best choice at every step.",
     "question": "How many matches should you take first to be sure of winning?",
-    "explain": "Whoever is left facing 1 match loses. Take 1 and 21 are left; after that, whatever number your opponent takes, you take 4 minus that number. The number left goes 17, 13 and so on down to 1, and the last match falls to your opponent.",
+    "explain": "Work back from the end: if it's your turn with 1 match left, you have to take it and you lose. With 5 left, whether your opponent takes 1, 2 or 3, you can always make the round add up to 4 and leave that last match to him, so whoever faces 5 loses. In the same way, whoever faces 9, 13, 17 or 21 loses. Take 1 match first and leave 21 to your opponent; after that, whatever he takes, you make the round add up to 4, and the last match is sure to end up in his hand.",
     "options": [
      {
       "text": "Take 3",
@@ -117,29 +117,29 @@
     ]
    },
    {
-    "stem": "Two people take turns deciding, with a pot of money on the table at the start. Whoever's turn it is can take the larger share, which ends the game at once and leaves the other person the smaller share; or not take it and pass the money to the other person, and every pass doubles the total. On the last round, the person whose turn it is can only take. Working back from the last round, the first person should take the money right away. When researchers had volunteers actually play, most pairs passed for several rounds before anyone took.",
-    "question": "For the first person, what do these results show?",
-    "explain": "The conclusion of taking on the first move, reached by working backward, assumes everyone after you reasons the same way. When the people after you are willing to pass, passing doubles the total and your share ends up bigger than what you'd have taken at the start, so taking right away actually earns you less.",
+    "stem": "There are 2 yuan on the table. You and a stranger take turns deciding, and you go first. Whoever's turn it is can take 80% of the money on the table and end the game, leaving the other person the remaining 20%; or not take it, in which case the money on the table doubles and the other person decides. There are at most six rounds, and whoever has the sixth round must take. Working back from the sixth round, everyone should take as soon as it's their turn. Yet when researchers had volunteers actually play, in most pairs the money was passed several rounds before anyone took it.",
+    "question": "Knowing this result, what should you do in the first round?",
+    "explain": "Working back gives this conclusion: whoever has the sixth round will take, so whoever has the fifth should take first, and so on back, until you should take in the very first round. But each step of that reasoning assumes the other person reasons the same way. In the experiment most people pass, which shows the assumption doesn't hold. If the other person passes, the money doubles each round; wait until the third round to take and you get 6.4 yuan, four times the 1.6 yuan of the first round. Working back gives the right answer only when you work back from what the other person really does.",
     "options": [
      {
-      "text": "Taking on the first move only pays if the other person reasons the same way; if they're willing to pass, taking earns you less",
+      "text": "Pass for a round or two: the other person will most likely pass too, and taking after the money has doubled a few times gets you more than taking now.",
       "correct": true,
-      "feedback": "The backward conclusion rests on the person at every step reasoning that way. If the other person is willing to pass, that assumption fails."
+      "feedback": "Working back requires the other person to reason the same way, and the experiment shows most people don't. If they pass, in the third round you take 80% of 8 yuan, 6.4 yuan, four times what you'd get in the first round."
      },
      {
-      "text": "The volunteers didn't understand the rules, which is why they kept passing the money on to later rounds",
+      "text": "Take the 1.6 yuan in the first round: on paper, the conclusion of working back can't be wrong.",
       "correct": false,
-      "feedback": "Nothing in the question suggests the volunteers didn't understand the rules; passing is also a choice with good grounds."
+      "feedback": "Each step of the reasoning on paper assumes the other person will also grab first. In the experiment most people pass, so that assumption fails, and taking in the first round earns you less."
      },
      {
-      "text": "The order of reasoning is wrong; you should reason forward from the first person, not back from the last round",
+      "text": "Keep passing until the last round: the money doubles each time, so the later you take, the more you get.",
       "correct": false,
-      "feedback": "The backward order isn't the mistake; the mistake is assuming everyone reasons that way."
+      "feedback": "Pass long enough and some round will be the other person's; they take 80% and you're left with 20%. The later it gets, the more reason they have to grab first."
      },
      {
-      "text": "Each pass doubles the total, so passing all the way to the last round is always the best deal",
+      "text": "It makes no difference: you can't predict what the other person will do, so working back doesn't help.",
       "correct": false,
-      "feedback": "On the last round the other person takes the larger share, and whoever passed it there gets only the smaller share, so it isn't always the best deal."
+      "feedback": "The experiment has already told you the other person will most likely pass a few rounds, and that is exactly the information to decide with. Working back still works; you just plug in what people really do."
      }
     ]
    }

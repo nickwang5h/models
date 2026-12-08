@@ -69,7 +69,7 @@
    {
     "stem": "You run a ticketing mini-app for small local gigs. Three months after launch, 60 bands have joined, but only 200 audience members have signed up. Every show is half-empty, and bands are starting to leave. You still have some launch budget.",
     "question": "Which step is most likely to keep the bands on the app?",
-    "explain": "There are plenty of bands and few audience members, so the audience is the bottleneck. Get the first audience members to show up, and the bands have a reason to stay.",
+    "explain": "Whether bands stay depends on whether anyone is in the audience: if every show is empty, playing here pays nothing, and bands leave. Right now there are 60 bands but only 200 audience members, so the side that's missing is the audience. Use the budget to give the first audience members free tickets and fill a few shows, and bands that see a return will stay; with bands staying and more shows, more audience members come and buy their own tickets. So subsidize the side that's missing first, and the loop where each side draws in the other can get going.",
     "options": [
      {
       "text": "Cut prices for both bands and audiences, to grow both sides first.",

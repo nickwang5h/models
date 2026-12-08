@@ -65,7 +65,7 @@
    {
     "stem": "A hospital's medical records system has moved to a new database, and the migration tool reports table by table: \"row counts match, no errors.\" After the switch, doctors find that for some patients the allergy history field in the new system is blank. The project team is redesigning the sign-off for the next migration.",
     "question": "What kind of sign-off would catch this kind of problem?",
-    "explain": "What the doctors need to see appearing on the new system's screens is where the migration ends. Something that was in the old database but is missing from the new screens can only be found by comparing what the two sides finally show.",
+    "explain": "The migration tool checks only the part it handles: how many rows each table moved. The allergy column was dropped on the way, but the rows were still there, so the row counts matched and the tool reported \"consistent, no errors\". What doctors need is the full record on the new system's screens, and that is where the migration really ends. Only by taking the same patients and comparing the screens at both ends, old and new, item by item, does the missing field show up.",
     "options": [
      {
       "text": "Freeze the old database before migrating and shorten the migration window, to cut down on data changes made partway through.",
@@ -92,7 +92,7 @@
    {
     "stem": "The owner of a small office worries that a neighbor is using the Wi-Fi without permission and could also pick up the data in the wireless signal. The office computers and router all belong to the company, and the internal wiring beyond the router runs in the server room, where outsiders can't get at it. The company also has a dozen or so old applications that nobody maintains and that can't be changed.",
     "question": "What should be done about this worry?",
-    "explain": "The only thing to protect is the stretch from the computers to the router. The devices at both ends of this stretch belong to the company, which has the full picture, so encrypting it here is enough; there's no need to make each application do it again on its own.",
+    "explain": "All the neighbor can intercept is the wireless signal between the computers and the router; past the router, the cables are in the server room where no outsider can reach. So everything to protect lies in that one stretch, and its two ends, the computers and the router, are the \"ends\" that matter, both run by the company. Encrypt that stretch, and what the neighbor intercepts is unreadable noise. Making every application encrypt from sender to receiver guards against a threat that doesn't exist here, and the old applications can't be changed anyway.",
     "options": [
      {
       "text": "Turn on encryption for the wireless link and set a strong password, so the signal between the computers and the router can't be read.",
@@ -119,17 +119,17 @@
    {
     "stem": "A same-city delivery platform wants a single rule: for every merchant's orders, the platform checks that \"the goods and the address are correct\" on the merchant's behalf before delivery, and merchants no longer need to confirm. The merchants include restaurants, pharmacies and florists.",
     "question": "What is the main problem with this rule?",
-    "explain": "What counts as \"correct\" differs from one business to another: the dishes, the dose of a medicine, the message on a bouquet. The platform doesn't have this information, so a single check can't catch everything, and it makes every merchant pay for checks they have no use for.",
+    "explain": "\"Correct\" means something different in each business: a restaurant checks the dish, a pharmacy the dose, a florist the words on the card. Only the merchants and customers know these things; on the road, the platform sees only a box and an address. So however carefully the platform checks for the merchants, it can catch only part of it; and telling merchants they needn't confirm removes the one check that gets it right. The platform's job is to deliver the goods and the messages reliably and leave whether they are right to the two ends.",
     "options": [
      {
-      "text": "Merchants and customers already know what they want and would only repeat the platform's work, so the merchants' confirmation should be dropped.",
+      "text": "Having the platform check for merchants would let more people see customers' addresses and orders.",
       "correct": false,
-      "feedback": "The reasoning is backwards: it's the merchants and customers who have the full picture, and what should be dropped is the platform's single check done on their behalf."
+      "feedback": "The information used in checking is needed for delivery anyway; privacy isn't the crux here. The crux is that the platform doesn't know what \"correct\" means in each line of business."
      },
      {
-      "text": "The platform doesn't know how each kind of business judges \"correct,\" so a single check can't catch everything and makes merchants pay for nothing.",
+      "text": "What counts as \"correct\" differs by business, so the platform can't check it all, and it drops the merchants' accurate check.",
       "correct": true,
-      "feedback": "What counts as done differs for each business, and only the merchants and customers at the two ends know it. The platform only needs to get the message there reliably."
+      "feedback": "Whether the dish is right, the dose is right or the card's message is right, only the merchant and the customer know. The platform only needs to deliver the goods and the message reliably."
      },
      {
       "text": "The platform's checks are unreliable in themselves; a more specialized third party should check on the merchants' behalf.",

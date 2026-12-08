@@ -69,7 +69,7 @@
    {
     "stem": "Your manager proposes scrapping the weekly meeting, saying, \"Meetings are a waste of life.\" When pressed, he adds one point: most items on the agenda are just announcements, which could be read just as well in a document. You don't agree with canceling the meeting.",
     "question": "Which response is most likely to reach the real disagreement?",
-    "explain": "\"A waste of life\" is an exaggeration; knocking it down doesn't touch the manager's reason. Put his point as: announcements don't need everyone's time. Ask him to confirm it, then look at whether decisions could also be handled by document alone. Only then does the disagreement land on something concrete.",
+    "explain": "The manager's \"a waste of life\" is said in frustration; knock it down and his actual reason is untouched: most items are just announcements, which people could read in a document just as well. That reason holds up. What you really disagree with is that decisions could also be handled in documents. So first put his position the way he'd agree with: announcements go into documents, decisions stay in the meeting, and ask him to confirm it. Then look together at whether decisions could also be handled in documents, and the disagreement lands on something you can check.",
     "options": [
      {
       "text": "Point out that canceling the meeting would cut departments off from each other's information, and list several consequences that could follow.",

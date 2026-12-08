@@ -65,7 +65,7 @@
    {
     "stem": "You run a document courier. Your sign says \"Delivered across the city in two hours,\" and your customers are mostly law firms and design studios. You have one team of riders and one dispatch system. A drug company will pay three times your rate for daily round trips carrying refrigerated medicines to three plants in the outer suburbs, about three hours each way. A separate cold-chain team would mean hiring twice as many people and vehicles, and you don't have the money.",
     "question": "How should you answer the drug company?",
-    "explain": "The drug company's work would pull the same riders out of the city. What the triple rate buys is the two-hour promise held by the law firms and design studios. Turn it down, and the team and dispatch can keep serving the two-hour promise alone.",
+    "explain": "The drug company's orders would pull riders out of the city every day, three hours each way, and those riders and that dispatching were set up for two-hour delivery in the city. Take the work, and the city orders are short of riders, so the two hours the law firms and design studios count on can't be kept. The company has no money for a second team, so the triple fee is really paid for with your old customers' two-hour promise. Turn it down, and the team and the dispatching can keep serving the two-hour promise alone.",
     "options": [
      {
       "text": "Turn it down, and keep doing only two-hour delivery across the city.",
@@ -119,7 +119,7 @@
    {
     "stem": "You run an online coffee bean shop whose sign says \"Shipped within three days of roasting.\" A new bag-sealing machine cuts sealing from four minutes an order to one. Roasting and bagging happen in the same order as before, and the machine takes none of the roaster's time. Your partner worries: \"Once we speed up, we won't be able to keep the freshness promise.\"",
     "question": "What do you make of your partner's worry?",
-    "explain": "The freshness promise depends on the gap between roasting and shipping. The sealing machine only shortens bagging. It doesn't touch roasting or squeeze any other step, so there is no conflict and nothing to give up.",
+    "explain": "Your partner worries that speed will crowd out freshness. But freshness depends on how many days pass between roasting and shipping, and this sealing machine only cuts packing from four minutes to one: that gap doesn't grow by a single day, and it takes none of the roaster's time. The two things aren't competing for the same resource, so there's no choice to make, and buying it is pure gain. Treat every speed-up as a trade-off, and you'll miss improvements like this one that you should simply take.",
     "options": [
      {
       "text": "The worry is fair: any speed-up lowers freshness, so keep sealing by hand.",

@@ -92,22 +92,22 @@
    {
     "stem": "For two years running, the renovation firm you run has won more than twenty jobs by putting in the lowest bid. The firms competing are about equally skilled at the work, and they can only estimate costs by going to measure up the home. You notice that the actual profit on the jobs you win has always been lower than you expected when bidding, and the rival firms that didn't win say their cost estimates were mostly higher.",
     "question": "Why is the profit on the jobs it wins always lower than expected?",
-    "explain": "Each firm's cost estimates have errors, and the lowest bid tends to pick out the firm that estimated the cost lowest. What this firm wins is exactly the set of jobs where it left out the most.",
+    "explain": "The cost of each job can only be estimated from a site visit, and every firm estimates some too high and some too low. Whoever estimates lowest bids lowest and is most likely to win. So the jobs the company won with the lowest bid are mostly the ones where it underestimated and left out the most; during the work, what it left out shows up, and the profit is lower than forecast. The rivals who lost estimated higher, which is a sign that these jobs really do cost more.",
     "options": [
      {
-      "text": "The more jobs a firm does, the higher every job's cost becomes.",
+      "text": "The company's salespeople deliberately bid low to hit their targets.",
       "correct": false,
-      "feedback": "Nothing in the question suggests costs rise with scale; the problem is which jobs it wins, not how many it does."
+      "feedback": "If they bid low on purpose, they would have known it would lose money; but the company really expected a profit and only found out afterward, so the problem lies in the estimates themselves."
      },
      {
-      "text": "Once the rivals learned its bids, they deliberately pushed down their own true costs.",
+      "text": "Bad luck: over two years it just happened to land a run of hard jobs.",
       "correct": false,
-      "feedback": "Nothing in the question suggests the rivals changed their costs; all they said was that their own cost estimates were higher."
+      "feedback": "Luck runs both ways, so twenty-odd jobs should come out some higher and some lower. Profits always below forecast, always in the same direction, show the jobs it won were picked out in some way."
      },
      {
-      "text": "The firm is worse at the work than its rivals, so its actual costs are higher.",
+      "text": "Rivals estimate higher costs because they're badly run and wasteful.",
       "correct": false,
-      "feedback": "The question says the firms are about equally skilled; the difference lies in how they estimate costs, not in the work itself."
+      "feedback": "The firms build about equally well, so rivals who estimate higher are more likely estimating more accurately. You won precisely because your estimate was the lowest."
      },
      {
       "text": "What it wins are mostly the jobs where it estimated the cost lowest and left out the most.",
@@ -117,29 +117,29 @@
     ]
    },
    {
-    "stem": "You're getting ready to bid on a batch of used equipment to sell on, and each bidder can only inspect part of it. You estimate the batch will sell on for 1.2 million. Then you think it over: if your bid is high enough to win, it means everyone else's estimate was lower than yours, and on average the batch looks more like it's worth only 1.05 million. You want this deal to make at least 80,000.",
-    "question": "What is the most you can bid (total price)?",
-    "explain": "Your bid winning is itself a sign that what the others saw was gloomier than what you saw. First correct the estimate from 1.2 million to 1.05 million, then subtract the 80,000 you want to make at least: the highest total is 970,000.",
+    "stem": "You plan to bid for a batch of used equipment and resell it. Each bidder can inspect only part of the equipment and makes their own estimate. From the part you saw, you estimate the batch will resell for 1.2 million yuan. You want to make at least 80,000 yuan on the deal.",
+    "question": "How should you set your bid?",
+    "explain": "Each bidder sees only part of the equipment, so estimates run high and low. If you win, everyone else bid less than you, which means the equipment they saw looked worse than your estimate. So winning itself carries bad news: when you win, the batch is probably worth less than 1.2 million yuan. Mark your estimate down to allow for what winning tells you, then subtract the 80,000 you want to make. Bid 1.2 million minus 80,000 and, if you win, you most likely paid too much.",
     "options": [
      {
-      "text": "1.12 million: the original 1.2 million estimate minus 80,000 profit.",
+      "text": "Bid 1.12 million yuan: the 1.2 million estimate minus the 80,000 you want to make.",
       "correct": false,
-      "feedback": "This step leaves out the news that you won. 1.2 million is your estimate before winning; bid on it, and if you win you're more likely to have overpaid."
+      "feedback": "1.2 million is your estimate before winning. Bid on it, and if you win it is most likely because your estimate was the most optimistic, so you probably won't make the 80,000."
      },
      {
-      "text": "1.05 million: bid the corrected estimate, with no room for profit.",
+      "text": "Bid 1.2 million yuan: bid what you think it's worth, then try to sell it for more once you've won.",
       "correct": false,
-      "feedback": "The deal has to make at least 80,000; a bid of 1.05 million leaves not a cent of profit."
+      "feedback": "Bid your full estimate and winning leaves no profit at all; and winning is exactly the sign that you may have estimated too high, so the resale will likely lose money."
      },
      {
-      "text": "970,000: first correct to 1.05 million, then subtract the 80,000 you want to make at least.",
+      "text": "First mark your estimate down, since winning means everyone else saw worse than you did; then subtract 80,000.",
       "correct": true,
-      "feedback": "The corrected estimate is 1.05 million; minus 80,000 profit, the highest total is 970,000."
+      "feedback": "Winning is itself bad news: others who saw different parts of the equipment wouldn't pay your price. Work from what the batch is worth given that you won, then leave room for profit."
      },
      {
-      "text": "1.2 million: bid whatever your estimate is and worry about it after winning.",
+      "text": "Bid as low as possible: at 900,000 yuan you can't lose.",
       "correct": false,
-      "feedback": "Bid your full estimate, and if you win it takes luck not to lose money; and winning is exactly the sign that you may have guessed high."
+      "feedback": "Cut too deep, and anyone bidding a bit more pushes you out, so you never get any equipment. How far to cut has to come from what the batch is worth given that you won."
      }
     ]
    }

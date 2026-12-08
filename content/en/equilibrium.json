@@ -71,7 +71,7 @@
      {
       "text": "Keep falling: with fewer deer, fewer can breed.",
       "correct": false,
-      "feedback": "The question says that with fewer than 200, the grass grows well and more are born than die, so there is no reason for a decline."
+      "feedback": "Fewer deer do mean fewer does to give birth, but with more grass fewer die too, births still outnumber deaths, and the herd still grows."
      },
      {
       "text": "Climb back and go past 200, because the grass has had time to recover.",
@@ -98,7 +98,7 @@
      {
       "text": "Grow thicker than before: a season of grazing encourages new shoots.",
       "correct": false,
-      "feedback": "In the question, eating it down to 2 cm is already below 3 cm, so the roots die and no extra shoots will grow."
+      "feedback": "Moderate grazing can spur new shoots, but only while the roots are alive; grazed to 2 centimeters, the roots are dead, and nothing is left to sprout."
      },
      {
       "text": "Not grow back: 700 cattle have already eaten through the 3 cm line.",

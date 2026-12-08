@@ -86,36 +86,36 @@
     ]
    },
    {
-    "stem": "Two new fruit stalls open on the same street, with no visible difference in their fruit or prices. On opening day, a passer-by stands in front of Stall A taking a phone call. Others think he's choosing fruit and gather round too, and the crowd keeps growing. A week later, Stall A has three times as many customers as Stall B.",
-    "question": "What does this threefold gap show?",
-    "explain": "The people who gathered round saw a crowd, not fruit. None of Stall A's popularity comes from anyone who first compared the two stalls' fruit. (The threefold figure is made up.)",
+    "stem": "Two new fruit stalls open on the same street, with much the same fruit at much the same prices. On opening day, a passerby stands in front of Stall A taking a phone call; people nearby think he is choosing fruit and drift over too. Nobody stops at Stall B.",
+    "question": "A week later, what are the two stalls' customers most likely to look like?",
+    "explain": "The two stalls' fruit is much the same, so passersby can't tell which is better and look at which has more people. On opening day Stall A happened to have a few people in front of it; later arrivals thought it must have good fruit and drifted over, and the bigger crowd became the next group's reason to go there. Stall B stayed empty, so passersby thought it was no good. So a chance start gets magnified, round after round, by people following others. Almost none of Stall A's popularity comes from anyone who actually compared the two stalls' fruit.",
     "options": [
      {
-      "text": "Stall A's owner is better at drumming up business than Stall B's.",
+      "text": "About the same: the fruit is equally good, so customers will split evenly.",
       "correct": false,
-      "feedback": "The first crowd came from a passer-by taking a phone call, not from anything the owner did."
+      "feedback": "Passersby can't tell which stall is better, and they won't try both. The easiest thing for them is to look at which stall has more people, so that first chance crowd never evens out."
      },
      {
-      "text": "Stall A's fruit is better than Stall B's, and customers voted with their feet.",
+      "text": "Stall A will be busy for a few days, then even out with Stall B within a week.",
       "correct": false,
-      "feedback": "The first people to gather were drawn by the passer-by on the phone; nobody had compared the two stalls' fruit first."
+      "feedback": "Following the crowd doesn't fade on its own: each person who drifts over becomes another reason for the next passerby to go to Stall A. Without new information to break the chain, the gap only grows."
      },
      {
-      "text": "There is something wrong with Stall B's prices or service, which is why customers leave.",
+      "text": "Stall B will get more: the onlookers drift away, and Stall B is easier to buy from because it isn't crowded.",
       "correct": false,
-      "feedback": "In the question, the two stalls' fruit and prices are no different, and there is no clue of any difference in service."
+      "feedback": "Some people do dislike crowds, but most people, when unsure, trust the stall with more people. To passersby, an empty Stall B looks like it has bad fruit."
      },
      {
-      "text": "It says almost nothing about the fruit; the later customers gathered because of the crowd.",
+      "text": "Stall A has clearly more customers than Stall B, and the gap is still growing.",
       "correct": true,
-      "feedback": "Latecomers take the crowd as a clue, and their joining in becomes the clue for the next group. Nobody ever compared the fruit."
+      "feedback": "Passersby can't tell good from bad, so they look at which stall has more people. Stall A happened to start with a few, later people followed them, and they drew in still more."
      }
     ]
    },
    {
     "stem": "At a quarterly review, six judges have to score the same project. The usual practice is for the judges to call out their scores one after another. The first three said 8, and so did the last three. Afterward, one judge said privately that he actually thought it deserved only 6.",
     "question": "How should this change so that the scores finally recorded are closer to each judge's own judgment?",
-    "explain": "When scores are called out in turn, the people later in line hear the earlier scores, and their own judgment is swayed. Only if everyone writes a score down separately and they're all revealed at once is each score an independent piece.",
+    "explain": "When scores are called out in turn, the later judges have already heard the earlier 8s. Unsure of themselves, or not wanting to be the only one who disagrees, they drift toward 8, as the judge who privately thought 6 did. So some of those six 8s are really just following the people before them. If everyone writes a score down first and they're all revealed at once, nobody can see the others' scores while writing, and what's recorded is six independent judgments.",
     "options": [
      {
       "text": "Add a few more judges, so more people call out scores in turn.",

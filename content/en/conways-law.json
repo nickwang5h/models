@@ -67,63 +67,63 @@
   ],
   "questions": [
    {
-    "stem": "At a game company, you're in charge of connecting friend invites with ranked matchmaking. The social team decides the invite status, the competitive team decides the conditions for entering a match, and the two teams communicate only through monthly request tickets. In testing, a friend has accepted an invite but can't enter the match because their rank changed. The manager puts both teams under the same director, but the request tickets and approval rights stay as they were.",
-    "question": "Which of these is most likely to happen next?",
-    "explain": "Invites and matchmaking need joint decisions on the entry conditions and on what to do when those conditions change. If the communication channels and decision rights stay as they were, the system is likely to keep splitting along the two teams' areas of responsibility.",
+    "stem": "At a game company you're in charge of the \"team up with friends for ranked matches\" feature. The social team handles invitations, the competitive team decides who can enter ranked matches, and the two talk only through a monthly requirements form. Testing turns up a problem: a friend has accepted the invitation but can't enter the match because their rank just changed. The manager puts both teams under the same director, while the requirements form and each team's sign-off stay as they were.",
+    "question": "What is most likely to happen next?",
+    "explain": "\"What happens if a rank changes after a friend accepts\" spans both teams: invitations belong to the social team, entry to the competitive team. To handle it well, the two teams have to sit down and set the rule together. But they talk only through a monthly form and sign off separately, so nobody sets that cross-team rule, and the conflict appears exactly at that seam. A new director changes neither how they talk nor who makes the call, so the seam stays and the conflicts will keep coming.",
     "options": [
      {
-      "text": "Each team adds its own error messages, players follow the messages, and the conflict between invites and entry goes away.",
+      "text": "Each team adds a message telling players what to do, players follow it, and the problem goes away.",
       "correct": false,
-      "feedback": "The messages hand the handover problem to the players; the rules at the two ends still don't line up."
+      "feedback": "A message only hands the problem to players to work around. The rules for invitations and for entry are still set by each team separately, so the conflict remains."
      },
      {
-      "text": "The two teams put their features in the same codebase, the rules line up as the code is brought together, and entry conflicts drop.",
+      "text": "The teams merge their code into one repository, the rules come together with it, and conflicts drop.",
       "correct": false,
-      "feedback": "With the code in one place, the rules are still decided by the two teams separately, and the conflict just moves into the same codebase."
+      "feedback": "With the code in one place, the rules are still set and signed off by each team separately. The two sides never sat down to decide together, so the conflict just moves into one repository."
      },
      {
-      "text": "With a shared boss, the two teams' rules line up bit by bit through their separate approvals, and entry conflicts drop as a result.",
+      "text": "With a shared director, the two teams' rules gradually line up, and conflicts drop.",
       "correct": false,
-      "feedback": "The two teams still communicate through the old request tickets and approve things separately; nobody decides the rules jointly."
+      "feedback": "A director manages people; she doesn't set the rules for the teams. They still pass one form a month and sign off separately, and nobody decides together what happens when a rank changes."
      },
      {
-      "text": "The two teams still decide the rules separately, problems keep getting stuck at the handover, and players will still run into entry conflicts.",
+      "text": "Each team still sets its own rules, and similar conflicts will keep turning up.",
       "correct": true,
-      "feedback": "Neither how the two teams negotiate nor who can change the rules has changed, so the seam between invites and entry is likely to stay."
+      "feedback": "How the teams talk and who makes the call haven't changed at all. The system's seams grow along the line between the teams, and while that line stays, so do the seams."
      }
     ]
    },
    {
-    "stem": "An insurance group has bought an elder-care services company and announced a single membership product within six months. Buying insurance and applying for a place in a care home currently use different customer records and accounts. Management has set up a joint business unit, and investors want to know whether this integration can really end up as one product.",
-    "question": "Which investigation would answer this question directly?",
-    "explain": "A single membership needs both sides to agree jointly on customer identity, how records flow and how errors are handled. A way of working together that lets these decisions be carried out will write the integration into the product; if each side pushes ahead on its own, two processes are likely to remain.",
+    "stem": "An insurance group has bought an elder-care company and announced a new product within six months: buy insurance and book a care-home bed with one member account. Right now the two sides keep separate customer records and accounts. The group has set up a joint division. You're an investor and want to judge whether in six months there will really be just one account.",
+    "question": "Which of these checks best answers that question?",
+    "explain": "To merge two account systems into one, the two sides must first agree on many details: what identifies a customer, how records move, who handles errors. Those agreements can only be worked out between the two teams; if they aren't, the system ends up built in two halves along the line between the teams. So the thing to check is whether someone leads in bringing both sides together to set the rules, and has the power to make both sides follow them. Budgets, progress and reporting lines can't show you that.",
     "options": [
      {
-      "text": "Check both sides' development budgets, to confirm there's enough money to upgrade both systems at once.",
+      "text": "Check both sides' development budgets to see if there's enough money to upgrade both systems at once.",
       "correct": false,
-      "feedback": "However big the budget, each side may upgrade on its own, and the account handover stays just where it was."
+      "feedback": "With enough money, each side can still upgrade on its own, and there will still be two accounts. What matters is whether anyone brings the two sides together to set the rules."
      },
      {
-      "text": "Trace how the single account is being designed, to confirm who jointly decides the rules for records and pushes the changes at both ends.",
+      "text": "Find out who leads the design of the single account, and whether anyone sets both sides' record rules together and can change them.",
       "correct": true,
-      "feedback": "This shows whether the negotiation the integration needs is happening, and whether its decisions can be carried out. Joint design and the power to change both ends bear directly on whether the accounts can be joined up."
+      "feedback": "Whether the accounts become one depends on whether both sides agree on how customers are identified and how records move, and whether someone can make both sides change to match."
      },
      {
-      "text": "Compare both sides' development progress, to confirm each side's features can launch within six months.",
+      "text": "Compare both sides' development progress to see if each can launch its features within six months.",
       "correct": false,
-      "feedback": "Both ends can launch on time and still not connect; shared identity and the flow of records need someone to design them jointly."
+      "feedback": "Both sides can launch on time and still not connect. Sharing one account needs someone to design the handover between them together."
      },
      {
-      "text": "Look at the new unit's reporting lines, to confirm whether the heads of both ends report to the same executive.",
+      "text": "Look at the new division's reporting lines to see whether both leads report to the same executive.",
       "correct": false,
-      "feedback": "Reporting to the same executive only shows that disagreements can be passed up; it doesn't show whether anyone jointly sets the rules for records and can change both ends."
+      "feedback": "Reporting to the same executive only means disagreements can be passed up; it doesn't show whether anyone actually sets the record rules together."
      }
     ]
    },
    {
     "stem": "A city has bought an earthquake monitoring platform whose design is already fixed. Following a fixed national protocol, the platform is split into three stages, collection, verification and early warning, and the city has no right to change it. The city's monitoring center happens to have three matching sections as well. On this basis, a news report claims that communication between the sections is difficult, and that this is why the platform was cut into three parts.",
     "question": "How should you judge the report's claim?",
-    "explain": "A communication structure constrains the system designs an organization still gets to choose. What was bought here is a fixed platform whose structure is set by an outside protocol; how the local sections negotiate mainly affects the handovers while it's running.",
+    "explain": "The way teams talk shapes the system only when there is still a design choice to make. This platform was bought already split into three stages by a national protocol that the city can't change, so the three offices never had a chance to choose its structure. So the offices lining up with the three stages doesn't show that their communication cut the platform up. The report takes a structure fixed from outside and treats it as the result of local communication.",
     "options": [
      {
       "text": "The sections match the platform's stages one to one, so the report has found evidence that communication difficulties shaped the structure.",
@@ -136,9 +136,9 @@
       "feedback": "What the sections can change is how the platform is used and handed over, not the fixed stages the protocol sets."
      },
      {
-      "text": "The platform's split has a clear outside cause, and the report mistook the match with the sections for the cause of the structure.",
+      "text": "The platform's three stages were set by a national protocol and have nothing to do with how well the offices talk.",
       "correct": true,
-      "feedback": "The platform's design was fixed before it was bought, and its three stages are set by a fixed protocol. The local sections didn't choose this structure, so the report's explanation is applied in the wrong place."
+      "feedback": "The platform came already split into three stages, and the city has no right to change it. The offices lining up with the stages doesn't show that their communication cut the platform into three."
      },
      {
       "text": "The platform and the sections divide the work so alike that the report should say instead that the platform decided how the sections were set up.",

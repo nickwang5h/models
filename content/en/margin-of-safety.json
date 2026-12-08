@@ -68,8 +68,8 @@
   "questions": [
    {
     "stem": "You want to buy a small rented shop, and the seller asks 3 million yuan. Using the rents from the tenants' best days, you work out that it's worth 4.5 million, and you think it's a third off. But two of the three leases run out within a year, and those tenants have said they won't renew. At the rents you can confirm now, it's worth only 3.2 million.",
-    "question": "How much room for error does this deal leave you?",
-    "explain": "The 4.5 million comes from the rents at their best, with no evidence that they'll return; the only value you can check is 3.2 million. The gap is 200,000 yuan, about 6% of the valuation. If the valuation drops by another 6%, the gap is used up.",
+    "question": "How much room for error does this deal leave, and what should you do?",
+    "explain": "The 4.5 million yuan comes from the rent at the busiest time, but two leases end within a year and the tenants won't renew, so that rent isn't coming back. The value you can confirm is only 3.2 million yuan, 200,000 yuan above the price, about 6%. If the value turns out just 6% lower, say the last lease runs into trouble too, those 200,000 yuan are gone and buying means a loss. With so thin a margin, keep pushing the price down, and walk away if it won't come down.",
     "options": [
      {
       "text": "About a third, enough to absorb mistakes in the valuation.",

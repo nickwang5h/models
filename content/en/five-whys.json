@@ -65,7 +65,7 @@
    {
     "stem": "You lead a team at a neighborhood pharmacy, and two or three times a week a customer gets the wrong bag of medicine. You ask why: Why the wrong bag? The assistant misread the name. Why misread it? The afternoons are too busy. Why so busy? Not enough staff. You're about to ask for another person. Then you look at the records of the mistakes: 9 out of 11 involved customers with the same surname picking up medicine at around the same time, and some happened in the morning, when it wasn't busy.",
     "question": "What is the best thing to do now?",
-    "explain": "The third answer doesn't match the records: mistakes happen when it isn't busy too. Go back to the second layer, check why bags for customers with the same surname are hard to tell apart, and change how they're checked based on what you find.",
+    "explain": "You got as far as \"not enough staff\", but the record shows mistakes in quiet mornings too, so nothing backs that answer. What the record does point to is this: nine of the eleven mistakes involved customers with the same surname collecting at the same time. So go back to the \"misread the name\" level and ask a different question: why are bags for people with the same surname easy to mix up? If it turns out they sit together and only the surname is checked, switch to checking the full name or the last digits of a phone number, and count the mistakes again next month.",
     "options": [
      {
       "text": "Train all the assistants to check carefully, then spot-check the handouts a few times a week.",
@@ -90,36 +90,36 @@
     ]
    },
    {
-    "stem": "The pothos on your balcony keeps getting yellow leaves. You pull it out and find the roots black and soft. The saucer under the pot is always full of water, and the drainage hole at the bottom of the pot sits soaking in it. A friend says, \"You haven't asked five times yet, so don't rush to act. Why do you always overwater? Figure out your personality first.\"",
-    "question": "What's the best thing to do now?",
-    "explain": "The layer about the roots sitting in water has evidence, and the change is simple and can be checked. \"Five\" is only a rough number. Once you've found a link you can change, change it first, then watch the numbers.",
+    "stem": "The pothos on your balcony keeps getting yellow leaves. You ask why, layer by layer. Why yellow leaves? You pull it out: the roots are black, soft and rotten. Why rotten roots? The saucer under the pot always holds water, and the drainage hole sits in it. Why is there standing water? After each watering, nobody empties the saucer.",
+    "question": "What's the best thing to do next?",
+    "explain": "At the third layer, the answer is something you can see and change: the water in the saucer. The roots rotted because they sat in water, and they sat in water because nobody emptied the saucer, so emptying it breaks the chain. Ask further, \"why does nobody empty it\", and you reach habits and who does the chores, where there is less and less you can act on. After the change, count new and yellow leaves for three weeks; the numbers tell you whether you found the right chain.",
     "options": [
      {
-      "text": "Empty the saucer after each watering, and count how many new leaves and yellow leaves appear over three weeks.",
+      "text": "Empty the saucer after each watering, and count new and yellow leaves over three weeks.",
       "correct": true,
-      "feedback": "The evidence points to standing water soaking the roots. Emptying it fixes that, and three weeks of records will test whether the explanation is right."
+      "feedback": "There is evidence for this layer, roots sitting in water, and emptying the saucer fixes it. The leaf count over three weeks checks whether the explanation is right."
      },
      {
-      "text": "Switch to misting the leaves a little every day, and stop watering the soil around the roots.",
+      "text": "Keep asking why nobody empties the saucer, until you settle who in the household should look after plants.",
       "correct": false,
-      "feedback": "This sidesteps the standing water, but it doesn't address the cause you've found, roots soaking in water, and it can't test it either."
+      "feedback": "At that level the answer is about household chores, and the further you go, the less you can act on. Emptying the saucer already breaks the chain: fix it first, then look at the numbers."
      },
      {
-      "text": "Buy a new pothos, and keep watering it the same way, sitting in the saucer.",
+      "text": "Buy a new pothos, care for it the same way, and see whether this plant was simply sick.",
       "correct": false,
-      "feedback": "Nothing about the standing water has changed, so the new one's roots will rot too."
+      "feedback": "Cared for the same way, the new plant sits in water too, and its roots rot as well. The black, soft roots already show where the trouble is."
      },
      {
-      "text": "Keep asking why you like to overwater, and decide how to care for it once you understand your personality.",
+      "text": "Give it some fertilizer; yellow leaves usually mean it lacks nutrients.",
       "correct": false,
-      "feedback": "When there is a link you can change, digging down to personality only leads to answers that are harder and harder to act on."
+      "feedback": "This stops at the first layer, the yellow leaves. The roots have rotted and can't take up nutrients, and fertilizer only harms them more."
      }
     ]
    },
    {
     "stem": "In one week, the warehouse you manage sends goods to the wrong floor three times. Your supervisor looks at the records and says, \"The pickers are careless; dock everyone's performance pay.\" You go and look for yourself. The three mistakes were made by three different people, all involved goods for the third and fifth floors, and the shelf labels for those two floors are similar pale colors with very small print.",
     "question": "What line of asking why would be most useful next?",
-    "explain": "Three different people making the same mistake shows that the conditions lie outside the people. Tracing what was in front of them at the moment they picked the goods is how you find something you can change.",
+    "explain": "The supervisor stopped at the first layer: \"careless\". But the three mistakes were by three different people, all with third- and fifth-floor goods, so something everyone runs into is going wrong. Stand at the shelves and ask the pickers which step they're unsure of when picking, and you can confirm whether it's the two floors' labels being similar in color with tiny print. That layer can be changed, and the change can be counted: replace the labels and see whether mistakes continue next week.",
     "options": [
      {
       "text": "Ask where the carelessness comes from, all the way down to each person's sleep and daily routine.",

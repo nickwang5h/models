@@ -121,29 +121,29 @@
     ]
    },
    {
-    "stem": "A company's money transfers need four manual approvals. Last month a payment went to a supplier's old account, which the supplier had already replaced, and all four people clicked approve. Afterward all four said, \"I thought someone further along would look closely.\" The approval screen shows only the amount and the payee's name, not whether the payee's account number has changed.",
-    "question": "Which of these closes this gap most directly?",
-    "explain": "The four people saw the same form and missed the same thing. The gap is closed only when every line is made to look at that thing.",
+    "stem": "Every bank transfer at a company needs four people's approval. Last month a payment went to an old account; the supplier had long since changed its account number, and all four approved it. All four saw the same approval form, which shows only the amount and the payee's name. Afterward each of them said, \"I thought someone later on would look closely.\" The boss's first reaction is to add a fifth approval by a department director.",
+    "question": "Will adding this step stop the same thing from happening?",
+    "explain": "All four approvals look at the same form, and the form has no line for whether the account changed, so all four holes are in the same place, and one wrong payment passed straight through all four. Add a director and he gets the same form, with the hole in the same place. Worse, each extra step makes the earlier people more likely to assume someone later will look. To stop it, have the form flag whether the payee's account has changed and block approval until someone confirms, so every step sees it.",
     "options": [
      {
-      "text": "The screen flags whether the account number has changed, and nobody can approve without confirming it.",
+      "text": "No: the director sees the same form and still can't tell whether the account number changed.",
       "correct": true,
-      "feedback": "This puts the item in front of everyone, and nobody can get past it without confirming, so no one is counting on the people further along any more."
+      "feedback": "All four approvals have their hole in the same place: the form has no line for a changed account. Add another approval of the same kind, and the hole is still in that place."
      },
      {
-      "text": "Fine each of the four approvers, so future approvers look closely.",
+      "text": "Yes: one more approval is one more chance to spot the problem.",
       "correct": false,
-      "feedback": "A fine doesn't change what the screen shows; the next approvers face the same form."
+      "feedback": "An extra step helps only if it can see what the earlier steps couldn't. The director gets the same form, so what was invisible stays invisible."
      },
      {
-      "text": "Add a fifth approval, with the department director as the final check.",
+      "text": "Yes: the director is more senior and experienced, so more likely to spot the problem.",
       "correct": false,
-      "feedback": "The director sees the same form. The screen doesn't show whether the account changed, so he can't see it either."
+      "feedback": "No amount of experience reveals what isn't on the form. The form doesn't tell him whether the account changed at all."
      },
      {
-      "text": "Require everyone to handwrite \"checked carefully\" on the form before signing.",
+      "text": "No: this kind of fraud can't be stopped; all you can do is chase the money afterward.",
       "correct": false,
-      "feedback": "Handwritten words don't put the account change in front of anyone; the people signing still can't see that thing."
+      "feedback": "It can be stopped: have the form flag whether the payee's account has changed, and block approval until someone confirms it. Then each of the four approvers will see it."
      }
     ]
    }

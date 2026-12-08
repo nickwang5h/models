@@ -68,35 +68,35 @@
   "questions": [
    {
     "stem": "You're organizing an outdoor music festival, and the stage and sound system need 6 kilowatts in total at night. There are two generators on site, each with a maximum of 4 kilowatts, and normally they share the load at 3 kilowatts each. The organizers say that if either one stops partway through, the show won't be affected.",
-    "question": "However many machines you use to make it up, how many more kilowatts of output need to be connected for that statement to just hold?",
-    "explain": "After one stops, the other can give at most 4 kilowatts, which is 2 short of 6; add those 2 kilowatts and the statement just holds. The two outputs add up to 8 kilowatts, but that is only the normal total. Whether a backup is any use depends on what is left once one machine is gone.",
+    "question": "For that statement to hold, at least how many more kilowatts must be ready to switch in at any moment?",
+    "explain": "Normally each generator gives 3 kilowatts, and together they can give 8, which looks like plenty to spare. But whether a backup works depends on what's left when one is missing: if one stops, the other at full power gives only 4 kilowatts, 2 short of 6. So at least 2 kilowatts must be ready to switch in at any moment for the statement to hold.",
     "options": [
      {
-      "text": "2 kilowatts short: after one stops only 4 are left, and the gap to 6 has to be made up.",
+      "text": "2 kilowatts: if one stops, the other gives at most 4, which is 2 short.",
       "correct": true,
-      "feedback": "The remaining one at full power gives 4 kilowatts, still 2 short of 6, so at least that much output has to be ready to take over at once."
+      "feedback": "The remaining generator at full power gives 4 kilowatts, 2 short of 6, so at least that much has to be ready to switch in at once."
      },
      {
-      "text": "Connect 4 more kilowatts: make it up with a whole machine, another generator like the ones already there.",
+      "text": "4 kilowatts: keep one more generator like the ones already there.",
       "correct": false,
-      "feedback": "Connecting 4 more kilowatts adds twice the 2-kilowatt gap, which is more than the statement needs to just hold."
+      "feedback": "One more 4-kilowatt generator would certainly be enough, but the question is the least needed. If one stops, the other still gives 4, only 2 short."
      },
      {
-      "text": "Nothing more is needed: the two together make 8 kilowatts, 2 more than 6.",
+      "text": "None: the two together make 8 kilowatts, 2 more than 6.",
       "correct": false,
-      "feedback": "8 kilowatts is the total while both are running; when one stops, the total drops straight to 4, below 6."
+      "feedback": "8 kilowatts is the total with both running. When one stops, what's available drops at once to 4, below 6."
      },
      {
-      "text": "Connect 6 more kilowatts: the backup has to carry all the power on its own.",
+      "text": "6 kilowatts: the backup must carry all the power on its own.",
       "correct": false,
-      "feedback": "When one stops, the other is still giving 4 kilowatts, so the backup doesn't need to carry all 6 on its own."
+      "feedback": "When one stops, the other is still giving 4 kilowatts, so the backup doesn't have to carry all 6 alone."
      }
     ]
    },
    {
     "stem": "A small rural health center has a backup diesel generator, which the person on duty starts by hand when the power goes out. It hasn't been run in three years, and the diesel in its tank was put in last year. The center wants to guarantee that power comes back to the operating room within five minutes of an outage.",
     "question": "To be sure the five-minute goal can be met, what is missing now?",
-    "explain": "Having a backup sitting there doesn't mean that, the moment it has to take over, it will start and be up to the job. Only by actually starting it once under load do you find out how long it takes and whether anything goes wrong.",
+    "explain": "A backup generator sitting in the machine room only shows the center has a machine; it doesn't show the machine will start and carry the load the moment the power goes. This one hasn't run in three years and its diesel went in last year, so the step most likely to fail is the start: it won't fire, the fuel line is blocked, or the person on duty is out of practice, and any of these can take longer than five minutes. So only by cutting the power once, starting it under load and timing it can you know whether the goal can be met.",
     "options": [
      {
       "text": "Read through the manual to confirm that the generator's rated power is enough for the operating room.",
@@ -123,12 +123,12 @@
    {
     "stem": "A mountaintop weather station sends its data back over two links, satellite and radio. Each has a 20% chance of going down in a given night, and the equipment for the two links is completely independent. But both links run off the same set of batteries at the station, which has a 5% chance of failing in a night, and when it fails, both links go down at once.",
     "question": "What is the chance that in one night no data gets back at all?",
-    "explain": "There are two ways for the data not to get back, and they don't overlap. The batteries fail: 5%. Or the batteries are fine (95%) and both links go down on their own: 95% × 4% = 3.8%. Together that is 8.8%.",
+    "explain": "There are two ways for no data to get back. One: the batteries fail and both links go down together, 5% of nights. Two: the batteries are fine (the other 95% of nights) and both links happen to fail on their own; 20% times 20% is 4%, which is 3.8% of all nights. The two ways never overlap, so together they make 8.8%. It looks like two independent links, yet most of the risk sits in the batteries they share.",
     "options": [
      {
-      "text": "24%",
+      "text": "9%",
       "correct": false,
-      "feedback": "24% adds 20% and 4% straight together. 4% is the chance that both links are down at once, and the two numbers are not two separate, independent items."
+      "feedback": "Adding 5% and 4% counts the link failures a second time on the nights the batteries die. When the batteries fail, both links are already down, so those 5% of nights don't need the links counted again."
      },
      {
       "text": "8.8%",

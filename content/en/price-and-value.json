@@ -69,12 +69,12 @@
    {
     "stem": "You're thinking of buying a small hardware factory for an asking price of 8 million. On the books, the buildings and equipment originally cost 20 million; for a competitor to build the same factory new today would cost 15 million. For the past three years, after collecting payments and paying wages and materials, the factory has been left with about 1.2 million in cash each year. But the equipment is old, and from next year it will need another 1.1 million a year for replacement parts just to keep output up. Assume these numbers stay the same from now on, the return you ask for is at least 4% a year, and no other buyer is competing.",
     "question": "How do you judge the 8 million asking price?",
-    "explain": "The factory's value comes from the money it actually leaves you each year after you buy it. If it leaves 100,000, then even collected forever, 4% can only support 2.5 million; the cost to build, the original cost and a haggled-down price have nothing to do with this income.",
+    "explain": "What the factory is worth to you depends on how much it actually leaves in your hands each year after you buy it: 1.2 million comes in, 1.1 million goes on parts, and about 100,000 is left. You want a return of 4% a year, and 2.5 million left alone earns exactly 100,000 a year at 4%. So an income of 100,000 a year that goes on forever is worth at most 2.5 million today, and the asking price of 8 million is more than three times that. However high the original cost or the cost of building new, only 100,000 is left each year.",
     "options": [
      {
-      "text": "It actually leaves only about 100,000 a year, worth less than 2.5 million at 4%, so the asking price is too high.",
+      "text": "It actually leaves only about 100,000 a year, worth just 2.5 million at 4%, so the asking price is too high.",
       "correct": true,
-      "feedback": "If it leaves 100,000 a year, even collected forever, 4% supports only 2.5 million; the asking price is more than three times that."
+      "feedback": "2.5 million left alone earns 100,000 a year at 4%, the same as this factory leaves each year. So the factory is worth at most 2.5 million, and the asking price is more than three times that."
      },
      {
       "text": "No other buyer is competing, so if you push the price down to 4 million before closing, you've got a bargain.",
@@ -96,7 +96,7 @@
    {
     "stem": "You hold shares in a dry-cleaning chain, and today you get a takeover offer: 18 yuan a share, 44% above yesterday's closing price of 12.5 yuan. You estimate the company can pay out 1.6 yuan a share to its shareholders every year from now on, never growing and never stopping; the return you ask for is 8% a year.",
     "question": "How do you respond to this offer?",
-    "explain": "1.6 yuan a year, brought back at 8%, makes each share worth about 20 yuan. The offer of 18 yuan is above yesterday's price but below the value you worked out yourself.",
+    "explain": "What the share is worth to you depends on what it pays you from now on: 1.6 yuan a share each year, forever. You want a return of 8% a year, and 20 yuan left alone earns exactly 1.6 yuan a year at 8%. So each share is worth 20 yuan to you. The offer of 18 yuan is well above yesterday's price but 2 yuan below that figure, so accepting means selling something worth 20 yuan for 18.",
     "options": [
      {
       "text": "A 44% premium is already high, far above a typical rise, so accept the price.",
@@ -116,14 +116,14 @@
      {
       "text": "1.6 yuan a year at 8% makes each share worth about 20 yuan. 18 yuan is below that, so don't accept.",
       "correct": true,
-      "feedback": "1.6 yuan divided by 8% gives 20 yuan. The offer is 2 yuan lower, so selling at this price means getting less."
+      "feedback": "20 yuan left alone earns exactly 1.6 yuan a year at 8%, so each share is worth 20 yuan to you. Selling at 18 yuan leaves 2 yuan a share on the table."
      }
     ]
    },
    {
     "stem": "You're thinking of buying a year pass to a botanical garden for 600 yuan. A single ticket to the same garden costs 30 yuan a visit, and single tickets and the year pass give access to exactly the same areas and facilities. Last year you went 12 times in all, and you plan about the same this year. The poster at the entrance says the year pass costs \"as little as 15 yuan a visit,\" which is worked out on 40 visits a year.",
     "question": "Are these 600 yuan worth it to you?",
-    "explain": "What the year pass works out to per visit depends on how many times you go. At 12 visits, single tickets cost 360 yuan in total; at 20 visits, the two ways of paying come out even.",
+    "explain": "Whether the year pass is worth it depends on how many times a year you go. A single ticket is 30 yuan, and 600 yuan buys 20 of them, so at 20 visits the two ways cost the same. You went 12 times last year and plan about the same this year, so single tickets come to 360 yuan in total, 240 yuan less than the pass. The poster's 15 yuan spreads the price over 40 visits a year; spread over your 12, each visit costs 50 yuan.",
     "options": [
      {
       "text": "Once the money's spent, it pushes you to go more, so you'll always make it back; get the pass first and see.",
@@ -131,14 +131,14 @@
       "feedback": "Paying doesn't make you go more. To make the money back you'd need to go 20 times, and that depends on your having reasons to go in the first place."
      },
      {
-      "text": "The year pass lets you use the lockers and lounge, and using those makes it worth it, so get it.",
+      "text": "The zoo next door charges 900 yuan for its year pass and this is only 600, so it's a good deal.",
       "correct": false,
-      "feedback": "Single tickets give the same facilities, so using them gets you nothing more than a single ticket would."
+      "feedback": "Comparing it with another pass's price compares one price with another. What this year pass is worth to you depends on how many times a year you come."
      },
      {
-      "text": "At 12 visits, single tickets cost 360 yuan in total; the year pass only avoids a loss at 20 visits, so you'd first need reasons to go eight more times.",
+      "text": "At 12 visits, single tickets come to only 360 yuan; the year pass needs 20 visits just to break even.",
       "correct": true,
-      "feedback": "600 divided by 30 gives 20 visits, the point where the two ways of paying come out even; your 12 visits fall below it."
+      "feedback": "600 yuan buys 20 single tickets, so the two ways only break even at 20 visits. You go 12 times a year, so single tickets cost less."
      },
      {
       "text": "15 yuan a visit is 15 yuan cheaper than a single ticket, so the year pass is a good deal; get it.",

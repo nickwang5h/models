@@ -92,12 +92,12 @@
    {
     "stem": "You have a small diaphragm pushing straight on the air, and the sound is quiet. You fit a gradually widening horn in front of it and keep the electrical power going in the same, and the sound gets clearly louder.",
     "question": "What mainly makes the sound louder with the horn?",
-    "explain": "When a small diaphragm pushes the air directly, the air is too \"loose,\" and very little sound energy gets out. The gradually widening horn lets the load the diaphragm faces change step by step into open air, so the same power sends out more sound energy.",
+    "explain": "A small diaphragm pushing straight on the air is like fanning with a tiny fan: the air slips away around it, the diaphragm can't get a grip, and most of the energy never gets out. The horn first holds the air in a narrow throat that the diaphragm can push on; then the opening widens bit by bit and hands the sound on to the open air. With no sudden jump at the boundary, less bounces back, so more of the same electrical power becomes sound.",
     "options": [
      {
-      "text": "The horn makes the air the diaphragm pushes on \"tighter\" and eases it gradually into open air, so more sound energy gets out.",
+      "text": "The horn gives a gradual transition between the diaphragm and the open air, so less bounces back.",
       "correct": true,
-      "feedback": "There's now a gradual transition between the diaphragm and the air, so less is reflected and the same power sends out more sound energy."
+      "feedback": "The boundary is no longer one sudden jump, so less sound energy bounces back to the diaphragm, and more of the same power goes into the air."
      },
      {
       "text": "The horn adds extra energy to the sound wave, so the sound coming out is stronger than what went in.",

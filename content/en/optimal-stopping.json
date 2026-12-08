@@ -69,7 +69,7 @@
    {
     "stem": "At a procurement fair, 24 suppliers come on stage one after another to present their bids, in random order. After each one, you must answer on the spot; any supplier you pass on signs with someone else that day, with no going back. You can reliably compare the bids you've already heard, and your goal is to pick the best supplier of all.",
     "question": "How should you set the point where you commit?",
-    "explain": "The number is known, the order is random, there's no going back, and only first place counts: exactly the situation where you let a batch pass first. Let about nine go to set the bar; after that, wait for the one that sets a new record. Beating the average isn't enough.",
+    "explain": "You want the very best, and you can't go back, so you first let a batch go, listening without signing, to learn what a good bid looks like. After that you must wait for one that beats every bid before it, because plenty of bids beat the average, and an ordinary one would stop you first. Letting about nine go, a little over a third, keeps the standard from being too rough while leaving enough suppliers to come, so the chance of picking the best is highest.",
     "options": [
      {
       "text": "Hear about 9 without signing, then sign the first one above that batch's average; if none, sign the last one.",
@@ -79,7 +79,7 @@
      {
       "text": "Hear about 9 without signing, then sign the first one better than all before it; if none, sign the last one.",
       "correct": true,
-      "feedback": "About 9 is the number divided by e. Between letting too few go and too many, it gives the best chance of picking the best supplier."
+      "feedback": "Letting a little over a third of the 24 go keeps your standard from being too rough while leaving enough suppliers to come, which gives the best chance of picking the best one."
      },
      {
       "text": "Set a passing line and sign the first one that clears it; if none, sign the last one.",

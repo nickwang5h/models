@@ -69,22 +69,22 @@
    {
     "stem": "Several product teams at your company share one meeting room for outside visitors. Bookings have no limit on how many or how long, first come, first served. Each team is judged only on its own project's progress, and the cost of not getting the room falls on the company as a whole. In the past month, three teams have started booking every slot for the whole week on Monday, then canceling the ones they don't need as the week goes on.",
     "question": "If the rules stay the same, what is most likely to happen next?",
-    "explain": "The benefit of booking a slot goes to your own team, while the cost of booking too much, other teams not being able to meet, is shared by everyone. So booking everything and canceling later becomes a smart move. What has to change is the cost of booking and not using, for example a limit on bookings, or losing booking rights for canceling too late.",
+    "explain": "When a team books a slot, the whole benefit goes to that team: its project stays on track. Booking slots it won't use squeezes other teams out of meetings, but that loss is spread over the whole company and never shows up in the team's own review. So booking more pays for every team, and teams that get squeezed out start holding slots early to protect themselves, so the habit spreads. In the end the room is fully booked every day, and people who really need to meet can't get in. To fix it, booking a slot and not using it has to cost something, such as a cap on bookings or losing a booking for canceling too late.",
     "options": [
      {
-      "text": "If teams are judged on how much they use the room instead of on progress, holding slots will drop.",
+      "text": "After a while the teams will see that booking everything is pointless and go back to booking only the slots they need.",
       "correct": false,
-      "feedback": "A usage rate only counts how much was booked, so it rewards booking more, and the problem of booking without using is still there."
+      "feedback": "Booking everything and canceling later costs a team nothing, and the loss to the teams squeezed out doesn't fall on it. With nothing to lose, it has no reason to stop."
      },
      {
-      "text": "The teams will see that booking everything doesn't help and soon go back to booking only what they need.",
+      "text": "Holding slots will stay a habit of these three teams; the other teams will keep booking what they need.",
       "correct": false,
-      "feedback": "Booking everything costs them nothing, and the loss to the teams squeezed out doesn't fall on them, so they have no reason to go back on their own."
+      "feedback": "Teams that can't get the room lose out, and the easiest way to protect themselves is to hold slots early too. The habit will spread from three teams to all of them."
      },
      {
-      "text": "As long as the company doubles the number of meeting rooms, holding slots will stop.",
+      "text": "Slots that are booked and then canceled will be picked up by other teams, so the room will actually be used more.",
       "correct": false,
-      "feedback": "New rooms can be filled by early bookers just the same; booking without using still costs nothing."
+      "feedback": "Cancellations mostly come just before the meeting, when other teams have already found another place or moved their meetings. The freed slots mostly sit empty."
      },
      {
       "text": "Holding slots early will spread, the room will always be fully booked, and people who really need to meet won't get in.",
@@ -123,27 +123,27 @@
    {
     "stem": "Two neighboring mountain villages, neither overseen by the government, each have a collectively owned forest, and the villagers rely on cutting firewood to keep warm. Twenty years later, one village's forest is almost cut bare, while the other's is still thick. The two villages have about the same population and need about the same amount of firewood.",
     "question": "Which best explains the difference between the two forests?",
-    "explain": "The benefit of taking wood goes to the individual, and the loss as the forest shrinks is shared by the whole village; the sums are the same in both villages. The difference has to be found in whether there are rules that can be enforced: who may go into the forest, how much each household may cut, who patrols and how breaking the rules is punished.",
+    "explain": "The wood a household cuts is its own, while the loss of forest is shared by the whole village, so with nobody in charge, every household wants to cut a bit more; that sum is the same in both villages. Twenty years on the results differ, so the difference must lie in how each village manages the forest: who may go in, how much each household may cut, whether anyone patrols, and what happens to those who cut too much. With rules that are enforced, people who cut more pay for it and those who cut less don't lose out, so the forest survives. Without any government in charge, rules the villagers set themselves can do this.",
     "options": [
      {
-      "text": "The villagers in the thick-forest village care more about the environment, and cut less of their own accord without needing rules.",
+      "text": "The thick-forest village's people care more about nature and cut less of their own accord.",
       "correct": false,
-      "feedback": "Nothing in the question says the two villages' people differ in character. And holding back of your own accord can't save the forest; wood you don't cut, someone else still cuts."
+      "feedback": "Wood that the careful leave standing gets cut by the careless. Without rules to protect them, the careful lose out, and that can't last twenty years."
      },
      {
-      "text": "The village whose forest is gone has more people, so it was bound to use the forest up.",
+      "text": "The thick forest just happens to grow fast, so what is cut soon grows back.",
       "correct": false,
-      "feedback": "The question says the two villages have about the same population, so numbers aren't the difference."
+      "feedback": "The two forests are next to each other, so their growing conditions are much the same. However fast a forest grows, it can't keep up with every household cutting a bit more."
      },
      {
       "text": "The thick-forest village set rules on who may go into the forest and how much each household may cut, with patrols and penalties for cutting too much.",
       "correct": true,
-      "feedback": "The rules make people who cut more pay more for it, and let those who keep the rules hold on to their share, so the forest wasn't used up."
+      "feedback": "The rules make people who cut more pay for it, and let those who cut less keep what they leave from being taken by others, so the forest wasn't used up."
      },
      {
-      "text": "The bare forest is collectively owned, so the thick one must have been divided up among households as private property.",
+      "text": "A shared forest will be cut down sooner or later; the thick one just hasn't had its turn yet.",
       "correct": false,
-      "feedback": "In the question both forests are collectively owned. Sharing a forest doesn't doom it to be cut bare."
+      "feedback": "Shared ownership doesn't doom a forest. The thick one has lasted twenty years, thanks to rules the villagers made and kept themselves."
      }
     ]
    }

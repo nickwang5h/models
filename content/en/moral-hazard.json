@@ -117,29 +117,29 @@
     ]
    },
    {
-    "stem": "A pet insurer launches a new product with one flat premium, and doesn't ask about earlier symptoms when people sign up. Some owners know their pets have been vomiting again and again lately, but the insurer doesn't. After the launch, these owners are keener to buy cover, and the insured pets' claim rate comes out higher than expected. A survey shows that the owners fed and cared for their pets the same way before and after buying cover.",
+    "stem": "A pet insurer launches a new product with one flat premium, and doesn't ask whether a pet has been ill before. Six months in, the claim rate is well above what was expected. The insurer goes through the claims: most of the extra claims come from pets that were already vomiting again and again before they were insured, which their owners knew about.",
     "question": "What is the most likely reason the claim rate is high?",
-    "explain": "The change happened before the cover was bought: owners knew about illnesses the insurer didn't, and what changed was who signed up, not how pets were cared for afterward. This is adverse selection, not moral hazard.",
+    "explain": "The extra claims are concentrated among pets that were ill before they were insured. A flat premium with no questions about past illness is the best deal for owners who know something is wrong, so they rush to buy cover, and pets that were likely to need claims anyway pile in. The trouble lies in who signs up, and it happens before the policy starts; this is called adverse selection. Moral hazard is about people becoming less careful after they are insured, which doesn't fit here: these pets were ill before they were insured.",
     "options": [
      {
-      "text": "Owners who know their pets have symptoms are keener to buy cover, so high-risk pets pile in.",
+      "text": "Owners who know their pets are ill are keener to buy cover, so high-risk pets pile in.",
       "correct": true,
-      "feedback": "A flat premium is the best deal for owners who know their pet is ill, so the insured pets include more that were likely to need claims to begin with."
+      "feedback": "A flat premium with no questions about past illness is the best deal for owners who know something is wrong. They rush to buy cover, so the insured pets include more that were going to need claims anyway."
      },
      {
-      "text": "With protection in place, owners look after their pets less attentively, so the pets fall ill more easily.",
+      "text": "With insurance in place, owners look after their pets less attentively, so the pets fall ill more easily.",
       "correct": false,
-      "feedback": "The survey shows care didn't change after buying cover, and the repeated vomiting started before the cover did."
+      "feedback": "These pets were vomiting before they were insured; they didn't get ill from being cared for less afterward. The extra claims were settled the moment they signed up."
      },
      {
       "text": "The share owners pay themselves is too low, so they're keener to take their pets in for every little ailment.",
       "correct": false,
-      "feedback": "Nothing in the question suggests vet visits changed. The difference given is that owners of pets with earlier symptoms were keener to sign up."
+      "feedback": "Then the extra claims would be for small ailments across all kinds of pets. But they are concentrated among the pets that were ill before they were insured."
      },
      {
-      "text": "Owners willing to buy insurance are fonder of risk by nature, and that personality makes their pets more prone to illness later.",
+      "text": "Vets see that a pet is insured and order more tests and charge more.",
       "correct": false,
-      "feedback": "These owners bought insurance because they already knew their pets had symptoms; there's no need to bring personality into it."
+      "feedback": "Then the bills for every insured pet would go up. But the extra claims are concentrated among the pets that were ill before they were insured."
      }
     ]
    }

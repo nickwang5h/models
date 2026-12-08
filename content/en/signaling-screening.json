@@ -59,56 +59,56 @@
   ],
   "questions": [
    {
-    "stem": "You're hiring summer interns and have added a new requirement for applications: attach a head-and-shoulders photo in formal clothes, which takes a phone and a few minutes. You want this to show who wants the job more and who is more capable. In the end, 90% of applicants attach a photo.",
-    "question": "What did this requirement do for your screening?",
-    "explain": "The requirement is equally easy for everyone. How much someone wants the job or how capable they are doesn't make the photo any harder to take, so it can barely tell anyone apart.",
+    "stem": "You're hiring summer interns, and the hundred-odd applications all have résumés that look much alike. You want to add one requirement to the application: something people who really want the job and can do it well are willing to do, while the others can't be bothered or can't do it well.",
+    "question": "Which requirement best tells these two groups apart?",
+    "explain": "A photo or a written promise takes almost no effort from anyone, so everyone sends one, and they can't tell people apart. A long form is equally tedious for everyone, so it only scares off people who hate paperwork. A one-page plan is different: able people can write it and write it well, and people who really want the job are willing to spend the time; those who aren't able write it poorly, and those who don't much care don't bother. For a requirement to tell people apart, its cost has to fall differently on different people.",
     "options": [
      {
-      "text": "It picked out the more capable people, because they know better how to prepare their materials.",
+      "text": "Attach a head-and-shoulders photo in formal clothes, to see who takes the application more seriously.",
       "correct": false,
-      "feedback": "Taking a photo has no bar to clear, and being more or less capable doesn't change how hard it is."
+      "feedback": "A photo takes a few minutes; people who do or don't want the job, able or not, can all manage it. When everyone sends one, the photos tell you nothing about who is who."
      },
      {
-      "text": "It barely told anyone apart, because taking a photo is equally easy whether or not you want the job or are capable.",
+      "text": "Write one page on how you'd tackle a real problem from the job.",
       "correct": true,
-      "feedback": "Everyone paid equally little, 90% of applicants sent a photo, and the remaining 10% can't be taken to mean they're no good."
+      "feedback": "People who are able and really want the job can write it and are willing to spend the time; those who aren't able write it poorly, and those who don't much care don't bother. The cost differs by person, and that's what separates them."
      },
      {
-      "text": "It picked out the people who want the job more, because they were willing to spend time on the photo.",
+      "text": "Write a paragraph promising to work hard for the full three months if hired.",
       "correct": false,
-      "feedback": "It takes a few minutes. Nobody would refuse because they don't want the job that much, so it can't show who wants it."
+      "feedback": "Anyone can write a promise, and it costs nothing to write. Those who really want the job and those applying on a whim sound equally sincere."
      },
      {
-      "text": "It picked out the people who follow rules better, because they submitted complete materials as asked.",
+      "text": "Fill in a twenty-page form of detailed personal information; the more you know, the easier it is to judge.",
       "correct": false,
-      "feedback": "90% sent one. Those who didn't most likely just missed the instructions, which can't count as evidence of whether they follow rules."
+      "feedback": "A long form takes everyone the same time; strong candidates find it no easier. It only scares off people who hate paperwork, and those who remain aren't necessarily the ones you want."
      }
     ]
    },
    {
-    "stem": "The chairman of a listed company says he's optimistic about the company and announces it will use 500 million yuan of its cash to buy back shares. He himself hasn't bought a single extra share in years, and the cost of the buyback is shared by all shareholders according to how many shares they hold.",
-    "question": "How far does this buyback show that the chairman himself is optimistic about the company?",
-    "explain": "For a signal to be convincing, the one sending it has to bear the loss if they're wrong. Here the money comes from the company's accounts and is shared by all shareholders, and the chairman personally loses almost nothing, so it shows little.",
+    "stem": "The chairmen of two listed companies both say they are confident about their companies. Company A's chairman announces a buyback of shares with 500 million yuan of the company's cash. Company B's chairman buys his company's shares on the market with 20 million yuan of his own money, about half his personal savings.",
+    "question": "Which chairman's move says more about his own real confidence?",
+    "explain": "A spends the company's cash; if he's wrong, all the shareholders share the loss and he personally loses almost nothing, so even a chairman without confidence would happily announce a buyback. B spends half his own savings; if he's wrong, he is the one who loses, and someone without confidence wouldn't stake that. Only a move a pretender can't afford shows real confidence. So B's 20 million yuan, though far smaller, says far more.",
     "options": [
      {
-      "text": "It only shows the company has a lot of cash.",
+      "text": "A's: 500 million yuan is far more than 20 million, and the more you spend, the more confident you are.",
       "correct": false,
-      "feedback": "Companies with a lot of cash don't necessarily buy back shares. What matters is who bears the loss if he's wrong, and here it's all the shareholders, not him alone."
+      "feedback": "The 500 million is the company's money; if he's wrong, all the shareholders share the loss and he personally loses almost nothing. However big the sum, it says nothing about what he himself has at stake."
      },
      {
-      "text": "It shows it fully: 500 million yuan is no small sum, and someone without confidence wouldn't spend it.",
+      "text": "Neither more than the other: both made a public show of support to cheer the market.",
       "correct": false,
-      "feedback": "It's all the shareholders' money, so even someone without confidence would be happy to spend it. The size of the sum can't stand in for how much he has bet himself."
+      "feedback": "Anyone can make a show of support; whose money is spent is what separates them. If B is wrong, he loses half his savings; if A is wrong, other people lose."
      },
      {
-      "text": "It shows nothing at all: buybacks have nothing to do with how good a company is.",
+      "text": "Neither says anything: share prices have nothing to do with what a chairman thinks.",
       "correct": false,
-      "feedback": "Buybacks do relate to how good the company is; it depends who pays. If he bought shares with his own money, he'd lose if he were wrong, and that would show it."
+      "feedback": "A chairman knows his company best, and if he stakes his own money, what he sees gives him confidence. What says little is spending other people's money."
      },
      {
-      "text": "It shows little: it's all the shareholders' money, and he personally loses almost nothing if he's wrong.",
+      "text": "B's: if he's wrong, he loses half his own savings.",
       "correct": true,
-      "feedback": "The cost of imitating it falls on others, so a chairman without confidence would happily do the same. The cost has to land on him personally to carry weight."
+      "feedback": "A chairman without confidence would happily spend company money on a buyback, but wouldn't stake half his own savings. Because the cost falls on him, the move carries weight."
      }
     ]
    },

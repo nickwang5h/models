@@ -115,7 +115,7 @@
    {
     "stem": "Your friend put half his savings into an investment product promising 12% a year, without checking the issuer's credentials. A year later he was paid back in full, principal and interest, and he tells you, \"My decision has been proven right; you should buy it too.\"",
     "question": "What does his \"proof\" leave out?",
-    "explain": "Being paid back after one year is one outcome in which this product didn't go wrong. It doesn't answer how likely the issuer is to default, and that is something he never checked.",
+    "explain": "To decide whether to buy, you first need to know how big the risk is that the issuer can't pay; for a product promising 12%, that risk is usually not small. He never checked the issuer's credentials, so he never knew how big it was. Getting everything back after a year only shows that this once things landed on the safe side; the risk hasn't shrunk. Urging others to buy on the strength of one good outcome treats luck as proof.",
     "options": [
      {
       "text": "One year is too short; it only counts as proven once it has paid out for three years.",
@@ -130,7 +130,7 @@
      {
       "text": "The 12% alone shows he chose wrong; high-yield investment products are all traps.",
       "correct": false,
-      "feedback": "A high return doesn't mean a default is certain. Deciding he chose wrong from this number alone also skips checking what was known at the time."
+      "feedback": "A high return does mean more risk of default, but declaring him wrong from that number alone also skips checking what could be known at the time."
      },
      {
       "text": "Being paid back after a year is just one outcome where nothing went wrong; it doesn't answer how likely the issuer is to default.",

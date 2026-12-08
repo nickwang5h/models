@@ -87,7 +87,7 @@
    {
     "stem": "A foundation's review panel funds only projects with an excellent proposal or a senior applicant. Across all applicants, how senior someone is has nothing to do with how good their proposal is. The panel sees that among funded projects, the more senior the applicant, the worse the proposal, and plans to relax the proposal requirements for senior applicants next round.",
     "question": "Is there data behind this plan?",
-    "explain": "This negative link was created by the bar for funding; across all applicants the two have nothing to do with each other, so relaxing the requirements has no real problem to solve.",
+    "explain": "The bar for funding is an excellent proposal or a senior applicant; either one gets you in. So senior applicants get in even with ordinary proposals, while junior applicants get in only with excellent ones. On the funded list, every junior applicant has a good proposal and the senior ones have good and bad, so it looks as if the more senior the applicant, the worse the proposal. But across all applicants the two are unrelated; this negative link was made by the bar, and relaxing the requirements on its strength has no data behind it.",
     "options": [
      {
       "text": "No: the funded projects are the only sample, and there are too few of them.",
@@ -95,14 +95,14 @@
       "feedback": "The problem lies in how the sample came about. However many funded projects you add, they've all been filtered by the same bar."
      },
      {
-      "text": "Yes: senior applicants really do tend to write worse proposals, so relaxing the requirements for them is only fair.",
+      "text": "Yes: the funded projects clearly show that the more senior the applicant, the worse the proposal.",
       "correct": false,
-      "feedback": "The question says plainly that across all applicants, seniority has nothing to do with the proposal; senior people don't write worse ones."
+      "feedback": "That record comes only from funded projects. With a bar you clear by having either one, a senior applicant gets in with a weaker proposal, while a junior one with a weak proposal doesn't, so the two look like they trade off."
      },
      {
-      "text": "Yes: relaxing the requirements would save review time, and this negative link backs that up.",
+      "text": "Hard to say: first split the funded projects by field and see whether the negative link remains.",
       "correct": false,
-      "feedback": "The negative link is no backing: it only exists among funded projects, and it has nothing to do with how much review time is spent."
+      "feedback": "Split by field, each group has still passed the same bar, so the negative link will still be there. What matters is all applicants, and across all of them the two are unrelated."
      },
      {
       "text": "No: this negative link was created by the bar for funding, and it isn't there across all applicants.",

@@ -95,7 +95,7 @@
     "explain": "The relationship between squares and cubes comes from objects of the same shape scaled up equally in every direction; customer numbers don't meet that condition. What matters is how the workload and handling capacity each grow, and the actual rates have to be found in the real process.",
     "options": [
      {
-      "text": "First compare how the actual workload and handling capacity grow; ten times the customers doesn't come with geometric powers built in.",
+      "text": "First check how the workload and handling capacity each grow; customer numbers aren't length, width and height, so squares and cubes don't apply.",
       "correct": true,
       "feedback": "Customer numbers have no area or volume relationship. You need to check, step by step, how servers, support staff and other costs grow with the workload."
      },

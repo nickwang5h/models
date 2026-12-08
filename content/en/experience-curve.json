@@ -64,28 +64,28 @@
   "questions": [
    {
     "stem": "A kettle line had made 50,000 kettles in total, and in the last three months it made 20,000 more, so the total is now 70,000. The cost per kettle had been falling all along, but these three months it hasn't budged. The workshop's work instructions haven't been changed in two years, while workers on the three shifts rotate often.",
-    "question": "What is the most likely reason the cost has stopped falling?",
-    "explain": "Total units made is only a clue; what really saves money is a changed way of working. With no update to the method, the extra 20,000 brought no new savings.",
+    "question": "The plant manager wants the cost falling again. What should come first?",
+    "explain": "Getting cheaper the more you make doesn't come from the count itself; it comes from people finding savings as they work and those savings being kept: written into the instructions, built into the tooling, so the next shift saves by following them. On this line the instructions haven't changed in two years and workers rotate often, so every trick someone finds leaves with them, and the latest 20,000 kettles were just repetition. Pushing volume won't bring the next drop; collect the savings and write them in, and the cost starts falling again.",
     "options": [
      {
-      "text": "The kettle orders are too small, so the cost can't come down.",
+      "text": "Step up output to reach 140,000 in total quickly and wait for the next doubling.",
       "correct": false,
-      "feedback": "50,000 in total plus 20,000 more in three months is not a small order, and the cost had been falling before."
+      "feedback": "The latest 20,000 brought no drop at all. With the method unchanged, another 70,000 is just repetition; doubling by itself saves nothing."
      },
      {
-      "text": "The repetition goes on, but nobody writes improvements into the instructions and tooling, so the tricks are lost when shifts change.",
+      "text": "Collect the savings workers find on each shift and write the ones that work into the instructions and tooling.",
       "correct": true,
-      "feedback": "The instructions haven't changed in two years and rotation is frequent, so new savings are neither looked for nor kept."
+      "feedback": "Costs fall because savings are found and then kept. Written into the instructions and tooling, they carry over to whoever works the next shift."
      },
      {
-      "text": "A total of 70,000 isn't enough yet; keep making them and the cost will naturally come down.",
+      "text": "Pay workers piece rates so everyone works faster.",
       "correct": false,
-      "feedback": "The latest 20,000 brought no drop at all, which shows that just making more won't cut costs by itself."
+      "feedback": "Working faster makes a few more kettles, but how each is made doesn't change; unless the savings are written down, the next shift starts figuring it out from scratch."
      },
      {
-      "text": "Every product's unit cost falls to a certain point and stops, and kettles are no exception.",
+      "text": "Push down the price of raw materials to cut the cost per kettle directly.",
       "correct": false,
-      "feedback": "This puts a conclusion in place of a cause. The clue in the question is that the method hasn't been updated; the decline doesn't have to reach some fixed point to stop."
+      "feedback": "A lower price saves on materials and has nothing to do with getting cheaper the more you make; what has stalled on this line is improvement in the method."
      }
     ]
    },
@@ -95,9 +95,9 @@
     "explain": "Current output is already the same, and among the remaining differences, total output so far is one. Compare B with A in the year A had reached the same total, and the effect of experience cancels out; whatever is left comes from other causes.",
     "options": [
      {
-      "text": "Look at the two factories' monthly output: whichever makes more has lower costs.",
+      "text": "See how fast B's cost has fallen in recent months; a fast fall shows the whole gap is down to experience.",
       "correct": false,
-      "feedback": "The two make the same amount each month, so this shows no difference at all."
+      "feedback": "A fast fall shows B is gaining experience, but it can't tell you how much of today's gap comes from experience and how much from equipment or purchasing."
      },
      {
       "text": "Compare the two factories' wages, and subtract the wage gap from the cost gap.",

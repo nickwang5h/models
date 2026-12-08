@@ -65,12 +65,12 @@
    {
     "stem": "You work on the anti-fraud team at an insurance company and need to set a line: any claim scoring above it goes to a human for investigation. Each investigation costs about 400 yuan; each fraud you miss pays out 80,000 yuan on average. Fraudulent claims make up only about one in twenty of all claims.",
     "question": "Where should the line for sending claims to a human go?",
-    "explain": "Missing one costs two hundred times as much as checking one extra. Even though fraud is a small minority, the line should go down so that more claims get checked, until checking one more costs more than the loss it might prevent.",
+    "explain": "Sending a claim to be checked wastes at most 400 yuan; letting a fraud through pays out 80,000 yuan on average, two hundred times as much. So as soon as a claim has a one-in-two-hundred chance of being fraud, checking it pays. Fraud is one in twenty of all claims, far above one in two hundred, so even claims that score only a little suspicious are worth checking. A lower line means more wasted checks, but each extra fraud caught saves enough to pay for two hundred of them.",
     "options": [
      {
       "text": "Where the two kinds of mistake are exactly equal in number, because that is fairest to both sides and easiest to explain.",
       "correct": false,
-      "feedback": "Making the same number of each mistake doesn't mean losing the same amount. Here every miss costs far more than a false alarm."
+      "feedback": "The same number of each mistake doesn't mean the same amount of money lost. Here letting one fraud through costs two hundred times as much as one wasted check, so the line should follow the money."
      },
      {
       "text": "Where the total number of mistaken claims is smallest: the fewer misses plus wasted checks, the better.",
@@ -92,12 +92,12 @@
    {
     "stem": "Two labs test athletes' samples with the same method, and the answers can all be checked afterward. Lab A flags 90% of samples from athletes who really took drugs, and also wrongly flags 20% of clean samples. Lab B flags 80% of real users and wrongly flags 10% of clean samples. Someone says: Lab A catches more, so Lab A tests better.",
     "question": "Is this conclusion right?",
-    "explain": "Assuming both labs' readings spread out in the same shape, the two labs work out to the same ability to tell the samples apart. Lab A just draws its line lower, so it catches more and also flags more clean samples wrongly.",
+    "explain": "Lab A catches more because it draws the line for a positive low: a slightly high reading counts as drug use. A low line misses fewer real users, but it also flags more clean samples wrongly, so Lab A's false flags are twice Lab B's. To compare testing, ask who catches more when both wrongly flag the same share. By the usual way of working this out, if Lab B also lowered its line until it wrongly flagged 20%, it too would catch about 90%. So the two labs are equally good; only their lines are in different places.",
     "options": [
      {
-      "text": "No. The two labs may just draw the line in different places, with the same ability to tell samples apart.",
+      "text": "No. The two labs may just draw the line for a positive in different places, with the same ability to tell samples apart.",
       "correct": true,
-      "feedback": "Catching more comes with more false flags, and the two labs' pairs of rates fall right on the same curve."
+      "feedback": "Lab A draws its line low, so it catches more and wrongly flags more; Lab B draws it high, so the opposite. Worked out, the two labs are equally good at telling users from clean athletes."
      },
      {
       "text": "No. Lab B has fewer false flags, so Lab B tests better.",
@@ -107,7 +107,7 @@
      {
       "text": "They can't be compared: the two labs' data aren't comparable to begin with, so neither is better.",
       "correct": false,
-      "feedback": "They can be compared: look at the catch rate and the false-flag rate together, and the two labs fall on the same curve."
+      "feedback": "The two pairs of numbers can be compared, just not one number at a time. Put the share caught and the share wrongly flagged together, and you can see who tests better."
      },
      {
       "text": "Yes. A higher share caught means better testing.",
@@ -119,7 +119,7 @@
    {
     "stem": "You are in charge of spam filtering for an email service. After you made the blocking line stricter, less spam slipped into inboxes, but more normal email was wrongly blocked. The product manager wants both kinds of mistake to be lower than now.",
     "question": "What should you do next?",
-    "explain": "Moving the line again only swaps between the two mistakes. To lower both, the scores of spam and normal email have to be pulled further apart, for example by adding new clues that tell them apart.",
+    "explain": "Making the blocking line stricter let less spam in but blocked more normal email. That means the scores of the two kinds of email overlap, and the line sits in the overlap, so wherever you move it, some email ends up on the wrong side. Move it stricter and one mistake turns into the other; move it looser and it turns back. To lower both at once, you have to shrink the overlap: add new clues, such as the sender domain's reputation and past correspondence, so spam scores higher and normal email lower.",
     "options": [
      {
       "text": "Move the line back where it was: since the wrong blocks came from making it stricter, moving it back will make them go away.",

@@ -92,7 +92,7 @@
    {
     "stem": "You manage prices for an online shop. There are two ways to change a price. One is to open a single product's page and change it by hand; the other is to change the \"store-wide discount rule\" in the back end, where one rule is applied automatically to 600 products in the shop. With either way, your chance of typing a wrong number is about the same.",
     "question": "Which change should first take effect on one or two products, and be rolled out only after it's checked?",
-    "explain": "The discount rule puts a multiple of 600 between one thing you type and the 600 products, so one wrong entry means 600 products selling at the wrong price at the same time. You want to see the mistake on a small scale first, before orders multiply it.",
+    "explain": "Both ways carry the same chance of a typo; the difference is how far a mistake spreads. Change one product by hand and a mistake affects only that product; change the store-wide rule and one entry controls 600 products, so one mistake puts all 600 on sale at the wrong price, with orders coming in from the moment it takes effect until you notice. So a rule change should first apply to just one or two products, and be opened up only once it checks out.",
     "options": [
      {
       "text": "Changing the store-wide discount rule, because one mistake shows up on 600 products at once.",
@@ -100,9 +100,9 @@
       "feedback": "The chance of a typo is the same, but the consequences differ by hundreds of times. Have the rule cover only one or two products first, and widen it once it looks right."
      },
      {
-      "text": "Changing a single product by hand, because doing it by hand makes slips more likely.",
+      "text": "Changing products by hand: doing them one by one means hundreds of repeats, so more chances to slip.",
       "correct": false,
-      "feedback": "The question says the chance of a typo is about the same either way, and a mistake made by hand affects only one product."
+      "feedback": "Changing items one by one, a mistake hits only that one item, scattered here and there. One mistake in the rule puts the same wrong price on all 600 at once; the consequences differ hundreds of times over."
      },
      {
       "text": "Both are the same, since the chance of typing a wrong number is the same.",

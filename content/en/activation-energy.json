@@ -63,29 +63,29 @@
   ],
   "questions": [
    {
-    "stem": "You start a used-clothing donation drive in your neighborhood. In the group chat, everyone says they're willing, yet in a month you collect only three bags. Several neighbors say that having to wash things, sort them, and find out where to take them made them give up just thinking about it. People who have already donated say the second time they just dropped it off on the way.",
+    "stem": "You start an old-clothes donation drive in your housing complex. In the group chat everyone says they're keen, yet after a month you've collected only three bags. Several neighbors say that having to wash the clothes, sort them and find out where to take them is enough to make them give up. People who have already donated once say the second time they just dropped a bag off on the way.",
     "question": "What next step is most likely to get donations going?",
-    "explain": "The neighbors are already willing to donate; what is holding them up is the string of effort they have to put in the first time. Put a bin with sorting instructions at each building's door, and take washing, sorting and finding a place off their hands.",
+    "explain": "Everyone in the chat says they're keen, so people aren't short of reasons to donate. What stops them is that the first time they have to wash, then sort, then find out where to take the clothes, and together that's enough to make them give up. People who donated once drop off a second bag without thinking, which shows the hurdle is only at the start. Put a bin at the building door marked \"just drop the whole bag in\", and those first steps are gone, so anyone who wants to give can drop off a first bag on the way out.",
     "options": [
      {
-      "text": "Put a collection bin with sorting instructions on it at the door of each building.",
+      "text": "Put a collection bin at the door of every building, marked: no washing or sorting needed, just drop the whole bag in.",
       "correct": true,
-      "feedback": "The burden of washing, sorting and finding where to take it is taken away, and the first donation becomes dropping off a bag on the way. People who have donated once say the second time is easy, so the threshold is the first time."
+      "feedback": "Washing, sorting and finding a drop-off point all disappear at once, so a first donation becomes dropping a bag on the way downstairs. Donors say the second time is easy, which shows the hurdle is only the first time."
      },
      {
       "text": "Ask residents to register a list of their old clothes first, then drop them off according to the list.",
       "correct": false,
-      "feedback": "Registering adds yet another step at the start, and people who already find it a hassle are even less likely to come."
+      "feedback": "Registering adds one more step at the start. People who already find it a hassle are even less likely to take the first step."
      },
      {
       "text": "Give every donor a small gift.",
       "correct": false,
-      "feedback": "A gift adds a reason; it doesn't take away any of the things they have to do the first time."
+      "feedback": "A gift adds one more reason to donate, but not one of the jobs for a first donation goes away: the washing, sorting and finding out are all still there, so people who find it a hassle still give up."
      },
      {
-      "text": "Send out another round of appeals about how recycling old clothes helps the environment.",
+      "text": "Send another appeal explaining the environmental benefits of recycling old clothes.",
       "correct": false,
-      "feedback": "Everyone in the chat already says they're willing, so reasons aren't what's missing. Explaining the benefits again leaves every first-time task in place."
+      "feedback": "Everyone in the chat already said they're keen, so reasons aren't what's missing. Explaining the benefits again leaves every step of a first donation in place."
      }
     ]
    },
@@ -117,29 +117,29 @@
     ]
    },
    {
-    "stem": "A lab has two reactions, A and B, both very slow at room temperature. Everything else is the same, except that A has a lower energy barrier to get over and B a higher one. Now both reactions are heated from 20 degrees Celsius to 30 degrees Celsius.",
+    "stem": "A lab has two reactions, A and B, and both run very slowly at room temperature. Everything else is the same, except that reaction A has a lower energy barrier to get over and reaction B a higher one. Now both reactions are warmed from 20 to 30 degrees Celsius.",
     "question": "Comparing how many times faster each reaction becomes, which statement is right?",
-    "explain": "The higher the energy barrier, the fewer molecules can get over it, and the more the reaction depends on heat to push more molecules up. With the same 10-degree rise, B's rate grows by a bigger multiple than A's.",
+    "explain": "Molecules have a range of energies, and the higher the energy, the fewer molecules have it; only those that can reach the barrier react. Reaction A's barrier is low, so plenty of molecules reach it at room temperature; reaction B's is high, so only very few do. Warming gives every molecule more energy, but for B the molecules that can reach the barrier go from very few to somewhat more, a multiple of several times; for A they go from plenty to more, a smaller proportional rise. So B's rate is multiplied by more.",
     "options": [
      {
-      "text": "The multiples are the same for both, because the temperature rises by the same amount.",
+      "text": "Both speed up by the same factor, because the temperature rises by the same amount.",
       "correct": false,
-      "feedback": "The multiple depends on the activation energy, not on how much the temperature rises; the two reactions have different activation energies, so the multiples differ."
+      "feedback": "The same 10-degree rise gives different factors when the barriers differ. What warming adds is molecules that can reach the barrier, and the higher the barrier, the more sharply that group grows."
      },
      {
-      "text": "Neither changes much, because heating only helps reactions that give off heat.",
+      "text": "Neither changes much; warming only helps reactions that give off heat.",
       "correct": false,
-      "feedback": "Rate rising with temperature applies to reactions that give off heat and to those that take it in; it has nothing to do with whether a reaction gives off heat."
+      "feedback": "Warming gives molecules more energy whether the reaction gives off heat or takes it in; any reaction with a barrier to get over speeds up when warmed."
      },
      {
-      "text": "A grows by a bigger multiple, because A was faster to begin with.",
+      "text": "A speeds up by the larger factor, because A was faster to begin with.",
       "correct": false,
-      "feedback": "The question asks about the multiple. B, with the higher barrier, has the bigger multiple; A being faster to begin with may only make its increase bigger in absolute terms."
+      "feedback": "A reaction that was faster may gain more in absolute terms, but the question asks about the factor. For B, with the higher barrier, the molecules that can reach it go from very few to somewhat more, so its factor is larger."
      },
      {
-      "text": "B grows by a bigger multiple: the higher the energy barrier, the more it relies on heating.",
+      "text": "B speeds up by the larger factor: the higher the barrier, the more it depends on warming.",
       "correct": true,
-      "feedback": "With a high barrier, the share of molecules that can get over it at room temperature is tiny to begin with; heating pushes more molecules to the top of the barrier, and that share grows by a bigger multiple."
+      "feedback": "With a high barrier, very few molecules can reach it at room temperature; warming multiplies that small group several times, and the rate multiplies with it."
      }
     ]
    }

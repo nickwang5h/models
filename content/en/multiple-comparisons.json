@@ -131,7 +131,7 @@
       "feedback": "30 tests add up to about 79%; it takes close to 90 tests to pass 99%."
      },
      {
-      "text": "About 80%.",
+      "text": "About 80%: the chance of 30 days without a false alarm is only about one in five.",
       "correct": true,
       "feedback": "0.95 multiplied by itself 30 times is about 21%, and 1 minus that is about 79%."
      },

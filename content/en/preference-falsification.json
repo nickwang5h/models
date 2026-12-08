@@ -95,55 +95,55 @@
    },
    {
     "stem": "A company runs its annual employee satisfaction survey. It says the survey is anonymous, but everyone has to log in with their employee ID. Satisfaction comes out at 97%, yet that month's resignation rate is the highest of the year.",
-    "question": "Why can't this 97% be taken as what employees really think?",
-    "explain": "It says anonymous but requires logging in with an employee ID, so employees worry their answers can be traced back to them. A punishment only has to be believed in, not actually carried out, to make people change what they say.",
+    "question": "HR wants to hear the truth in the next survey. Which change works best?",
+    "explain": "Employees reported 97% satisfaction, yet more of them quit that month than in any other, so the answers on the survey don't match what they think. The cause is the ID login: employees worry their answers can be traced back to them and that saying they're unhappy could cost them, so they give an answer meant for the company to see. The punishment doesn't have to happen; as long as employees believe it could, that is enough to make people change their answers. So the link to replace is the one that traces answers to people: with no login and only totals published, the cost of telling the truth comes down.",
     "options": [
      {
-      "text": "Most people didn't fill it in carefully and just clicked the highest score.",
+      "text": "Add a line at the top: this survey is strictly anonymous, please answer honestly.",
       "correct": false,
-      "feedback": "Random clicking wouldn't lean so neatly toward the top score, and it can't explain why resignations hit a high at the very same time."
+      "feedback": "This survey also said it was anonymous, and employees didn't believe it. As long as an employee ID can still trace answers back, one more line of promise won't change their worry."
      },
      {
-      "text": "Employees are generally satisfied and only a few left, so the two numbers don't contradict each other.",
+      "text": "Raise the questions from ten to forty, so the finer questions give more accurate answers.",
       "correct": false,
-      "feedback": "97% satisfaction and the year's highest resignation rate at the same time: the numbers and the behavior don't match, and \"only a few\" can't smooth that over."
+      "feedback": "However detailed the questions, each one is answered after logging in with an ID. Employees worried about being traced will fill in all forty the way the company wants to see them."
      },
      {
-      "text": "The survey had too few questions and too small a sample, so the result isn't stable.",
+      "text": "Have each department head interview employees one by one, to hear it from them directly.",
       "correct": false,
-      "feedback": "Nothing in the question says the sample is small, and satisfaction and resignations moving in opposite directions isn't caused by sample size."
+      "feedback": "Face to face, everyone knows exactly who is talking, so saying you're unhappy costs even more than under an ID login. What they hear will sound even more like the official line."
      },
      {
-      "text": "Employees don't believe answers given after logging in with an ID can't be traced to them, so they wrote answers meant for the company to see.",
+      "text": "Switch to a survey with no login, and publish only totals for whole departments and up.",
       "correct": true,
-      "feedback": "The cost of speaking honestly depends on whether an answer can be traced back to you, and logging in with an employee ID put that cost right in front of them."
+      "feedback": "When answers can't be traced to a person, saying you're unhappy carries no risk, and only then will employees write down what they really think."
      }
     ]
    },
    {
-    "stem": "At a department review, three senior colleagues say one after another that the plan is fine. A colleague who joined a year ago speaks up: \"I disagree. I don't have any new data.\" The director nods and says, \"Go on.\" Then three more people voice their own doubts, and the meeting changes direction. Nobody at the meeting brought up any new information.",
-    "question": "Why did his speaking up get others to speak?",
-    "explain": "He spoke up and wasn't punished, so the others saw that objecting didn't leave them alone, and the cost of speaking honestly dropped. There was no new information, which shows that what changed was the cost, not what people thought of the plan.",
+    "stem": "At a department review, three senior colleagues say one after another that the plan is fine. A colleague who joined a year ago raises his hand: \"I think the schedule has a problem.\" The director nods: \"Go on.\" When he finishes, three more people, one after another, raise doubts of their own, and the meeting turns. Afterward one of them says, \"I thought the schedule was wrong from the start, but the people before me all said it was fine, so I didn't feel I could say so.\"",
+    "question": "The director wants future reviews to hear doubts like these earlier. Which step works best?",
+    "explain": "The three people had their doubts all along, as the remark after the meeting shows. They kept quiet because the three senior colleagues before them had all said the plan was fine, and the first person to disagree risked offending them. When the new colleague spoke up and wasn't slapped down, the others saw that disagreeing wouldn't leave them alone; it cost less, so they spoke up one after another. So to hear doubts earlier, lower the cost of telling the truth before anyone takes a position: have everyone write their view down first, before hearing anyone else's.",
     "options": [
      {
-      "text": "His argument was more convincing, and the other three were persuaded and changed their minds.",
+      "text": "Open the meeting by saying that different views are welcome.",
       "correct": false,
-      "feedback": "He said himself he had no new data, and nobody at the meeting brought new information, so there was nothing to persuade anyone with."
+      "feedback": "That line doesn't change the order: the senior people still speak first, and whoever comes next still has to be the first to disagree. Speaking up costs just as much, so people still hold back."
      },
      {
-      "text": "He spoke up and wasn't punished, so the others saw that objecting no longer left them alone, and speaking up cost less.",
+      "text": "Before the discussion, have everyone write down their own view and hand it in.",
       "correct": true,
-      "feedback": "One person objecting in public and coming through fine makes the people who already had doubts more willing to say them."
+      "feedback": "When they write, they haven't heard anyone else's position yet, and nobody has to contradict a senior colleague to his face. Speaking up costs less, so doubts are on the table from the start."
      },
      {
-      "text": "People always follow the last speaker, and the three just switched to agreeing with someone else.",
+      "text": "Ask the most senior colleague to speak first and set the direction for everyone.",
       "correct": false,
-      "feedback": "The three voiced their own doubts; they didn't repeat what he said."
+      "feedback": "That is exactly this meeting's order. Once the senior people say it's fine, anyone with doubts has to risk offending them to disagree, so people dare even less."
      },
      {
-      "text": "The newcomer is junior, so the others wanted to use him to test the director's reaction first.",
+      "text": "Send out more data before the review, so people can think the plan through.",
       "correct": false,
-      "feedback": "The colleagues in the question are voicing their own doubts, not testing anyone, and there's no sign of anyone they would need to test."
+      "feedback": "The doubts were there already, as the remark after the meeting makes clear. What people lacked was the nerve to speak, and more data doesn't fix that."
      }
     ]
    }

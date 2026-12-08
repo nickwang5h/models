@@ -63,56 +63,56 @@
   ],
   "questions": [
    {
-    "stem": "Birds and bats both have wings, and the bones in their front limbs are laid out in a similar way. A classmate says their wings evolved separately and were not handed down from a common ancestor.",
-    "question": "What justifies saying this?",
-    "explain": "The question is about one specific feature, the wing surface. The common ancestor of the two was a four-legged animal that couldn't fly, and the wing surface used for flight appeared separately in the two lines; that is what makes it grown separately. The layout of the front-limb bones is a different feature.",
+    "stem": "Birds and bats both fly with wings, and the bones of the forelimb inside those wings are laid out alike: one upper-arm bone and two forearm bones. One student says each of them grew its wings on its own; another says the bones are so alike that the wings must have been handed down from a common ancestor.",
+    "question": "Which piece of evidence best supports the first student?",
+    "explain": "To judge whether the wings were handed down, you have to ask whether the common ancestor had wings. The latest common ancestor of birds and bats was a four-legged animal that couldn't fly: it had forelimbs but no wings. So the forelimb bones were inherited from it, which is why they are laid out alike; turning the forelimb into a wing was done later by each line on its own. Looking alike or doing the same job can't tell these two histories apart.",
     "options": [
      {
-      "text": "The front-limb bones are laid out similarly, which shows the wings were handed down from an ancestor.",
+      "text": "The two kinds of wing look so alike that they can only have grown in the same direction separately.",
       "correct": false,
-      "feedback": "A similar bone layout shows that the front limb as a structure came from a common ancestor. The wing surface is a different feature, and the two can't be lumped together."
+      "feedback": "Looking alike can't tell you where something came from: things handed down from a common ancestor look alike too. To tell, you have to check whether the common ancestor had it."
      },
      {
-      "text": "Their common ancestor couldn't fly, and the wing surface appeared separately in each line.",
+      "text": "Their latest common ancestor was a four-legged animal that couldn't fly and had no wings on its forelimbs.",
       "correct": true,
-      "feedback": "The common ancestor had no wing surface, and one appeared in each line at different times. That is what shows it grew separately."
+      "feedback": "The ancestor had forelimbs but no wings. The bones were inherited from it; turning the forelimb into a wing is something each line did later on its own."
      },
      {
-      "text": "Both can fly and the wings do the same job, so they must have grown separately.",
+      "text": "Both fly, so the wings do the same job in each of them.",
       "correct": false,
-      "feedback": "Doing the same job isn't enough, because a feature left by a common ancestor can do the same job too. What you need to check is whether the common ancestor had this feature."
+      "feedback": "The same job can't tell you where something came from: things handed down from an ancestor often do the same job in its descendants."
      },
      {
-      "text": "Both live in the sky, and sharing the same surroundings is enough to prove they grew the wings separately.",
+      "text": "Both feed in the air, so they deal with much the same surroundings.",
       "correct": false,
-      "feedback": "Sharing the same surroundings is only a clue. You still have to check whether the common ancestor had this feature."
+      "feedback": "The same surroundings only give them a reason to grow something similar; they can't tell you whether the ancestor already had it."
      }
     ]
    },
    {
     "stem": "Two convenience-store chains that have nothing to do with each other have both moved their oden counter, the warm pots of simmering snacks, next to the checkout. Someone says that since the two thought it through separately and landed in the same place, this layout must be a good idea. You want to find out first whether each really worked it out on its own.",
     "question": "What should you check first?",
-    "explain": "If the two chains' likeness comes from the same source, you can't say each thought it through separately. Only by tracking down the source can you judge whether it grew independently.",
+    "explain": "Saying the two chains \"each thought it up and landed in the same place\" assumes they really had no shared source. If the counter layout came from the same design firm, or from the same trade handbook, both are just using one answer, and the likeness is no surprise. Only once a shared source is ruled out does the likeness show that the same problem pushed both to the same solution, which makes the layout probably a genuinely good idea.",
     "options": [
      {
-      "text": "How many stores each chain has.",
+      "text": "How many stores each chain has, and whether their sizes differ much.",
       "correct": false,
-      "feedback": "How many stores they have has nothing to do with where the two layouts came from."
+      "feedback": "Size can't tell you where the two layouts came from. A small chain may copy a big one, and two big ones may each work it out alone."
      },
      {
-      "text": "Where oden ranks in sales at each chain.",
+      "text": "How well oden sells in each chain, and whether it sells well in both.",
       "correct": false,
-      "feedback": "Sales can show whether the layout is worth it, but not whether each chain came up with it separately."
+      "feedback": "Good sales show whether the layout is worth having, not whether the two chains came up with it separately."
      },
      {
-      "text": "Whether the two head offices are far apart.",
+      "text": "Whether the two head offices are in the same city.",
       "correct": false,
-      "feedback": "Head offices far apart could still use the same design firm; this clue can't tell you whether each thought it through separately."
+      "feedback": "However far apart the head offices are, they may have hired the same design firm or read the same trade handbook. Distance doesn't rule out a shared source."
      },
      {
-      "text": "Whether both counter layouts came from the same design firm or the same industry handbook.",
+      "text": "Whether both counter layouts came from the same design firm or the same handbook.",
       "correct": true,
-      "feedback": "If they come from the same source, the two chains are using the same answer, not each running into the same problem."
+      "feedback": "If they share a source, both chains are using the same answer; they didn't each run into the same problem."
      }
     ]
    },

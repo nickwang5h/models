@@ -90,29 +90,29 @@
     ]
    },
    {
-    "stem": "You run an online course platform, and the share of learners who are active has held steady at about 40% for several years. You have the month-by-month data and want to know whether this long-run share is already changing.",
+    "stem": "You run an online course platform, and active learners have made up about 40% of all learners, steadily, for several years. You have the month-by-month data and want to know whether this long-run share is already changing.",
     "question": "Which piece of data best shows that the long-run share is changing?",
-    "explain": "The long-run share is set by two rates together: the share of active learners who go dormant each month, and the share of dormant learners who come back. If one of them keeps moving in the same direction for several months, the end point is moving. A single month's rise or fall in numbers doesn't touch either rate.",
+    "explain": "The active share sits at 40% because the active learners who drop off each month exactly equal the inactive learners who come back. If the share dropping off rises from 30% to 35% over six months in a row, more of the same active learners leave each month, so the balance point has to move down. One low month or one big sale changes neither rate; the next month learners come and go at the old rates again, and the share is pulled back. Twenty percent more active learners may just mean more learners in total, with the share unchanged.",
     "options": [
      {
-      "text": "In one month the active share was 5 points below 40%",
+      "text": "In one month the active share was 5 points below 40%.",
       "correct": false,
-      "feedback": "One month runs low, but next month the rates still follow the old pattern, and the share comes back."
+      "feedback": "One month runs low, but next month learners still come and go at the old rates, so the share is pulled back."
      },
      {
-      "text": "More learners signed up this year than last year",
+      "text": "A big sale at the end of last year pushed that month's active share up to 55%.",
       "correct": false,
-      "feedback": "New sign-ups are the number coming in. They have nothing to do with the monthly rates at which existing learners stay or leave."
+      "feedback": "A one-off shock wears off: after the sale, learners come and go at the old rates, and within a few months the share is back near 40%."
      },
      {
-      "text": "Active learners this month were up 20% on last month",
+      "text": "There are 20% more active learners this month than in the same month last year.",
       "correct": false,
-      "feedback": "A single month's rise or fall in numbers usually comes from a one-off promotion. It doesn't show that any rate has changed."
+      "feedback": "More active learners may just mean more learners in total, and the share can still be 40%. What matters is the rate, not the head count."
      },
      {
-      "text": "The share going dormant each month rose from 30% to 35% over six months in a row",
+      "text": "The share of active learners who become inactive each month has risen from 30% to 35% over six months in a row.",
       "correct": true,
-      "feedback": "When a stay-or-leave rate keeps moving in one direction, the point where in and out cancel moves with it."
+      "feedback": "When the outflow rate changes, the point where flows in and out balance moves, and the long-run share settles somewhere lower."
      }
     ]
    },

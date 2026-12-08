@@ -121,29 +121,29 @@
     ]
    },
    {
-    "stem": "There are two families in the mountains, and each family has time to pick only one kind of fruit in a day. Family A can pick 6 baskets of apples a day, or 3 baskets of pears; Family B can pick 2 baskets of apples a day, or 2 baskets of pears. The two plan to divide the work, B growing pears and A growing apples, and then trade with each other.",
-    "question": "At how many baskets of apples per basket of pears does trading leave both families better off than each growing both fruits?",
-    "explain": "For A to grow a basket of pears itself, it gives up 2 baskets of apples; for B, a basket of pears means giving up only 1 basket of apples. Trading a basket of pears for 1.5 baskets of apples lands between 1 and 2: A gives up 0.5 basket less, and B gets 0.5 basket more.",
+    "stem": "There are two families in the mountains, A and B, and each has time to pick only one kind of fruit in a day. Family A can pick 6 baskets of apples a day, or 3 baskets of pears; Family B can pick 2 baskets of apples a day, or 2 baskets of pears. The two plan to divide the work, B picking only pears and A only apples, and then trade with each other.",
+    "question": "At how many baskets of apples per basket of pears does trading leave both families better off than each picking both fruits?",
+    "explain": "For every extra basket of pears, A picks 2 fewer baskets of apples, while B picks only 1 fewer. So B should pick the pears and A the apples; together that wastes the least. The price has to leave both sides ahead: for B, a basket of pears must bring back more than 1 basket of apples; for A, it must cost fewer than 2. At 1.5 baskets, B gets half a basket more than by picking apples itself, and A pays half a basket less than by picking pears itself.",
     "options": [
      {
       "text": "Half a basket of apples per basket of pears.",
       "correct": false,
-      "feedback": "B could get 1 more basket by growing apples itself; at this price B loses out."
+      "feedback": "By picking one basket fewer of pears, B could pick 1 more basket of apples itself. Getting only half a basket for a basket of pears, B loses out."
      },
      {
       "text": "1 basket of apples per basket of pears.",
       "correct": false,
-      "feedback": "The apples B gets for a basket of pears are about the same as growing more apples itself; there's no gain at all."
+      "feedback": "Trading a basket of pears for 1 basket of apples is the same as B picking one basket fewer of pears and one more of apples itself; there's no gain at all."
      },
      {
       "text": "3 baskets of apples per basket of pears.",
       "correct": false,
-      "feedback": "That's more than the 2 baskets of apples A gives up to grow pears itself, so A is better off not trading."
+      "feedback": "3 baskets is more than the 2 baskets of apples A gives up to pick a basket of pears itself, so A would rather pick its own pears."
      },
      {
       "text": "1.5 baskets of apples per basket of pears.",
       "correct": true,
-      "feedback": "It lands between B's 1 and A's 2, so both families get a bit more than by growing both themselves."
+      "feedback": "1.5 baskets lands between B's 1 and A's 2, so both families get a bit more than by picking both fruits themselves."
      }
     ]
    }

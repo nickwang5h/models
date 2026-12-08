@@ -96,7 +96,7 @@
    {
     "stem": "You have data on 1,000 users and want to predict who will leave. The analyst first picks out the 20 indicators most related to leaving, using all 1,000 people, then splits them at random into 800 for training and 200 for testing. On the test set the hit rate is 88%. After launch, the hit rate is only 61%.",
     "question": "Why did the 88% on the test overstate how the model would do after launch?",
-    "explain": "The step of picking indicators used whether all 1,000 people left, so the answers for those 200 test users had already seeped into the model. The test score was therefore no longer a score on unseen data.",
+    "explain": "When the analyst picked the 20 indicators, he used whether each of all 1,000 people left, including the 200 who later became the test set. So some of the chosen indicators were only linked to leaving by chance among those 200 people. On the test, the model was answering questions it had already seen the answers to, so the 88% was inflated. After launch it met people it had truly never seen, those chance links didn't hold, and the hit rate fell to 61%. A test score counts only if the test data was kept out of every step of building the model.",
     "options": [
      {
       "text": "Keeping only 20 indicators made the model too simple to capture the users after launch.",
@@ -116,7 +116,7 @@
      {
       "text": "The users after launch were completely different from the 1,000, and it has nothing to do with how the indicators were picked.",
       "correct": false,
-      "feedback": "Nothing in the question suggests the users changed. What to check first is whether the test score itself is clean."
+      "feedback": "If users really changed, that could lower the score too; but the first thing to check is whether the 88% itself is clean. The indicators were picked after seeing the test users' answers, so the score was inflated from the start."
      }
     ]
    },

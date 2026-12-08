@@ -61,7 +61,7 @@
    {
     "stem": "At the start of the year, the city library has 12,000 books. In the first half of the year it buys 300 books and discards 100 each month. In the second half it buys the same number, but discards rise to 400 a month. There are no donations during the year and no books out on loan that never come back.",
     "question": "How many books does the library have at the end of the year?",
-    "explain": "Each month, the number of books equals last month's number plus books bought minus books discarded. The rates in and out changed halfway through the year, so split it into two stretches and add each one up separately.",
+    "explain": "Each month, the collection changes by what is bought minus what is thrown out. In the first half of the year, 300 come in and 100 go out each month, a net gain of 200; over six months that is 1,200, so at midyear there are 13,200. In the second half, 300 come in and 400 go out each month, a net loss of 100; over six months that is 600. So at year end there are 13,200 minus 600, or 12,600. When the rates in and out change, add up each stretch separately.",
     "options": [
      {
       "text": "10,800 books",
@@ -88,7 +88,7 @@
    {
     "stem": "You take over a stationery wholesale warehouse. It has 900 slow-selling notebooks, and 100 more come in every week. The boss wants stock down to 300 or fewer in 12 weeks. The supply contract is already signed, and the quantity can't be changed.",
     "question": "To hit the target, how many notebooks do you need to sell each week at least?",
-    "explain": "The number left after 12 weeks equals what you have now plus 12 weeks of deliveries minus 12 weeks of sales. Put the target in and work backward to the weekly sales.",
+    "explain": "What's left after 12 weeks is the 900 on hand, plus the 1,200 that come in over 12 weeks, minus what you sell in those 12 weeks. To be left with 300 or fewer, you have to sell at least 900 plus 1,200 minus 300, which is 1,800. Spread over 12 weeks, that's at least 150 a week. If you sell only 100 a week, what comes in and what goes out just balance, and the stock doesn't drop by a single notebook.",
     "options": [
      {
       "text": "175",

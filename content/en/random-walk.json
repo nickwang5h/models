@@ -133,7 +133,7 @@
       "feedback": "Random steps with no lean can also build up a rising stretch, so a curve going up can't tell the two apart."
      },
      {
-      "text": "Average the 40 daily differences and compare that with the ordinary size of their swings, to see whether the average is clearly away from zero.",
+      "text": "Average the 40 daily differences and see whether the average clearly stands out from their everyday swings.",
       "correct": true,
       "feedback": "This checks whether each step leans, and a lean only means something when compared with the random swings."
      }

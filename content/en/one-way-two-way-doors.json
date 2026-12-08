@@ -69,12 +69,12 @@
    {
     "stem": "A warehouse manager wants to change the picking routes but doesn't know whether the new routes are faster. One self-contained area can try them for three days with temporary signs, at a cost of about 1,000 yuan; it can be put back the same day, and shipping from other areas isn't affected. Changing the whole warehouse would mean stopping work for two days and retraining every worker.",
     "question": "How should the manager go about it?",
-    "explain": "A local trial trades a limited loss for real data, so it suits acting fast. Changing the whole warehouse can also be undone, but backing out costs far more, so that should be judged separately once there's feedback.",
+    "explain": "Whether a door is one-way or two-way depends on how much it costs to come back through it. A three-day trial in one area costs about 1,000 yuan, can be undone the same day, and doesn't hold up shipping elsewhere: a cheap two-way door, worth going through quickly. Changing the whole warehouse means two days of stopped work and retraining everyone, and even if the routes can be changed back, those costs can't be recovered. So try it in one area first, get data on time and mistakes, and then decide whether to go through the expensive door.",
     "options": [
      {
-      "text": "Adopt the new routes and keep the old signs; since it can be put back, roll it out across the whole warehouse right away.",
+      "text": "The new routes can always be changed back, so roll them out across the whole warehouse and switch back if they don't work.",
       "correct": false,
-      "feedback": "The signs can be swapped back, but the two days of stopped work and the retraining can't be recovered, so that's no reason to expand straight away."
+      "feedback": "The routes can be changed back, but the money and time spent on two days of stopped work and retraining everyone can't be recovered; a warehouse-wide rollout is an expensive door."
      },
      {
       "text": "Try it for three days in the self-contained area, record the time taken and the mistakes, and agree in advance on when to put things back.",
@@ -123,7 +123,7 @@
    {
     "stem": "You run the office at a company of twelve people. The company wants to move its lunch ordering from Platform A to Platform B. Both charge per order, you can switch back at any time, and there's no deposit. The boss wants two weeks of research first, comparing six platforms, and three meetings before deciding.",
     "question": "Where is this plan using the wrong way of thinking?",
-    "explain": "For a small decision that costs nothing to reverse, a week's trial gives a truer answer than research; putting two weeks of research and three meetings into it treats a two-way door as a one-way door.",
+    "explain": "The platforms charge per order, there's no deposit, and you can switch back at any time, so even if the choice is wrong you just switch back to Platform A next week and lose almost nothing. With mistakes this cheap, the fastest way to find out whether Platform B is good is simply to use it for a week: the food, the delivery times and what colleagues think all show up within a week. Two weeks of research, six platforms compared and three meetings cost more time than a wrong choice would. Small decisions you can undo at any time should be made fast and adjusted as you go; save the research and meetings for things you can't undo.",
     "options": [
      {
       "text": "It spends two weeks researching a small decision that can be reversed at any time, when a week's trial would give the answer.",
@@ -133,7 +133,7 @@
      {
       "text": "It didn't write down the steps for switching back to Platform A in advance.",
       "correct": false,
-      "feedback": "The question already says you can switch back at any time at no cost. A way back isn't what's missing."
+      "feedback": "Switching back is possible at any time and costs nothing, so the way back is already there. Writing it down only makes a small decision heavier."
      },
      {
       "text": "It didn't have staff try out all six platforms during the research.",
