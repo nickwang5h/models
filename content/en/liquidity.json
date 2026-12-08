@@ -92,7 +92,7 @@
    {
     "stem": "You need to sell 5 million yuan (face value) of one bond in a single go, and there are two platforms to choose from. On platform A the gap between buy and sell prices is 0.02 yuan, and the best buy price is 99.99 yuan, but only 10,000 yuan is on offer there; all the other buy orders are below 98. On platform B the gap is 0.10 yuan, the best buy price is 99.95 yuan, and 6 million yuan is on offer at that price.",
     "question": "For this one-time sale, which judgment holds?",
-    "explain": "To sell 5 million at once, you need to look at how much can be taken near the quoted price. A's price is higher but takes only 10,000 yuan, and the other 4.99 million sells below 98. B's gap is wider, but the whole sale goes through at 99.95.",
+    "explain": "Selling 5 million yuan in one go, what matters is how much can be absorbed near the quoted price. A's best buy price is higher, but it takes only 10,000 yuan; the remaining 4.99 million can only sell below 98, about 2 yuan less per hundred. B's gap is a bit wider, but 6 million yuan is waiting at 99.95, so the whole sale goes through at that price. So for a large sale, how narrow the gap is matters less than how much that price can take.",
     "options": [
      {
       "text": "A is better: the gap is narrower and the best buy price is higher.",
@@ -110,36 +110,36 @@
       "feedback": "The same bond has different amounts on offer near the quoted price on different platforms, so the average sale price differs."
      },
      {
-      "text": "A is better: split the sale into many small orders and sell slowly, and the price can stay at 99.99.",
+      "text": "A and B are about the same: spread over 5 million yuan, it's only a few cents per hundred.",
       "correct": false,
-      "feedback": "The question says to sell in a single go. Besides, A's buy orders are sparse, and nothing tells you how fast they fill back in."
+      "feedback": "It's more than a few cents. On A, everything but 10,000 yuan has to sell below 98, about 2 yuan less per hundred, which on 5 million yuan comes to about 100,000 yuan less."
      }
     ]
    },
    {
-    "stem": "A small town's main factory announces it is closing. Over three months, more than a thousand workers, one after another, want to sell their used cars to cover living costs. Only three dealers in town buy used cars, and each has limited lot space and limited cash to work with. The cars' condition and prices across the country haven't changed.",
+    "stem": "A small town's main factory announces it is closing. Over three months, more than a thousand workers, one after another, want to sell their used cars to cover living costs. Only three dealers in town buy used cars, and each has limited lot space and limited cash to work with. In the provincial capital, the same cars fetch the usual prices.",
     "question": "Why are local used-car buying prices clearly low these few months?",
-    "explain": "The cars are worth just as much; what changed is that too many people came to sell at once. The dealers' lots and cash can't take that many cars, so to buy more they have to lower the buying price and wait for buyers from out of town to take the cars away.",
+    "explain": "The cars themselves haven't lost value, and prices in the provincial capital haven't changed. What changed is that a thousand cars are for sale within three months, and locally only three dealers can take them, with limited space and cash. Every extra car takes another spot and ties up more money until a buyer from elsewhere hauls it away, so the dealers buy more only at a price low enough to make it worthwhile. With sellers all arriving together and only a few buyers, the price gets pushed down.",
     "options": [
      {
-      "text": "Used-car prices are weak across the country, and local prices are falling with them.",
+      "text": "The dealers see the workers need cash badly and take advantage to push prices down.",
       "correct": false,
-      "feedback": "The question says prices across the country haven't changed."
+      "feedback": "People in a hurry to sell do lose out, but the dealers can push prices down because too many sellers arrive at once for them to absorb. When the odd person sells in a hurry in normal times, prices don't fall like this."
      },
      {
       "text": "The three dealers are working together to push prices down, so buying prices are low.",
       "correct": false,
-      "feedback": "Nothing in the question points to the dealers working together. Even without that, they would still have to put up cash and lot space for the extra cars."
+      "feedback": "It would happen without any collusion: the three dealers have only so much space and cash, every extra car takes another spot and ties up more money, and they buy only at a price low enough to make that worthwhile."
      },
      {
       "text": "Sellers arrive all at once, the three dealers' lots and cash can't take them all, and buying more means lowering the price.",
       "correct": true,
-      "feedback": "The dealers taking the cars have limited stock room and cash. When sellers show up all together, the buying price has to drop to draw in buyers from out of town."
+      "feedback": "The dealers have limited space and cash, and the sellers all arrive together, so buying prices have to fall low enough to be worth tying up money and space and finding buyers from elsewhere."
      },
      {
-      "text": "The workers' cars are in worse shape than usual, so dealers have to offer less.",
+      "text": "The workers are selling too hastily; if each waited a month, prices would return to normal.",
       "correct": false,
-      "feedback": "The question says the cars' condition hasn't changed."
+      "feedback": "One person waiting might get a better price; but with a thousand people all waiting and all selling, for three months there are always more cars than the dealers can take, so prices don't recover."
      }
     ]
    }

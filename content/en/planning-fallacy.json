@@ -96,12 +96,12 @@
    {
     "stem": "You ask a colleague how many days a research report will take. He thinks it over and says four. You press him: if everything goes wrong, what's the latest? He adds two days and says six. The report ends up taking nine days.",
     "question": "Why are his six days still too short?",
-    "explain": "The worst case was also imagined starting from how he planned to do the work. He thought about which steps might be slow. Things that weren't among his steps, like waiting for someone else's material or a draft being thrown out and redone, never entered his mind.",
+    "explain": "Asked for the worst case, he went through the steps he had listed one more time, picked out the ones that might be slow, and added a little time. But what slows a report down is often something that isn't among the steps at all: waiting for someone else's material, or being told to start over after the draft is done. These things aren't among his steps, so they never came up when he imagined the worst case, and even with two more days the estimate was short. To estimate well, ask how many days the last similar report actually took.",
     "options": [
      {
       "text": "He lacks experience; someone more seasoned has written more reports and wouldn't leave these things out.",
       "correct": false,
-      "feedback": "Nothing in the question says he lacks experience. What he missed were things not written into the steps, and a seasoned person's plan doesn't have them either."
+      "feedback": "Seasoned people miss them too. What slows a report down is waiting for material or being told to start over, things that aren't among the steps, and a seasoned person thinking along his own steps won't think of them either."
      },
      {
       "text": "When he imagined the worst case, he still followed his own steps, so waiting on people and rework never came to mind.",
@@ -111,7 +111,7 @@
      {
       "text": "He deliberately made the worst case sound mild to reassure you, so you wouldn't think the job was hard.",
       "correct": false,
-      "feedback": "Nothing in the question suggests he pushed the number down. He honestly added two days."
+      "feedback": "Pressed for a worst case, he honestly added two days, still thinking about which of his own steps might be slow. The shortfall is in what his imagination left out; playing the number down doesn't explain those two days."
      },
      {
       "text": "He added too few days. The worst case should be four days times three, that is, twelve.",
@@ -123,7 +123,7 @@
    {
     "stem": "A sales director enters March as the launch date for a new product in the company system. His email to his business partner says: \"It will really be June, but if I put June the budget won't be approved, so I'll put March for now and ask for an extension later.\" Sure enough, the product launches in June. One commentator says this kind of delay could have been avoided if the director had just looked through past launch records more.",
     "question": "What should you make of this comment?",
-    "explain": "The director already knew the later date. What was missing wasn't the history: the date he reported was being used as a ticket to budget approval. What needs to change is the approval rules, so he has no reason to put down a date he doesn't believe himself.",
+    "explain": "In his email the director wrote himself that it would be June; he entered March because entering June wouldn't get the budget approved. So his estimate wasn't wrong. What was wrong was the number entered in the system, and the approval rules pushed him into it. However many past launch records he looks through, the rule is still there, and next time he will enter a date the same way. To avoid this kind of delay, change the approval: let people who enter an honest date get a budget too.",
     "options": [
      {
       "text": "The comment is wrong: he already knew it would be June, and the problem is that the reported date is traded for a budget.",

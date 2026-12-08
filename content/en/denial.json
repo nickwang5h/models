@@ -68,28 +68,28 @@
   "questions": [
    {
     "stem": "A hotel's head of security finds that a stolen account has downloaded guests' names, phone numbers and records of their stays. He reports the number of downloads to management, but insists, \"They can't do anything with that data.\" He hasn't disabled the account or checked what it accessed afterward. Whenever coworkers bring up the harm to guests and his responsibility, he panics, ends the discussion and turns to planning next week's system upgrade.",
-    "question": "Why has he never dealt with the leak?",
-    "explain": "He can report the facts and isn't trying to cover anything up; he just can't bear it once the talk turns to losses and responsibility. Disabling the stolen account first and checking how far its access went would break the crushing responsibility down into actions he can take right now.",
+    "question": "A colleague wants to get him to deal with the leak. Which of these is most likely to work?",
+    "explain": "He does know about the leak; he reported the download count himself. But whenever he thinks of the guests' losses and his own responsibility, he panics and retreats into the familiar upgrade work. So pressing responsibility on him only drives him further away. Shrink the next step to something small and concrete, shutting one account and checking one log, and he can handle it and start moving; once he is moving, the rest can follow.",
     "options": [
      {
-      "text": "He knows the data has gotten out but can't bear the responsibility that comes with it, so he backs off whenever it comes up.",
+      "text": "\"Let's leave blame aside. Let's shut that account down together now, then check where it logged in.\"",
       "correct": true,
-      "feedback": "He arranges his work as if the system were secure, and whenever losses and responsibility come up, he panics and leaves: the painful consequences are blocking action."
+      "feedback": "Shutting one account and checking one log is a step small enough to handle. Once he moves, the leak is stopped first, and the rest can be dealt with one thing at a time."
      },
      {
-      "text": "He's waiting for real damage to show up, and will decide what to do based on how big it is.",
+      "text": "\"You have to admit this is serious, and you're responsible for the guests' losses.\"",
       "correct": false,
-      "feedback": "The stolen account can still get into the system, so waiting lets the risk keep growing; he also hasn't proposed any way of watching for damage."
+      "feedback": "That responsibility is exactly what he is avoiding. Pressing it on him only makes him more panicked and sends him back to the upgrade faster."
      },
      {
-      "text": "He's using familiar work to ease the pressure, and will deal with the leak as soon as the upgrade is done.",
+      "text": "\"Leave this to management and focus on next week's upgrade.\"",
       "correct": false,
-      "feedback": "Nothing suggests he'll come back to it after the upgrade. That kind of relief instead encourages him to keep dodging next time, and with the stolen account still active, the risk is growing."
+      "feedback": "This paves his way out. The account is still open, and data can keep leaking at any moment."
      },
      {
-      "text": "He's deliberately playing down the impact and using the upgrade to cover up his failure.",
+      "text": "\"Write a full report on everything the leak affects and give it to management tomorrow morning.\"",
       "correct": false,
-      "feedback": "He reported the number of downloads himself and didn't hide the facts; each time he backs off, it comes after he panics, which doesn't look like a calculated move."
+      "feedback": "A full report is a big, heavy task, exactly the kind of thing he is avoiding; and until it is written, the account stays open."
      }
     ]
    },
@@ -123,7 +123,7 @@
    {
     "stem": "A renter who has lived with her partner for five years is told clearly that they're breaking up. The partner moves their things out and says again that they won't get back together. She can repeat these words to friends, yet she still books a trip for two next month, saying, \"We'll have made up by then.\" Their shared lease ends in three days, and whenever she thinks about living alone, she closes the landlord's message about renewing.",
     "question": "What's the best way for a friend to help her next?",
-    "explain": "She knows the relationship is over, but still arranges her life as if her partner will come back. A friend can give her an emotional cushion while helping her deal with the lease that ends in three days, so that her life first responds to the change that has already happened.",
+    "explain": "She does know the relationship is over; she can repeat everything her partner said. What has her stuck is that living alone feels too big and too painful, so the moment she thinks of it she closes the landlord's message. But the lease ends in three days, and if she keeps avoiding it, she won't get to choose where she lives. Help her break the big thing into two small ones: work out what living alone costs each month, and find out the deadlines for renewing or moving out. Once the tasks are small enough to do even while she is sad, she can take the first step.",
     "options": [
      {
       "text": "Go back over the breakup talk with her and look for signs the partner might want to get back together.",

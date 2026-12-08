@@ -96,7 +96,7 @@
    {
     "stem": "Over the years, your childhood friend has borrowed money from you a few times and always paid it back by the agreed date. Now he wants to open a gym and asks you to guarantee a large loan. He hasn't shown you the gym's budget or accounts yet.",
     "question": "What does his record of keeping his word tell you here?",
-    "explain": "His record shows only that he can be trusted to repay what he borrows. It says nothing about whether he can run a gym, or about how much you would lose if the loan went wrong.",
+    "explain": "Paying you back on time all these years shows he keeps his word and will try hard to repay what he borrows. But a guarantee asks a different question: if the gym loses money, can he still repay a large bank loan, and if he can't, how much will you have to pay for him? That depends on his skill at running a business and on the numbers of this venture, and his record of keeping promises says nothing about either. So your friendship saves you the work of checking his character, not the work of checking the gym's accounts.",
     "options": [
      {
       "text": "That his gym will succeed too, so the budget and accounts can wait until after it opens.",
@@ -121,29 +121,29 @@
     ]
    },
    {
-    "stem": "A factory's buyer worked with a parts maker for ten years. The parts maker often shipped first and collected payment at the end of the month, and when the factory was in a rush it would move the order up the queue. The buyer was then moved to another city. In his successor's first month, the parts maker asked for payment before shipping and politely turned down a rush request. The company's contract terms hadn't changed, and the successor works hard.",
-    "question": "Why did the parts maker change how it does business?",
-    "explain": "Ten years of credit had built up between the previous buyer and the parts maker. His paying on time, again and again, was the reason the parts maker was willing to ship first. The successor has no record of his own yet, so the parts maker can only treat him the way it treats a customer it doesn't know.",
+    "stem": "A buyer at a factory worked with a parts supplier for ten years and always paid on time. The supplier often shipped first and collected payment at the end of the month, and when he had a rush job, it put his order at the front of the line. Then the buyer was transferred to another city, and you took over his job. In the first month, the supplier asked for payment before shipping, and politely turned down your rush request.",
+    "question": "You want to win back shipping first and jumping the line as soon as possible. Which step works best?",
+    "explain": "When the supplier ships first, it risks not getting paid. It was willing to take that risk because your predecessor paid on time every time for ten years, and that trust belongs to him; it doesn't carry over to you. So the contract, a formal letter and dinners can't help: what the supplier lacks is knowledge of you. An introduction from your predecessor lends you his credit as a guarantee; then, as you pay on time, the supplier gradually moves its trust over to you.",
     "options": [
      {
-      "text": "The company's ability to pay had dropped, and the parts maker was protecting itself early.",
+      "text": "Show the supplier the contract and point out that nothing in it requires payment up front.",
       "correct": false,
-      "feedback": "The contract terms didn't change, and there was no sign of payments getting worse."
+      "feedback": "Shipping first and jumping the line were favors outside the contract to begin with. Whether the supplier grants them depends on whether it trusts you, and the contract's terms can't answer that."
      },
      {
-      "text": "The trust rested on the previous buyer's record of keeping his word, and the successor doesn't have one yet.",
+      "text": "Ask your predecessor to take you to the supplier and introduce you, then pay the next few bills on time.",
       "correct": true,
-      "feedback": "Shipping first and jumping the queue relied on knowing the previous buyer; the successor has to build that up again."
+      "feedback": "Your predecessor vouches for you, so the supplier is willing to give you a little trust; then paying on time builds a record of your own, and its trust slowly moves over to you."
      },
      {
-      "text": "The successor isn't as capable as the previous buyer, so the parts maker no longer feels safe with him.",
+      "text": "Take the supplier's owner out to dinner a few times and build a personal friendship first.",
       "correct": false,
-      "feedback": "The question says the successor works hard; all the parts maker sees is that he has no record of keeping his word yet."
+      "feedback": "Dinners bring you closer, but the supplier's worry is shipping goods and not getting paid. You don't have a single on-time payment on record yet, and no number of dinners removes that worry."
      },
      {
-      "text": "The parts maker wanted to use the change of buyer as a chance to raise its prices.",
+      "text": "Have your company send a formal letter asking the supplier to ship first, as was customary.",
       "correct": false,
-      "feedback": "Nothing in the question points to a price rise; what changed was how payment worked and how rush requests were treated."
+      "feedback": "The custom was a favor the supplier gave your predecessor; your company can't demand it. A formal letter only makes the supplier warier, and nobody has taken on its risk of shipping and not getting paid."
      }
     ]
    }

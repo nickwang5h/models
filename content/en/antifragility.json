@@ -67,83 +67,83 @@
   ],
   "questions": [
    {
-    "stem": "A rainstorm closes the roads, and a neighborhood pharmacy brings in backup couriers; deliveries are only 20 minutes late. Looking back afterward, the manager finds that two housing complexes weren't covered, and adds delivery stations there. In the next rainstorm, no orders from those two complexes are lost, and the pharmacy also picks up orders other platforms couldn't deliver; the extra money is more than the stations cost.",
-    "question": "After this rainstorm, which part shows getting stronger?",
-    "explain": "The backup couriers kept deliveries at their usual level, which only counts as recovering. After the stations were added, the same shock brought a net gain, showing that the problem the shock exposed had been turned into a capability.",
+    "stem": "A rainstorm closes the roads for a whole day, and deliveries from several neighborhood pharmacies in the city are disrupted. Here is how four of the pharmacies look after the storm.",
+    "question": "Which one came out of this shock stronger than it went in?",
+    "explain": "After a shock, the question is whether the pharmacy is back to how it was or better able to cope than before. Pharmacy A got through with backup couriers and was back to normal the next day; it held up, and it is as capable as before the storm. With B's insurance and D's bonus, the same places still won't get deliveries in the next storm. Only Pharmacy C turned the gap the storm exposed into a new station, so in the next storm it loses no orders and takes on other pharmacies' orders too: the shock left it stronger than before.",
     "options": [
      {
-      "text": "Adding the stations cost money, so overall this rainstorm was a loss.",
+      "text": "Pharmacy A brought in backup couriers, deliveries ran only 20 minutes late, and the next day everything was back to normal.",
       "correct": false,
-      "feedback": "The station money was earned back in the next rainstorm, with some to spare."
+      "feedback": "Pharmacy A held up, and holding up only means getting back to how it was. In the next storm it will be exactly as capable as in this one."
      },
      {
-      "text": "The manager held a review meeting, and everyone said they learned something.",
+      "text": "Pharmacy B bought bad-weather insurance, so the next time deliveries stop, its losses will be paid back.",
       "correct": false,
-      "feedback": "The meeting itself isn't a gain; what matters is whether the improvements bring results worth more than they cost."
+      "feedback": "Insurance means Pharmacy B loses less, but it is no more capable: in the next storm, the same places still won't get deliveries."
      },
      {
-      "text": "After the stations were added, the same rainstorm no longer lost orders and brought in extra ones.",
+      "text": "Pharmacy C used the storm to find two neighborhoods it didn't cover, added a station, and in the next storm took orders others couldn't deliver.",
       "correct": true,
-      "feedback": "The gap was exposed by the rainstorm; once it was fixed, the shock even brought a net gain. That's getting stronger."
+      "feedback": "The storm exposed a gap, and Pharmacy C turned it into a new station. When the same shock comes again, it loses no orders and earns more besides."
      },
      {
-      "text": "Bringing in backup couriers kept the delay within 20 minutes.",
+      "text": "Pharmacy D paid all its couriers a bonus after the storm, and they're more motivated than before.",
       "correct": false,
-      "feedback": "The backup couriers only kept things at the usual level; nothing was better than before the storm."
+      "feedback": "The couriers are keener, but the routes and stations are the same. In the next storm, the places that couldn't be reached still can't be."
      }
     ]
    },
    {
-    "stem": "A barbershop owner hears that \"trial and error makes you stronger\" and decides to renovate the shop, replace every service and raise prices by 30%, all at once, borrowing the renovation money from relatives. Three months after reopening, customers have dropped off, his cash will last only one more month, and he still has to keep repaying the loan.",
+    "stem": "A barbershop owner hears that \"trial and error makes you stronger\" and decides to renovate the shop, replace every service and raise prices by 30% all at once, borrowing the renovation money from relatives. Three months after reopening, customers have dropped off, his cash will last only one more month, and he still has to keep repaying the loan.",
     "question": "Where did he go wrong?",
-    "explain": "Trial and error makes you stronger only if each loss is capped and you can try again after losing. He staked everything on one attempt, and what he learned has no chance to be used.",
+    "explain": "For trial and error to make you stronger, you first have to last until the day you use the lesson. He changed the shop, the services and the prices all at once and borrowed for the renovation, which staked everything he had on one attempt. When this one attempt fails, his cash runs out within a month, and what he learned never gets used. Change one thing at a time, in amounts you can afford to lose, and a failure becomes the starting capital for the next try.",
     "options": [
      {
-      "text": "He overhauled the whole shop at once, so one failure is more than he can afford, and there's no chance to try again.",
+      "text": "He tore the whole shop down and started over, so one failure is more than he can afford and he gets no chance to try again.",
       "correct": true,
-      "feedback": "Right: the loss wasn't capped, one failure used up his cash, and the lessons from trying can't be put to use."
+      "feedback": "His losses had no ceiling, so a single failure used up his cash, and the lessons from trial and error never get used."
      },
      {
-      "text": "Borrowing was the mistake; with only his own money, he could safely try this much at once.",
+      "text": "Borrowing was the mistake; with only his own money, he could safely try that many things at once.",
       "correct": false,
-      "feedback": "With only his own money, his savings would still be staked on one attempt and lost in one go."
+      "feedback": "With only his own money, his savings would still be staked on one attempt, and he'd lose it all just the same."
      },
      {
-      "text": "He tried too little; he should change his services several more times to find what customers like.",
+      "text": "He didn't try enough; he should change the services a few more times to find what customers like.",
       "correct": false,
-      "feedback": "The number of tries isn't the problem; the problem is that he can't afford to lose. Now he can't even last until the next try."
+      "feedback": "The number of tries isn't the problem; the problem is that he can't afford to lose. Right now he can't even last to the next try."
      },
      {
-      "text": "He didn't stick with it. If he holds out another year, the customers will come back on their own, and the cash problem will go away.",
+      "text": "He didn't hold on long enough; in another year customers will come back and the cash problem will go away by itself.",
       "correct": false,
-      "feedback": "This takes \"has been through hardship\" to mean \"will get stronger\"; if the cash doesn't last until then, sticking with it only means losing more."
+      "feedback": "This mistakes \"having suffered\" for \"getting stronger.\" If his cash won't last that long, holding on just means losing more."
      }
     ]
    },
    {
-    "stem": "A runner goes from running three times a week to running every day, hoping the strain will make him stronger. Two weeks later his knee pain is getting worse day by day and a night's rest doesn't ease it; a checkup finds a stress injury. He sees a few people in his running group who run every day and keep setting new personal bests, and plans to carry on with his original plan.",
+    "stem": "A runner goes from running three times a week to running every day, hoping the strain will make him stronger. Two weeks later his knee pain is getting worse by the day and doesn't ease after a night's rest; a checkup finds a stress injury. He sees several people in his running group who run every day and keep setting new personal bests, and he plans to stick to his plan.",
     "question": "What should he do next?",
-    "explain": "A stimulus helps only within the range the body can recover from. The injury shows this step up was too big and recovery couldn't keep up; heal first, then build back up from a smaller load.",
+    "explain": "Running makes the body stronger because training causes a little damage that rest then repairs, leaving it sturdier than before. He jumped from three runs a week straight to every day, so the repair couldn't keep up and the damage piled up day by day; pain that doesn't go away after a night's rest is the sign. The people in his group who run every day built up to it bit by bit, and their bodies had long since adapted to that load. So he has to let the injury heal first, then build up from a smaller load with rest days, and only then will the strain make him stronger.",
     "options": [
      {
-      "text": "Grit his teeth and keep running every day; once his body gets through this stretch, it will adapt.",
+      "text": "Grit his teeth and keep running every day; his body will adapt once he gets through this stretch.",
       "correct": false,
       "feedback": "Pain that gets worse every day and doesn't ease with rest means damage, not adaptation."
      },
      {
-      "text": "Give up running for good, so his knee won't get hurt again and he doesn't have to worry about recovery.",
+      "text": "Give up running for good, so his knee won't get hurt again and he won't have to worry about recovery.",
       "correct": false,
-      "feedback": "That gives up all stimulus; the right amount of load would make the body stronger."
+      "feedback": "That gives up all stimulus; the right amount of load is what makes the body stronger."
      },
      {
-      "text": "Double the distance of each run, using a bigger stimulus to force the body to adapt.",
+      "text": "Double the distance of each run, using a bigger stimulus to force his body to adapt.",
       "correct": false,
-      "feedback": "Adding more before the injury heals will only make the damage worse."
+      "feedback": "Adding more before the injury has healed only makes the damage worse."
      },
      {
-      "text": "Stop and let it heal first, then cut the training load and build up slowly, with recovery days.",
+      "text": "Stop and let the injury heal first, then cut his training load and build up slowly with rest days.",
       "correct": true,
-      "feedback": "Only by keeping each dose of stimulus within what you can recover from can you get stronger the more you train."
+      "feedback": "Only by keeping each dose of stimulus within what he can recover from can he get stronger the more he trains."
      }
     ]
    }

@@ -92,12 +92,12 @@
    {
     "stem": "You manage a public rental housing complex that is always full, with no empty homes, and residents aren't allowed to swap homes. The two types of residents make up half each and currently live mixed together; quite a few households have a lower share of their own kind nearby than they'd like.",
     "question": "Over the next few years, what is most likely to happen in this complex?",
-    "explain": "Unhappy residents have nowhere to go: there are no empty homes and no swaps, so the step of moving can't happen. Unhappiness is what drives the split into blocks, and without empty places there is no chain of moves round after round.",
+    "explain": "A split into two areas is pushed along one move at a time: one household is unhappy and moves out, its old street has one fewer of its type, more neighbors become unhappy and move too. This complex has no empty homes and doesn't allow swaps, so the first household can't move out, and the chain never starts. So in a few years residents are where they were, still mixed, with their unhappiness kept to themselves.",
     "options": [
      {
-      "text": "The two types will mix evenly again, because unhappy residents will swap homes privately.",
+      "text": "The two types will slowly mix more evenly as people get used to each other.",
       "correct": false,
-      "feedback": "The question says swaps aren't allowed and there are no empty homes, so swapping isn't an option."
+      "feedback": "Getting used to each other may soften the unhappiness, but nobody can move, so nothing about where people live changes, let alone mixes more evenly."
      },
      {
       "text": "It won't split in two: residents stay where they are, and the unhappiness stays in their heads.",

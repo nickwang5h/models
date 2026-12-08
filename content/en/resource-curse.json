@@ -70,7 +70,7 @@
      {
       "text": "The gas field brings local demand, and sales at home can make up for the higher costs.",
       "correct": false,
-      "feedback": "Nothing in the question suggests more orders at home; the flooring is an export sold at world prices."
+      "feedback": "The local demand the gas field brings goes to restaurants, rents and the like. Your flooring sells abroad at world prices and gets none of it, yet the higher wages and rents land on you all the same."
      },
      {
       "text": "The contract prices haven't changed, so profit will stay where it was.",
@@ -91,8 +91,8 @@
    },
    {
     "stem": "Seventy percent of a county's government revenue comes from profits handed over by the county-owned coal mine. A few years ago the county scrapped several small taxes, and officials are judged on how many projects they get started. In recent years shops have been moving away one after another; no one complains to the county, and no one asks where the coal mine's profits went. The year coal prices fell, the county couldn't pay part of its wages.",
-    "question": "The county wants its budget to stop swinging with the price of coal. Which change goes straight at the cause?",
-    "explain": "When a government's finances rest on one mine and the people spending the money don't have to answer to anyone, spending climbs to the peak along with the coal price. Setting in advance what share can be spent each year and saving the rest puts some distance between the budget and the coal price.",
+    "question": "The county wants its budget to stop swinging with the price of coal. Which change best treats the problem?",
+    "explain": "Seventy percent of the county's money comes from coal mine profits. When coal prices are high it takes in more, so it spends more, setting wages and projects to fit the good years. When coal prices fall, a big chunk of income vanishes at once, but spending already laid out can't be pulled back, so some wages go unpaid. So what a year can spend has to be cut loose from the coal price: profits go into the budget at a share set in advance, the extra goes into a fund, and it comes back out when coal prices fall.",
     "options": [
      {
       "text": "Open another coal mine and double the profits handed over.",

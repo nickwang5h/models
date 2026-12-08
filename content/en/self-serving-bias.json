@@ -69,12 +69,12 @@
    {
     "stem": "On the same team, there is a ten-minute stand-up review every week and, at the end of the year, a performance review that decides bonuses. At both meetings, each person has to explain why their recent results turned out the way they did.",
     "question": "At which meeting will \"success is down to me, mistakes are down to the outside\" be more obvious?",
-    "explain": "When things are tied to bonuses and pride, claiming credit for wins and pushing away losses both get pulled further apart. At the stand-up the results are small, and a wrong account is easy to correct, so the two kinds of explanation stay close.",
+    "explain": "People credit good results to themselves and push bad ones outside to protect their pride and their interests. At the stand-up, the matters are a week's small stuff; a wrong call is fixed next week, and admitting a mistake costs little, so the two kinds of explanation stay close. The performance review decides bonuses, and the results are tied to money and to pride: everyone wants to claim a bit more of what went well and push off a bit more of what went wrong, and pulled from both ends, the bias becomes obvious.",
     "options": [
      {
-      "text": "It depends on who runs the meeting: the stricter the chair, the less obvious it is.",
+      "text": "The stand-up, because people talk fast with no time to think, so they more easily blame the outside offhand.",
       "correct": false,
-      "feedback": "The question gives no information about who runs the meeting; this option drags in an unrelated factor."
+      "feedback": "Talking fast leaves no time to polish either way: no time to claim the successes, no time to push off the mistakes. How big the bias gets depends on how much the result touches you, and stand-up matters are small and easily corrected next week."
      },
      {
       "text": "The stand-up, because it's held every week, so people explain more often.",
@@ -96,12 +96,12 @@
    {
     "stem": "A researcher submitted seven papers. Three were accepted, and he says it's because the new ideas were strong enough; four were rejected, and he says the reviewers didn't understand the field. He digs out the reviewers' comments: the comments on all three accepted papers say \"highly original, but the experimental sample is on the small side\"; three of the four rejected papers also say \"sample on the small side.\"",
     "question": "What will this way of explaining things mean for his next paper?",
-    "explain": "The same comment, \"sample on the small side,\" is treated as a minor point in the accepted papers and as prejudice in the rejected ones. His explanations judge the reviewers' comments by a different standard each time, so the sample problem stays in the next paper.",
+    "explain": "Six of the seven papers got the comment \"the sample is small\". For the three accepted papers he credits his new ideas, so the comment becomes a harmless flaw; for the four rejected ones he blames reviewers who don't know the field, so the comment becomes bias. Pushed aside both ways, it is never treated as something he can fix. So he won't enlarge his samples for the next paper, and the same comment will hold it back again.",
     "options": [
      {
-      "text": "He will take the reviewers' comments too seriously and give up the new ideas he's most sure of.",
+      "text": "He will focus more on new ideas, so his next paper has a better chance of acceptance.",
       "correct": false,
-      "feedback": "Neither time did he treat the reviewers' comments as something he needed to fix; this worries about the opposite problem."
+      "feedback": "His new ideas were already praised in the three accepted papers; the rejections really got stuck on small samples. He has no plan to fix that, so his next paper will get stuck on it too."
      },
      {
       "text": "He won't enlarge his samples: he has set this comment aside on both sides.",
@@ -109,31 +109,31 @@
       "feedback": "\"Sample on the small side\" came up again and again across the seven papers, but he never treated it as something he could fix, so the next paper will carry it too."
      },
      {
-      "text": "He will submit fewer papers, because he thinks all the rejections come from reviewers who don't know the field.",
+      "text": "He will submit in a different area, to avoid reviewers who don't know the field.",
       "correct": false,
-      "feedback": "Blaming the reviewers doesn't make people submit less, and the question shows no sign of him submitting less."
+      "feedback": "Changing area dodges the reviewers, but \"the sample is small\" came up in six of seven papers, and it goes with him wherever he submits."
      },
      {
-      "text": "His new ideas will get weaker, because the three accepted papers got in purely by luck.",
+      "text": "He will see the problem, because the reviewers' comments are there in black and white.",
       "correct": false,
-      "feedback": "Nothing in the question says the acceptances came from luck, and the reviewers of the three accepted papers clearly praised the originality."
+      "feedback": "The comments are there, and he even looked them up, but he treated the point as minor in the accepted papers and as bias in the rejected ones; neither time did he treat it as his to fix."
      }
     ]
    },
    {
     "stem": "The two joint leads of a project each write down their own share of the contribution. The time the project succeeded, one wrote 70% and the other 65%; the time it failed, one wrote that their share was 20% and the other 25%. Each attached specific examples, and afterward nobody was found to have lied.",
     "question": "Adding up the two people's numbers each time, what can you see?",
-    "explain": "For the success the two add up to 135%; for the failure, 45%. Each of them is sincere, but the bar for claiming a share is different after a win and after a loss, so when the two are added together the books don't come to 100%.",
+    "explain": "The two people's contributions should add up to exactly 100%. After the success they totaled 135%, 35% too much; after the failure they totaled 45%, 55% too little. Nobody lied and the examples are true; the difference lies in the standard for claiming: after a win, people remember everything they did; after a loss, they remember every outside setback. So both are off in the same direction, and their totals are too high after a win and too low after a loss.",
     "options": [
      {
       "text": "After the failure the total is under 100%, which shows 55% of the cause lay outside the project.",
       "correct": false,
-      "feedback": "The shortfall is the result of each person pushing the cause outward; the question gives no evidence of any outside cause."
+      "feedback": "If 55% of the cause really lay outside, the success should also have left a share for the outside, but that time the two totaled 135%, more than 100% could hold."
      },
      {
-      "text": "Both people's shares were always small, which shows a third person caused the failure.",
+      "text": "Their numbers are close to each other, which shows they agree on who did what.",
       "correct": false,
-      "feedback": "There is no information about a third person, and in the success the two people's shares weren't small."
+      "feedback": "The two are off in the same direction together: both claim more after a win and less after a loss. They agree, yet their totals don't add up to 100%."
      },
      {
       "text": "The total is 135% one time and 45% the other, which shows the standard for claiming a share differs after a win and after a loss.",
@@ -141,9 +141,9 @@
       "feedback": "After a win each person claims more, after a loss each claims less, so the totals fail to add up in both directions."
      },
      {
-      "text": "After the success the total is over 100%, which shows at least one person made up examples and should be held to account.",
+      "text": "After the success the total is over 100%, which shows their work overlapped and was counted twice.",
       "correct": false,
-      "feedback": "The question says the examples were all true and nobody was found to have lied; going over 100% comes from each person's bar for claiming a share."
+      "feedback": "Overlap could push the success over 100%, but it can't explain only 45% after the failure: if it were just double counting, the failure would also total over 100%. One high, one low means the standard for claiming changed with the result."
      }
     ]
    }

@@ -67,36 +67,36 @@
   ],
   "questions": [
    {
-    "stem": "Two friends each buy a self-storage facility. A uses 500,000 yuan of his own money and 1.5 million borrowed at 6% a year; B uses 2 million of her own money and borrows nothing. Both facilities return 8% a year on their assets before interest. Ignoring taxes and fees, A's return on his capital is 14%, and B's is 8%.",
-    "question": "What does A's 14% being higher than B's 8% show?",
-    "explain": "A's facility earned 160,000 yuan and paid 90,000 in interest, and the remaining 70,000 is shared over 500,000 of capital. The higher return on capital comes from how it was financed; the two facilities themselves earned exactly the same.",
+    "stem": "Two friends each buy a self-storage site worth 2 million yuan. A puts in 500,000 yuan of his own and borrows 1.5 million at 6% a year; B pays entirely with his own money. In the first year both sites earn 8%: A earns 14% on his own money, B earns 8%. In the second year a new storage site opens nearby, and both sites' return falls to 4%.",
+    "question": "In the second year, roughly what does A earn on his own money?",
+    "explain": "A's site is worth 2 million yuan; at 4% it earns 80,000 yuan a year. But the 1.5 million he borrowed costs 6% a year, which is 90,000 yuan, due however much the site earns. 80,000 minus 90,000 is a loss of 10,000 yuan, about −2% on his 500,000 yuan. Last year borrowing turned 8% into 14%; this year the same borrowing turns 4% into a loss. Once the site earns less than the interest rate, the borrowed money stops earning for you and starts losing for you.",
     "options": [
      {
-      "text": "A's lead comes from borrowing, so it doesn't show that A's facility makes more money.",
+      "text": "About −2%: the site earns 80,000 yuan, not enough to pay 90,000 yuan of interest.",
       "correct": true,
-      "feedback": "A holds up a 2-million facility with 500,000 of capital, so the same 8% is magnified to 14%; the asset itself isn't ahead."
+      "feedback": "The site earns 2 million × 4% = 80,000 yuan, while interest of 1.5 million × 6% = 90,000 yuan is still due, so he loses 10,000 yuan, about −2% on his 500,000 yuan."
      },
      {
-      "text": "B has no interest to pay yet falls behind, which shows some of B's money is sitting idle.",
+      "text": "About 4%: whatever the site earns, A's own money earns the same.",
       "correct": false,
-      "feedback": "All of B's 2 million went into the facility. Her return on capital is lower because there's no borrowing to magnify it."
+      "feedback": "That's B's sum. A has only 500,000 yuan of his own, and the site's gain or loss, plus 90,000 yuan of interest, all lands on that 500,000, so every swing is magnified."
      },
      {
-      "text": "A's assets return more than the cost of borrowing, so borrowing even more is a better deal.",
+      "text": "About 7%: last year it was 14%, and with the site earning half, so does he.",
       "correct": false,
-      "feedback": "Borrowing more also magnifies losses. The question gives no information on whether he could keep paying if income fell, so one year's difference can't show it's \"a better deal.\""
+      "feedback": "The interest doesn't halve. The 80,000 yuan the site no longer earns falls entirely on A, while the 90,000 yuan of interest stays the same, so a gain turns into a loss."
      },
      {
-      "text": "A runs his facility more efficiently, and is still ahead after paying interest.",
+      "text": "About 10%: borrowing magnifies the return, so A still beats B.",
       "correct": false,
-      "feedback": "Both facilities return 8% on their assets. This scorecard doesn't prove A runs his better."
+      "feedback": "Borrowing magnifies the gap between the site's return and the interest rate. When the site's return falls below the rate, what gets magnified is the loss, and A ends up behind B."
      }
     ]
    },
    {
     "stem": "A back-end engineer with five years' experience gets into a two-year master's program and plans to quit his job to study. He'll use his savings for two years of living costs and borrow 200,000 yuan for tuition at 4% a year, with principal and interest due in one lump sum after one year. He expects to earn 120,000 more a year after graduating, and has no income while studying. The bank lets him apply to roll the loan over when it's due, but doesn't promise to approve it.",
     "question": "Before signing, which check does he most need to add?",
-    "explain": "Borrowing to study may raise future income, but debt has its own payment dates. The course ends in two years and the loan is due in one, so the money for that gap has to come from somewhere else.",
+    "explain": "The loan needs 208,000 yuan repaid in one year, when he will still be studying, with no income. The higher pay starts only in the third year, too late for this bill. The bank may extend the loan but hasn't promised to; if it refuses, he must find 208,000 yuan on the spot. So before signing he has to answer one question: where will the money come from on the due date? Whether the course is worth it, or whether the raise covers the interest, can't answer that.",
     "options": [
      {
       "text": "Compare the pay rise after graduating with the interest, to make sure the raise covers the interest.",
@@ -116,14 +116,14 @@
      {
       "text": "Look up the rollover records for similar loans, to make sure most applications are approved.",
       "correct": false,
-      "feedback": "Past approvals are not a promise to him; if he's refused, he still has to repay on time."
+      "feedback": "Most applications were approved before, but his could be turned down. The bank has promised nothing, and if it says no, he still has to repay on time."
      }
     ]
    },
    {
     "stem": "A and B each use 200,000 yuan of their own money and borrow 800,000 to buy the same 1 million yuan of bonds. A's loan is a five-year fixed loan, and he only has to pay the interest on time; B's loan is a margin loan from a broker, and if the bonds' market value falls below 900,000, he has to put in more money. Suppose the bonds fall to 880,000 after three months and climb back to 1 million after six. B has no spare cash to put in, and both believe the price will come back.",
     "question": "When the bonds really do climb back to 1 million, how are the two placed differently?",
-    "explain": "The two have the same multiplier and the same view; the difference is in the contract. A's loan won't be called in because the price falls, while B has to put in more money once the price drops below 900,000. If he can't, he sells at the low, and the climb back has nothing to do with him.",
+    "explain": "They borrowed the same amount and hold the same view; the only difference is the contract. When the bonds fall to 880,000 yuan, B's contract makes him put in more money. He has none, so he must sell: he gets 880,000 yuan, repays the 800,000 yuan loan, and has about 80,000 yuan of his own money left. A's loan only needs its interest paid on time, so a price drop costs him nothing extra, and he keeps the bonds. Six months later the price is back at 1 million yuan: A's own money is back to 200,000 yuan, and B is already out of the game. Being right about the direction isn't enough; the loan contract has to let you hold on until the price comes back.",
     "options": [
      {
       "text": "There's no difference: the bonds return to their original price, and both have their 200,000 of capital back.",
@@ -136,9 +136,9 @@
       "feedback": "Both have to pay interest, and A isn't forced to sell when the price falls, so he doesn't lose more because of it."
      },
      {
-      "text": "B's multiplier is higher, so he loses more.",
+      "text": "B comes out better: when prices fell he could sell in time to cut his losses, while A could only watch.",
       "correct": false,
-      "feedback": "Both are at 5×, with exactly the same amount borrowed and the same capital. What's different is the time the contract gives them."
+      "feedback": "B was forced to sell at 880,000 yuan, and then the price came back, so this \"cutting losses\" locked the loss in. A didn't sell, and his paper loss disappeared as the price recovered."
      },
      {
       "text": "B sold at around 880,000 and didn't wait for the recovery; A held on the whole time, and his capital is back to 200,000.",

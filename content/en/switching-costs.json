@@ -69,7 +69,7 @@
    {
     "stem": "You run a 30-person design studio. Its current project management software will be used for another 18 months, after which the studio will move onto its parent company's system. A new piece of software would save 2,000 yuan a month in staff time spent organizing; moving the current project files over, training everyone and running old and new side by side to check costs 40,000 yuan once, with no other new costs after that.",
     "question": "Looking only at the money, what should the studio do?",
-    "explain": "Eighteen months saves only 36,000 yuan in all, not enough to make up the one-time cost of 40,000; staying is the right call.",
+    "explain": "The gain from switching builds up month by month: 2,000 yuan saved each month, but the software can only be used for 18 more months, so the total saved is just 36,000 yuan. The cost of moving is paid all at once: 40,000 yuan for moving the files, training and running both systems side by side. The savings can't make up for the outlay, so on money alone, you should stay. The cost of switching is paid up front and the gain comes back slowly over time; when too little time is left, switching isn't worth it.",
     "options": [
      {
       "text": "Switch to the new software. It saves 2,000 a month, and given time that will more than cover the cost of the move.",
@@ -89,41 +89,41 @@
      {
       "text": "Keep the old software. Data migration always goes wrong, and switches like this never pay.",
       "correct": false,
-      "feedback": "Nothing in the question suggests anything going wrong. The reason to stay is that the sums don't add up, not that switching never pays."
+      "feedback": "\"Never worth it\" is too sweeping: with three years of use left, saving 2,000 yuan a month would add up to 72,000 yuan, and switching would pay. You should stay here because only 18 months are left."
      }
     ]
    },
    {
-    "stem": "You're winning customers for a new bank and want to bring over another bank's existing customers. Research finds they won't move, and the reasons, heaviest first, are: their salary deposits and a dozen or so automatic payments are all tied to the old account and have to be changed one by one; transfer limits have to be applied for again; and the new card's fees are no lower than the old card's. The new bank has four plans, and the budget covers only one.",
-    "question": "Which plan most directly lowers existing customers' burden of leaving?",
-    "explain": "Existing customers' biggest burden is changing their salary deposits and automatic payments one by one. Doing that step for them is what bears down on the biggest cost of leaving.",
+    "stem": "You're winning customers for a new bank and want to bring over another bank's existing customers. Research finds that most of them agree the new bank pays a higher savings rate, yet they won't move: their salary deposits and a dozen or so automatic payments are all tied to the old account and would have to be changed one by one. The new bank has four plans, and the budget covers only one.",
+    "question": "Which plan will do the most to bring existing customers over?",
+    "explain": "Existing customers already agree the new bank pays more; the benefit is right in front of them, yet they don't move. What stops them is the hassle of moving: the salary deposits and a dozen or so automatic payments all have to be changed one by one. A bonus, a higher rate and lower fees all add to the benefit side and leave the hassle untouched. Do the switching for them and the stone in the road is gone; only then can the higher rate pull them over.",
     "options": [
      {
-      "text": "Give every customer who opens an account a cash bonus they can withdraw the day it arrives.",
+      "text": "Give every customer who opens an account a 300-yuan cash bonus they can withdraw the day it arrives.",
       "correct": false,
-      "feedback": "A bonus is only a one-time compensation; the customer still has to do the work of changing a dozen or so linked payments."
+      "feedback": "A bonus adds to the benefits; the customer still has to make all the trips to change a dozen linked payments. For someone who dreads the hassle, 300 yuan doesn't make up for trip after trip."
      },
      {
-      "text": "Stress in ads that the new bank's savings rate is a good bit higher than the old bank's.",
+      "text": "Stress again in ads that the new bank's savings rate is a good bit higher than the old bank's.",
       "correct": false,
-      "feedback": "A higher rate doesn't lighten the hassle of moving: the customer still has to change the salary deposits and automatic payments one by one."
+      "feedback": "Existing customers already know the rate is higher and still don't move. What stops them is the hassle of changing everything over, and repeating the benefit doesn't reduce that hassle at all."
      },
      {
-      "text": "Switch the salary deposits and automatic payments over for the customer.",
+      "text": "Send staff to switch the salary deposits and automatic payments over for the customer.",
       "correct": true,
-      "feedback": "Doing it for them directly removes the most troublesome task."
+      "feedback": "What's in the way is the chore of changing everything over. Do it for the customers and the cost of leaving disappears; only then can the higher rate pull them over."
      },
      {
       "text": "Push the new card's fees below the old card's, so every transaction is cheaper.",
       "correct": false,
-      "feedback": "Fees are only the lightest of the three burdens; the salary and payment links are still there."
+      "feedback": "Lower fees, like a higher rate, make the new bank better; the hassle of switching everything over is still there."
      }
     ]
    },
    {
     "stem": "A video editing app announces a 30% price cut. After the launch, new sign-ups soar, but studios that have used a similar older app for more than three years hardly move at all, and many of them admit the new app has better features.",
     "question": "What's the most likely reason the established studios stay put?",
-    "explain": "Established studios have built up templates, plugins and project files, and their teams have formed habits; moving over means redoing things and risking mistakes on projects. New users carry none of these burdens.",
+    "explain": "The same price cut brings new users flooding in while the established studios stay put, so the difference must lie in what each group would pay. New users have nothing old; whichever app they pick, they start from scratch, so a 30% cut is pure saving. The established studios' three years of templates, plugins and project files all live in the old app; moving means redoing them, and it could hold up the projects they're working on. What the price cut saves doesn't cover the cost of moving, so even with better features, they stay.",
     "options": [
      {
       "text": "The established studios aren't sensitive to price, so a 30% cut doesn't appeal to them, and they didn't move.",
@@ -131,9 +131,9 @@
       "feedback": "Price insensitivity can't explain why new users flooded in; the difference lies in what each group pays to leave."
      },
      {
-      "text": "The established studios don't trust the new app and think its features are less reliable than the old one's.",
+      "text": "The established studios read the price cut as a sign the new app is struggling and fear it won't be supported later.",
       "correct": false,
-      "feedback": "The question says many studios admit the new app's features are better."
+      "feedback": "If that fear were the reason, new users would share it, yet they are flooding in. The only difference between the two groups is the cost the established studios would pay to move."
      },
      {
       "text": "The price cut is too small, and the established studios can't see what a 30% cut would do for them.",

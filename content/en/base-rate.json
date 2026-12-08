@@ -69,7 +69,7 @@
    {
     "stem": "Your company's security system checks about 10,000 logins a day, and about 20 of them really are stolen accounts. The system flags 90% of stolen logins, and also wrongly flags 10% of normal logins as suspicious. This morning, one of your own logins was flagged as suspicious, and there are no other clues.",
     "question": "How likely is it that this login really was stolen?",
-    "explain": "Stolen logins are so rare that however accurate the system is, most of its alarms come from normal logins. Work out how many alarms each kind of login produces, and you'll know what this one alarm means.",
+    "explain": "Of 10,000 logins, about 20 are stolen, and the system flags 90% of them: about 18. About 9,980 are normal, and 10% of those are wrongly flagged: about 998. So the day's alarms come to about 1,016, of which only 18 are real thefts, under 2%. Stolen logins are so rare that even a 10% false-alarm rate produces far more false alarms than real ones. Your alarm is most likely one of those 998.",
     "options": [
      {
       "text": "About 10%: the system wrongly flags 10% of normal logins.",

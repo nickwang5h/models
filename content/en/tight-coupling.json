@@ -63,56 +63,56 @@
   ],
   "questions": [
    {
-    "stem": "A hospital has only one CT scanner, shared by the emergency department, inpatients and outpatient appointments, which wait in line in order of arrival. In the afternoon a badly injured patient comes into the emergency department, and the scan plus extra tests take up three hours. The outpatients with appointments have nothing to do with this injured patient's case.",
-    "question": "What is most likely to happen to that afternoon's outpatient appointment scans?",
-    "explain": "The patients with appointments have nothing to do with the injured patient's case, but they are all waiting for the same machine. While the machine is taken, their start times are pushed back.",
+    "stem": "A hospital has only one CT scanner, shared by the emergency department, inpatients and outpatients. In the afternoon, outpatient appointments are booked from one o'clock to five, one after another, with no gaps between them. Just after one, the emergency department brings in a badly injured patient; the scan plus extra tests takes up the scanner for three hours.",
+    "question": "What is most likely to happen to that afternoon's outpatient appointments?",
+    "explain": "Emergency and outpatients are separate departments, but they use the same scanner, so that machine ties the two together. The injured patient takes up the scanner for three hours, and the one o'clock appointment has to wait. The afternoon is booked back to back with no gaps, so when one appointment is three hours late, the next is three hours late too, all the way down the line. When five o'clock comes, the patients near the end can't be scanned that day.",
     "options": [
      {
-      "text": "They are pushed back; the patients with appointments have to wait for the same machine to free up.",
+      "text": "They are pushed back one after another, and those not done by five have to come another day.",
       "correct": true,
-      "feedback": "When everyone shares one machine, the time one person takes on it becomes waiting time for everyone behind them."
+      "feedback": "There are no gaps between appointments, so however late one starts, the next starts just as late. The three hours pass all the way down the line, and the last ones can't be done."
      },
      {
-      "text": "Only inpatients are affected, because they and the emergency department belong to the same hospital system.",
+      "text": "Only the one or two at one o'clock have to wait; the later ones soon get back on schedule.",
       "correct": false,
-      "feedback": "Outpatient appointments use this CT scanner too. While the machine is taken, everyone in line waits."
+      "feedback": "Getting back on schedule needs gaps to soak up the delay. The appointments are booked back to back, so there's nowhere to make up the three hours."
      },
      {
-      "text": "They are not affected: the two have nothing to do with each other and each follows its own process.",
+      "text": "They aren't affected: emergency and outpatients are separate departments, each with its own procedures.",
       "correct": false,
-      "feedback": "Having nothing to do with each other doesn't mean not competing for the same machine. While the CT is taken, the patients with appointments have to wait."
+      "feedback": "The departments are separate, but there is only one scanner. That scanner ties the two together: while emergency uses it, outpatients can only wait."
      },
      {
-      "text": "They start at their appointment times as usual, because appointments come before patients who walk in.",
+      "text": "They start on time; emergency will hand the scanner over to patients who arrive for their appointments.",
       "correct": false,
-      "feedback": "The question says the line goes in order of arrival, so appointments don't get priority, and no rule can free up a machine that is in the middle of a scan."
+      "feedback": "Once the injured patient's scan has started, it can't be stopped halfway. The scanner can't be freed, so the appointments have to move back."
      }
     ]
    },
    {
-    "stem": "One morning after a cold snap, the elevators in three buildings in the same apartment complex stopped at almost the same time. The three buildings' power and control systems are not connected to each other, and each is repaired separately. The property manager found that all three elevators used the same batch of guide-rail lubricant from the same maker.",
-    "question": "Which judgment about these stoppages makes more sense?",
-    "explain": "The three buildings don't depend on each other: one building's elevator stopping doesn't change the working conditions in another. It looks more like one cause striking three places separately. What needs checking is how the lubricant behaves at low temperatures, not which building stopped first.",
+    "stem": "On a morning after a cold snap, the elevators in three buildings of the same housing complex stop at almost the same time. The three buildings' power and control systems aren't connected to one another, and each is normally repaired on its own. The property manager says, \"One of them must have broken first and taken the other two down with it.\"",
+    "question": "Where should the search for the cause start?",
+    "explain": "The three buildings' power and control systems aren't connected, so when one elevator stops there is no path to another, and the manager's chain reaction can't happen. Three unconnected elevators stopping on the same morning after a cold snap is very unlikely to be chance; it looks more like one cause hitting all three at once. Look for that cause in what the three share: the same batch of parts, the same lubricant, the same maintenance company, and then check how those behave in the cold.",
     "options": [
      {
-      "text": "Elevator stoppages will pass from building to building across the complex, and sooner or later all three will stop.",
+      "text": "Find the building whose elevator stopped first and start with its power supply.",
       "correct": false,
-      "feedback": "In the question the three buildings don't depend on each other, so there is no path for anything to pass along."
+      "feedback": "The three buildings' power and control systems aren't connected, so one stopping has no path to reach another, and nothing could be taken down with it."
      },
      {
-      "text": "It has nothing to do with the cold snap; the complex's overall management has gone wrong.",
+      "text": "Send a separate team to each building to look into its own fault.",
       "correct": false,
-      "feedback": "The stoppages came after the cold snap, and there is the lead of the same batch of lubricant; there is no evidence of a management problem."
+      "feedback": "Three unconnected elevators stopping on the same morning is very unlikely to be chance. Separate teams tend to fix each one on its own and miss the shared cause behind them."
      },
      {
-      "text": "One cause affected the three buildings separately; check how the lubricant behaves at low temperatures.",
+      "text": "First look for what the three elevators have in common, such as the same batch of parts or lubricant, and whether it can't take the cold.",
       "correct": true,
-      "feedback": "The three buildings are independent of each other, so stopping at the same time points to what they share, which is the same batch of lubricant."
+      "feedback": "When three unconnected things fail at once, the cause is most likely something they share. Right after a cold snap, check first how those shared things behave in the cold."
      },
      {
-      "text": "The building that stopped first dragged the other two down; start checking from its power supply.",
+      "text": "First look at how the complex is managed: three failures at once shows management is at fault.",
       "correct": false,
-      "feedback": "The three buildings' power and controls are not connected to each other, so the first building stopping didn't change the working conditions in the other two."
+      "feedback": "Sloppy management makes faults more common, but it can't explain why all three stopped on the same morning. Failing together points to a cause acting on all of them at once."
      }
     ]
    },
@@ -132,9 +132,9 @@
       "feedback": "The links taking over were already close to full load. As soon as the extra work arrives, they drop out too."
      },
      {
-      "text": "Only the patients of the hospital with the power cut are affected; the other two emergency departments aren't drawn in.",
+      "text": "The two hospitals will send mild cases home to free up beds and get through the night.",
       "correct": false,
-      "feedback": "The two hospitals have to take the ambulances from the one with the power cut, so its closure has already changed their workload."
+      "feedback": "With 90% of beds full, sending mild cases home frees only a handful; ambulances mostly bring serious cases, who can't be sent home. There's too little slack to last the night."
      },
      {
       "text": "If the ambulances make a few more trips, the three hospitals' emergency departments can absorb the patients.",

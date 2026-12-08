@@ -63,9 +63,9 @@
   ],
   "questions": [
    {
-    "stem": "A community health station sends residents text messages about booking a checkup, in two versions, each to a different group. Version one: \"Come for a checkup this week and problems can be found early.\" Version two: \"Skip your checkup this week and you may miss the chance to find problems early.\" Both refer to the same checkup and the same set of tests. The two groups book in clearly different numbers.",
+    "stem": "A community health station texts residents about booking a checkup. It splits them at random into two groups and sends each group one version. Version one: \"Come for a checkup this week and problems can be found early.\" Version two: \"Skip the checkup this week and you may miss the chance to find problems early.\" Both refer to the same checkup with the same tests. The two groups book in clearly different numbers.",
     "question": "What does the difference in bookings most directly show?",
-    "explain": "The two messages say the same thing; the only difference is that one talks about gaining and the other about losing. Bookings changed along with it, which shows the wording changed the residents' judgment.",
+    "explain": "Both versions describe the same checkup with the same tests, so residents learn exactly the same facts; and since the groups were split at random, the people are alike too. The only thing left that differs is the wording: one version says what you gain by coming, the other what you lose by not coming. The facts didn't change, the people didn't change, yet the numbers did, so the wording changed the judgment: people weigh things by the side a sentence shows them.",
     "options": [
      {
       "text": "The checkup is more useful to residents who got version one, so they're more willing to come.",
@@ -83,21 +83,21 @@
       "feedback": "The two messages told residents exactly the same facts; nobody learned anything more from either one."
      },
      {
-      "text": "Residents who got version one trust the health station more, so they're more willing to book.",
+      "text": "The two groups were different to begin with, and one of them cares more about its health.",
       "correct": false,
-      "feedback": "Nothing in the question suggests any change in trust; the two versions differ only in wording."
+      "feedback": "The groups were split at random, and with enough people they care about their health equally on average. The only difference left is the wording of the text."
      }
     ]
    },
    {
     "stem": "At the gas station you run, the same liter of fuel costs 0.3 yuan less if paid in cash than by card. You want to put this difference on the price board in the way that makes card-paying customers least likely to feel they're paying extra. You can list only one price, plus one line explaining the difference.",
     "question": "How should the price board read?",
-    "explain": "The listed price is the customer's starting point. List the card price, and the cash discount is an extra gain, while paying by card isn't a loss; list the cash price, and paying by card becomes paying extra.",
+    "explain": "Customers treat the price shown on the board as the normal price. List the card price, and paying by card is just paying normally, while cash is an extra saving of 0.3 yuan; list the cash price, and paying by card becomes paying 0.3 yuan more than normal. It's the same money, but paying 0.3 yuan extra stings more than missing a 0.3-yuan saving. So to keep card customers from feeling cheated, list the card price as the normal one and present cash as a discount.",
     "options": [
      {
-      "text": "Either way the difference is 0.3 yuan, so customers won't feel any different.",
+      "text": "Either way works: the difference is 0.3 yuan, and customers can work it out.",
       "correct": false,
-      "feedback": "The difference is the same, but the starting points are not: one is a gain, the other is paying extra, and they feel different."
+      "feedback": "The money is the same, the starting point isn't: counting down from the card price is \"saving\", counting up from the cash price is \"paying extra\", and how customers feel follows the starting point."
      },
      {
       "text": "List the cash price, and write \"card price = cash price + 0.3 yuan\".",
@@ -119,7 +119,7 @@
    {
     "stem": "In an experiment, the description of the same guesthouse is written two ways, about the same set of guests: \"60% of guests say they'll come back\" and \"40% of guests say they won't come back\". Among people given only one sentence, those who read the first were clearly more willing to book. Another group was given both sentences at once, and showed almost no difference in willingness to book.",
     "question": "Taking the two groups' results together, what do they best show?",
-    "explain": "The wording works because the other side goes unnoticed and has to be worked out by yourself. With both sentences in front of you, nothing needs working out, and the difference almost disappears.",
+    "explain": "People who get only \"60% will come back\" have only that 60% in mind; to think of the 40% who won't, they'd have to subtract 60 from 100 themselves, and most don't. People who get \"40% won't come back\" are the opposite: they see only the bad side. Given both sentences, people have both sides in front of them with nothing to work out, so the wording can't tilt the judgment, and the difference almost disappears. Wording sways people because the other side goes unseen.",
     "options": [
      {
       "text": "People given only one sentence didn't understand the description, which is why the wording swayed them.",
@@ -127,14 +127,14 @@
       "feedback": "They understood the sentence they read; they just didn't work out the other side. Not understanding can't explain why the difference vanishes when the two sentences sit side by side."
      },
      {
-      "text": "The two sentences state different facts to begin with, and seeing them together reveals this.",
+      "text": "60% is reassuring in itself, and the wording has little to do with wanting to book.",
       "correct": false,
-      "feedback": "The question says it's the same set of guests: 60% who will come back means 40% who won't. The facts are the same."
+      "feedback": "With the same facts, the two groups given one sentence each wanted to book to clearly different degrees, so the wording does matter; and 60% and 40% describe the same set of guests."
      },
      {
       "text": "People given both sentences found the reading more tiring and just put down an answer in the middle.",
       "correct": false,
-      "feedback": "Nothing in the question suggests tiredness. The difference disappears so cleanly that it looks more like the other side was seen."
+      "feedback": "Tiredness makes answers more careless and scattered; it doesn't make two wordings come out exactly even. The difference vanishes this cleanly because the other side is already in plain view."
      },
      {
       "text": "The wording shows only one side, and the other has to be worked out; with both sides next to each other, the difference shrinks.",

@@ -73,7 +73,7 @@
    {
     "stem": "You run a company that makes delivery-route software. Several big customers have formed a joint buying group and can easily switch to software with similar features. You and your rivals all rely on the same map service provider, which is hard to replace, and it has just raised its charge per request. Customer usage and other costs haven't changed.",
     "question": "At the next contract renewal, what happens to the company's profit per order?",
-    "explain": "The customers have a way out, so they can push prices down; the map provider is hard to replace, so it can push its price up. Revenue is pushed down and costs are pushed up, squeezing the profit on each order from both ends.",
+    "explain": "The map supplier is hard to replace, so when it raises prices you have to accept. Customers, though, can switch software easily and now buy together, so if you raise your price they go elsewhere. So the extra interface fee can't be passed on and comes out of your profit on each order. Every rival faces the same increase, yet you can't all raise prices together: as long as one doesn't, customers move to it. Squeezed from both ends, the whole industry earns less per order.",
     "options": [
      {
       "text": "Customers can push prices down harder and the map provider has raised its price, so profit per order narrows.",
@@ -98,9 +98,9 @@
     ]
    },
    {
-    "stem": "You are studying a listed industrial testing company. Demand in its market is steady, new entrants find it very hard to get licensed, and customers who change testing firms have to halt production and get retested. On this basis a friend advises buying: \"This industry makes it easy to keep profits, so the stock is sure to do well in the long run.\" You haven't yet checked the company's finances or its current share price.",
+    "stem": "You are looking into a listed industrial testing company. Demand in its market is steady, newcomers find it hard to get certified, and a customer who switches testing firms has to halt production and retest. On this basis a friend recommends buying: \"This industry keeps its profits easily, so the stock is sure to do well in the long run.\"",
     "question": "What is this advice still missing?",
-    "explain": "Industry conditions show how much room a company has to keep its profits. Your friend turned \"good industry\" straight into \"buy,\" skipping two judgments: how the company is run, and the price you pay.",
+    "explain": "Hard entry and costly switching mean newcomers and customers can't easily squeeze this industry's profits. But an industry keeping its profits says nothing yet about how much this company gets; it may be run worse than its rivals. Even if the company is good, pay too much for the shares and its future earnings, set against what you paid, still give a poor return. So between \"good industry\" and \"this stock is worth buying\" stand two more checks: how the company is run, and the price.",
     "options": [
      {
       "text": "Getting in and switching firms are both hard, so the price you pay only matters in the short run; long-term returns are already assured.",
@@ -125,29 +125,29 @@
     ]
    },
    {
-    "stem": "You're about to renew your cable TV package in a small town. The town has only one cable company; laying lines costs a lot, so new companies find it hard to come in. Streaming subscriptions have recently become cheaper, and TV boxes have become easier to use. Many households that watch only a few channels have started switching to streaming and canceling cable. The company still wants to raise its yearly fee.",
-    "question": "How much room does the cable company have to raise its price?",
-    "explain": "A substitute doesn't have to come from the same industry; it only has to do the same job. Switching to streaming is the better deal, and that puts a ceiling on the yearly fee. New companies being unable to come in doesn't block this way out.",
+    "stem": "Your small city has only one cable TV company; laying cables is expensive, so new companies find it hard to get in. The yearly fee is now 600 yuan, and the company plans to raise it to 780 yuan next year. A streaming membership costs 200 yuan a year and, with a 300-yuan TV box, plays on the television; many people in town only ever watch a few channels.",
+    "question": "Once the fee goes up to 780 yuan, what is most likely to happen?",
+    "explain": "The town has one cable company and no newcomer can get in, so it looks as if it can raise prices as it likes. But people buy cable to watch a few channels, and streaming with a box shows them too, for 500 yuan in the first year and 200 a year after. With the fee at 780 yuan, switching pays for anyone who watches only a few channels, so they cancel. What keeps the fee in check is a substitute that lets people watch their shows, and it doesn't have to be another cable company.",
     "options": [
      {
-      "text": "New companies still can't come in, so this company has plenty of room to raise its yearly fee.",
+      "text": "There is no second cable company, so people have no choice and most will pay.",
       "correct": false,
-      "feedback": "New companies being unable to come in only means there won't be more rivals of the same kind. Users can switch to streaming, and the cost of laying lines can't block that."
+      "feedback": "There is no second cable company, but what people buy is shows to watch, not cable itself. Streaming plus a box costs 500 yuan in the first year, less than 780: that is the choice."
      },
      {
-      "text": "Streaming meets the need to watch shows more cheaply, which limits the fee the cable company can charge.",
+      "text": "Many will cancel and switch to streaming, and the lost customers eat up the extra money from the rise.",
       "correct": true,
-      "feedback": "What users are buying is something to watch. Switching to streaming is cheaper, so even with no new rival, the price has a ceiling."
+      "feedback": "Streaming shows people the same programs, for less. Once the fee rises, switching pays, and the people who cancel eat up the extra money the rise was meant to bring in."
      },
      {
-      "text": "Users renew one by one and are scattered, so the company still has plenty of room to raise prices.",
+      "text": "Customers will band together, negotiate with the company and push the fee back down.",
       "correct": false,
-      "feedback": "Scattered users find it hard to bargain together, but they can simply cancel. Whether there is a cheaper alternative matters more than whether they can band together."
+      "feedback": "Scattered households rarely band together to negotiate. What keeps the price in check is that they can simply leave without negotiating at all."
      },
      {
-      "text": "Streaming belongs to another industry, so the yearly fee mostly follows the prices of similar local packages.",
+      "text": "Not much: TV viewers aren't sensitive to price and will renew despite the extra 180 yuan.",
       "correct": false,
-      "feedback": "Comparing only with similar packages ignores streaming and overestimates how much users depend on cable TV."
+      "feedback": "When a cheaper substitute is right there, people become sensitive to price. The extra 180 yuan is just what makes switching look worth it."
      }
     ]
    }

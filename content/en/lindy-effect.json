@@ -95,7 +95,7 @@
     "explain": "Its hundred-plus years of survival were built up under the old conditions. Equal prices and no new apprentices show that the conditions doing the weeding out have changed, so to estimate the road ahead, look mainly at these new signs.",
     "options": [
      {
-      "text": "A hundred-plus years of survival is evidence from the old conditions; equal prices and no new apprentices show conditions have changed, so look mainly at these new signs.",
+      "text": "A hundred years is a record from the old conditions; equal prices and no apprentices show conditions changed, so look mainly at these new signs.",
       "correct": true,
       "feedback": "Age is evidence of surviving under the old rules. Once the rules change, what matters are the signs under the new rules."
      },

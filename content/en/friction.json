@@ -69,12 +69,12 @@
    {
     "stem": "You're building the sign-up page for an online course platform, and you've designed two versions, each tried by 1,000 people. Version A has five steps, and at each step 90% of people are willing to click on. Version B has only two steps, and at each step 70% of people are willing to click on.",
     "question": "How many people finish signing up in each version?",
-    "explain": "The share kept at each step has to be multiplied, not just subtracted. Five 90%s multiplied come to about 59%; two 70%s come to under 50%. The version with fewer steps does not necessarily have more people finishing.",
+    "explain": "Each step keeps only some of the people, and the next step filters those who are left. Version A: 1,000 people through five steps at 90% each is 1,000 × 0.9⁵ ≈ 590 people. Version B: through two steps at 70% is 1,000 × 0.7 × 0.7 = 490 people. So fewer steps aren't always better; how hard each step is matters too: five small bumps can leave more people than two big ones.",
     "options": [
      {
-      "text": "About the same for both: most of the loss happens at the first step, and later steps matter little.",
+      "text": "About the same: A has more steps, B loses more per step, and the two cancel out.",
       "correct": false,
-      "feedback": "In the question every step keeps the same share, so every step screens people out by the same proportion; it isn't only the first step that matters."
+      "feedback": "Whether they cancel has to be worked out: five 90% steps multiply to about 0.59, two 70% steps to 0.49, a gap of about a hundred people."
      },
      {
       "text": "More for B: fewer steps lose fewer people, so about 700 finish.",
@@ -121,29 +121,29 @@
     ]
    },
    {
-    "stem": "At a community health station, booking a flu shot used to mean phoning, taking a queue number, and then registering at a window. The station switched to booking in one step by scanning a QR code, but the number of bookings barely changed. A nurse asked around among the elderly people who hadn't booked. Most said they were afraid of getting a fever after the shot, and some had heard you can still get the flu after having it.",
+    "stem": "At a community health station, booking a flu shot used to mean phoning, taking a queue number, and then registering at a window. The station switched to booking in one step by scanning a QR code, but the number of bookings barely changed.",
     "question": "Where should the station put its effort next?",
-    "explain": "Cutting steps only helps people who already want to do something and are tripped up by the procedure. The people here who haven't booked are stuck on their worries, not on the procedure, so however few the steps, they won't book. The station first has to respond to the things they are afraid of.",
+    "explain": "The process went from three steps to one, yet bookings barely changed, so most people were never held back by the process. Cutting steps only helps people who want the shot and find the process a hassle; if the elderly are afraid of a fever afterward or don't believe the shot works, however simple the page, they won't tap it. So cutting another step or making the page prettier both push where nobody is stuck. First find out why they stay away, then act on that reason.",
     "options": [
      {
       "text": "Drop the QR-code booking too and let people walk in for the shot, one step fewer again.",
       "correct": false,
-      "feedback": "The elderly people didn't come because they fear side effects and doubt it works. The procedure is already short, and cutting another step doesn't touch that reason."
+      "feedback": "The process is already down to one step and the numbers still didn't move, so the process probably isn't what stops the elderly. Cutting another step is more effort where nobody is stuck."
      },
      {
-      "text": "Have a doctor explain in the community how likely a fever after the shot is and what to do about it, and answer questions on the spot.",
+      "text": "First ask the elderly who didn't book why they stayed away, to see whether the process is what stops them.",
       "correct": true,
-      "feedback": "What the people who haven't booked lack is reassurance, not a shorter procedure. Only answering their worries might make them want the shot."
+      "feedback": "The process dropped to one step and the numbers didn't move, so most people weren't held back by the process. Find out whether it's fear of side effects, doubt that it works or something else, and the effort goes to the right place."
      },
      {
       "text": "Redesign the booking page to look better, with bigger text and brighter colors.",
       "correct": false,
-      "feedback": "How good the page looks can't change the fear of a fever. They weren't planning to open it in the first place."
+      "feedback": "A nicer page only helps people who already open it. If the elderly who didn't book don't want the shot, however eye-catching the page, they won't tap it."
      },
      {
       "text": "Add an informed-consent page before booking, asking the elderly to confirm each side effect one by one.",
       "correct": false,
-      "feedback": "An extra step will only cut the number of people who did want the shot, and doesn't resolve the worries at all."
+      "feedback": "An extra step only puts off some who did want the shot, and it still doesn't ask why the others stayed away."
      }
     ]
    }

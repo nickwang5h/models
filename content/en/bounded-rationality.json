@@ -61,34 +61,34 @@
    {
     "stem": "You're hiring a customer service supervisor and have set five requirements: at least three years of leading a team, able to use the ticketing system, able to work night shifts, holds a management training certificate, and asks for a salary within budget. You've interviewed 30 people and none meets all five. The post has been empty for more than a month, and the backlog of complaints grows every week.",
     "question": "What is the most sensible next step?",
-    "explain": "The bar can come down when the search goes badly, but it should come down where it doesn't affect doing the job. First go back over the people already interviewed, since after the bar is lowered someone may already qualify. If not, keep interviewing, and still hire the first person who qualifies.",
+    "explain": "Thirty interviews and more than a month, and not one person met all five requirements, which shows the bar is set higher than the people you can find. Complaints grow every week, so every extra week of waiting costs more. So lower the bar, but drop only the requirement that doesn't affect doing the job, such as the management training certificate. Once it's relaxed, go back over the 30 already interviewed first; someone may already qualify. Settle on the first person who qualifies, with no need to compare everyone again.",
     "options": [
      {
-      "text": "Add three more requirements, such as five years of leading a team, an industry certification and living close to the office, and interview only people who meet them all.",
+      "text": "Add a few more requirements and interview only people who meet them all; better none than the wrong one.",
       "correct": false,
-      "feedback": "The higher the bar, the more people you must see to find each one who qualifies. You've already searched for a month without success, and raising the bar will only drag it out longer."
+      "feedback": "The higher the bar, the more people you have to see to find one who clears it. A month and 30 interviews haven't found anyone, so raising it only leaves the post empty longer."
      },
      {
-      "text": "Cross off one requirement that doesn't affect doing the job, such as the management training certificate. Go back over the 30 already interviewed first; if none qualifies, keep interviewing, and send an offer to the first person who qualifies.",
+      "text": "Drop the certificate requirement, which doesn't affect doing the job, go back over the 30 interviewed, and hire the first who qualifies.",
       "correct": true,
-      "feedback": "The bar comes down with experience, and only where it doesn't affect doing the job. After lowering it, going back over the people you already have saves the time of starting the search again."
+      "feedback": "The bar comes down, but only where it doesn't affect doing the job; going back over people already interviewed saves the time of finding new ones."
      },
      {
-      "text": "Pick whoever interviewed best among the current candidates, even if they lack one or two hard requirements, and send the offer today.",
+      "text": "Pick whoever interviewed best and hire them today, even if they lack one or two hard requirements.",
       "correct": false,
-      "feedback": "The strongest candidate isn't the same as one who clears the bar. Sign someone with a hard gap, and the job's real requirements still go unmet."
+      "feedback": "Interviewing well only shows he can talk; whether he can do the job depends on the hard requirements. Without ones like team experience or night shifts, the post still isn't covered once he's hired."
      },
      {
-      "text": "Score all 30 again, start talks with the highest total, and if that fails move on to the next, until someone accepts.",
+      "text": "Score all 30 again, rank them and start talks with the highest scorer.",
       "correct": false,
-      "feedback": "This swaps \"good enough\" for \"best.\" Scoring and ranking means comparing everyone all over again while complaints keep piling up, and it doesn't fix the bar being set too high."
+      "feedback": "That goes looking for \"the best\" again: everyone gets compared once more while complaints keep piling up, and the bar is still set too high."
      }
     ]
    },
    {
     "stem": "You're selling a used car listed at 32,000 yuan, with 70,000 kilometers on it. The buyer says he looks at only three things: a price of no more than 30,000 (exactly 30,000 is fine), no more than 80,000 kilometers, and the ownership transferred the same day. He hasn't looked at other cars yet, and he has already seen yours.",
     "question": "You want to give up as little as possible on price and still close the deal on the spot. What should you do?",
-    "explain": "The buyer has a bar. Once it's cleared he stops, and he won't compare any other strengths. Coming down to exactly the bar closes the deal on the spot and gives up less money than cutting further.",
+    "explain": "The buyer looks at only three things: a price of no more than 30,000, no more than 80,000 kilometers, and same-day transfer. Your car already clears the mileage bar; only price and transfer are left. He'll buy the first car that clears all three and won't go on comparing whose car is in better shape. So drop the price to exactly 30,000 and do the transfer that day, and he'll close on the spot. Dropping further just gives money away; free servicing and talk about the car's condition aren't among the three things he looks at.",
     "options": [
      {
       "text": "Drop to 28,000 so he decides faster.",

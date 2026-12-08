@@ -69,7 +69,7 @@
    {
     "stem": "The on-call engineer for a payment system was the fastest at fixing outages three years running, and was promoted to head of development. After the promotion he still spends whole nights fixing outages himself, but keeps putting off setting up a rotation and doesn't run drills for new staff. Two years on, he is still the only one who can handle the alerts at night, and releases keep slipping. The company decides promotions by results in the current job, and a head going back to an engineering job is treated as a punishment.",
     "question": "If the appointment rules stay the same, what is most likely to happen next?",
-    "explain": "Fixing outages fast proved the engineer's skill; it didn't prove he could build a rotation or train new people. His old record drove the promotion, he keeps doing the new tasks badly, and going back is treated as a punishment, so this mismatch will stay put.",
+    "explain": "He was promoted for fixing outages fast. But a head of development has to set up rotations and train new staff, and in two years he has done neither. The company promotes on performance in the current job, and his record as a manager isn't good enough, so he won't move up. Going back to an engineering job is treated as a punishment, so nobody suggests it. So he will stay in the head's chair, still fixing outages himself at night, with releases still slipping.",
     "options": [
      {
       "text": "He'll be promoted to technical director, because a higher post would let him focus on major outages.",
@@ -84,7 +84,7 @@
      {
       "text": "He'll stay on as head, because his performance as a manager blocks another promotion and there's resistance to his going back to an engineering job.",
       "correct": true,
-      "feedback": "That's right: his record at fixing outages drove the promotion, his performance as a manager blocks the next one, and going back is treated as a punishment, so he can only stay where he is."
+      "feedback": "His record at fixing outages put him in the head's chair, and his record as a manager blocks the next promotion; going back is treated as a punishment, so he can only stay where he is."
      },
      {
       "text": "He'll soon go back to an engineering job, because the slipping releases will push the company to rearrange jobs.",
@@ -96,7 +96,7 @@
    {
     "stem": "A weekend hiking group has always made the member with the most summits that year its leader. The leader has to check the weather, assign someone to bring up the rear, and adjust the route to suit the weakest member. The last two leaders both walked fast but more than once left beginners behind at a fork in the trail; stepping down was seen as admitting defeat, so both hung on until their terms ended. This year's member with the most summits is happy to keep coming on hikes but doesn't like looking after the whole group's pace.",
     "question": "Which arrangement would do most to stop the same kind of problem from happening again?",
-    "explain": "Walking fast and getting the whole group through safely take different skills. Keep the recognition for summits separate, choose the leader separately, and look first at how candidates lead a group; that cuts off the path of being promoted straight on an old record.",
+    "explain": "A summit count measures how fast and how often one person climbs. A leader has to read the weather, arrange the rear and look after the weakest walker, and a summit count measures none of that. So choosing by summits often picks someone who walks fast but can't lead a group, which is what happened with the last two leaders. Recognize summit records on their own, and let a candidate lead one trial hike before deciding; then the choice rests on what a leader actually does.",
     "options": [
      {
       "text": "Choose the leader by total summits over the last three years instead, to reduce the effect of one year's ups and downs.",
@@ -104,9 +104,9 @@
       "feedback": "A three-year total is steadier, but it still measures personal climbing ability; none of the skills a leader needs gets measured."
      },
      {
-      "text": "Let the person with the most summits take over if they volunteer; being willing to take on the responsibility shows they're fit to lead.",
+      "text": "Cut the leader's term from a year to half a season, so a wrong choice can be replaced sooner.",
       "correct": false,
-      "feedback": "Being willing is one thing, being able is another; and this person has said plainly that they don't like looking after the group's pace."
+      "feedback": "With shorter terms, the replacement is still chosen by summits, so each season the choice can go wrong again. The trouble is what the choice rests on; changing leaders more often only rotates the wrong people faster."
      },
      {
       "text": "Keep choosing the leader by summits, but have the previous leaders pass on their experience and allow a season to settle in.",
@@ -116,19 +116,19 @@
      {
       "text": "Recognize summit records separately, and have candidates lead one short hike before deciding who becomes leader.",
       "correct": true,
-      "feedback": "That's right: a trial hike shows their judgment of the weather, how they arrange the rear and how they adjust the route, which is exactly the evidence the new duties call for."
+      "feedback": "One trial hike shows how they judge the weather, arrange the rear and look after the slowest member, which is exactly what a leader has to do."
      }
     ]
    },
    {
     "stem": "You own shares in a listed cold-chain logistics company. It promoted its warehouse manager to operations director, first letting him run three regions on trial for six months; vehicle scheduling, temperature control and costs all met their targets. Two months after he formally took the post, electricity prices jumped and the company's quarterly profit fell; profits at its rivals generally fell too, and the company's rate of spoiled goods held steady. Someone in an investing group chat says: \"He was excellent at running the warehouse, and the moment he got promoted, profit fell. That shows he's reached a job he can't do well.\"",
     "question": "What is a reasonable way to assess the judgment in the group chat?",
-    "explain": "A fall in profit isn't enough to conclude he was promoted to a job he isn't up to. Before the appointment there was his trial record in the new job; right now there's a cost shock shared by his rivals, and the spoilage rate is steady. There's no evidence yet that he keeps doing badly.",
+    "explain": "The group's claim links just two things: he was promoted, and profit fell. But while profit fell, electricity prices jumped and rivals' profits generally fell too, so that part of the fall can't be put down to him; the spoilage rate, which he controls, has stayed steady. Before the appointment he also ran three regions on trial for six months and met every target, so his skill in the new job has already been partly tested. So there is no evidence yet that he has stopped at a job he can't do. To judge that, watch the numbers he controls over the next few quarters.",
     "options": [
      {
       "text": "The evidence so far isn't enough: the trial record supports the appointment, and the fall in profit has a shared cost cause.",
       "correct": true,
-      "feedback": "That's right: his skill in the new job was checked before the appointment, and the recent fall has a cause shared with his rivals; so far there's no evidence of a lasting mismatch."
+      "feedback": "The fall in profit has a cause shared across the industry, electricity prices; the spoilage he controls has stayed steady, and he met the targets on trial before the appointment. So far there's no evidence that he can't do the new job."
      },
      {
       "text": "The judgment holds: his area of management has grown, and even meeting the targets on trial could miss key skills.",
@@ -143,7 +143,7 @@
      {
       "text": "This can be ruled out: he met the targets on trial, so he should be up to the job now that he formally holds it.",
       "correct": false,
-      "feedback": "The trial lasted only six months and covered three regions; that doesn't mean he'll stay up to the job after taking on all its duties, so it can't be ruled out."
+      "feedback": "A six-month trial in three regions saw only part of the duties. Whether he stays up to the job after taking on all of them remains to be seen, so it's too early to rule it out."
      }
     ]
    }

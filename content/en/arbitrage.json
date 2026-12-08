@@ -94,56 +94,56 @@
     ]
    },
    {
-    "stem": "In a mountain valley, traders buy honey from beekeepers at 20 yuan a jin (half a kilogram); in the city beyond the mountains, the same honey sells for 45 yuan a jin. Freight from the valley to the city is 3 yuan a jin. The only way in and out of the valley is one ferry, which can carry at most 200 jin a day. Several years have gone by, and the gap between the two places hasn't changed.",
-    "question": "Why has the gap never been smoothed out?",
-    "explain": "The gap is much wider than the freight, so what's missing isn't the reason to move goods but the amount that can be moved. The ferry can carry only 200 jin a day; once that's full, however wide the gap, no more goods can be moved out.",
+    "stem": "In a valley, buyers pay beekeepers 20 yuan a jin (half a kilogram) for honey; in the city beyond the mountains, the same honey sells for 45 yuan a jin, and shipping costs 3 yuan a jin. The only way in and out of the valley was a ferry with a 200-jin daily weight limit, and for years the price gap between the two places never changed. Now the town has finished a bridge: trucks can carry as much as they like every day, and shipping still costs 3 yuan a jin.",
+    "question": "A year or two after the bridge opens, what is most likely to happen to honey prices in the two places?",
+    "explain": "For years the gap didn't shrink because the ferry could carry only 200 jin a day, far less than the city wanted, so the little honey that got out couldn't push the city price down. Once the bridge opens, anyone can buy cheap in the valley and sell dear in the city. Buyers compete in the valley, so the buying price rises; more honey reaches the city, so the selling price falls. When the gap is about the same as the shipping cost, hauling more stops paying, and the gap stays there.",
     "options": [
      {
-      "text": "The valley produces too much honey, so the price there stays pinned at 20 yuan.",
+      "text": "The gap stays around 25 yuan: it hasn't changed in years, which shows these are the normal prices for the two places.",
       "correct": false,
-      "feedback": "Producing a lot would only push the valley's price lower. It doesn't explain why the honey shipped out hasn't narrowed the gap."
+      "feedback": "The gap held for years because the ferry capped how much honey could get out. Once the bridge opens, that cap is gone, and the gap can't hold."
      },
      {
-      "text": "The ferry has a daily weight limit, so there's a ceiling on how much can be shipped out.",
+      "text": "The valley's buying price rises, the city's selling price falls, and the gap shrinks to about 3 yuan a jin.",
       "correct": true,
-      "feedback": "At most 200 jin of honey reaches the city each day, far less than it would take to smooth out the gap, so the gap just stays there."
+      "feedback": "Everyone comes to buy cheap and sell dear in the city, squeezing the two prices toward each other; once the gap is about the size of the shipping cost, hauling more no longer pays."
      },
      {
-      "text": "City people don't trust honey from the valley, so they won't pay a high price for it.",
+      "text": "Prices stay the same in both places, and whoever first starts trucking honey keeps making 22 yuan a jin.",
       "correct": false,
-      "feedback": "The question says it's the same honey, and the city's 45-yuan price is real; sales happen at it."
+      "feedback": "If one person can make 22 yuan a jin, others will see it and start hauling too. With more haulers, the buying price is pushed up and the city price pushed down, and that profit doesn't last."
      },
      {
-      "text": "Freight of 3 yuan a jin is too high; it eats up the profit on each trip, so nobody wants to make the run.",
+      "text": "The gap disappears completely, and honey sells for about 32 yuan a jin in both places.",
       "correct": false,
-      "feedback": "The gap is 25 yuan. Take off 3 yuan of freight and there's still 22 yuan a jin left."
+      "feedback": "Shipping a jin costs 3 yuan, so nobody will haul honey once the gap is below 3 yuan; the gap stops near the shipping cost and never reaches zero."
      }
     ]
    },
    {
-    "stem": "A financial adviser tells you: \"The bank loan has a fixed annual interest rate of 3%, and this investment product advertises an annual return of 6%. Borrow to buy it, and you're sure to make three points in a year, with no risk at all.\"",
-    "question": "What's missing from this calculation?",
-    "explain": "The loan's 3% is fixed in the contract, and you'll definitely have to pay it in a year. The investment's 6% is only an advertised number; when it matures it may come in under 3%, or even lose some of your money. With one side locked in and the other not, it isn't a sure profit.",
+    "stem": "A financial adviser tells you: \"The bank loan has a fixed annual rate of 3%, and this wealth-management product advertises an annualized return of 6%. Borrow to buy it and you're sure to make three points in a year, with no risk at all.\"",
+    "question": "What is this calculation missing?",
+    "explain": "For a sure profit, both ends have to be fixed: the 3% you pay and the 6% you receive. The loan's 3% is in the contract and must be paid in full a year later. The product's 6% is only an advertised expectation; when it matures it may return just 2%, or even lose principal. With one end fixed and the other not, you're borrowing to bet that the product beats 3%. Real arbitrage buys and sells at the same moment, so the gap is in your pocket on the spot.",
     "options": [
      {
-      "text": "The 6% is only an advertised number, and at maturity it may not even earn 3%.",
+      "text": "The 6% is only an advertised figure; when the product matures you may not even make 3%.",
       "correct": true,
-      "feedback": "The loan interest has to be paid no matter what, but nobody guarantees the investment's return, so the gap isn't in your pocket."
+      "feedback": "The loan interest has to be paid no matter what, but nobody guarantees the product's return, so the gap was never in your pocket."
      },
      {
-      "text": "The two rates are too far apart, so one of the numbers must be false.",
+      "text": "As long as the product doesn't lose your principal, this is a sure profit.",
       "correct": false,
-      "feedback": "A large difference between rates doesn't by itself mean anything is faked; different things simply have different returns."
+      "feedback": "Keeping the principal isn't enough. If the product returns only 2%, then after paying 3% interest you're still down one point."
      },
      {
-      "text": "A loan is only risky if it runs longer than a year; a one-year loan has no risk.",
+      "text": "A loan is risky only if it runs longer than a year; a one-year loan isn't.",
       "correct": false,
-      "feedback": "The risk lies in whether the return is certain. However long or short the term, the chance that the return at maturity falls short of expectations is still there."
+      "feedback": "The risk lies in whether the return is certain, not in how long the loan runs. A one-year product can also end up returning less than expected."
      },
      {
-      "text": "The loan rate will be raised within the year, so the real cost will be more than 3%.",
+      "text": "As long as the bank is the one selling the product, the 6% is just as guaranteed as the loan's 3%.",
       "correct": false,
-      "feedback": "The question says the annual rate is fixed, so it won't change within the year."
+      "feedback": "Products sold by banks don't guarantee principal or returns either; the advertised 6% is only an expectation. The loan's 3% is written into a contract, so the two numbers don't carry the same weight."
      }
     ]
    }

@@ -67,9 +67,9 @@
   ],
   "questions": [
    {
-    "stem": "You run a neighborhood pharmacy and want to cut how long customers wait for their medicine. Right now one licensed pharmacist on duty does everything: taking the prescription, reviewing it, fetching the medicine, double-checking and taking payment. It has been this way for more than ten years. The law requires every prescription to be reviewed and signed by a licensed pharmacist, and says nothing about who fetches the medicine or takes payment.",
+    "stem": "You run a neighborhood pharmacy and want to cut how long customers wait for their medicine. Right now the licensed pharmacist on duty does everything alone: taking the prescription, reviewing it, picking the medicine, double-checking and taking payment. It has been this way for over ten years. Your staff say this is how every pharmacy does it.",
     "question": "What should the owner do first?",
-    "explain": "Only the review and the signature are forced by the law; the other steps were arranged out of habit. Hand the steps that can change to an assistant, keep the ones the pharmacist must do with the pharmacist, and then test the new arrangement with a week's record of errors.",
+    "explain": "One person doing all five steps is a habit of over ten years, and \"every pharmacy does it\" is habit too. Break it down and ask: which of these five steps does the law require the pharmacist to do personally? If it turns out to be only reviewing and signing, picking and payment can go to an assistant, the pharmacist only reviews prescriptions, and customers wait less. Check this first, and you have a basis for arranging the staff; copying the shop next door, rushing the pharmacist or hiring a second one all go around this question.",
     "options": [
      {
       "text": "Go to nearby pharmacies, measure how fast they hand out medicine, and set your own speed by theirs.",
@@ -77,9 +77,9 @@
       "feedback": "The other shop's speed tells you how fast someone else is, not why this step is slow for you; and their way of doing it may not suit this shop."
      },
      {
-      "text": "List the steps the law says a pharmacist must do, hand fetching and payment to an assistant, and try it for a week to see the errors.",
+      "text": "First find out which steps the law requires the pharmacist to do personally, then consider handing the rest to an assistant.",
       "correct": true,
-      "feedback": "The steps that must stay are kept, so the steps that can change are where time can be saved, and a week's record shows whether the new arrangement causes mistakes."
+      "feedback": "The pharmacist doing all five steps is habit; which ones only a pharmacist may do is a question for the law. Once you know, the steps that can be handed over are where time can be saved."
      },
      {
       "text": "Tell the pharmacist to review faster, under two minutes per prescription, timing each one.",
@@ -89,7 +89,7 @@
      {
       "text": "Hire a second licensed pharmacist, and have each serve half the customers using the full original process, so the line is half as long.",
       "correct": false,
-      "feedback": "Each customer still waits for a pharmacist to go through every step; the line is just split in two, and the reason each customer waits hasn't been touched."
+      "feedback": "The queue would get shorter, but staff costs double, and much of the pharmacist's work may not need a pharmacist at all. Find out first which steps only he can do, and you can often save the same time for less money."
      }
     ]
    },

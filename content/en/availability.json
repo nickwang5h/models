@@ -121,9 +121,9 @@
     ]
    },
    {
-    "stem": "A video of a crack in a bridge is shared online again and again. Inspectors then confirm that a key structural part has broken, and the bridge can now carry less than its everyday traffic load; they recommend closing it at once. Someone objects: \"People are just scared by the video. This bridge hasn't had an accident in twenty years.\"",
+    "stem": "A video of a crack in a bridge is shared online again and again. Inspectors then confirm that a key structural part has broken, and the bridge can now carry less than its everyday traffic load. Someone objects: \"People are just scared by the video. This bridge hasn't had an accident in twenty years.\"",
     "question": "What should be done with the bridge?",
-    "explain": "The public's fear may come from the much-shared video, but the basis here is the inspection, which directly compared the bridge's capacity with the traffic load. Neither the video's popularity nor twenty years without an accident changes the fact that the part has broken.",
+    "explain": "The objector is half right: a video shared again and again does make people think a bridge is more dangerous than it is. But this decision rests on something more direct: the inspection found a key part broken, and the bridge can now carry less than the traffic that crosses it every day. Twenty years without an accident describe the bridge before that part broke. Whether people are scared doesn't change whether the bridge can hold up, so it should be closed at once.",
     "options": [
      {
       "text": "There have been no accidents in twenty years and the long record is more reliable, so keep traffic flowing as normal.",

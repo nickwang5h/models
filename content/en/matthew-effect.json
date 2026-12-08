@@ -96,12 +96,12 @@
    {
     "stem": "There are two breakfast stalls on the same street. A has been open for two years; B has just opened. Prices, ingredients and rent are the same for both. Customers choose only by their own taste; there are no rankings, and nobody pays attention to how long the lines are. A has consistently had about 30% more customers a day than B.",
     "question": "To judge whether an advantage already held is creating more advantage, what should you check first?",
-    "explain": "A gap that lasts only tells you A started earlier. To say an advantage is growing by itself, you need to see whether the extra customers and income have been turned into more chances, such as a bigger shop or longer opening hours.",
+    "explain": "A having 30% more customers may just mean it opened earlier, or that its food is better. To say its lead is bringing it more lead, you need to see the route: the extra customers and income turned into a bigger shop or longer opening hours, which in turn can take in more customers. Only when you find that does the gap have a way to keep growing by itself.",
     "options": [
      {
-      "text": "Whether B's owner gets up earlier and works harder than A's owner.",
+      "text": "Which of the two owners is the better manager and works harder.",
       "correct": false,
-      "feedback": "How hard the owners work can't tell you whether A's lead has brought it further advantages."
+      "feedback": "How hard the owners work speaks to whether A was simply better to begin with. What you need to judge is whether A's lead has won it new chances."
      },
      {
       "text": "Which stall's breakfast tastes better, according to local diners.",
@@ -121,29 +121,29 @@
     ]
    },
    {
-    "stem": "An academic journal switches to double-blind review, so reviewers can't see the authors' names or institutions. A few years later, the acceptance rate for well-known scholars' papers is somewhat lower than before, yet they still publish clearly more papers each year than newcomers.",
-    "question": "Well-known scholars still publish more. What other route is most likely at work?",
-    "explain": "Double-blind review only cuts off one route, reviewers letting papers through on reputation. The funding and assistants their past work has brought give them more time to write more papers, and this route doesn't pass through review.",
+    "stem": "An academic journal switches to double-blind review, so reviewers can't see the authors' names or institutions. A few years later, well-known scholars and newcomers have about the same acceptance rate, yet well-known scholars still publish three times as many papers a year in this journal as newcomers.",
+    "question": "With about the same acceptance rate, where does the threefold gap in papers mainly come from?",
+    "explain": "Papers published equal papers submitted times the acceptance rate. Since the switch to double-blind review, reviewers can't see names and the two groups' acceptance rates are about the same, so the gap can only come from submissions. Well-known scholars' past work has brought them funding and assistants, so they have more hands and time to write; they submit more, so they publish more. This route works before review even starts, so double-blind review can't touch it.",
     "options": [
      {
-      "text": "Reviewers can still guess who the authors are, so double-blind review never really worked.",
+      "text": "Reviewers can still recognize famous names from the topics and citations and quietly let their papers through.",
       "correct": false,
-      "feedback": "The question says the acceptance rate has fallen, so double-blind review did have an effect; \"it never worked\" can't explain why they still publish more."
+      "feedback": "If papers were being quietly let through, well-known scholars would have a higher acceptance rate; the rates are about the same, so the gap isn't at the review stage."
      },
      {
-      "text": "The funding and assistants their past work has won give them more time to write.",
+      "text": "They submit far more papers: their past work brought funding and assistants, so they can write more.",
       "correct": true,
-      "feedback": "Earlier advantages have turned into help and time for writing. This route goes around review, and double-blind review can't touch it."
+      "feedback": "Papers published equal papers submitted times the acceptance rate. With the rates level, the gap can only come from submissions, and writing more depends on the hands and time their past work has bought."
      },
      {
-      "text": "Newcomers' papers are generally worse than well-known scholars' papers.",
+      "text": "Well-known scholars write better papers, so they publish more.",
       "correct": false,
-      "feedback": "Nothing in the question points to a difference in quality; this just puts the gap down to a difference in ability."
+      "feedback": "Better papers would give them a higher acceptance rate, but the rates are about the same. The gap arises before review."
      },
      {
-      "text": "Well-known scholars simply prefer to send their papers to this journal.",
+      "text": "Double-blind review is only a few years old, and the effect of fame hasn't worn off yet.",
       "correct": false,
-      "feedback": "The question says nothing about where they prefer to submit, and that can't explain why they keep writing more papers."
+      "feedback": "Fame works through the reviewers. Since the switch, reviewers can't see names and the acceptance rates have leveled; the gap that remains is in who submits more."
      }
     ]
    }

@@ -109,9 +109,9 @@
       "feedback": "The low-cost side can push the price below its rival's floor and still make money; B can only close or switch to selling something else."
      },
      {
-      "text": "Shop B charges a bit more and keeps half the customers through a better reputation.",
+      "text": "Shop B puts up a more eye-catching sign and advertises more, and splits the customers evenly with A.",
       "correct": false,
-      "feedback": "In the question the two shops sell almost the same drinks to the same customers, so B has no difference to rely on."
+      "feedback": "Customers won by advertising can still be taken by A once it prices below 8 yuan. When two shops sell the same thing to the same people, the one with higher costs can't hold on."
      },
      {
       "text": "Both shops lose money, and the price war ends with neither left standing.",

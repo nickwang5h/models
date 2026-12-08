@@ -69,7 +69,7 @@
    {
     "stem": "A software company has to run 600 test jobs an hour. Every job is compiled first and then goes through a security check. The fast compile pool and the fast check pool each take the number of jobs per hour divided by 20, in minutes; ordinary compiling and ordinary checking each take a fixed 35 minutes. At first the only choices were \"fast compile + ordinary check\" or \"ordinary compile + fast check,\" and the jobs split half and half. Now the company opens up \"fast compile + fast check,\" and each team picks whichever combination takes the least time. The total number of jobs stays the same.",
     "question": "Once the teams have adjusted, how long does each job take on average?",
-    "explain": "The new combination makes each job use both shared pools, pulling loads that used to be separate onto the same pools. Each job goes from 50 minutes to 60, but any single team that switched away would be slower, so the choices settle on this worse split.",
+    "explain": "At first each of the two combinations carried 300 jobs, so each fast pool took 300 jobs and needed 15 minutes; with the 35-minute ordinary step, every job took 50 minutes. Once the new combination opens, it takes only 15 + 15 = 30 minutes, so everyone switches. But once they switch, both fast pools get all 600 jobs and need 30 minutes each, 60 minutes in total. Anyone going back to an old combination would now take 30 + 35 = 65 minutes, which is slower, so nobody goes back. Every team picked the fastest route for itself, and every job ends up 10 minutes slower than before.",
     "options": [
      {
       "text": "They spread across the three combinations, gradually falling to 45 minutes.",

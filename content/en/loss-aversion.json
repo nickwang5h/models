@@ -59,56 +59,56 @@
   ],
   "questions": [
    {
-    "stem": "In 2021 you paid 3 million yuan for a small two-bedroom apartment as an investment. It has always been rented out, and you've never lived in it. Now apartments of the same layout in the same complex are selling for 2.6 million. You've listed yours at 3 million, and for a year nobody has made an offer. Your agent sends you a table of sales every month and says there's been no sign of prices rising for the past six months, and you agree with that view yourself.",
-    "question": "What is the most likely reason you keep refusing to drop to the selling price?",
-    "explain": "3 million has become your starting point, so selling at 2.6 million would be recorded as a loss, and that loss weighs more than a gain of the same size. The question gives no clues about the market, feelings or expectations.",
+    "stem": "You and your upstairs neighbor each own a small two-bedroom flat of the same layout, and both have always been rented out, never lived in by you. You bought yours in 2021 for 3 million yuan; your neighbor bought his in 2015 for 2 million yuan. Flats of this layout now sell for 2.6 million yuan, and the market has been flat for half a year. You both want to sell.",
+    "question": "Who is more likely to hold the asking price at 3 million yuan and not come down even after a year on the market?",
+    "explain": "The two flats are identical, and the market price for both is 2.6 million yuan, so on the books both owners should accept the same price. But people judge a sale against what they paid. The neighbor paid 2 million yuan, so selling at 2.6 million yuan is booked as a 600,000-yuan gain; you paid 3 million yuan, so selling at 2.6 million yuan is booked as a 400,000-yuan loss. Losing 400,000 yuan hurts far more than gaining 400,000 yuan pleases, so you would rather keep the flat on the market than accept the loss.",
     "options": [
      {
-      "text": "You have a special attachment to the apartment, with too many memories of living there to let it change hands.",
+      "text": "The neighbor: his cost was low, so he can ask a bit more without pressure and afford to wait.",
       "correct": false,
-      "feedback": "The apartment has always been rented out and you've never lived in it. The question gives no clue of any emotional attachment."
+      "feedback": "His low cost makes it easier for him to sell: 2.6 million yuan is a 600,000-yuan gain to him, so he books it as a gain and has no reason to hold out."
      },
      {
-      "text": "You think prices will soon go back up, so you're willing to wait another year or two and sell when the price is back at 3 million.",
+      "text": "About the same: the flats and the market are the same, so the sensible price is the same.",
       "correct": false,
-      "feedback": "The question says you yourself agree there's been no sign of a rise for six months, so you're not waiting for one."
+      "feedback": "On the books they are the same, but people judge a sale against what they paid. At 2.6 million yuan you lose and your neighbor gains, and the two of you feel it completely differently."
      },
      {
-      "text": "3 million has become your starting point, and selling below it counts as a loss, so the price stays pinned at that number.",
+      "text": "You: 3 million yuan is what you paid, and selling at 2.6 million yuan means accepting a 400,000-yuan loss.",
       "correct": true,
-      "feedback": "The market for the apartment hasn't changed. What has changed is that you take the purchase price as the starting point for gains and losses, and cutting the price would turn the loss into a fact."
+      "feedback": "What you paid became your starting point, so any sale below it is booked as a loss. A loss weighs more than a gain of the same size, so you would rather leave it on the market than sell."
      },
      {
-      "text": "You don't know the recent selling prices for the same layout, and don't realize your price is well above the market.",
+      "text": "You: you bought later, so you are more convinced prices will come back.",
       "correct": false,
-      "feedback": "Your agent sends you a table of sales every month, so you know the selling prices."
+      "feedback": "You and your neighbor are watching the same market; buying later doesn't make anyone read it better. What pins you to 3 million yuan is what you paid: selling below it means admitting a loss."
      }
     ]
    },
    {
-    "stem": "The company has moved a whole floor of staff onto a newly renovated floor. The new desks have more space and better light and are closer to the kitchen, and before the move there were three briefings explaining the reasons. Three weeks after the move, most of the feedback staff have submitted says they \"want to go back to their old spot.\"",
-    "question": "Where does this feedback most likely come from?",
-    "explain": "The old desk was already the staff's own, so giving it up counts as a loss; the new desk's advantages count only as gains, which weigh less. In the question, nothing is wrong with the new desks or the briefings.",
+    "stem": "A school wants a bonus to make its teachers work harder, with a budget of 4,000 yuan per teacher, and two ways to pay it. Plan A: if students meet the target at the end of the school year, pay 4,000 yuan. Plan B: put 4,000 yuan in each teacher's hands at the start of the year, and take it back at the end if the target isn't met. Under both plans, a teacher who meets the target ends up with 4,000 yuan, and one who doesn't ends up with nothing.",
+    "question": "Which plan makes teachers work harder?",
+    "explain": "Under both plans teachers end up with exactly the same money; the difference is what they treat as their starting point. Under plan A the starting point is no bonus, so meeting the target is booked as gaining 4,000 yuan. Under plan B the money arrives at the start of the year, so the starting point becomes \"I have 4,000 yuan\", and missing the target means handing it back, which is booked as a loss. Losing hurts more than gaining pleases, so plan B's teachers work harder to keep the money. A 2012 experiment in the Chicago Heights school district in the United States did exactly this: in the group paid first and asked to give it back, students' math scores rose clearly; in the group paid at the end of the year, they barely moved.",
     "options": [
      {
-      "text": "The old desks already belonged to them, and losing them weighs more than gaining the new desks' advantages.",
+      "text": "Plan B: once the money is in hand it feels like theirs, and having it taken back hurts more than never getting it.",
       "correct": true,
-      "feedback": "The new desks are objectively better, yet the feedback still centers on the old spots, which points to staff counting the old spot as something they already owned."
+      "feedback": "Plan B turns missing the target into \"handing back 4,000 yuan I already have\", while plan A just means \"not getting it\". A loss weighs more, so teachers work harder to keep it."
      },
      {
-      "text": "The new desks are actually worse to use, and staff are honestly reporting how they really feel.",
+      "text": "They are the same: under both plans the teachers end up with exactly the same money.",
       "correct": false,
-      "feedback": "The question states the new desks are better in space, light and distance; there's no basis for saying they're worse."
+      "feedback": "The money is the same; the feeling isn't. Under plan B, missing the target means handing back money already in hand; under plan A, it just means not getting it. For the same 4,000 yuan, losing hurts more than not gaining."
      },
      {
-      "text": "Staff didn't understand the reasons for the move and have misunderstood the company's plans.",
+      "text": "Plan A: paying first hands out a reward in advance, and teachers ease off once they have the money.",
       "correct": false,
-      "feedback": "There were three briefings before the move, so the reasons were explained."
+      "feedback": "The money paid first isn't theirs for sure; it goes back if the target is missed. It is the fear of handing it back that makes plan B's teachers work harder."
      },
      {
-      "text": "The new floor has just been renovated, and the smell and noise make it hard to stay at the desks.",
+      "text": "Plan A: paying at the end of the year makes the goal clearer and gives teachers something to look forward to.",
       "correct": false,
-      "feedback": "The question mentions no smell or noise; the feedback says they want to go back to their old spot."
+      "feedback": "Looking forward to money is the pleasure of a gain, which weighs less than a loss of the same size. The goal is equally clear under both plans; the only difference is whether the money arrives first or last."
      }
     ]
    },

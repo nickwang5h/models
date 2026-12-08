@@ -101,7 +101,7 @@
      {
       "text": "A is more trustworthy: he is more sure of his judgment and more decisive.",
       "correct": false,
-      "feedback": "Being more sure doesn't mean being more accurate. Both scouts got six right."
+      "feedback": "For all his certainty, he still got six right. His spoken 90% is really worth 60%."
      },
      {
       "text": "B's confidence fits; A's \"90%\" is worth only 60% and should be marked down.",
@@ -109,9 +109,9 @@
       "feedback": "B says 60% and delivers 60%; A says 90% but also delivers only 60%. Next time A says 90%, use it as 60%."
      },
      {
-      "text": "B's hit rate is lower than A's, because he gives lower confidence ratings.",
+      "text": "Both should be replaced: six right out of ten is hardly better than tossing a coin.",
       "correct": false,
-      "feedback": "In the question both scouts got six right, so their hit rates are the same."
+      "feedback": "Whether six right is good enough is a separate question. What matters here is how far each scout's words can be trusted: B's 60% means 60%, while A's 90% is worth only 60%."
      },
      {
       "text": "There's no difference: after all, both got only six of the ten right.",
@@ -121,9 +121,9 @@
     ]
    },
    {
-    "stem": "Suppose you ask two groups of volunteers to predict the winners of the same set of games. The first group gets three pieces of background information, the second gets ten. Both groups pick the winner about half the time, but the first group rates its own confidence at 50% on average, and the second at 70%.",
+    "stem": "Suppose you split a group of volunteers at random into two groups and ask them to predict the winners of the same set of games. The first group gets three pieces of background information, the second gets ten. Both groups pick the winner about half the time, but the first group rates its own confidence at 50% on average, and the second at 70%.",
     "question": "What did the seven extra pieces of information mainly change?",
-    "explain": "The hit rate didn't change, but self-rated confidence went up 20 points. The extra information made people feel they knew more without making their judgments any more accurate.",
+    "explain": "Both groups predicted the same games and were right about half the time, so the seven extra pieces of information didn't make anyone more accurate. Yet the second group's self-rated confidence rose from 50% to 70%. With more information, people can give more reasons, so they feel they know more; but most of those reasons don't touch what decides the game. So the extra information raised only confidence, and accuracy stayed put.",
     "options": [
      {
       "text": "It made no difference to either group, since both groups had the same hit rate.",
@@ -131,9 +131,9 @@
       "feedback": "The second group's confidence rose 20 points; the effect shows up in confidence."
      },
      {
-      "text": "It made the second group's judgments more careful, which is why their confidence rose.",
+      "text": "The second group were more confident people to begin with; it has nothing to do with the information.",
       "correct": false,
-      "feedback": "Rising confidence shows they were more certain; nothing in the question suggests they were more careful."
+      "feedback": "The groups were split at random, so their temperaments are about the same. The only difference between them is how much information they got."
      },
      {
       "text": "It mainly raised the hit rate, so it makes sense that confidence rose along with it.",

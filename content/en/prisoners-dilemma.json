@@ -84,7 +84,7 @@
      {
       "text": "Both were dishonest to begin with, and the statement was fake from the start.",
       "correct": false,
-      "feedback": "Nothing in the question says anything about character. Swap in two people of excellent character, and as long as the payoffs stay the same, the sums come out the same way."
+      "feedback": "Character doesn't explain their choice. Swap in two people of excellent character, and as long as the payoffs of using drugs stay the same, the sums come out the same way."
      },
      {
       "text": "With both on drugs, the chance of winning didn't change, so using drugs brought no gain, and both acted out of panic.",
@@ -96,54 +96,54 @@
    {
     "stem": "Two exhibitors have had stands at the same trade show for ten years in a row. By unspoken agreement, they have never undercut each other to win customers. The organizer announces that this year is the last; from next year the show is canceled. Both exhibitors know this.",
     "question": "What is most likely to happen at this last show?",
-    "explain": "With no next show, undercutting today won't bring revenge next year, so the gain from undercutting no longer has a cost. Working back, the only reason left to hold prices is the one-time account, and in a one-time account undercutting pays more.",
+    "explain": "For ten years both held their prices because undercutting this year meant being undercut back next year, and the customers won weren't worth next year's price war. This year is the last; customers won by undercutting are a real gain, with no revenge next year. Only this one round's sum is left, and it brings back the old problem: whether or not the other holds, undercutting pays more. So at least one of them will do it.",
     "options": [
      {
-      "text": "Both realize it's the last show and hold their prices even more than in past years.",
+      "text": "Ten years of understanding have become a habit, so both hold their prices as before.",
       "correct": false,
-      "feedback": "Undercutting at the last show won't bring revenge, so there's no reason to hold prices more than in past years."
+      "feedback": "The understanding rested on meeting again next year: undercut this year and you get undercut back next year. With no next year, the reason holding it up is gone."
      },
      {
-      "text": "Ten years of understanding keep both holding prices as before.",
+      "text": "The two agree on prices for the last show in advance and hold them as before.",
       "correct": false,
-      "feedback": "The understanding rested on meeting again next year. With no meeting next year, the reason to hold prices is gone."
+      "feedback": "Nobody can enforce an agreed price. On the day, whatever the other does, undercutting wins you more customers, and a spoken agreement can't change that sum."
      },
      {
       "text": "At least one starts undercutting to win customers, because there's no next show at which to take revenge.",
       "correct": true,
-      "feedback": "After the last show they won't meet again, so undercutting won't be punished, and this round's account goes back to the one-time kind."
+      "feedback": "With no next show, customers won by undercutting don't have to be paid for in next year's price war, so this show's sum goes back to that of a one-time deal."
      },
      {
       "text": "The last show is no different from past years; neither side's account has changed.",
       "correct": false,
-      "feedback": "The account has changed: in past years undercutting would be punished the next year, and at the last show it won't."
+      "feedback": "The account has changed: in past years undercutting was punished the next year; at the last show nobody can punish it."
      }
     ]
    },
    {
-    "stem": "Two bookshops in the same city each decide whether to open an extra half day on Sunday. Four shop owners give four estimates of the payoffs, in units of 10,000 yuan, in this order: you open extra alone, neither opens extra, both open extra, you don't open extra but the other does.",
-    "question": "Under which estimate does opening extra pay more whatever the other does, while both opening extra is worse than neither doing so?",
-    "explain": "Two things must hold at once: when the other doesn't open extra, opening extra gets more than not opening; when the other does open extra, opening extra also gets more than not opening. And both opening extra must get less than neither opening extra.",
+    "stem": "Two bookshops in the same city each decide whether to open an extra half day on Sunday, and both are in the same position. Each set of four numbers below is one shop's payoff in four situations, in units of 10,000 yuan, in this order: you open extra and the other doesn't, neither opens extra, both open extra, you don't open extra but the other does.",
+    "question": "Under which set do both shops end up opening extra, and both earn less than if neither had?",
+    "explain": "Take the set 10, 8, 3, 0. When the other doesn't open extra, opening gets you 10 and not opening 8, so opening earns more; when the other does open, opening gets you 3 and not opening 0, so opening still earns more. So whatever the other does, you open; the other works it out the same way, both open, and each earns 30,000, less than the 80,000 each when neither does. In each of the other three sets, either there is a situation where not opening pays more, or both opening isn't worse.",
     "options": [
      {
       "text": "7, 8, 3, 0",
       "correct": false,
-      "feedback": "When the other doesn't open extra, opening extra gets you 7, less than the 8 when neither opens, so not opening pays more."
+      "feedback": "When the other doesn't open extra, opening gets you 7 and not opening gets 8, so not opening is better. Neither opening gets each 8, and they never get to both opening."
      },
      {
       "text": "10, 8, 3, 0",
       "correct": true,
-      "feedback": "When the other doesn't open extra, opening extra gets 10, more than 8; when the other does, opening extra gets 3, more than 0; and both opening extra gets each 3, less than the 8 when neither does."
+      "feedback": "Whether or not the other opens extra, opening earns you more (10 against 8, 3 against 0), and the same goes for the other. Both open, and each gets 3, less than the 8 when neither does."
      },
      {
       "text": "10, 8, 0, 3",
       "correct": false,
-      "feedback": "When the other opens extra, not opening gets you 3, more than the 0 for opening, so it isn't true that you should open extra whatever happens."
+      "feedback": "When the other opens extra, not opening gets you 3 and opening only 0, so not opening is better. With these numbers the two won't both open."
      },
      {
       "text": "10, 3, 8, 0",
       "correct": false,
-      "feedback": "Both opening extra gets each 8, more than the 3 when neither does, so they don't end up worse off together."
+      "feedback": "Both opening gets each 8, more than the 3 when neither does. Opening together is better, and nobody ends up worse off."
      }
     ]
    }

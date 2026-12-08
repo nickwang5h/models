@@ -67,7 +67,7 @@
   ],
   "questions": [
    {
-    "stem": "A retired high-school teacher has 800,000. Her monthly pension covers everyday spending. The money for medical care and old age has to come from 500,000 of it, and the other 300,000 is spare. A friend tells her about a project: suppose it has an 80% chance of making 40% in three years and a 20% chance of losing everything.",
+    "stem": "A retired high-school teacher has 800,000. Her monthly pension covers everyday spending. The money for medical care and old age has to come from 500,000 of it, and the other 300,000 is spare. A friend tells her about a project which, by his account, has an 80% chance of making 40% in three years and a 20% chance of losing everything.",
     "question": "At most, how much should she put into this project?",
     "explain": "The 500,000 is her floor for medical care and old age; if she loses it, she can't replace it. If she loses all of the 300,000 in spare money, she still has her pension and her money for medical care, and the failure stops at this project.",
     "options": [

@@ -90,29 +90,29 @@
     ]
    },
    {
-    "stem": "In peak tourist season, a vendor at the entrance to a scenic spot sells bottled water at three times the usual price. Plenty of tourists turn around and leave, and the vendor isn't worried: new tourists come every day, and most of them will only ever come once in their lives. In the same city, the vendors at a neighborhood market don't dare do this.",
-    "question": "Why can the vendor at the scenic spot price like this when the market vendors can't?",
-    "explain": "A market vendor's income depends on the same familiar customers buying day after day, so overcharging them cuts off their own livelihood. The scenic-spot vendor faces an endless stream of tourists. Losing a few of them doesn't touch tomorrow's income, so the harm never comes back to bite.",
+    "stem": "In peak tourist season, a vendor at the entrance to a scenic spot sells bottled water at three times the usual price. Plenty of tourists turn around and leave, and the vendor isn't worried. In a neighborhood market in the same city, vendors selling the same water only dare to charge the usual price. Both pay about the same for their stock.",
+    "question": "Why does the vendor at the scenic spot dare to price like this, when the market vendors don't?",
+    "explain": "A market vendor's business depends on the same neighbors buying every day; overcharge once and they remember and go elsewhere, so he'd be cutting off his own living. Tourists at the scenic spot mostly come only once: overcharge one and he leaves, but new ones come tomorrow, so the harm never comes back to the vendor. So how hard he squeezes depends on how easily the people he squeezes can be replaced: easy to replace, he squeezes hard; impossible to replace, he has to keep them going.",
     "options": [
      {
-      "text": "The tourists are new people every day, so overcharging one doesn't hurt the vendor's future business.",
+      "text": "Most tourists come only once, so overcharging one doesn't hurt his future business.",
       "correct": true,
-      "feedback": "Tourists don't come back, so the cost of losing each one he overcharges never lands on him."
+      "feedback": "Tourists who leave weren't coming back anyway, so the cost of overcharging one never lands on tomorrow's business."
      },
      {
-      "text": "Vendors at scenic spots are just greedier by nature than market vendors and like taking advantage.",
+      "text": "Vendors at scenic spots are greedier by nature, and market vendors are more decent.",
       "correct": false,
-      "feedback": "This puts it down to character; move them to the market and their behavior would change too. The question asks about the difference in their situations."
+      "feedback": "Putting it down to character hides the difference in their situations: the same man at the market would overcharge his neighbors and have no customers the next day."
      },
      {
-      "text": "The scenic-spot vendor's costs are much higher than the market's, and raising prices is the only way to cover them.",
+      "text": "Tourists are well off, so three times the price means nothing to them.",
       "correct": false,
-      "feedback": "How high the costs are doesn't explain why he isn't worried about tourists never coming back."
+      "feedback": "Plenty of tourists turn around and leave, so they do find it too expensive. The vendor isn't worried because those who leave were never coming back."
      },
      {
-      "text": "Tourists don't know local prices, so they can't tell they're being overcharged and just have to accept it.",
+      "text": "Tourists don't know local prices, so they can't tell the water is overpriced.",
       "correct": false,
-      "feedback": "The tourists can see the price; plenty of them in the question turned around and left. What's different is that the vendor doesn't need these tourists to come back."
+      "feedback": "The ones who left clearly could tell. The vendor dares to overcharge because even those who notice won't come back, so a bad name can't hurt him."
      }
     ]
    },

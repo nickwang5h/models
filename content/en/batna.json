@@ -92,27 +92,27 @@
    {
     "stem": "You own a small cleaning company and are renewing your contract with the management of an office building. The building manager has a quote from another company that is 10% lower than yours. That company has never worked on an office building like this one; switching over would mean two weeks of settling in, during which the building would have to supply its own staff for cleaning.",
     "question": "To estimate how big a price rise the building management will accept at most, what should you find out first?",
-    "explain": "The building management's floor comes from the total cost of switching: the other company's quote is 10% lower, but the extra staff and risk during the settling-in period have to be taken off. This total says more about how far the manager will go at most than your costs or how long you've worked together.",
+    "explain": "How big a rise the building will accept depends on what happens if it doesn't renew with you. Its fallback is switching to that company: the quote is 10% lower, but the first two weeks are spent settling in, and the building has to supply its own cleaning staff. Add that staffing cost to the other company's quote and you get the real cost of switching. As long as your new price is no higher than that, keeping you costs the building nothing extra, so that number is the most you can raise your price to.",
     "options": [
      {
       "text": "What your own costs plus a reasonable profit come to.",
       "correct": false,
-      "feedback": "This sets your floor, but it doesn't show how much the building management is willing to pay."
+      "feedback": "That's your floor: it decides the least you can accept. How much the building will pay depends on its fallback if it doesn't renew."
      },
      {
-      "text": "How many years you've worked together.",
+      "text": "How many years you've worked together and how well you get on.",
       "correct": false,
-      "feedback": "The years you've worked together aren't a cost the building management pays for switching, so they can't tell you how far the manager will go at most."
+      "feedback": "Getting on well may make the manager hesitate, but how far he'll go depends on how much more replacing you would cost."
      },
      {
-      "text": "If the building management switches, counting the extra costs of the settling-in period, how much more or less it spends in total than if it keeps you.",
+      "text": "What the building would spend in all by switching, counting its own staff during the settling-in weeks.",
       "correct": true,
-      "feedback": "This is the net value of the building manager's fallback; the most he'll go up to will not be more than this."
+      "feedback": "That is the real price of the building manager's fallback. As long as your quote is no higher, keeping you costs him nothing extra."
      },
      {
-      "text": "The figure that the other company's quote is 10% lower than yours.",
+      "text": "How much lower the other company's quote is than yours.",
       "correct": false,
-      "feedback": "10% lower is only the quote on paper; the staff for the settling-in period and the lost cleaning time haven't been counted, so it can't be taken as his fallback."
+      "feedback": "10% lower is just the quote; it leaves out the staff the building supplies itself during the two weeks of settling in. Looking only at it makes switching look cheaper than it is."
      }
     ]
    },

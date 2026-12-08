@@ -123,7 +123,7 @@
    {
     "stem": "You read an industry report: almost every publisher in the country uses the same typesetting format for manuscripts. Some say an early choice locked it in; others say the format has simply always been the best to use. You want to find one observation that tells the two explanations apart.",
     "question": "Which observation tells the two explanations apart?",
-    "explain": "The difference is the cost of leaving. An old publisher that moves away has to remake its templates and scripts; a newly founded publisher carries none of that. If new publishers that are free to choose don't pick it, while the old ones stay, then what keeps them is the cost, not that the format is better.",
+    "explain": "At the old publishers the two stories look the same: they all use the format, and none has ever switched. To tell them apart, you need a publisher with nothing old to carry. A newly founded house has no old manuscripts or templates, so choosing costs it nothing extra, and it will pick whatever works best. If the format really were the best, the new houses would choose it too. If they don't, while the old houses keep it, then the old houses stay because switching is too expensive.",
     "options": [
      {
       "text": "The manual for this format is very thick, and beginners take a long time to learn it.",
@@ -138,7 +138,7 @@
      {
       "text": "Newly founded publishers have no old manuscripts or old templates, and when they choose a format freely, they don't choose this one.",
       "correct": true,
-      "feedback": "New publishers aren't trapped by old supporting systems and still don't choose it, so the old publishers stay because of the cost of moving away."
+      "feedback": "New houses have no old manuscripts or templates, so they choose a format only on how well it works. If none of them choose it, the format has no edge of its own, and the old houses keep it because switching would cost too much."
      },
      {
       "text": "Two old publishers have each used this format for more than twenty years and never switched to another.",

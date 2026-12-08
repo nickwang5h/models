@@ -63,56 +63,56 @@
   ],
   "questions": [
    {
-    "stem": "A city's 12345 public-service hotline judges its staff by the share of complaints answered within 48 hours: once a complaint comes in, sending the caller any reply within 48 hours counts as meeting the target. Three months after this started, the reply rate rose from 71% to 98%, while the share of complaints actually resolved barely changed. Spot checks found that many replies were just one line: \"Received, we're working on it.\"",
-    "question": "What does the rise in the reply rate show?",
-    "explain": "The target only counts whether there was a reply, and one line saying \"Received\" meets it, so staff put their effort into the easiest step to score. Resolutions didn't increase, but the number went up. To know whether things got better, look at the resolution rate and follow-up calls to callers.",
+    "stem": "A city's 12345 public-service hotline starts judging its staff by the share of complaints answered within 48 hours: once a complaint comes in, sending the caller any reply within 48 hours counts as meeting the target, and staff with higher reply rates get bigger bonuses. Before this started, the reply rate was 71%.",
+    "question": "Three months later, what are you most likely to see?",
+    "explain": "The scheme counts only whether there was a reply within 48 hours, not whether the problem was solved. Sending \"Received, being handled\" takes seconds and still meets the target, so it becomes the easiest road to a bonus. So the reply rate will soon shoot up, but mostly with stock replies, and resolved complaints won't increase. The reply rate used to show whether the hotline was keeping up with callers; once it pays bonuses, all it records is whether staff send stock replies.",
     "options": [
      {
-      "text": "The 48-hour limit is still too long. Make it 24 hours and the reply rate will be more honest.",
+      "text": "Both the reply rate and the share of complaints resolved jump; the hotline is more efficient overall.",
       "correct": false,
-      "feedback": "With a shorter limit, a one-line \"Received\" can still go out within 24 hours, so the loophole isn't closed."
+      "feedback": "The scheme rewards only the reply. Actually resolving a complaint takes far more work and earns nothing extra, so nobody pushes harder on it, and resolutions won't rise."
      },
      {
-      "text": "Replying is the easiest step to score, so the number went up while resolved complaints did not increase.",
+      "text": "The reply rate jumps, but many replies are just one line: \"Received, being handled.\"",
       "correct": true,
-      "feedback": "One line saying \"Received\" counts as a reply, the target rewards only this step, and a flat resolution rate doesn't affect the bonus."
+      "feedback": "A one-line \"received\" takes seconds to send and counts as meeting the target. It is the easiest road to a bonus, and replies like that push the rate up."
      },
      {
-      "text": "Callers are happier with the hotline; the way resolutions are counted just hasn't been standardized yet.",
+      "text": "The reply rate can't rise: there are no extra staff to answer within 48 hours.",
       "correct": false,
-      "feedback": "There are no satisfaction figures in the question; an unchanged resolution rate means callers' problems weren't solved."
+      "feedback": "Replying within 48 hours isn't hard; one line saying \"received\" is enough. A shortage of staff won't stop the reply rate from rising."
      },
      {
-      "text": "The hotline's staffing and process run more smoothly now; the resolution rate is lagging a little and will soon catch up.",
+      "text": "The reply rate rises, and callers are clearly more satisfied.",
       "correct": false,
-      "feedback": "The spot checks in the question show the replies were just a stock phrase, and there is no sign of the resolution rate catching up."
+      "feedback": "Callers want their problem solved. A stock reply leaves the problem where it was, so they won't be any happier."
      }
     ]
    },
    {
     "stem": "You run a mobile game, and the operations team gets bonuses based on daily active users. The team launches a \"log in every day for free gems\" promotion, and a month later daily active users are up 30%. You want to know whether that 30% came from players liking the game more.",
     "question": "What should you look at first?",
-    "explain": "Free gems make players log in to collect a reward, so more daily users doesn't mean they like the game more. Look at behavior that the reward doesn't drive: for regular players from before the promotion, how long they stay and how many come back in the week after it ends. Also check how many people collect and leave.",
+    "explain": "With free gems, players only need to log in each day to collect, so daily active users go up whether or not they like the game. To tell the difference, look at something that has nothing to do with the reward: whether players who played regularly before the promotion still come back, and for how long, once it ends and there are no gems. If they return as usual, the game really is liked; if they leave once the gems stop, the 30% was just people collecting gems.",
     "options": [
      {
-      "text": "New downloads during the promotion.",
+      "text": "How many people downloaded the game each day during the promotion, and how fast new players grew.",
       "correct": false,
       "feedback": "New downloads count people coming in; they can't tell you why people already playing stayed."
      },
      {
-      "text": "Whether any accounts were counted twice in the daily active user figures.",
+      "text": "Whether any accounts were counted twice in daily active users, and how accurate the figure is.",
       "correct": false,
       "feedback": "Removing duplicates only makes the daily count accurate, and an accurate daily count is still just the number of people logging in; it can't tell you whether players like the game."
      },
      {
-      "text": "The average rise in daily active users for similar games over the same period.",
+      "text": "How much daily active users rose on average for similar games over the same period, and how the market did.",
       "correct": false,
       "feedback": "The industry's rise only reflects the wider market; it can't show whether this game's players came for the gems or for the game."
      },
      {
-      "text": "For regular players from before the promotion, how long they stay and how many come back in the week after it ends.",
+      "text": "Whether regular players still come back after the promotion ends, and for how long.",
       "correct": true,
-      "feedback": "This behavior isn't part of the bonus calculation, so nobody has gamed it. Whether people who played regularly before still come back once the rewards stop is the best sign of whether they like the game."
+      "feedback": "Once the promotion ends there are no gems to collect, so coming back and staying long can only come from liking the game; and none of this counts toward the bonus, so nobody has reason to inflate it."
      }
     ]
    },

@@ -69,27 +69,27 @@
    {
     "stem": "A drinks company makes two juices at the same price and in the same amount. Juice B is made sweeter than any natural fruit. In a blind test, people choose B more often; after drinking, they rate their \"satisfaction,\" and the two juices score the same.",
     "question": "Why is Juice B chosen more often?",
-    "explain": "Juice B pushes sweetness to a strength natural fruit can't reach, which draws a stronger choice reaction. Satisfaction is the same, which shows the extra pull didn't bring any extra benefit.",
+    "explain": "People like sweetness because in nature it means ripe fruit and calories; the preference helped our ancestors find good food. Juice B pushes sweetness to a level no fruit reaches, and instinct is still drawn by that cue, so people choose it more often in the blind test. But satisfaction after drinking is the same for both, which shows the extra sweetness only magnified the wanting and gave no extra benefit.",
     "options": [
      {
-      "text": "Juice B is better overall, so both its satisfaction and how often it's chosen should be higher.",
+      "text": "Juice B tastes better, and being chosen more often shows it gives people more satisfaction.",
       "correct": false,
-      "feedback": "The two juices got the same satisfaction score, so you can't say B is better."
+      "feedback": "Being chosen more often and satisfying more are two different things. After drinking, both scored the same; what B wins is extra wanting, not extra satisfaction."
      },
      {
-      "text": "People who choose B know more about nutrition and know that sweeter juice is better for the body.",
+      "text": "The body's instincts pick the juice that is better for it.",
       "correct": false,
-      "feedback": "Nothing in the question hints at nutrition knowledge, and the satisfaction score wasn't higher either."
+      "feedback": "Instinct likes sweetness because in nature sweetness means ripe fruit and calories. Push sweetness beyond any natural fruit and instinct is still drawn to it, but the benefit doesn't rise with it."
      },
      {
-      "text": "Juice B pushes sweetness beyond the natural range, so the reaction is stronger, but satisfaction doesn't increase.",
+      "text": "Juice B pushes sweetness beyond natural fruit, making people want it more, but satisfaction doesn't increase.",
       "correct": true,
-      "feedback": "The sweetness is turned up, the reaction gets stronger with it, and the benefit stays put."
+      "feedback": "The sweetness cue is turned up beyond anything found in nature, the instinctive reaction gets stronger with it, and the satisfaction after drinking stays put."
      },
      {
-      "text": "The people saw that everyone else chose B, so they chose B too.",
+      "text": "Juice B's sweetness comes closest to people's idea of a \"good juice\", so it's chosen more often.",
       "correct": false,
-      "feedback": "In a blind test, nobody can see what anyone else chooses."
+      "feedback": "Juice B is sweeter than any natural fruit, beyond what a good juice is normally like. People still choose it more often, so what draws them is the turned-up sweetness itself."
      }
     ]
    },

@@ -65,7 +65,7 @@
    {
     "stem": "You're running a poll for a client. You interviewed 600 people at random, and the margin of error on the support rate is about 4 percentage points either way. The client thinks that's too wide and wants it down to about 2 points either way, with the same sampling method.",
     "question": "About how many people do you need to interview?",
-    "explain": "The margin of error is inversely proportional to the square root of the sample size. To halve it, multiply the sample size by four: 600 people becomes 2,400.",
+    "explain": "The margin of error follows the square root of the number of people: multiply the sample by 4 and its square root only doubles, which halves the margin. So to go from 4 points either way to 2, the 600 people must become 2,400. Intuition says doubling the sample halves the margin, but doubling only shrinks it to about seven tenths, around 2.8 points. The further you go, the less precision each extra person buys.",
     "options": [
      {
       "text": "About 1,200: to halve the error, doubling the number of people is enough.",
@@ -119,27 +119,27 @@
    {
     "stem": "A hospital phones discharged patients and asks them to rate their recovery from 1 to 5. Only the 800 who picked up answered; the average is 4.3, with a 95% interval of 4.2 to 4.4. Nurses report that most of the people who didn't pick up have trouble getting around and are recovering slowly. The hospital director says, \"The average for all discharged patients is definitely within this range.\"",
     "question": "What is wrong with the director's claim?",
-    "explain": "The interval can only measure the sampling wobble among the people who picked up. The people who didn't pick up are different from them, so the average for everyone may fall outside the range.",
+    "explain": "The interval 4.2 to 4.4 answers one question: if you sampled again from the people who picked up, how much would the average move? The people who didn't pick up were never in the sample, so the interval says nothing about the scores they would give. The nurses say those people are mostly slow recoverers, so the average for all patients is probably below 4.2. A narrow interval only means the sampling wobbles little; it can't tell you whether the list left people out.",
     "options": [
      {
-      "text": "800 people is too few; the sample is too small, which is why the interval is this wide.",
+      "text": "800 people are too few for a reliable interval; the hospital should make more calls.",
       "correct": false,
-      "feedback": "4.2 to 4.4 is only 0.2 wide, a narrow interval. The problem is the people missing from the list, not the number of people."
+      "feedback": "The number of people isn't the problem. The interval 4.2 to 4.4 is only 0.2 wide, so the sampling is already steady; calling more people who pick up still misses the ones who don't."
      },
      {
-      "text": "The interval is too narrow; switch to the 99% calculation to widen the range.",
+      "text": "The 95% interval is too narrow; a 99% interval would be wide enough to cover everyone.",
       "correct": false,
-      "feedback": "Widened, the range still centers on the people who picked up; the ones who didn't are still not covered."
+      "feedback": "A wider interval can't fix missing people. A 99% interval is still built only from the people who answered, so those who didn't are still left out."
      },
      {
-      "text": "An average is easily dragged off by extreme low scores; use the median and work out the interval again.",
+      "text": "The average is easily dragged by extreme low scores; the interval should use the median instead.",
       "correct": false,
-      "feedback": "With the median, the people who didn't pick up still haven't answered, and the bias is still there."
+      "feedback": "Changing the statistic can't fix missing people. With the median, the people who didn't answer still haven't answered, and the bias stays."
      },
      {
-      "text": "The interval reflects only the sampling wobble among those who picked up. If those who didn't are recovering worse, the average for everyone will fall outside the range.",
+      "text": "The interval only covers the wobble from sampling, not the bias from the people who didn't pick up.",
       "correct": true,
-      "feedback": "The list itself left out one kind of patient. However narrow the interval, it only circles the people who picked up."
+      "feedback": "The interval answers \"if we sampled the people who picked up again, how much would the average move?\" The slow recoverers mostly didn't pick up, and how far they would pull the score down is something the interval can't measure."
      }
     ]
    }

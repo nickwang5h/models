@@ -65,7 +65,7 @@
    {
     "stem": "You run an online shop selling handmade leather goods. Every month you send your leather supplier a list of what you'll need next month; he holds stock for you and gives you 10% off. For the past three months you've often changed the list at short notice mid-month, and the supplier has had to rush in stock several times. His costs have gone up, and he's started to complain. You both want to keep working together.",
     "question": "What change would keep the supplier willing to hold stock for you?",
-    "explain": "The supplier holds stock because he can trust the list. Tie the discount to how far ahead the list comes and how much it changes, and price last-minute changes separately: changing the list at will then has a cost, and what the supplier puts in gets something back.",
+    "explain": "The supplier holds stock and gives you 10% off in return for a list he can count on. When you change it mid-month, he has to rush in stock, and the extra cost falls entirely on him, so the exchange stops paying for him. Tie the discount to whether you keep to the list, and charge last-minute changes separately, and you pay for your own changes. His effort is rewarded again, so he is willing to keep holding stock for you.",
     "options": [
      {
       "text": "The discount depends on how many days ahead the list comes and how much it changes, and last-minute changes are charged at a separate price.",
@@ -118,28 +118,28 @@
    },
    {
     "stem": "A packaging factory and a candy factory have worked together for a long time: the candy factory places a fixed order every month, and the packaging factory gives it priority in production. Counting what each makes after costs, over and above what it would make with another partner, the candy factory makes about 30,000 yuan more a month and the packaging factory about 10,000 yuan more. The packaging factory's owner thinks the gap is too big and proposes that each should get 20,000 yuan, or he won't renew the contract.",
-    "question": "Which view of this proposal makes sense?",
-    "explain": "Whether a partnership holds depends on whether each side does better than with its own other options; it doesn't need the two sides' extra gains to be equal. An even split isn't a condition for renewing; what needs checking is whether the packaging factory's other options have got better.",
+    "question": "For this partnership to last, does the extra money need to be split evenly?",
+    "explain": "A partnership lasts as long as each side does better than its own other option. The candy factory gains an extra 30,000 yuan a month and the packaging factory an extra 10,000 yuan, so both beat finding another partner. If the packaging factory really didn't renew, it would be the first to lose 10,000 yuan a month, so the threat may not hold up. The two figures needn't be equal; what needs checking is whether the packaging factory has found a better option, because that is what would change the sums.",
     "options": [
      {
-      "text": "They should split it evenly: the two sides' extra gains are unequal, so the partnership will fall apart sooner or later.",
+      "text": "They should split it evenly: one side gains three times as much as the other, so the partnership will fall apart sooner or later.",
       "correct": false,
-      "feedback": "Unequal extra gains don't break up a partnership; as long as each side still does better than its other options, there's reason to go on."
+      "feedback": "Unequal gains won't break it up: both sides do better than with another partner, so whoever leaves loses."
      },
      {
-      "text": "No need to split evenly: each side still does better than with another partner, so there's reason to go on; what needs checking is whether the packaging factory's other options have got better.",
+      "text": "No need to split evenly: both sides beat their other options, so whoever doesn't renew loses first.",
       "correct": true,
-      "feedback": "Both sides' sums are positive, and the numbers don't need to match; only if the packaging factory finds a better option will the sums change."
+      "feedback": "If the packaging factory doesn't renew, it is the first to lose 10,000 yuan a month. Unless it has found a better option, the threat not to renew doesn't hold up."
      },
      {
-      "text": "It needn't be split evenly, but if the candy factory orders more, the packaging factory's gain will overtake the candy factory's.",
+      "text": "They should split it evenly: half of the candy factory's extra 30,000 yuan comes from the packaging factory's priority production.",
       "correct": false,
-      "feedback": "Order size has no such fixed link to who gains more or by how much, and it isn't a condition for renewing either."
+      "feedback": "Who contributed how much is hard to pull apart, and it doesn't decide whether the partnership lasts. What keeps it going is that both sides do better than their other options."
      },
      {
       "text": "They should split it evenly: the packaging factory gaining less shows it is getting a raw deal in this partnership.",
       "correct": false,
-      "feedback": "The extra 10,000 yuan a month is what it makes over and above its other options; that's no raw deal."
+      "feedback": "The extra 10,000 yuan a month is on top of what it would make with another partner, so it is no raw deal."
      }
     ]
    }

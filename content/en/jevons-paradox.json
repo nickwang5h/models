@@ -123,12 +123,12 @@
    {
     "stem": "A city swimming pool installs efficient heating equipment, and at the same water temperature and opening hours it uses 30% less gas. Residents ask for longer winter opening hours. But the pool's yearly gas allowance equals what it actually used last year; once it's used up, the supply stops. The pool can't get more allowance, and can't switch to another kind of energy.",
     "question": "What is the most gas this pool can use in a year?",
-    "explain": "Using more because it got cheaper is only one way the total can rise; it also depends on whether the expansion can break through the limit. Here gas is effectively capped. Better efficiency can buy longer opening hours, but the year's gas use won't go above last year's.",
+    "explain": "With the new equipment, the same opening hours burn 30% less gas, so the pool can afford to open longer and use some more. But its gas allowance equals last year's use, supply stops when it runs out, and it can't switch to another fuel. So longer hours can at most use up the 30% saved, and the year's gas use is capped at last year's level. Whether better efficiency pushes total use up depends on whether there is a ceiling it can't break through; here there is.",
     "options": [
      {
-      "text": "At most 30% less, because the allowance will be reset for the new equipment.",
+      "text": "Exactly the same as last year: the longer hours are bound to use up every bit of gas saved.",
       "correct": false,
-      "feedback": "The question says the allowance equals last year's use, and it isn't lowered because of new equipment."
+      "feedback": "How much longer to open is the pool's choice, so the savings won't necessarily all be used. The allowance is only a ceiling; whether use reaches it is open."
      },
      {
       "text": "At most the same as last year; the longer hours use up what was saved.",

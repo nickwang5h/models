@@ -65,7 +65,7 @@
    {
     "stem": "You start an invitation-only beta-testing group and bring in the first 50 members. After that nobody else recruits, and each member can invite only 0.9 friends on average; the same goes for each new member.",
     "question": "In the end, about how many people will the group have in total, including the first 50?",
-    "explain": "Each round is 0.9 times the round before: 50, 45, 40.5… Each round gets smaller, and they add up to a limit: 50 divided by 0.1, about 500 people. With an average below one, the chain breaks, but the total it gathers before breaking is much bigger than the first round.",
+    "explain": "Each round is 0.9 times the one before: 50, 45, 40.5 … every round is smaller, so the chain will end. How many people in all, then? Count it another way: apart from the first 50, everyone in the group was invited by someone, and all the members together invited 0.9 times the total. So the total = 50 + 0.9 × the total, which works out to 500. If each person brings in fewer than one, the group can't keep growing; but the closer that number is to one, the more people pile up before it dies out.",
     "options": [
      {
       "text": "About 500 people: each round gets smaller, and they add up to a limit.",

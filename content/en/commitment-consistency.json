@@ -92,7 +92,7 @@
    {
     "stem": "At a subway entrance, volunteers ask passersby to sign a petition to protect a riverbank. To group A, the volunteers say \"sign and get a free tote bag\"; to group B, they mention nothing. The bags are cheap, and both groups sign voluntarily. Two weeks later everyone who signed is invited to a riverbank cleanup.",
     "question": "Which group is more likely to show up, and why?",
-    "explain": "Group B can only put their signature down to wanting to protect the riverbank themselves. Group A can put it down to the tote bag, so the signature has little pull on their later choices.",
+    "explain": "People read who they are from what they've done. Group B got nothing for signing, so looking back, the only explanation is \"I care about this river\"; when the clean-up invitation arrives two weeks later, not going would clash with that. Group A got a tote bag for signing, so they can think \"I signed for the bag\"; the signature says nothing about caring for the riverbank, and staying home feels fine. So Group B is more likely to show up.",
     "options": [
      {
       "text": "Group B: there was no gift, so signing can only count as their own wish.",
@@ -119,7 +119,7 @@
    {
     "stem": "Three months ago you announced in a group chat, in front of everyone, that you would lead a community charity sale. Now only half the expected number of people have signed up, and you notice that what you think about most is \"if I stop now, everyone will look down on me.\"",
     "question": "You want to first take this pull out of the decision and then judge whether to go ahead. Which of these does that most directly?",
-    "explain": "The pull comes from \"I said so,\" so take that out first: imagine someone is asking you today, for the first time, whether to hold it, and decide only on the current sign-ups, venue and budget.",
+    "explain": "What you think about most is \"if I stop now, everyone will look down on me,\" which shows the decision is being pulled by what you said three months ago. To judge whether to go ahead, set that aside first: imagine that today, for the first time, someone asks whether to hold the sale; you would look only at sign-ups, venue and budget. If those say it's worth holding, hold it; if not, stop. A decision made that way rests on the conditions in front of you.",
     "options": [
      {
       "text": "Post the announcement in the group chat again and say it will definitely happen.",
@@ -137,9 +137,9 @@
       "feedback": "This protects what you said. The basis for the decision is still \"I said so.\""
      },
      {
-      "text": "Imagine someone is asking you today, for the first time, whether to hold it, and decide only on the current sign-ups, venue and budget.",
+      "text": "Imagine someone is asking you today, for the first time, whether to hold it, and decide on present conditions only.",
       "correct": true,
-      "feedback": "Take \"I said so\" out of the picture and only the current conditions are left. Only then can you see whether this step is worth it."
+      "feedback": "Take \"I said so\" out of the picture and only the sign-ups, venue and budget are left; only then can you see whether the sale is worth holding."
      }
     ]
    }

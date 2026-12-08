@@ -67,29 +67,29 @@
   ],
   "questions": [
    {
-    "stem": "A call center works out its agents' bonuses from the number of calls they answer per hour; call length and whether the problem got solved don't count. A month after the new rule starts, the average call drops from 6 minutes to 3, and repeat calls about the same problems rise noticeably.",
-    "question": "Why are the agents handling calls this way?",
-    "explain": "The bonus is tied only to calls answered, so cutting each call short is the least-effort way to get paid. The repeat calls that come from unsolved problems don't affect their bonus.",
+    "stem": "A call center changes its agents' bonuses to depend on the number of calls they answer per hour; call length and whether the problem got solved don't count. Before the new rule, the average call lasted 6 minutes, and customers rarely called back about the same problem.",
+    "question": "A month after the new rule starts, what are you most likely to see?",
+    "explain": "The bonus counts only calls answered per hour, so the shorter each call, the more the agent earns. Whether the problem is solved doesn't count, so hanging up before it is solved costs the agent nothing. So calls get shorter, customers whose problems weren't solved have to call again, and repeat calls rise. The rule pays for number of calls, so that is what the agents deliver; solving the problem, which is what you wanted, is something the rule never paid for.",
     "options": [
      {
-      "text": "Shorter calls raise the number answered per hour, and that's exactly what the bonus is based on.",
+      "text": "Shorter calls, and more customers calling back about the same problem.",
       "correct": true,
-      "feedback": "The shorter each call, the more get answered in an hour, and the higher the bonus; whether the problem was solved doesn't go into the bonus."
+      "feedback": "The faster an agent hangs up, the more calls an hour and the bigger the bonus; if the problem isn't solved, the customer has to call again, which costs the agent nothing."
      },
      {
-      "text": "Customers have become impatient and say things more briefly.",
+      "text": "Calls stay the same length, and agents work overtime to answer more.",
       "correct": false,
-      "feedback": "Nothing in the question points to customers changing; what changed was the bonus rule. The shorter calls come from the agents' side."
+      "feedback": "Overtime would work, but shortening each call is less effort. The bonus counts only calls, so agents pick the easiest way first."
      },
      {
-      "text": "The agents aren't trained enough and solve problems more slowly than before, so there are more repeat calls.",
+      "text": "Shorter calls, problems solved faster, and fewer repeat calls.",
       "correct": false,
-      "feedback": "The calls got shorter, not slower; the repeat calls come from hanging up before the problem was solved."
+      "feedback": "Solving problems quickly doesn't count toward the bonus. To answer more calls, agents hang up before the problem is solved, so repeat calls only rise."
      },
      {
-      "text": "The new rule had no effect; the agents always wanted to end calls as quickly as possible.",
+      "text": "Little change: agents always wanted to get through each call quickly.",
       "correct": false,
-      "feedback": "Calls only dropped from 6 minutes to 3 after the new rule; the change came after the rule."
+      "feedback": "If they had always wanted to be quick, calls wouldn't have averaged 6 minutes. Only once the bonus changes does being fast really pay the agents."
      }
     ]
    },

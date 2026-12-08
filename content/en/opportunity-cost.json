@@ -100,7 +100,7 @@
       "feedback": "The 400 yuan is the income the job brings in. The machine would have been idle, so no other income is pushed out by it."
      },
      {
-      "text": "Nothing: the machine would have been idle this hour, and no other use is pushed out.",
+      "text": "Nothing: the machine would have sat idle this hour anyway.",
       "correct": true,
       "feedback": "No better use is taken up, so the price is zero, and the 400 yuan net is all extra."
      },
@@ -112,7 +112,7 @@
      {
       "text": "The going rental rate for the hour: that market rate is there, so it is the price.",
       "correct": false,
-      "feedback": "In the question nobody is willing to rent it, so the market rate exists only in theory. It isn't an alternative you could actually take right now."
+      "feedback": "A market rate counts as income given up only if someone would actually rent at that rate. With nobody coming to rent, that money exists only on paper and is no price at all."
      }
     ]
    },

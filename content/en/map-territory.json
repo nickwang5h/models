@@ -67,56 +67,56 @@
   ],
   "questions": [
    {
-    "stem": "You run a print shop at the entrance to a housing complex and plan next month's Saturday shifts from last year's order sheet: on Saturdays you take 300 orders on average. This spring, the tutoring school next door moved to a new campus, and you've noticed clearly fewer customers on the last three Saturdays.",
-    "question": "Before planning next month's Saturday shifts, what should you do first?",
-    "explain": "The order sheet records last year's situation. Once the tutoring school moved, a different set of people came through the door. To plan shifts, you need the actual number of orders you're taking now.",
+    "stem": "You run a print shop at the gate of a housing estate and have always scheduled Saturday staff by last year's order log: 300 orders on an average Saturday, and almost every week last year fell between 280 and 320. Lately you have heard several pieces of news.",
+    "question": "Which one should stop you from scheduling Saturdays by this log?",
+    "explain": "The order log only records how many orders came in each Saturday, not where the customers came from. For a print shop at an estate gate, many Saturday customers are students and parents from the tutoring center next door. When the center moves away, they are gone, yet the 300 orders in the log still look as clear as ever and show no change. So the thing to watch for most is a change in something the log never recorded but that holds the number up.",
     "options": [
      {
-      "text": "Count how many orders you actually took on the last few Saturdays, and plan the shifts around that number.",
+      "text": "The tutoring center next door is moving to a new campus next month.",
       "correct": true,
-      "feedback": "The real number of orders since the tutoring school moved away is the closest picture of next month's customers."
+      "feedback": "Many of your Saturday customers are students and parents printing handouts and homework. When the center moves, they go with it, and the log gives no sign of it."
      },
      {
-      "text": "Plan for 300 orders, and keep one extra person on hand just in case.",
+      "text": "Last Saturday you took 340 orders, a good deal more than usual.",
       "correct": false,
-      "feedback": "An extra person only adds a bit of insurance; the shifts are still based on last year's sheet, which no longer matches."
+      "feedback": "A few dozen extra orders on one Saturday is normal ups and downs; the 300 in the log is an average. It doesn't say the people coming in have changed."
      },
      {
-      "text": "Plan the shifts as usual for now, and adjust once next month is over and you've seen the results.",
+      "text": "Printing paper costs 10% more this year, so each order earns less.",
       "correct": false,
-      "feedback": "That spends a whole month of staff on trial and error, when what happened on three Saturdays is already visible."
+      "feedback": "The price of paper decides how much each order earns, not how many people come on Saturday. Staffing depends on how many orders there are."
      },
      {
-      "text": "Go through last year's order sheet again to make sure nothing was recorded wrong.",
+      "text": "Other shop owners say print shops across the city are doing about 10% less business this year.",
       "correct": false,
-      "feedback": "The sheet is very likely correct. What's wrong is that the neighborhood changed, and last year's numbers no longer describe the present."
+      "feedback": "Ten percent less across the city means about thirty fewer orders on your Saturdays, still inside the log's usual range. The center moving away takes a big group of customers from right outside your door."
      }
     ]
    },
    {
     "stem": "You're helping a small renovation company look at its monthly report: profit this month is 300,000 yuan, because several big jobs were just finished and their income was booked on completion. Two of those clients agreed to pay only 90 days after the final inspection. The company has to pay 250,000 yuan for materials next week and has only 80,000 yuan in cash. Holding the report, the boss says, \"We made 300,000 this month, so paying for materials is no problem.\"",
     "question": "Where does the boss's judgment go wrong?",
-    "explain": "This report counts income when a job is finished; it doesn't record when the money arrives. Using it to answer \"can we pay next week?\" uses it for the wrong thing.",
+    "explain": "The monthly profit is booked when jobs finish: once a job is done, its revenue goes in, whether or not the money has arrived. Two of the clients pay 90 days after sign-off, so that money won't be there next week. Next week the company must pay 250,000 yuan for materials, and all it has is 80,000 yuan of cash in the account. So \"we made 300,000 this month\" can't answer \"can we pay next week\": what this map of the business leaves out is exactly when the money arrives.",
     "options": [
      {
-      "text": "The materials bill is too big; push the price down first, then compare it with profit.",
+      "text": "The profit is wrong: two clients haven't paid yet, so their jobs shouldn't count in this month's profit.",
       "correct": false,
-      "feedback": "Pushing the price down saves money later; it can't tell you whether there's enough money in the account next week."
+      "feedback": "Booking revenue when a job is finished is a normal accounting rule, and the 300,000-yuan profit is right. The mistake is using profit to answer whether there will be money in hand next week."
      },
      {
-      "text": "Too many jobs finished at the same time; the report shouldn't come out monthly.",
+      "text": "After paying 250,000 yuan only 50,000 yuan of profit is left, which is too thin; they should keep more of a cushion.",
       "correct": false,
-      "feedback": "Make it quarterly and the profit figure still has no payment dates in it."
+      "feedback": "This still treats the 300,000-yuan profit as money in hand. What can really be spent next week is the 80,000 yuan of cash in the account."
      },
      {
-      "text": "The report counts income only when jobs are finished and keeps no payment dates, so it can't answer whether they can pay next week.",
+      "text": "Profit is booked when jobs finish, but the money arrives 90 days later, so next week they can pay only with the 80,000 yuan in the account.",
       "correct": true,
-      "feedback": "Two clients pay only after 90 days; the cash in the account is what to look at for next week's payment."
+      "feedback": "Profit records how much business was done this month, not when the money arrives. Paying next week depends on cash."
      },
      {
-      "text": "Profit is an estimated number and can't be trusted anyway; look only at the bank statements.",
+      "text": "One month's report is too short a view; they need the whole year's profit to judge.",
       "correct": false,
-      "feedback": "Booking profit on completion is a sensible rule, and there's nothing wrong with using it to judge how the business is doing."
+      "feedback": "A full year's profit still doesn't say when the money arrives. The problem is using profit to answer a payment question, whatever the period."
      }
     ]
    },

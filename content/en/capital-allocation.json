@@ -73,7 +73,7 @@
       "feedback": "Once its cost is taken out, A adds only 1.4 million, less than the 1.8 million from B plus C."
      },
      {
-      "text": "B and C, using all 5 million.",
+      "text": "B and C, using all 5 million, because together they add the most once the money put in is subtracted.",
       "correct": true,
       "feedback": "B adds 1.1 million and C 700,000, 1.8 million in total, the highest of all the combinations that fit."
      },
@@ -119,7 +119,7 @@
    {
     "stem": "You're a director of a testing company. After keeping enough cash for operations, the company still has 200 million yuan of spare cash and no projects worth putting more money into. Your cautious valuation is 70 to 80 yuan a share, already counting this cash; the share price is now 100 yuan, and six months ago it was 150. The finance chief suggests using the money to buy back shares at the current price, saying that after the buyback, earnings per share would rise 8%.",
     "question": "On this valuation, what does a buyback mean for shareholders who keep their shares?",
-    "explain": "A buyback spends money on shares. If the price is higher than the value, the difference is borne by the shareholders who didn't sell. Earnings per share go up only because there are fewer shares.",
+    "explain": "The company uses its spare cash to buy back shares at 100 yuan each, but each share is worth only 70 to 80 yuan. For every share it buys back, the company overpays by 20 to 30 yuan. That money belonged to all the shareholders; the sellers walk off with it, so the value behind each remaining share goes down. Earnings per share rise 8% only because there are fewer shares, which says nothing about whether the money was well spent.",
     "options": [
      {
       "text": "It's no different from a dividend: the money ends up with all the shareholders either way, just in a different form.",

@@ -69,7 +69,7 @@
    {
     "stem": "You run an online typesetting tool. Each month, 300 customers used to buy its export service at 60 yuan each, and each order cost 10 yuan to deliver. You add a new route: fill in a 15-minute questionnaire and get the same service for just 40 yuan. That month, 100 existing customers switch to the questionnaire route, and 80 new customers arrive, all also paying 40 yuan. The questionnaire system and the work of handling it cost an extra 1,000 yuan; all other costs stay the same.",
     "question": "Compared with the original plan, how much does profit change?",
-    "explain": "The 80 new customers each contribute 30 yuan, 2,400 yuan in all; the 100 existing customers each pay 20 yuan less, 2,000 yuan in all; the questionnaire costs another 1,000 yuan. Put the three together, and profit falls by 600 yuan.",
+    "explain": "The questionnaire is a gate meant to let in only people who find 60 yuan too much. The 80 newcomers are such people: each pays 40 yuan at a cost of 10, adding 30 yuan, 2,400 yuan in all. But 100 old customers who were already willing to pay 60 yuan also filled in the questionnaire, each paying 20 yuan less, 2,000 yuan in all. Take off the 1,000 yuan the questionnaire cost, and profit actually falls by 600 yuan. When the gate lets in too many customers who would have paid full price, charging two prices loses money.",
     "options": [
      {
       "text": "Up 2,400 yuan.",
@@ -96,7 +96,7 @@
    {
     "stem": "A new gym opens in an office building near your home. A 360-yuan monthly pass lets you in at any time; another monthly pass, at 180 yuan, only lets you in on weekdays from 9 a.m. to 4 p.m. No ID is checked when you sign up, and the two passes cost the same to run. Most of the office workers in the building aren't free until evening.",
     "question": "Which statement about the 180-yuan pass is right?",
-    "explain": "No ID is checked; the limit is on when you can get in. The office workers aren't free then, so they won't use it in place of the full-price pass, while people who are free in the daytime and care about money will pick it themselves. The equal costs show that the price gap comes from the buyers, not from the cost of supplying the service.",
+    "explain": "The gym wants to charge two kinds of people differently: office workers who are only free in the evening, and people who are free by day and mind the price. It checks no ID; it relies on entry hours instead. The 180-yuan pass works only during the day, so an office worker can't use it and has to buy the 360-yuan one, while people free by day who find 360 too much will choose the 180-yuan pass themselves. The two passes cost the same to run, so the gap comes from what buyers are willing to pay, and the time limit is the gate that makes them sort themselves.",
     "options": [
      {
       "text": "The two passes cost the same, so the gap only shows the gym giving up some profit; you can't tell that it is charging buyers in tiers.",
@@ -109,9 +109,9 @@
       "feedback": "The money from new customers has to be counted together with what existing full-price customers stop paying when they switch to the half-price pass."
      },
      {
-      "text": "The time limit lets people who are happy to avoid peak hours and care more about money pick the half-price pass themselves, while full-price customers still have a reason to buy the full-price pass.",
+      "text": "The time limit lets people who are free by day and mind the price pick the half-price pass themselves, while office workers still buy full price.",
       "correct": true,
-      "feedback": "The limit lets each kind of customer take what suits them: daytime users with free time pay half, busy office workers still pay full, and no ID check is needed."
+      "feedback": "No ID check is needed: buyers sort themselves by their own hours. People free during the day pay half, and office workers who are only free in the evening have to pay full price."
      },
      {
       "text": "No ID is checked, so anyone can buy the half-price pass, and the price gap will soon fall apart.",
@@ -123,27 +123,27 @@
    {
     "stem": "You and your father buy accident insurance for the same trip. The cover is exactly the same, but your premium is 80 yuan and your father's is 260 yuan. The insurer's pricing documents show that the expected claims per policy for your father's age group are 180 yuan higher than for yours, and that the two groups carry the same commission, running costs and profit markup.",
     "question": "Which explanation of the 180-yuan difference in premium is right?",
-    "explain": "The two of you get the same promise of cover, but the claims the insurer expects to pay differ, and the 180-yuan cost gap matches the 180-yuan premium gap exactly. To judge whether a price is set by what the buyer is willing to pay, you can't look only at who they are and the price tag; you also have to look at the cost of supplying it.",
+    "explain": "For the same policy, the insurer expects to pay out different amounts for the two of you: in your father's age group, each policy is expected to cost 180 yuan more in claims. The premium is exactly 180 yuan higher too, and commission, costs and profit are the same for both groups. So the whole 180 yuan is a difference in cost; no part of it is charged extra because someone is more willing to pay. To judge whether a seller charges by what each buyer will bear, first take out the difference in cost, then see how much of the gap is left.",
     "options": [
      {
-      "text": "The difference in expected claims explains the whole premium gap exactly; the facts support quoting different prices by the cost of the cover.",
+      "text": "Your father's group is expected to cost 180 yuan more in claims, exactly the premium gap, so the gap comes from different costs.",
       "correct": true,
-      "feedback": "The same terms can come with different expected claims. Here the whole price gap has a cost behind it, so the age groups can't simply be taken as charging by willingness to pay."
+      "feedback": "The same terms leave the insurer paying out different amounts. The whole 180-yuan gap comes from expected claims; no part of it is set by who is more willing to pay."
      },
      {
-      "text": "The cover is identical, so charging different premiums by age is enough to show the insurer is charging by willingness to pay.",
+      "text": "The terms are the same and only age changes the price, which shows the insurer charges what each person will bear.",
       "correct": false,
-      "feedback": "The same contract going to different kinds of people is only a starting point. The expected cost of this cover also differs; first see whether cost explains the gap, and only then talk about charging by willingness to pay."
+      "feedback": "Same terms and different prices aren't enough to go on. Your father's group is expected to cost 180 yuan more in claims, so the gap has to be explained by cost first."
      },
      {
-      "text": "Older travelers worry more about accidents and are keener to buy cover, so the premium gap mainly reflects a difference in demand.",
+      "text": "Older people fear accidents more and spend more readily, so the insurer takes the chance to charge them more.",
       "correct": false,
-      "feedback": "The difference in expected claims given in the question already explains the whole gap; there is no need to guess at a difference in demand."
+      "feedback": "This treats the gap as charging whoever will pay more. But the difference in expected claims is already 180 yuan, exactly the premium gap, so nothing is left over as an extra charge."
      },
      {
-      "text": "Younger travelers pay less, which draws more of them to buy, so the gap is mainly there to widen the customer base.",
+      "text": "The insurer deliberately keeps young people's premiums low to win more young customers.",
       "correct": false,
-      "feedback": "The question gives no data on whether low premiums bring in more young travelers. The gap rests on the expected cost of claims and has nothing to do with attracting customers."
+      "feedback": "If young people's premiums were held down on purpose, the premium gap would be bigger than the claims gap. Here the two are exactly equal, so there's no sign of a cut."
      }
     ]
    }

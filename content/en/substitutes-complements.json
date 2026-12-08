@@ -92,12 +92,12 @@
    {
     "stem": "You're going through a supermarket's sales data. With everything else unchanged, in the month after one brand of coffee beans went up 10% in price, sales of the same brand's drip-bag coffee filters fell, sales of tea bags rose, and sales of school stationery barely changed.",
     "question": "What does each of these three sets of data say about its relationship to the coffee beans?",
-    "explain": "After the coffee beans went up in price, the item people bought less of is a complement, the one they bought more of is a substitute, and the one that barely changed shows no visible link.",
+    "explain": "Look at how each item's sales follow the price of the coffee beans. The filters are only used with coffee beans: when the beans got pricier, fewer people made their own coffee, so fewer filters sold. That's a complement. Tea bags can stand in for coffee as a pick-me-up: when the beans got pricier, some people switched to tea, so more tea sold. That's a substitute. Stationery sales barely changed, which shows no visible link between it and the coffee beans.",
     "options": [
      {
-      "text": "The drip-bag filters are complements to the coffee beans, the tea bags are substitutes, and the stationery is also a complement, because they're all sold in the same supermarket.",
+      "text": "The filters are complements to the coffee beans and the tea bags are substitutes; the stationery is a substitute too, because money spent on coffee leaves less for stationery.",
       "correct": false,
-      "feedback": "Being sold in the same supermarket doesn't make a relationship; what counts is whether the amount bought changed after the coffee beans went up. Stationery barely changed, so no link can be seen."
+      "feedback": "See everything as competing for the same wallet and you'll find substitutes everywhere. But stationery sales barely changed, which shows buyers didn't move money from coffee to stationery; no link can be seen here."
      },
      {
       "text": "The drip-bag filters are substitutes for the coffee beans, the tea bags are complements, and the stationery has no visible link to the coffee beans.",
@@ -119,7 +119,7 @@
    {
     "stem": "You run a bike shop. A bike sells for 2,000 yuan, and you plan to cut it to 1,800 yuan, making 200 yuan less on each one. On average, people who buy a bike also spend 600 yuan in your shop on helmets, locks and cycling clothes. These accessories have a 30% profit margin; they can be bought at other shops too, but most people just pick them up on the spot.",
     "question": "To judge whether this price cut is worth it, which number matters most?",
-    "explain": "People who buy a bike pick up accessories along with it, so the sums for the price cut have to include this accessory profit and then compare it with the 200 yuan less made on each bike.",
+    "explain": "The price cut means 200 yuan less on each bike, and looking at bikes alone, it's easy to call it a loss. But each bike buyer also picks up 600 yuan of accessories on average, which at a 30% margin makes 180 yuan. When the bike price drops, the extra buyers take accessories home too, so that accessory profit has to be counted and set against the 200 yuan less on each bike. Bikes and accessories are bought together, so when the bike price moves, the accessory business moves with it.",
     "options": [
      {
       "text": "How much profit comes from the accessories bought along with the extra bikes sold after the price cut.",
@@ -127,19 +127,19 @@
       "feedback": "The extra buyers will also buy helmets, locks and cycling clothes, and this accessory profit has to be set against the 200 yuan less made on each bike."
      },
      {
-      "text": "The 200 yuan less made on each bike.",
+      "text": "The 200 yuan less made on each bike, the money the price cut gives away directly.",
       "correct": false,
-      "feedback": "This only counts the bike side and leaves out the profit from accessories that bike buyers pick up, so there's no way to tell whether the price cut pays."
+      "feedback": "This counts only the bike side. Bike buyers also pick up accessories, and leaving that profit out means you can't tell whether the price cut pays."
      },
      {
-      "text": "The price of the same bike at the bike shop next door.",
+      "text": "The price of the same bike next door, to see whether the cut makes you cheaper.",
       "correct": false,
-      "feedback": "That's the sum for how customers choose between the two shops. What the question compares is the money lost from the price cut and the accessory profit from the extra bikes sold."
+      "feedback": "How much cheaper you are than next door affects how many extra buyers you draw; how much you make from them still depends on the accessories they pick up."
      },
      {
-      "text": "The cost of the fabric for the cycling clothes.",
+      "text": "The bike's own profit margin after the cut, to see whether bikes alone still make money.",
       "correct": false,
-      "feedback": "The fabric cost doesn't decide how many extra buyers and how much accessory business the price cut brings, so it doesn't belong in the sums for this cut."
+      "feedback": "Look at bikes alone and the price cut will usually look like a loss. But each bike buyer also picks up 600 yuan of accessories on average, which makes 180 yuan, and that money has to be counted."
      }
     ]
    }

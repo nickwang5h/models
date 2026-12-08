@@ -69,22 +69,22 @@
    {
     "stem": "You manage a crane at a port, and a crack has been found at a weld on its arm. At the last inspection, six months ago, the crack was 3 millimeters long; this time it measures 5 millimeters. The amount of work the crane does each day and the weights it lifts haven't changed.",
     "question": "When should the next inspection be scheduled?",
-    "explain": "Each bit the crack grows makes the stress at its tip a bit bigger, so the next cycle it grows faster. With the same workload, it will grow more in the next six months than in the last six, so the inspection should be scheduled within six months.",
+    "explain": "The longer a crack, the more stress at its tip, and the further each lift pushes it. So going from 3 to 5 millimeters took six months, but from 5 millimeters on it will grow faster, more than 2 millimeters in the next six months. Wait another six months and by the next inspection it may already be dangerously long, so the inspection should come within six months.",
     "options": [
      {
       "text": "Still in six months: the workload hasn't changed, so the crack grows 2 millimeters every six months.",
       "correct": false,
-      "feedback": "This assumes the crack grows at a steady rate. The longer the crack, the faster it grows each cycle, so in the next six months it will grow more than 2 millimeters."
+      "feedback": "This assumes the crack grows at a steady rate. The longer the crack, the further each lift pushes it, so in the next six months it will grow more than 2 millimeters."
      },
      {
       "text": "Sooner than six months: the longer a crack is, the faster it grows, so the same workload will make it grow more.",
       "correct": true,
-      "feedback": "The stress at the crack's tip rises with its length, so each cycle it grows faster than the last; inspections need to be closer together."
+      "feedback": "The longer the crack, the more stress at its tip, so each lift pushes it further, and inspections need to come closer together."
      },
      {
       "text": "Put it off for a year: 5 millimeters is still short compared with the arm.",
       "correct": false,
-      "feedback": "A short crack is not the same as a safe one. It is growing faster and faster, and in a year it may have grown so far that the cross-section left can't hold."
+      "feedback": "Five millimeters looks short now, but it is growing faster and faster; in a year it may be long enough that the metal left can't hold."
      },
      {
       "text": "Wait until the crack reaches 10 millimeters before inspecting, and keep working until then.",
@@ -96,12 +96,12 @@
    {
     "stem": "Two steam boilers of the same model each run 12 hours a day, with walls of the same steel and the same thickness. Boiler A stays at the same pressure the whole time it's on; boiler B is shut down to release the pressure and brought back up to pressure once an hour. Both reach the same maximum pressure.",
     "question": "After ten years, which boiler is more likely to have fatigue cracks in the welds of its wall?",
-    "explain": "B goes up and down once an hour, more than 40,000 cycles in ten years; A goes up and down only once a day, when it's started and shut down, a little over 3,000 cycles in ten years, more than ten times fewer. In the boiler with more cycles, cracks in the welds advance further.",
+    "explain": "Fatigue cracks grow with the number of times the load tightens and eases. B goes up and is released once an hour, 12 times a day, more than 40,000 times in ten years; A does it only once a day, when it's started and shut down, a little over 3,000 times in ten years. Both reach the same maximum pressure, but B's welds are pulled back and forth more than ten times as often. Each pull pushes a crack a little further, so B's welds crack first.",
     "options": [
      {
       "text": "B: its pressure goes up and down over and over every day, so in ten years its load changes many more times.",
       "correct": true,
-      "feedback": "Each time the pressure goes up and is released, the weld goes through one cycle. More cycles mean more chances for a crack to advance."
+      "feedback": "Each time the pressure goes up and is released, the weld is pulled tight and let go once. The more times, the more chances the crack has to advance."
      },
      {
       "text": "Neither: same steel, same thickness, and both are designed with a margin over the maximum pressure.",
@@ -111,12 +111,12 @@
      {
       "text": "About the same: the running time and the maximum pressure are the same.",
       "correct": false,
-      "feedback": "The running hours and maximum pressure are the same, but the number of load changes differs by more than ten times, so their lives differ."
+      "feedback": "The running hours and maximum pressure are the same, but the number of times the welds are pulled and let go differs more than tenfold, so their lives differ."
      },
      {
       "text": "A: its wall bears the maximum pressure the whole time, for ten years.",
       "correct": false,
-      "feedback": "A's pressure goes up and down only once a day, a little over 3,000 cycles in ten years, more than ten times fewer than B."
+      "feedback": "Staying at high pressure keeps the weld taut without pulling it back and forth. A goes up and down only once a day, when it's started and shut down, a little over 3,000 times in ten years, more than ten times fewer than B."
      }
     ]
    },

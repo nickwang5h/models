@@ -116,7 +116,7 @@
      {
       "text": "He isn't skilled enough, which is why he keeps coming up with new ideas all year.",
       "correct": false,
-      "feedback": "Nothing in the question suggests he lacks skill; the way he charges already explains his motive."
+      "feedback": "Skill doesn't explain why his advice is always to switch. Each switch earns him another purchase fee, and that alone is reason enough for new ideas all year."
      }
     ]
    },
@@ -131,9 +131,9 @@
       "feedback": "The reports are still put together by his departments; however detailed, they show what he chooses to show."
      },
      {
-      "text": "Tie his bonus even more tightly to the customer loss rate.",
+      "text": "Hire an outside consulting firm to analyze it again, using the data the general manager's department provides.",
       "correct": false,
-      "feedback": "Tying it more tightly makes the motive to dress up the numbers even stronger."
+      "feedback": "A different analyst, but the data still comes from his department. If the numbers were picked over at the source, it doesn't matter who does the sums."
      },
      {
       "text": "Have the general manager sign the report, promising the numbers are true.",

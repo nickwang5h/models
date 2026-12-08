@@ -94,56 +94,56 @@
     ]
    },
    {
-    "stem": "As the concert starts, the people in the front rows stand up, and the rows behind follow one after another. Before one song is over, the whole crowd is standing to watch. Nobody sees any better than when everyone was sitting, and it's more tiring. The host announces over the speakers that everyone should sit down. Some people really do sit down, but then they can't see the stage, and after a while they stand up again.",
-    "question": "Why do the people who sat down stand up again?",
-    "explain": "When everyone else is standing, one person who sits down alone has a blocked view, worse than standing. A whole crowd standing is worse than a whole crowd sitting, yet nobody can make things better by sitting down on their own.",
+    "stem": "As the concert starts, the people in the front rows stand up, and the rows behind follow one after another. Before one song is over, the whole crowd is standing to watch. Nobody sees any better than when everyone was sitting, and it's more tiring. The host announces over the speakers: please sit down.",
+    "question": "After the announcement, what is most likely to happen?",
+    "explain": "The announcement only asks people to sit; it doesn't change the situation each person faces. When someone sits down while those around him still stand, all he sees is backs, which is worse than standing, so after a while he stands up again. Everyone does the same sum, nobody is willing to be the first to sit alone, and the crowd stays standing. Yet everyone standing sees no better than everyone sitting, and it is more tiring. Everyone sitting down together would be better, but nobody can take that step alone.",
     "options": [
      {
-      "text": "Standing makes him happier; he wants to cheer with the people next to him.",
+      "text": "People gradually sit down: everyone knows they can see just as well sitting, and it is more comfortable.",
       "correct": false,
-      "feedback": "Nothing in the question points to that. He stands back up because he can't see the stage after sitting down."
+      "feedback": "This treats \"better if we all sit\" as something each person will do on their own. If the people in front don't sit, you sit down and see only their backs."
      },
      {
-      "text": "The people around him are still standing, so if he alone sits down he sees nothing; standing is better.",
+      "text": "Some people sit down, then stand up again after a while, and soon the whole crowd is standing again.",
       "correct": true,
-      "feedback": "What everyone else is doing hasn't changed. Switching to sitting on his own only makes him worse off, so he goes back to standing."
+      "feedback": "While everyone else stands, whoever sits down alone can't see, so they stand up again. Nobody can change it alone, so the crowd stays standing."
      },
      {
-      "text": "With the whole crowd standing, everyone sees better than when everyone sits.",
+      "text": "People keep sitting and standing, switching back and forth without ever settling.",
       "correct": false,
-      "feedback": "The question says the whole crowd standing sees no better than when everyone sat. This says the opposite."
+      "feedback": "This assumes things keep swinging. Once most people stand, anyone who sits can't see, so the switching ends with everyone standing, since then nobody wants to change alone."
      },
      {
-      "text": "The people who sat down didn't hear the announcement clearly, so they stood back up.",
+      "text": "If the host repeats the announcement a few more times, everyone will end up sitting.",
       "correct": false,
-      "feedback": "In the question he heard the announcement and really did sit down. He stood up because he couldn't see once he was seated."
+      "feedback": "This assumes saying it more often changes each person's sums. As long as the people in front stand, you can't see if you sit; more announcements don't change that."
      }
     ]
    },
    {
-    "stem": "Two barbershops in a small town have both opened on Sundays for years. Someone says this arrangement has settled and neither will change it. You want the piece of information that most directly supports this claim.",
+    "stem": "Two barbershops in a small town have both opened on Sundays for years. Someone says this arrangement has settled: even with nobody enforcing it, neither gains by changing on its own. You want the piece of information that most directly supports this claim.",
     "question": "Which of these most directly supports the claim?",
-    "explain": "What matters is whether, with the other shop not changing, one shop would do better by changing alone. One shop tried closing on Sundays, its customers went across the street, and it reopened a month later. That is exactly the result of one such change made alone.",
+    "explain": "Saying an arrangement has settled means that, if the other side doesn't change, changing alone only leaves you worse off. The most direct evidence is someone who changed alone, lost out, and changed back. Last year one shop closed on Sundays, its customers went across the street, and it reopened a month later, which is exactly such a test. Customer numbers, townspeople's habits and an agreement between the owners can't tell you what changing alone would do.",
     "options": [
      {
       "text": "Last year one shop tried closing on Sundays. Its customers went across the street, and it reopened a month later.",
       "correct": true,
-      "feedback": "The other shop didn't change. This one alone switched to closing on Sundays, its customers went across the street, and a month later it switched back. That is a test of \"changing alone doesn't pay.\""
+      "feedback": "The other shop didn't change, this one closed on Sundays on its own, its customers went across the street, and it changed back a month later. That is a real test of \"changing on your own doesn't pay\"."
      },
      {
       "text": "Neither shop has seen a clear drop in Sunday customers over the years.",
       "correct": false,
-      "feedback": "Steady customer numbers only show that there is still Sunday business. They say nothing about what happens if one shop closes alone."
+      "feedback": "No drop in customers only says the Sunday trade has always been there. It doesn't answer what would happen if one shop closed on its own."
      },
      {
-      "text": "Another barbershop in town also opens on Sundays and has never changed.",
+      "text": "The two owners have privately agreed that both open on Sundays and neither may close on its own.",
       "correct": false,
-      "feedback": "What a third shop does has nothing to do with what happens when one of these two changes alone."
+      "feedback": "An arrangement held up by an agreement says nothing about what happens without one. The claim is that it holds with nobody enforcing it."
      },
      {
-      "text": "Both owners say opening on Sundays is hard work and tiring.",
+      "text": "Townspeople are used to Sunday haircuts, and nine in ten say in a survey they can't do without them.",
       "correct": false,
-      "feedback": "The hard work shows that opening on Sundays has a cost. It proves nothing about whether either would rather close on its own."
+      "feedback": "People needing Sunday haircuts shows there is Sunday business, but not what happens if one shop closes alone: customers may go across the street."
      }
     ]
    }

@@ -100,9 +100,9 @@
       "feedback": "2 million packs is next year's expected orders. The break-even line is lower: the machine pays for itself at 1.5 million packs."
      },
      {
-      "text": "600,000 packs.",
+      "text": "15 million packs.",
       "correct": false,
-      "feedback": "This number counts the saving as 0.5 yuan a pack; in the question each pack saves 0.2 yuan."
+      "feedback": "This slips a decimal place: 300,000 yuan divided by 0.2 yuan a pack is 1.5 million packs."
      },
      {
       "text": "1.5 million packs.",

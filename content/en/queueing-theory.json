@@ -122,7 +122,7 @@
     "explain": "Booking makes arrivals regular, but consultation times are uneven. After a 40-minute client, the next one has to go in late, and the time saved when an 8-minute consultation ends early can't be passed on to let later clients in sooner.",
     "options": [
      {
-      "text": "Some people wait: after a 40-minute client, the next one has to go in late, and the gaps from early finishes can't make up for it.",
+      "text": "Some will wait: after a 40-minute client, the next one goes in late.",
       "correct": true,
       "feedback": "The freed-up time stays in a slot that has already passed; later clients can't use it."
      },

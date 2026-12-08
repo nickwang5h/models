@@ -61,7 +61,7 @@
    {
     "stem": "A community center has 40 places for free home meal delivery. 100 elderly people sign up, and the staff draw lots to decide who gets them. In the end, 10 of those drawn never use it. A year later you have everyone's hospital records and want to know whether \"getting a place\" lowered the rate of hospital stays.",
     "question": "Which comparison best answers this question?",
-    "explain": "Drawing lots means the group that was drawn and the group that wasn't had no systematic difference at the start. Only by comparing by the original groups, counting the 10 who didn't use it, does that fairness hold.",
+    "explain": "Who got a place was decided by lottery, so the group that won and the group that didn't are on average alike in health, diet and temperament, and any difference in hospital stays between them can only come from the places. But once you regroup by who actually used the meals, the 10 who chose not to are moved, and they may have been healthier or frailer to begin with, so the groups are no longer alike. So compare by the lottery result, with those who didn't use their place still counted in the winning group.",
     "options": [
      {
       "text": "Compare the hospital stay rates of the 30 who used the meal delivery and the other 70.",
@@ -91,7 +91,7 @@
     "explain": "Time on the app rose only after grades dropped, which shows that at least in part, the bad grades came first and parents then had their children use it more. These records give no evidence that the app drags grades down, and no evidence that it helps either.",
     "options": [
      {
-      "text": "At least in part, grades dropped first and parents then added app time; these records can't prove the app drags grades down.",
+      "text": "At least in part, grades fell first and app use rose after, so they can't prove the app drags grades down.",
       "correct": true,
       "feedback": "Time on the app rose only after grades dropped, so at least part of the arrow points the other way."
      },

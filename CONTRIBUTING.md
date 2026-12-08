@@ -17,7 +17,7 @@
    - 写给聪明的成年中文读者：开场一读就懂，机制经得起懂行的人挑剔；
    - 事实、年份、人名和出处要可查证，不确定的说法写明有争议；
    - 不放名人引语；
-   - 题面和选项不出现模型名；错误选项的 `feedback` 第一句直接说错在哪里；
+   - 题面和选项不出现模型名；错误选项的 `feedback` 第一句直接说错在哪里；改题照 [情境题审查清单](docs/quiz-checklist.md)，并跑 `node scripts/check-quiz.mjs --notes <id>`；
    - 改了 `name`、`en` 或 `one_line`，同时改 `content/index.json` 里对应的条目。
 3. 运行 `npm test && npm run build`，确保通过。
 4. 提交 Pull Request，说明改了什么、依据是什么。

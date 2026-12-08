@@ -63,9 +63,9 @@
   ],
   "questions": [
    {
-    "stem": "On Friday afternoon, the injection molding machine (the narrowest step on the whole line) and the paint line both break down at once, and there's only one repair technician. The paint line is much faster than the molding machine, and the packing step after it has enough painted parts on hand to last two hours.",
+    "stem": "On a production line, the injection molding machine turns out 200 parts an hour, the paint line can paint 350 an hour, and packing can pack 300 an hour. On Friday afternoon, the molding machine and the paint line both break down at once, and there is only one repair technician. The packing step has enough painted parts on hand to last two hours.",
     "question": "Which should be repaired first?",
-    "explain": "The molding machine is the narrowest step on the line, and every hour it's down, the whole line produces an hour's less output, which can't be made up. The paint line is faster to begin with and has stock behind it to keep things going, so if its repair waits a while, it can catch up later.",
+    "explain": "How much the whole line turns out each hour is set by its slowest step, the molding machine, at 200 parts an hour; painting and packing are both faster. Every hour the molding machine is down, the line loses 200 parts, and no later step, however fast, can make them up. While the paint line is down, packing still has two hours of parts in stock; once repaired, it paints 150 more parts an hour than the molding machine makes, so it soon clears the backlog. So repair the molding machine first.",
     "options": [
      {
       "text": "Whichever is quicker to repair.",
@@ -75,7 +75,7 @@
      {
       "text": "The molding machine first, the paint line after.",
       "correct": true,
-      "feedback": "Every hour the molding machine is down, the line produces an hour's less output; if the paint line is repaired later, there's stock behind it, and it can still catch up."
+      "feedback": "The molding machine is the slowest, so it sets how much the whole line turns out each hour. Every hour it's down, the line loses 200 parts; the paint line can wait, because packing has parts in stock, and once repaired it's faster than the molding machine, so it catches up."
      },
      {
       "text": "In the order the breakdowns were reported.",
@@ -85,7 +85,7 @@
      {
       "text": "The paint line first, because it's closer to shipping.",
       "correct": false,
-      "feedback": "Being closer to shipping doesn't mean holding back output: the paint line is faster than the molding machine, and time lost waiting for its repair can be made up later."
+      "feedback": "Being close to shipping doesn't mean it limits output: the paint line is faster than the molding machine, and the parts it falls behind on are soon made up once it's repaired."
      }
     ]
    },

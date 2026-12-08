@@ -92,12 +92,12 @@
    {
     "stem": "The founder of a design studio led the team for ten years, and the staff obeyed him because they trusted his eye for designs. When he retired, he handed his partner's seat to his favorite protégé, and the partnership agreement spelled out the handover. The protégé issues decisions through the same process, yet the staff begin asking him to explain his reasons first for every decision.",
     "question": "Why did the staff's attitude change?",
-    "explain": "What the staff obeyed before was their belief in the founder's personal judgment. The agreement gave the protégé the position, but that belief in a person didn't pass to him along with it.",
+    "explain": "The staff used to follow the founder because they trusted his eye for designs: when he decided, everyone followed without asking why. That trust belonged to him as a person, built up over ten years of work. The rules could hand the partner's seat to his protégé, but not that trust. The protégé has no such record yet, so the staff fall back on reasons: for each decision, explain why first, and then they decide whether to follow.",
     "options": [
      {
-      "text": "The protégé has less power to reward and punish than the founder, so the staff seize the chance to bargain more.",
+      "text": "The protégé can offer less in bonuses and promotions than the founder, so the staff seize the chance to bargain.",
       "correct": false,
-      "feedback": "Nothing in the question suggests the power to reward or punish changed; what the staff want is reasons, not benefits."
+      "feedback": "Bargaining is about getting something, but the staff want reasons: they ask why about each decision and set no terms."
      },
      {
       "text": "The staff trusted the founder himself, and handing over the position can't hand over that trust.",
@@ -105,31 +105,31 @@
       "feedback": "A position can be handed over by an agreement; belief in a person can't."
      },
      {
-      "text": "The staff were really afraid of the founder, and once he was gone they weren't afraid anymore.",
+      "text": "The protégé was appointed without the staff's consent, so they feel the process was unfair.",
       "correct": false,
-      "feedback": "The question says the staff obeyed because they trusted his eye, not because they feared him."
+      "feedback": "If the staff rejected the process, they would question his right to the post; yet they still accept his decisions through the usual process and only ask for his reasons first. What they withdrew is trust in one person's judgment."
      },
      {
-      "text": "The process the protégé kept is less sensible than the founder's original one, and the staff look down on it.",
+      "text": "The staff find the protégé overbearing and are deliberately working against him.",
       "correct": false,
-      "feedback": "The question says the process hasn't changed; what changed is who issues the decisions."
+      "feedback": "Working against him would mean stalling and complaining behind his back; what the staff do is ask him for reasons. They just no longer trust first and follow after, as they did with the founder."
      }
     ]
    },
    {
     "stem": "Two community canteens raise the price of a lunch by 10% on the same day. Canteen A posts its cost sheet in advance, invites representatives of its regulars to check the books, and applies the rise equally at every counter. Canteen B simply changes its prices one morning, keeping the old price for a few longtime customers only. A month later, most of A's customers still come as usual, while outside B there are arguments every day and some customers have gone elsewhere.",
     "question": "The price rise is the same; why are the results different?",
-    "explain": "A let people see the books and speak up, and the rule was the same for everyone, so those who lost out had reason to accept it. B changed prices on the spot and favored people it knew, so the argument was no longer about 10% on the price but about by what right.",
+    "explain": "Customers at both canteens pay 10% more, so they lose out by the same amount. A posted its costs first and invited representatives to check the books, so customers knew why prices rose and had a place to speak, and the rule was the same for everyone, so people still accepted it. B changed prices on the spot and kept the old price only for people it knew, so customers saw one thing: why don't they have to pay more? The fight was no longer about 10% but about whether B had any right to set prices that way. The more people lose, the more they care how the decision was made.",
     "options": [
      {
-      "text": "B's food got worse, and customers left over the food, not the price.",
+      "text": "B kept the old price for regulars, which should win goodwill; the arguing is by a few petty people.",
       "correct": false,
-      "feedback": "The question says nothing about the food changing; the anger is about how the price was changed."
+      "feedback": "Keeping the old price for a few makes everyone else's extra 10% look like paying for the regulars. The people arguing aren't fighting over 10%; they're asking why those few don't pay more."
      },
      {
-      "text": "After A's rise, customers get a little extra in return, so losing out becomes a bargain, and they stay.",
+      "text": "A's customers come out of habit and because it's close to home, so they can't be bothered to switch.",
       "correct": false,
-      "feedback": "In the question, A's customers also pay 10% more, with nothing extra in return."
+      "feedback": "B's customers have habits and live close by too, yet some went elsewhere. The two differ in how they raised prices, not in their customers' habits."
      },
      {
       "text": "A let people check the books and speak up, with one rule for all; B changed prices on the spot and favored people it knew.",
@@ -137,9 +137,9 @@
       "feedback": "Losing out just as much, people still accept it when there's an explanation, a chance to speak and the same rule for all. When the process is unfair, the dispute turns to whether the decision-maker has the right."
      },
      {
-      "text": "A's customers aren't sensitive to price, while B's are more sensitive, so they react differently.",
+      "text": "B raised prices too suddenly and caught customers unprepared; a week's notice would have fixed it.",
       "correct": false,
-      "feedback": "The two raised prices by the same amount, and the question says nothing about differences in customers' incomes."
+      "feedback": "Notice fixes only half of it. B also kept the old price for people it knew, so with different rules for different people, someone will ask why no matter how early it's announced."
      }
     ]
    }

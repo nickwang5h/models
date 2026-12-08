@@ -65,7 +65,7 @@
    {
     "stem": "A release is due on Friday. Two developers have each changed the same module, and their code won't merge. Whichever one first changes his own work to fit the other's will spend an extra day redoing it; if neither changes, the release will slip by a whole week. Both know a week's delay is the worst outcome, yet each says, \"You change yours first, mine is fine,\" and they've been stuck for two days.",
     "question": "Both know the delay is the worst outcome, so why are they still stuck?",
-    "explain": "Whoever changes first spends an extra day for nothing while the other does nothing, so each wants to wait for the other to move. With both thinking this way, the deadline closes in while they hold out.",
+    "explain": "As soon as either one changes first, the code merges. The one who changes spends an extra day; the other does nothing. So each wants to wait for the other to move, and each thinks: he fears the week's delay too, so when he can't hold out he'll change first. With both reasoning that way, neither moves, Friday gets closer, and so does the delay both fear most.",
     "options": [
      {
       "text": "The code not merging is a technical problem and has nothing to do with how the two are calculating.",
@@ -73,9 +73,9 @@
       "feedback": "Technically, the code will merge whichever one makes the change; what's stuck is who spends the extra day."
      },
      {
-      "text": "Really, both would rather delay the release; a week's delay does them no harm.",
+      "text": "Both are just too stubborn; two other people wouldn't get stuck.",
       "correct": false,
-      "feedback": "The question says plainly that both see the delay as the worst outcome; neither wants it."
+      "feedback": "Whoever they are, the one who changes first wastes a day while the other does nothing, so each wants to wait for the other. The standoff comes from the situation, not their personalities."
      },
      {
       "text": "Each wants the other to spend the extra day, and thinks the other also fears the delay and will change first.",
@@ -83,21 +83,21 @@
       "feedback": "Both fear the delay, and precisely because both do, each takes it as a reason the other will back down first."
      },
      {
-      "text": "Neither knows how serious a week's delay is; once told, one will change first right away.",
+      "text": "They're arguing over whose code is better, and the one with better code shouldn't have to change.",
       "correct": false,
-      "feedback": "Both already understand what the delay means, so explaining it won't end the standoff."
+      "feedback": "The code merges whichever one changes, so code quality doesn't decide who goes first. What they're fighting over is who spends the extra day."
      }
     ]
    },
    {
     "stem": "A big supermarket chain and a small cookie maker are negotiating the price for renewing their contract. The supermarket says it will stop stocking the cookies unless the price comes down; the cookie maker says it will stop supplying unless the price goes up. For the supermarket, losing the supply just means one brand fewer on the shelves; for the cookie maker, it means nearly half its orders. Neither side has softened in public, and the talks have dragged on to a week before the contract runs out.",
     "question": "Before the supply is actually cut off, which side is more likely to give way first?",
-    "explain": "A crash doesn't cost them the same: for the supermarket it's one brand fewer, for the cookie maker it's nearly half its orders. The cookie maker needs to be far surer before holding firm, so it's more likely to move first.",
+    "explain": "Both sides have made threats, but if the supply is really cut off, what each loses is very different: the supermarket loses one brand from its shelves, the cookie maker nearly half its orders. The closer the contract gets to running out, the harder the cookie maker has to ask itself: if the supermarket doesn't back down, can we survive it? If not, it has to soften before the crash. So the side that would lose more in a crash usually gives way first.",
     "options": [
      {
-      "text": "Whoever made the threat to cut off first gives way first.",
+      "text": "Whoever first threatened to cut off has the upper hand, and the other side gives way first.",
       "correct": false,
-      "feedback": "Who threatened first has nothing to do with who gives way; the information in the question points to how heavy the cost of a crash is for each."
+      "feedback": "Anyone can make threats. What decides who backs down is who loses more if they actually crash; the cookie maker would lose nearly half its orders, and threatening first doesn't change that."
      },
      {
       "text": "Both equally, since both have threatened to cut off.",
@@ -105,9 +105,9 @@
       "feedback": "How many threats were made doesn't decide who goes first; a cut-off costs the two sides very different amounts."
      },
      {
-      "text": "The supermarket, because the bigger side has to look gracious.",
+      "text": "The supermarket: it has plenty of brands and doesn't need this one, so giving way costs it nothing.",
       "correct": false,
-      "feedback": "Nothing in the question is about looking gracious; what decides who moves first is how much a cut-off costs each side."
+      "feedback": "It's the other way round: not needing this brand means a crash costs it little, so it can hold out longest. The one least able to hold out is the cookie maker, which stands to lose nearly half its orders."
      },
      {
       "text": "The cookie maker, because a cut-off costs it nearly half its orders, a far heavier cost than the supermarket's.",
@@ -119,7 +119,7 @@
    {
     "stem": "At an all-staff meeting, two departments each announced in public that, on a shared training budget, \"our department won't give up a cent.\" After the meeting, both managers privately think splitting the budget in half makes the most sense, but neither wants to be the first to suggest it, for fear of being seen as the loser. You're their shared boss, and you want the budget settled this week.",
     "question": "What could you do that is most likely to get the budget settled this week?",
-    "explain": "Having taken a stand in public, whoever speaks first loses face. Have the two talk it over in private and each put forward the half-and-half plan at the same moment, and nobody loses out by speaking first; both have a way to step down.",
+    "explain": "Both said in public that they \"won't give up a cent,\" and both privately think half and half makes sense. What holds them back is that whoever proposes the split first looks like the loser. So the job is to get both to step back at once. Agree with each in private that on Wednesday each will propose splitting it in half; neither is the one who gave way first, both have a way down, and the budget is settled.",
     "options": [
      {
       "text": "Have the two debate it face to face at the next regular meeting, and announce on the spot who's right.",
@@ -132,9 +132,9 @@
       "feedback": "Both take a step back at the same moment, so neither admits defeat alone, and backing down costs less."
      },
      {
-      "text": "Do nothing and wait for the two to calm down and come to you on their own in a few weeks.",
+      "text": "Talk to both together in private: tell them splitting it in half makes the most sense, and let them work out who speaks first.",
       "correct": false,
-      "feedback": "The question wants it settled this week; waiting a few weeks misses the deadline, and nobody is made responsible for moving first."
+      "feedback": "Both already think privately that half and half makes sense; who speaks first is exactly what has them stuck. Leaving them to work it out leaves that problem untouched."
      },
      {
       "text": "Post a notice in the department group chat: if there's no plan by Friday, the whole budget is frozen.",

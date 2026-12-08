@@ -67,46 +67,46 @@
   ],
   "questions": [
    {
-    "stem": "A customer service manager sets a rule: only one process change at a time, tried for a week; if average handling time goes up, it's withdrawn. Stopping the handing-off of tickets would make new staff slower at hard problems; adding specialist training would take up that week's time for taking tickets. A small-group trial found that with both changes in place and the training finished, handling time fell by 15% and the resolution rate went up too.",
-    "question": "If the old rule for improvements stays in place, what is the most likely result?",
-    "explain": "What decides whether a plan stays is this week's handling time, and only one change is allowed at a time, so a plan that is slower in between only lives for one week. The combination of the two pays off, but every step on the way to it fails the screening.",
+    "stem": "A customer service center has an old rule for changing its process: change one thing at a time, try it for a week, and withdraw it if average handling time went up that week. There are two changes on the table: stop handing tickets off, so each agent sees a problem through to the end, and give agents specialist training. Stopping hand-offs on its own makes new agents slower on hard problems; training on its own takes up that week's time for taking tickets. A small group tried both together, and once the training was done, handling time fell by 15%.",
+    "question": "If the changes are tried one at a time under the old rule, what happens to them in the end?",
+    "explain": "The old rule only looks at whether handling time went up this week. Stopping hand-offs alone makes new agents slower on hard problems; training alone takes time away from tickets. So whichever change is tried first, that week is slower, and it is withdrawn. Only the two together are faster, but the rule never allows two changes at once, so the better combination stays out of reach. To get there, the center has to allow two changes at once, or put up with a slower week or two.",
     "options": [
      {
-      "text": "The current process can keep improving; the company doesn't need to change the rule for now and will gradually get the benefit of the combination too.",
+      "text": "Do the training first and then stop hand-offs; in that order, both will stay.",
       "correct": false,
-      "feedback": "Small improvements to the old process won't loosen the screening, and the two withdrawn changes will never be brought together."
+      "feedback": "The training week takes time away from tickets, handling time goes up, and the first step is withdrawn before the second one comes. The other order fails the same way: the week hand-offs stop is slower too."
      },
      {
-      "text": "The two changes will be withdrawn one after the other; the company keeps improving the current process but will struggle to adopt the better combination.",
+      "text": "Each change is withdrawn in its own trial week, so the better combination never gets in.",
       "correct": true,
-      "feedback": "The old rule allows only single changes and drops any plan that is slower that week. The combination pays off, but the steps in between can't pass the screening."
+      "feedback": "The old rule only asks whether this week was faster. Each change on its own is slower at first, so every step toward the combination gets withdrawn."
      },
      {
-      "text": "Each change slows handling when done alone, which shows the combination's gain comes mainly from the extra investment.",
+      "text": "Try enough rounds and one change will be faster on its own at some point, so the combination will come together sooner or later.",
       "correct": false,
-      "feedback": "They get slower when split up precisely because the two only help when they work together. Their results when split up can't overturn the result of the combined trial."
+      "feedback": "Each change is slower on its own because of what it is, not by bad luck. As long as the rule stays, every round withdraws it."
      },
      {
-      "text": "Do the specialist training first and then stop handing off tickets, and the two changes can be kept one by one under the old rule.",
+      "text": "Most of the 15% comes from the training, so training alone gets most of the benefit.",
       "correct": false,
-      "feedback": "The training itself takes up that week's time for taking tickets, so handling time still goes up and it is still withdrawn."
+      "feedback": "Training on its own only takes time away from tickets. Agents use what they learn only when they see problems through themselves, so the two changes need each other."
      }
     ]
    },
    {
     "stem": "You run an online shop. For a whole year you've fine-tuned just one thing on a product page each month, such as the title, the main image or the button wording, and kept only the version with a higher conversion rate. For the past few months the conversion rate hasn't gone up. You suspect you're stuck: the current page may not be the best, but you don't know whether a higher position exists.",
     "question": "To judge whether you're stuck on a small hilltop, which of these is the most direct evidence?",
-    "explain": "A standstill only shows there's nothing better nearby; it can't show there's nothing better farther off. To prove there is higher ground, you have to actually find it: a page that does better, from a combined change or from a different starting point.",
+    "explain": "A flat conversion rate only says that changing one thing at a time no longer finds a better version; it says nothing about changing several at once. To tell whether you are stuck on a small hilltop, you have to actually find higher ground. If a new page with the main image, title and layout all changed converts better in a trial, your current page is only the best one nearby. Changing one thing at a time can't reach it, because the versions along the way may be worse at first, and you threw them out.",
     "options": [
      {
-      "text": "Another online shop's total visitor numbers went down this year.",
+      "text": "A few regular customers looked at the current page and all said it looks fine.",
       "correct": false,
-      "feedback": "Another shop's visitor numbers have nothing to do with whether there's a better design near this page."
+      "feedback": "Customers liking the look says nothing about whether a different design would sell more. To know whether there is higher ground, you have to put a different version to the test."
      },
      {
-      "text": "A colleague in operations says people are less keen on changing pages lately than they were last year.",
+      "text": "Your conversion rate is already above the average for similar online shops.",
       "correct": false,
-      "feedback": "Keenness doesn't show that a better combination of page elements exists."
+      "feedback": "Beating the average only says you do better than others. It can't tell you whether your page would do better with several things changed at once."
      },
      {
       "text": "In a trial week, a new page with the main image, title and layout all changed at once converts better than the current version.",
@@ -121,9 +121,9 @@
     ]
    },
    {
-    "stem": "A store's staff rota is made by a program. It first makes a random rota, then swaps only two people's shifts at a time, keeping the swap whenever the total score goes up. The program has stopped, because no swap between two people gives a higher score. The engineer has rerun it five times and gotten the same result every time, but she knows the score could still be higher, and suspects a good rota needs three people's shifts moved at once.",
-    "question": "Which approach is most likely to get the program to find a higher-scoring rota?",
-    "explain": "The program stopped because no two-person swap can raise the score. Only by making each change bigger, and including moving three people at once in the search, can it get past positions that two-person swaps can't reach.",
+    "stem": "A shop's duty roster is made by a program: it drafts a roster, then swaps the shifts of two people at a time, keeping a swap whenever the total score goes up. The program has stopped, because from this roster no two-person swap raises the score. The engineer knows the score could in fact go higher.",
+    "question": "Which approach is most likely to get the program to find a higher-scoring roster?",
+    "explain": "The program stopped because from this roster no two-person swap raises the score: it is standing on a small hilltop, and everything one step away is lower. Rerunning from the same roster or adding iterations still makes only two-person swaps, so it comes back to the same top. If a better roster exists, it lies somewhere a single two-person swap can't reach. Widen each move to a three-person rotation, and the program can take longer steps, so it has a chance to get over the small rise in front of it.",
     "options": [
      {
       "text": "Cut the penalty for working consecutive shifts in the scoring function by half.",
@@ -131,9 +131,9 @@
       "feedback": "That changes the scoring, not the range of the search, and the rota you get afterwards isn't necessarily any more sensible."
      },
      {
-      "text": "Keep swapping only two people at a time, run the program a few more times, and take the highest score.",
+      "text": "Keep swapping only two people, run it a few more times from the same roster, and take the best score.",
       "correct": false,
-      "feedback": "Neither the rule nor the starting point has changed, and the result is the same every time; more runs just repeat it."
+      "feedback": "Same starting point, same rule: every run makes the same two-person swaps and stops in the same place. More runs only repeat it."
      },
      {
       "text": "Raise the number of iterations to ten times the original, with all other rules the same.",

@@ -64,55 +64,55 @@
   "questions": [
    {
     "stem": "In one city, landlords and tenants used to draw up their own lease terms: how the deposit is returned, who pays for repairs, what happens if the tenant leaves early. Every lease had to be negotiated clause by clause. Now the city has introduced a standard lease, with the common clauses fixed, and the two sides only fill in the rent, the start and end dates and the deposit. Rents and the homes themselves haven't changed.",
-    "question": "What does the standard lease most directly reduce?",
-    "explain": "The rent and the homes haven't changed. What has changed is what both sides spend on drawing up terms and haggling clause by clause for every lease, and with the clauses fixed, that cost falls sharply.",
+    "question": "After the standard lease comes out, which change is most likely?",
+    "explain": "Before, every lease meant landlord and tenant going through the deposit, repairs and early move-out clause by clause, which took time and effort and could fall through. The standard lease fixes these terms, and the two sides fill in only a few numbers, so almost all of that work disappears. Rents and homes haven't changed, but the total cost of closing a rental has fallen. So landlords who used to leave a home empty rather than negotiate a lease are now willing to rent, and more rentals get done.",
     "options": [
      {
-      "text": "What the landlord spends on materials and workers for routine repairs.",
+      "text": "Rents fall across the board, because the standard lease takes away landlords' power to set prices.",
       "correct": false,
-      "feedback": "Who pays for repairs is one clause in the lease, but how much material and labor the repairs themselves take is beyond what a standard lease controls."
+      "feedback": "The standard lease fixes terms such as how the deposit is returned and who pays for repairs; the two sides still fill in the rent themselves, so pricing power is untouched."
      },
      {
-      "text": "The time and effort both sides spend drawing up terms and negotiating clause by clause for every lease.",
+      "text": "Signing gets faster, and landlords who didn't rent out because of the hassle start renting too.",
       "correct": true,
-      "feedback": "With the common clauses fixed, both sides just fill in a few numbers, and the cost of settling terms falls sharply."
+      "feedback": "The clause-by-clause haggling is gone, so the total cost of a rental falls, and rentals that weren't worth the trouble before now go ahead."
      },
      {
-      "text": "The rent the tenant pays the landlord each month.",
+      "text": "There will be more disputes, because common terms can no longer be worked out case by case.",
       "correct": false,
-      "feedback": "The question says rents haven't changed. The standard lease changes how the contract is signed, not the rent."
+      "feedback": "The usual sticking points are written down in advance; both sides know how the deposit comes back and who pays for repairs, so there's less room for arguments afterward."
      },
      {
-      "text": "What the landlord originally paid to buy the home.",
+      "text": "Not much changes: signing a lease is a small part of renting a home.",
       "correct": false,
-      "feedback": "Buying the home happened before the renting, and a lease form can't change it."
+      "feedback": "Every lease used to be negotiated clause by clause; for first-time landlords or rentals of a few months, that work was often big enough that people didn't bother renting."
      }
     ]
    },
    {
     "stem": "You run an online shop selling phone cases and need packaging boxes for each batch. Ordering from a local box factory: you order online, the sizes are standard, and on delivery you spot-check a few. The effort of finding the factory and checking is small enough to ignore, and each box costs 1.2 yuan. Buying equipment and making them yourself: the materials and labor for each box come to 1.7 yuan, and the effort of arranging and checking is just as small. The boxes are the same quality.",
     "question": "What does this choice mainly depend on?",
-    "explain": "Finding, negotiating, checking and coordinating are small enough to ignore whether you order or make them, so transaction costs cancel out between the two, and the only difference left is the cost of making each box.",
+    "explain": "Ordering means placing an order online for a standard size and spot-checking a few, and making them yourself takes little arranging or checking either, so the work of finding, negotiating and making sure of delivery is negligible on both sides. That item cancels out, and the only thing left that differs is the cost of making a box: 1.2 yuan to order, 1.7 yuan to make, so you should order. Transaction costs decide between buying and making only when they differ a lot between the two.",
     "options": [
      {
-      "text": "The factory's price includes its profit, which counts as an extra expense, so you should make them yourself.",
+      "text": "The box maker's price includes its profit, so making boxes yourself saves that profit.",
       "correct": false,
-      "feedback": "The factory's profit is part of the product's price, not a cost of finding someone, settling terms or making sure they deliver."
+      "feedback": "The maker's profit is already inside the 1.2 yuan, while making a box yourself costs 1.7 yuan, more than the price, so there's nothing to save."
      },
      {
-      "text": "Ordering takes extra effort to negotiate and supervise, so you should make them yourself.",
+      "text": "Ordering always means dealing with outsiders, so for peace of mind, make them yourself.",
       "correct": false,
-      "feedback": "The question says the effort of finding and checking when ordering is small enough to ignore, so there's no such extra cost."
+      "feedback": "The hassle of dealing with outsiders does count, but here you just order online and spot-check a few, which takes almost no effort. That peace of mind isn't worth an extra 0.5 yuan a box."
      },
      {
-      "text": "Making them yourself avoids the risk of an outside contract, so you should make them yourself.",
+      "text": "Whether ordering or making them yourself takes less work finding, negotiating and checking.",
       "correct": false,
-      "feedback": "Ordering means standard sizes and spot-check inspection, leaving no contract risk to guard against, so making them yourself saves nothing there."
+      "feedback": "That kind of work is negligible on both sides, so it can't tell them apart. The only thing left that differs is the cost of making a box."
      },
      {
-      "text": "The cost of making each box; finding and negotiating are small either way.",
+      "text": "What each box costs: 1.2 yuan to order, 1.7 yuan to make yourself.",
       "correct": true,
-      "feedback": "Transaction costs are close to zero on both sides, so the difference comes down to the cost of making each box: 1.2 yuan against 1.7."
+      "feedback": "Transaction costs are close to zero on both sides, so the difference comes down to the cost of a box, 1.2 yuan against 1.7 yuan, and you should order."
      }
     ]
    },
@@ -122,14 +122,14 @@
     "explain": "For strangers to close a deal, each first has to find out whether the other can pay and whether they'll back out. Registration, deposits and payment before handover get all this done in advance, so when the deal is closed, nobody has to check up on or keep watch over the other side.",
     "options": [
      {
-      "text": "The extra amount buyers are willing to bid for an item.",
+      "text": "Extra income for the auction house on top of its commission, since it keeps the deposit when a buyer backs out.",
       "correct": false,
-      "feedback": "The rules govern who can bid and how the handover works after a sale; they don't directly affect how high the bids go."
+      "feedback": "Buyers backing out is rare, and keeping their deposit isn't what the rules are for. What they handle is that in every sale, the seller no longer has to check up on or chase the buyer."
      },
      {
-      "text": "What the auction house spends on setting up the room, the lighting and hiring staff.",
+      "text": "Higher prices, since people who can pay a deposit are rich and bid more freely.",
       "correct": false,
-      "feedback": "The room and the lighting have nothing to do with who the bidders are or whether they pay."
+      "feedback": "A deposit is only money held for a while and returned later; it doesn't stop anyone bidding. What it handles is whether a bidder stands by a bid once made."
      },
      {
       "text": "What buyers and sellers spend on checking that the other side is reliable and making sure they deliver.",
@@ -137,9 +137,9 @@
       "feedback": "Deposits and payment before handover let people who don't know each other close a deal with confidence, saving the checking of each person and the chasing afterward."
      },
      {
-      "text": "The cost of making the items themselves.",
+      "text": "The buyer's work in checking whether the lots are genuine, to avoid buying fakes.",
       "correct": false,
-      "feedback": "The items were finished long ago. These rules govern how the sale happens and can't change how the items were made."
+      "feedback": "These rules all deal with buyers: registering identity, paying a deposit, paying before handover. Whether a lot is genuine is a matter for experts, and the rules don't touch it."
      }
     ]
    }

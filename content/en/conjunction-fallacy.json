@@ -92,7 +92,7 @@
    {
     "stem": "You're organizing an outdoor book club meeting on Saturday. On the day, three things all have to go right: the speaker arrives on time, the borrowed projector works, and it doesn't rain. You're 80% sure of each one, and none of them affects the others.",
     "question": "About how likely is it that all three go right?",
-    "explain": "When they don't affect each other, multiply the three chances: 0.8 × 0.8 × 0.8 is about 0.51.",
+    "explain": "For all three to go well, you filter one at a time. Picture 100 such Saturdays: the speaker is on time on about 80. Of those 80, the projector also works on eight in ten, leaving about 64. Of those 64, it must also stay dry, and again only eight in ten pass, about 51. Each one alone feels safe at 80%, but all three together are only a little better than a coin toss.",
     "options": [
      {
       "text": "About 64%",
@@ -112,14 +112,14 @@
      {
       "text": "About 80%",
       "correct": false,
-      "feedback": "Each thing having the same chance doesn't mean all three together have that chance too. All of them happening together is harder than any one."
+      "feedback": "Each is 80%, but all three holding at once means multiplying, and three at once is harder than one, so the chance can only be lower."
      }
     ]
    },
    {
     "stem": "Before you travel abroad, an insurance company offers you two travel policies at the same price. One says \"death caused by a terrorist attack, pays 500,000 yuan\"; the other says \"death from any cause, pays 500,000 yuan.\"",
     "question": "Looking only at the chance of being paid, which one is worth more?",
-    "explain": "Death in a terrorist attack is just one kind of \"death from any cause.\" The cases that set off the second policy include every case that sets off the first, plus illness, accidents and everything else.",
+    "explain": "Death in a terrorist attack is just one kind of death from any cause. So whenever the first policy pays, the second pays too, and the second also pays for illness, car crashes and other far more common causes. At the same price, the second policy's chance of paying can only be bigger. The first sounds more specific and more frightening, which makes it feel more likely, but the more specific it is, the fewer cases can set it off.",
     "options": [
      {
       "text": "They're the same, since both pay 500,000 yuan.",

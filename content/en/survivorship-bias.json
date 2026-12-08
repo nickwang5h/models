@@ -90,56 +90,56 @@
     ]
    },
    {
-    "stem": "An e-bike maker spot-checks three-year-old bikes that are still in use. Their batteries hold, on average, 85% of their capacity when new. It is known that owners whose batteries lose capacity fast tend to replace their bikes sooner.",
-    "question": "For all the batteries sold in the same batch three years ago, what is the average share of capacity kept after three years likely to be?",
-    "explain": "The batteries that lost capacity fast left the pool of bikes being checked earlier, so the ones left in the sample lean toward the good ones. The average for the whole batch will be lower than the spot check shows.",
+    "stem": "An e-bike maker wants to know how much capacity the batteries it sold three years ago have left. Its staff visit owners and check the old bikes still being ridden: on average, the batteries keep 85% of their capacity when new. A third of the bikes have already been sold or replaced and can't be found; asked about it, most owners who switched said the battery no longer lasted.",
+    "question": "Counting every battery in the batch, what is the average capacity after three years likely to be?",
+    "explain": "The check can only find bikes still being ridden after three years. Owners whose batteries don't last are more likely to sell or replace their bikes early, so those bikes vanish from the check. The bikes that were checked lean toward batteries that held up, and 85% is their average. Count the missing third back in, and the average for the whole batch is below 85%.",
     "options": [
      {
-      "text": "Above 85%: owners who replace their bikes mostly want a newer model, which has little to do with the battery.",
+      "text": "About 85%: it's the same batch, all made to the same quality.",
       "correct": false,
-      "feedback": "The question already says batteries that lose capacity fast get replaced sooner, so replacing the bike is tied to how good the battery is."
+      "feedback": "They left the factory the same, but wore differently over three years. The bikes whose batteries faded fastest were replaced first, so the ones checked have already been sifted once."
      },
      {
-      "text": "Below 85%: the batteries that lost capacity fast have already been replaced, and every one checked is one that held up.",
+      "text": "Below 85%: every bike checked is one its owner still wants to ride.",
       "correct": true,
-      "feedback": "The ones that dropped out are the fast-fading ones, so the sample kept the good end, and the average for everyone is lower."
+      "feedback": "When a battery doesn't last, the owner replaces the bike, and those bikes can't be checked. The ones left to check lean toward batteries that held up, so the average for the whole batch is lower."
      },
      {
-      "text": "There's no way to tell: people replace bikes for too many reasons to say which way it goes.",
+      "text": "About 85%: seven in ten bikes were checked, a large enough sample.",
       "correct": false,
-      "feedback": "The question tells you that replacing the bike goes with fast fading, so you can tell which way it goes."
+      "feedback": "However large, the sample comes only from bikes that held up. The missing third are exactly the ones with poor batteries, and checking more bikes can't make up for that."
      },
      {
-      "text": "About 85%: the check covered the same batch of batteries, so the data stands for the batch.",
+      "text": "Above 85%: bikes that can't be found aren't in the figures, so they can't pull the average down.",
       "correct": false,
-      "feedback": "Being the same batch only means they were alike when they left the factory. The check covered bikes still in use after three years, which have already been filtered once."
+      "feedback": "Not being found only keeps them out of your figures; their batteries are still part of this batch. You're estimating the whole batch, and if they're worse, the whole is lower."
      }
     ]
    },
    {
-    "stem": "People learning to code love a particular Q&A forum, and those who learn it mostly stop coming once they find a job. You look through questions from users who signed up at least two years ago and feel that after two years of learning they are still asking basic questions.",
-    "question": "Compared with the people you looked at, what is the average skill two years on of everyone who ever signed up to the forum likely to be?",
-    "explain": "The people who learned well left once they found jobs, so those still posting two years later are the slow-progress end. The sample leans toward the weaker side, and the average for everyone is higher than what you saw.",
+    "stem": "People learning to code love to ask questions on one Q&A forum. You look through the posts of users who joined two years ago and are still posting, and find they mostly still ask basic questions. A longtime moderator tells you that of the people who joined back then, most who learned it found jobs and stopped coming.",
+    "question": "Compared with the users you looked at, how good is everyone who joined back then, on average, two years later?",
+    "explain": "The forum works like a sieve: those who learned to code found jobs and stopped coming, and those who hadn't yet stayed on to keep asking. Two years later, every post you read comes from the ones who stayed. So \"two years in and still asking basic questions\" describes the people who haven't learned it, not everyone who joined back then. Count the ones who left back in, and the average for everyone is higher than what you see.",
     "options": [
      {
-      "text": "Lower: the old users at least stuck with it, and the others probably learned even less.",
+      "text": "Worse: people still asking questions after two years at least work harder than the others.",
       "correct": false,
-      "feedback": "The ones who stuck around are exactly the ones who haven't graduated; the ones who learned well have already left. You have the direction backward."
+      "feedback": "Still asking basic questions shows they haven't learned it yet. Those who learned it went to work and no longer show up on the forum; what you see is precisely the part who haven't."
      },
      {
-      "text": "Can't tell: everyone leaves the forum for different reasons, so there's no saying which way it goes.",
+      "text": "About the same: people who joined the same year started out alike, so they should be alike two years later.",
       "correct": false,
-      "feedback": "The question tells you that leaving goes with learning, so you can tell which way it goes."
+      "feedback": "They started alike, but two years later they split: those who learned it left, those who didn't stayed. You see only the ones who stayed."
      },
      {
-      "text": "Higher: the people who learned well have left the forum, and those who remain lean toward slow progress.",
+      "text": "Better: what you see is the part who haven't learned it yet and stayed.",
       "correct": true,
-      "feedback": "The ones who left are the good end, so the sample is biased, and everyone together is better than what you saw."
+      "feedback": "Those who learned it found jobs and left, so those who stayed to keep asking lean toward slow learners. Count the ones who left back in, and the average for everyone is higher."
      },
      {
-      "text": "About the same: among people who signed up at the same time, the spread of skill doesn't change because of posting.",
+      "text": "Can't compare: if you can't see the people who left, you can't say anything.",
       "correct": false,
-      "feedback": "The question says people who learn it mostly stop coming, so posting is tied to skill, and the spread has already been filtered."
+      "feedback": "You can't see the people who left, but you know why they left: they learned it and found jobs. Once you know who was sifted out, you can tell the direction."
      }
     ]
    }

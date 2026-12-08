@@ -61,17 +61,17 @@
    {
     "stem": "You're doing a study at a fishing harbor and record how many times twelve boat owners towed each other's boats over two years. The more times owner A towed B's boat, the more times B came to tow A when A broke down. None of the several people B towed ever towed him back, and B later stopped towing them.",
     "question": "What do these records show most directly?",
-    "explain": "How often boats get towed follows past dealings: those who helped you get helped more, and those who don't come back get no more help. This is what costly help held up by later payback looks like.",
+    "explain": "The records show two things. First, the more you help me, the more I help you. Second, when B helped people who never came back for him, B stopped helping them. Together they show that whether an owner tows depends on whether the other has paid back in the past. Towing a boat costs half a day's work, and that cost is made up by the other owner towing back later; helping someone who never comes back is wasted help, so he stops.",
     "options": [
      {
-      "text": "Most of the twelve boat owners are brothers, and they tow out of family ties.",
+      "text": "B stopped towing those few because he's petty and holds grudges.",
       "correct": false,
-      "feedback": "Nothing in the question hints at family ties; the difference in the records is whether the other person came back around in the past, not how closely related they are."
+      "feedback": "Calling it a grudge just puts a label on the same fact. He stopped because his help was never returned, and help that relies on later payback stops exactly like that."
      },
      {
-      "text": "The owner who towed most won more business that way.",
+      "text": "Owners moored close together tow each other more, simply because it's handy.",
       "correct": false,
-      "feedback": "The records have no data on business; all you can see is that towing and being paid back rise and fall together."
+      "feedback": "Mooring close can explain two owners towing each other a lot, but not B: when the people he towed never came back, he stopped towing them. If it were only about convenience, he'd have gone on towing."
      },
      {
       "text": "Towing follows past dealings: those who helped you get helped more, and those who don't come back get no more help.",
@@ -114,8 +114,8 @@
    },
    {
     "stem": "You have a stall at a morning market and have agreed with the stall next door to take turns watching each other's stall: whoever needs to step away for a bit, the other keeps an eye on things. Last month he said straight out that he didn't want to watch your stall that day, and went off to take another job. This was the first time in your two years of dealings.",
-    "question": "Of these four approaches, which both makes him pay for this and leaves him a way back?",
-    "explain": "Turn him down once in kind and explain why, and he knows breaking his word has a cost; go back to taking turns once he makes it up, and he has a reason to return to cooperating as before.",
+    "question": "You want the two of you to keep watching each other's stalls. Which approach is best?",
+    "explain": "He let you down once. If you keep helping him as usual, letting you down costs him nothing, and the next time he doesn't feel like it he'll say no again. If you never speak to him again, nothing he does to make up will help, and two years of looking out for each other are over. Turn him down once and say why, and he learns that letting you down has a cost; take turns as before once he makes it up, and he learns the way back is always open. Doing to him what he does to you is what keeps the cooperation going.",
     "options": [
      {
       "text": "The next time he asks you to watch his stall, turn him down once and explain why; once he makes it up, take turns as before.",

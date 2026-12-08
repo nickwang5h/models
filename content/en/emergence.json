@@ -69,7 +69,7 @@
    {
     "stem": "The service you run has 200 clients. When a request fails, every client retries after exactly 1 second. After the server is briefly overloaded, the number of requests spikes every 1 second and drops off clearly in between. Keeping the number of clients and the number of retries the same, an engineer changes the wait before a retry to a random time between 0.5 and 1.5 seconds.",
     "question": "What change is this most likely to bring?",
-    "explain": "Each client decides when to retry based only on its failed response, yet through the shared server they fall into a collective rhythm: failing together, then retrying together. Change the waiting rule, and the shape of the overall load changes even without fewer clients or retries.",
+    "explain": "Each client follows one rule: if a request fails, wait 1 second and try again. When the server overloads, all 200 clients fail at the same moment, wait the same full second, and retry together, loading the server again, so a spike comes every second. Nobody planned this rhythm; the identical wait lined everyone up. With a random wait of 0.5 to 1.5 seconds, the retries spread out, the server can take them in batches, and the spikes shrink markedly.",
     "options": [
      {
       "text": "The spikes get even worse, because some clients retry sooner than before.",
@@ -84,7 +84,7 @@
      {
       "text": "The spikes stay about the same, since neither the number of clients nor the number of retries went down.",
       "correct": false,
-      "feedback": "How high the spikes are depends on when requests arrive. The same total doesn't mean the same arrival times."
+      "feedback": "How high the spikes are depends on when requests arrive. The total is the same, but the random wait scatters the arrival times."
      },
      {
       "text": "The spikes get clearly weaker, because requests after a failure no longer pile up at the same moment.",
@@ -96,7 +96,7 @@
    {
     "stem": "Four roommates share the milk in the kitchen. Whoever sees fewer than two cartons in the fridge orders four, delivered the next day; after ordering, nobody tells anyone else. Each time the milk is about to run out, several people often order separately, the fridge then gets crammed full, and some of the milk goes past its date. All four say they only wanted to avoid running out.",
     "question": "Which small experiment directly tests whether the problem is that nobody can see the others' orders when ordering?",
-    "explain": "Each person is trying to avoid running out, but together they keep ending up with too much. One person's order never enters the others' judgment. Adding the amount still on its way into the basis for restocking changes the link between their actions.",
+    "explain": "Ordering when there are fewer than two cartons is a sensible rule. But nobody mentions their order, so the next person to open the fridge still sees fewer than two and orders again. Several orders arrive together, the fridge overflows, and what can't be drunk expires. The trouble is that one person's order is invisible to everyone else. Write each order on the fridge door, have everyone count it when restocking, and change nothing else; if less milk expires, that proves this was the problem.",
     "options": [
      {
       "text": "Lower the restocking threshold to when only one carton is left, then see whether less milk expires.",
@@ -104,7 +104,7 @@
       "feedback": "Several people still see the same low stock and each places an order; they just order a few days later."
      },
      {
-      "text": "Put an on-order list on the fridge door. Whoever orders writes it down, and everyone restocks based on milk in the fridge plus milk on order. Then see whether less milk expires.",
+      "text": "Put a list on the fridge door; whoever orders writes it down, and restocking counts milk still on its way.",
       "correct": true,
       "feedback": "The number of people, the threshold and the size of each order all stay the same; only one person's order now enters the others' judgment, so any change can only come from that."
      },
@@ -123,7 +123,7 @@
    {
     "stem": "Six funds sell the same stock on the same day. The day before, head office sent all of them an order to cut their holdings, stating exactly how much each fund should sell and on what date. Someone says this was the result of the fund managers watching each other and following each other in selling.",
     "question": "Where should you look first for the cause of this selling in sync?",
-    "explain": "The single order from head office directly set the overall action, so trace the cause through the order first. To put any extra pattern in how it was carried out down to local interaction, you'd first have to show how the managers watched and influenced each other.",
+    "explain": "Emergence means no one coordinates: each person acts on small local rules, and the whole still takes on a single shape. Here someone did coordinate: head office sent an order the day before, stating how much to sell and on which day. Six funds following that order will sell on the same day without the managers watching each other. So first find out why the order said what it said; to claim the managers followed each other, you'd first have to show how they saw each other and how that swayed them.",
     "options": [
      {
       "text": "The single order from head office; first find out why it said what it said.",
@@ -133,7 +133,7 @@
      {
       "text": "The managers' views were pooled and converged, and the order just recorded that result.",
       "correct": false,
-      "feedback": "Nothing in the question suggests any views were pooled. That the order was sent is the known fact."
+      "feedback": "The order set the share and the date the day before; following it is enough to produce the sync, with no need for views to be pooled and converge first."
      },
      {
       "text": "Selling so much in sync shows the managers are already strongly reinforcing each other.",
@@ -141,9 +141,9 @@
       "feedback": "Head office set the date, so the order is what produced the sync. It can't count as evidence of the managers reinforcing each other."
      },
      {
-      "text": "The six managers following each other, since each of them carried out the sale separately.",
+      "text": "The managers watching one another: once one sold, the rest followed.",
       "correct": false,
-      "feedback": "The six funds carried out the same order. How many people carried it out doesn't change the fact that the decision came from head office."
+      "feedback": "This takes selling on the same day as proof that they followed one another. The order had set the share and the date the day before, so following it already makes them sell on the same day, with nobody watching anybody."
      }
     ]
    }

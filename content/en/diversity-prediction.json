@@ -92,7 +92,7 @@
    {
     "stem": "Your review panel judges whether each application passes. Each reviewer decides independently and is right 45% of the time. Right now there are 3 reviewers and the majority decides, so the panel is right about 42.5% of the time. Your manager proposes growing the panel to 9.",
     "question": "With 9 reviewers, what happens to the chance the panel judges correctly?",
-    "explain": "Each person is right less than half the time, so the more people vote, the more reliably the majority lands on the wrong side. With 9 people the panel is right about 38% of the time.",
+    "explain": "Each reviewer is a little more likely to be wrong than right. With few people, a few lucky right votes can still make the majority right; with more people there's less room for luck, the votes settle closer to \"more wrong than right\", and the majority lands ever more firmly on the wrong side. So with 9 people the panel is right about 38% of the time, lower than 42.5% with 3. More people only magnify each person's lean; if the lean is toward wrong, more people are wrong more reliably.",
     "options": [
      {
       "text": "It falls: each person already leans toward the wrong answer, and the more people, the more firmly the majority sits on the wrong side.",

@@ -97,7 +97,7 @@
      {
       "text": "Yes: with a fair split, both would be happier.",
       "correct": false,
-      "feedback": "With a fair split A gets less, so A is worse off; the question says both are happier the more money they get."
+      "feedback": "Split it evenly and A drops from 90,000 to 50,000 yuan, so he is worse off. A fairer split doesn't make everyone better off."
      },
      {
       "text": "Yes: move 40,000 yuan from A to B. B is better off, and A losing a bit doesn't matter much.",
@@ -112,7 +112,7 @@
      {
       "text": "Can't tell: you'd first need to know how much each of them values money.",
       "correct": false,
-      "feedback": "The question already says both are happier the more money they get. However much each values it, the total is still fixed."
+      "feedback": "How much each values money only affects who is happier by how much. Both are better off with more, so one more yuan for one is one less for the other, and someone ends up worse off."
      }
     ]
    },

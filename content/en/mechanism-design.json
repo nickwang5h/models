@@ -69,27 +69,27 @@
    {
     "stem": "A school rents out a classroom each month to one of two clubs. Each club writes down the monthly rent it's willing to pay; the one that writes more gets the room and pays the number the other club wrote. You're in charge of one of the clubs. The room is truly worth 900 yuan to you, and you've heard the other club will probably write 600.",
     "question": "What should you write?",
-    "explain": "Under these rules, the number you write only decides whether you win; what you pay is set by the other club's number. Write your true value, and you win every time you should, while what you pay isn't affected by your own number.",
+    "explain": "Under this rule, the number you write only decides whether you win; what you pay if you win is set by the other club's number. So writing lower saves no money; it only makes you lose a good deal when the other club writes more than you but less than 900. Writing higher makes you win a room you overpay for when they write more than 900. Write the true 900 yuan, and you win every time you should and never when you shouldn't, without having to guess what they will write.",
     "options": [
      {
-      "text": "900 yuan",
+      "text": "Write 900 yuan, what the room is really worth to you.",
       "correct": true,
-      "feedback": "If the other club writes less than 900, you win and pay their number, the same result as writing anything lower. If they write more, you lose, and you shouldn't have won anyway."
+      "feedback": "What you write only decides whether you win; what you pay depends on the other club. If they write less than 900, you win and pay their number; if they write more, you lose, at a price you shouldn't pay anyway."
      },
      {
-      "text": "650 yuan",
+      "text": "Write 650 yuan, a little above the 600 you heard about, so you pay less if you win.",
       "correct": false,
-      "feedback": "If the other club actually writes 700, you lose, when writing the truth would have won you the room at 700 and left you 200 ahead."
+      "feedback": "If they actually write 700, you lose. Had you written 900, you could have had the room for 700 and come out 200 yuan ahead."
      },
      {
-      "text": "1,000 yuan",
+      "text": "Write 1,000 yuan, a bit high, to be sure of getting the room.",
       "correct": false,
-      "feedback": "If the other club writes 950, you win the room but pay 950, which is 50 more than its true worth of 900, a loss of 50."
+      "feedback": "If they write 950, you win but pay 950 yuan, 50 yuan more than the room is worth to you."
      },
      {
-      "text": "601 yuan",
+      "text": "Write 800 yuan, a bit below the room's worth, so you save 100 yuan if you win.",
       "correct": false,
-      "feedback": "That's only one yuan above the 600 you heard. If the other club actually writes 700, you lose, when writing the truth would have won it at 700 and left you 200 ahead."
+      "feedback": "Writing low saves nothing: when you win, you pay the other club's number, whatever you wrote. Writing 800 only adds one outcome: they write 850, and you lose a room you could have had for 850 yuan and still come out 50 yuan ahead."
      }
     ]
    },

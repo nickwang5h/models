@@ -69,7 +69,7 @@
    {
     "stem": "A colleague is walking you through a new plan for the refund process, and you want to judge whether he has really got it to hang together.",
     "question": "Which sign best shows that one of his steps doesn't hang together?",
-    "explain": "If, when asked \"why,\" he can only go back to the definition, he holds only the conclusion, not the process that links this step to the one before.",
+    "explain": "Getting a step across means being able to say how it follows from the one before. When you ask \"why does this happen\", you are asking for exactly that link. If he can't give the link and can only read the definition out again, he memorized this step. Pauses, new examples or the amount of jargon can't show this; only a follow-up question brings it out.",
     "options": [
      {
       "text": "Asked \"why does this step happen,\" he reads out the earlier definition again.",
@@ -96,27 +96,27 @@
    {
     "stem": "You're explaining to a friend that when the heating is on in winter, the amount of water in the air in the room doesn't drop, yet people feel the air is drier. When you get to \"the temperature rises, so the relative humidity falls,\" your friend asks: \"The water hasn't changed, so why does the humidity fall?\" You realize you only remember this conclusion.",
     "question": "What's the best thing to do next to fill this gap?",
-    "explain": "What got stuck is one specific step, so the fix is to look that step up and explain it again in your own words.",
+    "explain": "Your friend got stuck at exactly the step where you remember the conclusion but can't give the reason. To fill it, you need to know that relative humidity compares the water in the air with the most water the air can hold at that temperature. When the temperature rises, the air can hold more water, so the same amount of water is a smaller share of it, and the air feels dry. Once you can explain this step in your own words, the gap is filled; skipping it, switching comparisons or reading out a definition all leave the gap there.",
     "options": [
      {
-      "text": "Tell him \"it just gets drier, that's all,\" and without stopping, carry on with the rest.",
+      "text": "Say it's common knowledge, so he should just remember the conclusion, and carry on with the rest.",
       "correct": false,
-      "feedback": "Skipping this step leaves the gap as it was, and your friend still has no answer."
+      "feedback": "Skip the step and the gap stays exactly where it was, and your friend's question goes unanswered."
      },
      {
-      "text": "Switch to a more vivid comparison and use it to cover the step, without answering directly.",
+      "text": "Switch to a more vivid comparison to get past the step without answering it directly.",
       "correct": false,
       "feedback": "A comparison is just new wrapping. You still can't say why the humidity falls, and your friend's next question will get you stuck again."
      },
      {
-      "text": "Memorize the first half a few more times, so the lead-up to where you got stuck sounds smoother.",
+      "text": "Look up the textbook definition of \"relative humidity\" and read it to him word for word.",
       "correct": false,
-      "feedback": "The first half was already smooth; memorizing it more won't fill in the step where you got stuck."
+      "feedback": "You could recite the definition already, and reciting it still doesn't explain why humidity falls when the water stays the same. Reading out a definition is exactly what not understanding looks like."
      },
      {
-      "text": "Note this step, look up how temperature and relative humidity are linked, and explain this step again in your own words.",
+      "text": "Find out how temperature changes relative humidity, then explain the step again in your own words.",
       "correct": true,
-      "feedback": "The gap is at the step \"how temperature changes relative humidity\"; only by looking it up and explaining it again do you turn the gap into understanding."
+      "feedback": "The gap is the step \"how temperature changes relative humidity\". Find that out and say it in your own words, and the gap is filled."
      }
     ]
    },

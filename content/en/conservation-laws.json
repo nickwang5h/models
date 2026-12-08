@@ -65,7 +65,7 @@
    {
     "stem": "You put an iron nail weighing 100.0 grams on the windowsill, and a month later it is covered in red rust. You weigh it before wiping off the loose flakes of rust, and it reads 103.2 grams.",
     "question": "What are the extra 3.2 grams most likely to be?",
-    "explain": "Rust is a new substance made when iron combines with something else; the added mass comes from the outside substance it took in.",
+    "explain": "Mass doesn't appear from nowhere, so if the nail gained 3.2 grams, something came onto it from outside. When iron rusts, it combines with oxygen and water vapor from the air to form red rust; that oxygen and water used to be in the air and are now part of the rust, so the nail gets heavier. Seal the nail in a jar and weigh the jar and all, and the total wouldn't change by a gram: what the nail gained is exactly what the air in the jar lost.",
     "options": [
      {
       "text": "The scale got damp and went wrong; the extra weight has nothing to do with the nail.",
@@ -92,7 +92,7 @@
    {
     "stem": "Last month a housing complex's main water meter ran 5,000 tons, while the meters of all the homes added up to 4,600 tons. The property manager says water can't vanish into thin air, not a drop of it, so the missing 400 tons must be somewhere.",
     "question": "To find these 400 tons, what should be done first?",
-    "explain": "The total amount of water can't vanish. The gap can only come from some exit after the main meter and before the home meters, or from the home meters themselves reading low. What you're looking for is an exit, not someone to blame.",
+    "explain": "Water doesn't vanish: if the main meter recorded 5,000 tonnes coming in, 5,000 tonnes went out somewhere. The household meters add up to 4,600 tonnes, so the other 400 tonnes left through an outlet the household meters don't see: a leaking pipe, unmetered taps for the gardens and cleaning, or a meter that reads wrong. Put meters on each section, along the main, the building branches and the homes, and the section where more goes in than comes out is where the outlet is.",
     "options": [
      {
       "text": "Put meters on each section, along the main pipe, the branch pipes to each building, and on to each home, and find which section the gap falls in.",
@@ -102,7 +102,7 @@
      {
       "text": "Decide that the main meter reads too high, and just replace it.",
       "correct": false,
-      "feedback": "No evidence points to the main meter. Replacing it doesn't explain the gap, and it may leave the real exit where it is."
+      "feedback": "A new meter rules out only one possibility. If the gap comes from a leak, the new meter will still be 400 tonnes over; metering section by section shows both whether a meter is off and where water is escaping."
      },
      {
       "text": "Split the 400 tons evenly by number of homes and add it to each home's bill.",
@@ -110,9 +110,9 @@
       "feedback": "Splitting it just wipes out the gap; you still don't know where the water went, and residents who didn't use more water end up paying more."
      },
      {
-      "text": "Decide that water in the pipes naturally evaporates, so the gap needn't be chased.",
+      "text": "Estimate how much each household should use from how many people live there, and find the biggest users.",
       "correct": false,
-      "feedback": "400 tons of water won't evaporate from closed pipes; this is using an exit that doesn't exist to close the case."
+      "feedback": "What each household used is already on its own meter; however much they used, it is all inside the 4,600 tonnes. The missing 400 tonnes went out somewhere without a meter, and that outlet is what you need to find."
      }
     ]
    },

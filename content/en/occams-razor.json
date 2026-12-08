@@ -75,7 +75,7 @@
      {
       "text": "The rule holds; foreign money coming in that day just canceled it out",
       "correct": false,
-      "feedback": "There's no record of any foreign money coming in; this line was added only to rescue the rule and explains nothing else."
+      "feedback": "This line was added only to rescue this one failure and is of no use on any other day. Believing it means believing one more thing that exists only to save face."
      },
      {
       "text": "Believe each half way, and look at both again next month",

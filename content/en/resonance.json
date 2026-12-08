@@ -61,7 +61,7 @@
    {
     "stem": "A gym is on the second floor. When someone steps on the floor, it vibrates back and forth at 2 times a second. The office downstairs hums and shakes every time there's an aerobics class. The class music runs at 120 beats a minute, and everyone jumps once on each beat. The instructor switches to music at 150 beats a minute, with the same number of people jumping just as hard.",
     "question": "After the music changes, what is the shaking in the office downstairs most likely to do?",
-    "explain": "After the change, the beat of the jumps moves away from the floor's own beat. Each jump no longer adds to the momentum of the last, so the shaking can't build up.",
+    "explain": "Stepped on once, the floor sways back and forth 2 times a second. The old music had 120 beats a minute, exactly 2 jumps a second, so every jump landed just as the floor swung back and pushed along with the last one, and the shaking built up and up. At 150 beats a minute there are 2.5 jumps a second, and the jumps fall out of step with the floor: some push with it, some push against it, they cancel out, and the shaking can't build. The number of people and the force are the same; only whether the beats line up has changed.",
     "options": [
      {
       "text": "Stay about the same: the number of people and how hard they jump haven't changed, so the floor gets the same push.",
@@ -81,14 +81,14 @@
      {
       "text": "Get worse: the beat is faster, so there are more steps in the same time.",
       "correct": false,
-      "feedback": "A faster beat doesn't mean more builds up. Each jump has to add to the floor's momentum for it to build; once the beat moves away from the floor's own beat, it builds up less."
+      "feedback": "There are more jumps, but a jump only builds the shaking when it lands with the floor's swing. Once the beat leaves the floor's own, the extra jumps cancel each other out, and the shaking gets smaller."
      }
     ]
    },
    {
     "stem": "A lab has two covers of the same shape, one of thin sheet metal and one of thick rubber. Each one's own back-and-forth beat falls within the speed range of a fan. Tap them once, and the metal cover rings for a long time before it stops, while the rubber one goes \"thud\" and is silent. The fan's speed is swept slowly from low to high, and each turn gives the covers the same push.",
-    "question": "Once the speed moves away from a cover's own setting, which cover's hum drops off faster?",
-    "explain": "The metal cover loses little energy, so energy stays stored in it for a long time, and it can only be pushed in when the beat lines up almost exactly. Move the speed slightly off, and the response clearly falls back.",
+    "question": "The fan's speed slowly sweeps past each cover's own beat. Once the speed is a little off, which cover's hum drops off faster?",
+    "explain": "The metal cover rings for a long time after one tap, which means it loses almost no energy, and the effect of one push lasts many cycles. So its hum is built up a little at a time over many pushes, as long as each push lands at the right moment. With the speed slightly off, each push comes a little late, and after a dozen cycles the pushes go from helping to fighting, so the hum drops sharply. The rubber cover stops with a single thud: each push's energy is soon gone, so only the last one or two pushes count, and a slightly wrong speed hardly matters, so its hum drops off slowly.",
     "options": [
      {
       "text": "The rubber cover: soft things are easier to throw off.",
@@ -115,7 +115,7 @@
    {
     "stem": "You're driving, and the steering wheel shakes worst at 100 km/h; at 80 and 120 km/h it's smooth. The mechanic says the front wheels weren't balanced, so each turn of a wheel gives the steering a jolt.",
     "question": "Why has the steering wheel stopped shaking at 120 km/h?",
-    "explain": "As the car speeds up, each turn of the wheel jolts harder, but the beat of the jolts is now faster than the steering system's own beat. It's being pushed too fast to keep up.",
+    "explain": "The wheel gives a jolt once every turn, so the faster the car, the more often it jolts. At 100 km/h the jolts come at exactly the beat at which the steering system itself sways, so each one pushes along with the last, and the steering wheel shakes hardest. Go faster and each jolt is stronger, but the beat is now faster than the steering system's; the pushes come too fast to join its swing, some even push against it, and the shaking settles down.",
     "options": [
      {
       "text": "The beat of the jolts is faster than the steering system's own beat, and it can't keep up.",
@@ -130,7 +130,7 @@
      {
       "text": "The tires heat up at high speed, and the imbalance goes away by itself.",
       "correct": false,
-      "feedback": "Heat doesn't put back the missing balance weight, and nothing in the question suggests it does."
+      "feedback": "Heat doesn't add back the missing balance weight, so the jolts are still there. The wheel stops shaking because the beat of the jolts no longer matches the steering system."
      },
      {
       "text": "At higher speed, the jolt from the wheels gets weaker.",

@@ -69,12 +69,12 @@
    {
     "stem": "Two coworkers of the same age sign up for the same training camp, with the same plan. A sleeps normally and is fitter after three weeks. B has been working late day after day and sleeps only four or five hours a night; after three weeks he keeps catching colds, and his results are worse than before the camp.",
     "question": "Why didn't B improve?",
-    "explain": "Repair takes resources, and lack of sleep cut B's ability to repair. The same plan falls in the helpful stretch for A, but for B it has already passed the point that repair can keep up with.",
+    "explain": "Training makes you stronger in two steps: it causes a little damage, and during rest the body repairs it stronger than before. A sleeps enough, so after each session he repairs the damage and a bit more, and he improves. B sleeps only four or five hours a night, so repair can't keep up; the damage from the same plan piles up day after day, and he keeps catching colds and gets worse. The same amount is a stimulus for A and already too much for B: whether a dose is right depends on how much that person can repair right now.",
     "options": [
      {
-      "text": "B is just naturally in poor shape and won't respond to any amount of training; he shouldn't have signed up.",
+      "text": "B was too worn out from overtime to bother, and didn't actually finish the training plan.",
       "correct": false,
-      "feedback": "Nothing in the question says B is in poor shape. His sleep was squeezed, so his conditions changed; that doesn't mean he won't respond to any amount."
+      "feedback": "Even if he slacked off, training less would only mean improving less; it wouldn't make him keep catching colds and get worse. Getting worse shows the damage outran the repair."
      },
      {
       "text": "Lack of sleep cut B's ability to repair, so the same amount is already too much for him.",
@@ -94,9 +94,9 @@
     ]
    },
    {
-    "stem": "A lab adds a disinfectant to yeast cultures at four concentrations and counts the yeast a day later. With the control group, which got no disinfectant, set at 100: the very dilute group is at 122, the medium group at 97, and the concentrated group at 9.",
-    "question": "What do these four sets of numbers most directly show?",
-    "explain": "The very dilute group is above the control and the concentrated group far below it: for the same substance, as the concentration rises, its effect on yeast turns from helping growth to holding it back.",
+    "stem": "A lab adds a disinfectant to yeast cultures at three concentrations and counts the yeast a day later. With the control group, which got no disinfectant, set at 100: the very dilute group is at 122, the medium group at 97, and the concentrated group at 9.",
+    "question": "What do these numbers most directly show?",
+    "explain": "Compare each with the control's 100: the weakest group is at 122, more than with nothing added; the medium one at 97 is already a little lower; the concentrated one is down to 9. So the same disinfectant makes yeast grow more at low concentration and kills it at high concentration: the direction of the effect flips with the dose. Whether something is \"toxic\" or \"good for you\" has to be said together with the dose.",
     "options": [
      {
       "text": "The same substance helps yeast grow at low concentration and holds growth back at high concentration.",
@@ -114,9 +114,9 @@
       "feedback": "Dilute all the way and you're back to the control group with no disinfectant, at only 100, lower than the very dilute group."
      },
      {
-      "text": "The higher the concentration, the more the yeast grows.",
+      "text": "The medium concentration is best; weaker or stronger, the yeast grows less.",
       "correct": false,
-      "feedback": "The concentrated group is at only 9, far below the control."
+      "feedback": "The medium group is at only 97, already a little below the untreated control; the most growth is in the weakest group, at 122."
      }
     ]
    },
@@ -128,7 +128,7 @@
      {
       "text": "Nothing's wrong: a high dose harms cells, a low dose just harms them less, and the direction won't change.",
       "correct": false,
-      "feedback": "Whether the direction changes is exactly what hasn't been tested. The red cedar extract at the start held fungi back at high concentration and helped them at low concentration."
+      "feedback": "Whether the direction changes is exactly what hasn't been tested. Some substances hold things back at high concentration and help at low ones, and testing only zero and a very high dose can't show it."
      },
      {
       "text": "Add an even higher dose and see whether all the cells die, to confirm that it's harmful.",

@@ -88,12 +88,12 @@
    {
     "stem": "You do the numbers at a factory that makes water purifiers. Orders have risen from 2,000 units a month to 8,000, the molds and production line are the same as before, and the fixed cost spread over each unit has halved. A colleague says in a meeting: the more people buy, the more useful each existing customer's purifier becomes.",
     "question": "What is wrong with this claim?",
-    "explain": "The change happened only in the factory's books: with bigger batches, the fixed cost is spread thinner. Existing customers' purifiers and the way they use them haven't changed, and new customers haven't added anything for them.",
+    "explain": "The colleague has mixed up two things. With more orders, the molds and production line cost less per unit; that benefit is on the factory's side, and it is called economies of scale. A network effect means newcomers make what existing users already have more useful, the way one more telephone in town gives every existing user one more person to call. A new customer buying a water purifier changes nothing for an existing customer, whose purifier still just cleans their own water.",
     "options": [
      {
-      "text": "Nothing is wrong with it: with more buyers, there will be more service centers too.",
+      "text": "Nothing is wrong with it: each unit costs less now, so existing customers' machines are worth more too.",
       "correct": false,
-      "feedback": "Nothing in the question says service centers increased. The only thing that changed is the factory's cost per unit."
+      "feedback": "Each unit costing less means the factory makes them more cheaply. Existing customers already have theirs, and it works exactly as before."
      },
      {
       "text": "The claim holds only when existing customers buy replacement filters.",
@@ -115,12 +115,12 @@
    {
     "stem": "You work on the owners' community for an electric car brand. Owners have grown from 20,000 to 200,000. The brand hasn't built a single new charging station itself, yet charging companies have been putting in chargers one after another in the residential complexes where owners are concentrated. Existing owners haven't changed cars or updated any software, but they find there are more chargers nearby they can use.",
     "question": "Where does this extra convenience for existing owners come from?",
-    "explain": "New owners enlarged the charging business, and only then were charging companies willing to spend money putting in chargers. The benefit didn't come directly from the new owners; it took a detour before reaching existing owners.",
+    "explain": "A charger costs money to put in, so charging companies install one only where enough people will use it. With owners rising from 20,000 to 200,000, the neighborhoods where owners cluster now have enough people charging, chargers become a paying business, and the charging companies come in. Existing owners did nothing, yet gained more chargers to use. The benefit took a detour: new owners first made chargers profitable for the companies, and the chargers they installed then served existing owners too.",
     "options": [
      {
-      "text": "With more owners, the brand earns more and spends some of it paying for existing owners' charging.",
+      "text": "With more owners, the brand earns more and gives existing owners a charging discount.",
       "correct": false,
-      "feedback": "In the question the brand built no new stations and paid no subsidy. The chargers were put in by charging companies."
+      "feedback": "A discount can make charging cheaper, but it can't conjure up new places to charge. What existing owners gained is more chargers nearby, and the charging companies put those in."
      },
      {
       "text": "With more owners, putting in chargers pays better, so charging companies come in, and existing owners get to use the chargers too.",
@@ -133,9 +133,9 @@
       "feedback": "A recommendation can only point the way; it can't create charging spots out of nothing. What increased in the question was actual chargers."
      },
      {
-      "text": "With more owners, the brand's reputation improved, and existing owners' cars are worth more.",
+      "text": "Existing owners have driven their cars longer and learned where they can charge nearby.",
       "correct": false,
-      "feedback": "Reputation and resale value are a different matter. What existing owners gained in the question was easier charging."
+      "feedback": "Knowing the area only helps you find chargers that were already there. Here charging companies put in new chargers, so there really are more places to charge."
      }
     ]
    }

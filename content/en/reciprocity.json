@@ -65,7 +65,7 @@
    {
     "stem": "You're a neighborhood photographer. Last month a client, on his own initiative, sent you a job from someone else, and asked for nothing in return. This month he asks you to photograph his company's annual party at half price, and your normal rate is already only a little above cost. You feel you should repay him, but you also know that shooting it at half price would bring in almost nothing.",
     "question": "How do you respond to his request?",
-    "explain": "A favor has no price list. If you repay it with half price, the amount is set by his request, and he never discussed it with you. Quote your normal price and find something else you can afford to repay the favor with, and then both sides are square.",
+    "explain": "Last month's referral left you feeling you owe him. When he now asks for half price, it's easy to just say yes, because he picked the way you repay and you didn't do the sums: at half price you work the whole job almost for nothing. The favor you owe might be worth a meal, but he is asking for the income from a whole job. So quote your normal price and repay the favor in a way you can afford, such as referring a client back to him, and neither side loses.",
     "options": [
      {
       "text": "Turn down the job, and don't mention last month's referral again.",
@@ -85,14 +85,14 @@
      {
       "text": "Take the job at half price and count that as repaying last month's favor.",
       "correct": false,
-      "feedback": "Half price leaves you with almost no income. How much the favor is worth gets decided by his request, and you had no say in setting the price."
+      "feedback": "At half price you'd work almost for nothing. How much you pay back is what he chose to ask for, and he asked for far more than last month's referral was worth."
      }
     ]
    },
    {
-    "stem": "A Friends of the Library society is recruiting members at the same entrance on two weekend mornings, with the same foot traffic, weather, pitch and membership fee. On Saturday, volunteers give everyone who comes in the same free bookmark and then ask them to join. On Sunday, the volunteers pick one person at random from each group that comes in, write a reading list for them on the spot based on their interests, give it to that one person only, and then ask them to join. The people picked on Sunday join at a much higher rate.",
+    "stem": "A Friends of the Library society is recruiting members at the same entrance on two weekend mornings, with the same foot traffic, weather, pitch and membership fee. On Saturday, volunteers give everyone who comes in the same free bookmark and then ask them to join. On Sunday, the volunteers pick one person at random from each group coming in, write a reading list on the spot to suit that person's interests, give it to that one person only, and then ask them to join. The people picked on Sunday sign up at a much higher rate than Saturday's visitors, and than the Sunday visitors who weren't picked.",
     "question": "What is the most likely reason the Sunday sign-up rate was higher?",
-    "explain": "Both were free, but the reading list went to just this one person, a favor set aside for them. Everyone gets a bookmark, so the person receiving it doesn't feel it was meant for them alone, and the feeling of owing is weak.",
+    "explain": "On Saturday everyone got a bookmark, so nobody felt it was just for them, and nobody felt they owed anything. On Sunday the reading list was written on the spot to suit one person's interests and given only to him, so the favor clearly landed on him, and the feeling of owing came with it. When the volunteer then asked him to join, joining became the easiest way to give something back. The people not picked that day got no such favor, so their sign-up rate stayed low.",
     "options": [
      {
       "text": "The reading list showed him more clearly what activities the society runs, so he decided to join.",
@@ -105,41 +105,41 @@
       "feedback": "The free gift landed on him alone, so the debt became specific, and joining was the easiest way to give something back."
      },
      {
-      "text": "There were too many people on Saturday, and the volunteers didn't have time to explain the benefits of joining.",
+      "text": "People who come on Sunday morning have more time and are readier to stop and listen.",
       "correct": false,
-      "feedback": "The question says foot traffic and pitch were the same both days. Nothing suggests Saturday's explanation was cut short."
+      "feedback": "The Sunday visitors who weren't picked also came on Sunday morning, and they didn't sign up at a high rate. The only difference is that the people picked got a reading list written just for them."
      },
      {
-      "text": "The reading list cost more than the bookmark, so he felt the membership fee was worth it.",
+      "text": "The reading list is worth more than a bookmark, and the more a gift is worth, the more it brings back.",
       "correct": false,
-      "feedback": "The question gives no prices for the two items, and no hint of comparing the membership fee with the value of the gift."
+      "feedback": "Whether you feel you owe depends on whether you accepted something and whether it was just for you, not on what it is worth. Everyone gets a bookmark, so nobody feels they owe anyone; the list was written for him alone, so the debt lands on him."
      }
     ]
    },
    {
-    "stem": "You claim a free e-book online. The page says: \"This guide is yours. Please attend one of our product presentations within a week; it takes about an hour.\" You flip through it, find the guide fairly ordinary, and don't want to spend an hour on the presentation.",
-    "question": "How should you think about this hour?",
-    "explain": "The terms were laid out when you claimed it, so this is a deal, not a favor you somehow came to owe. Whether the hour is worth it, you work out as you would for any deal; if it isn't, don't go, and there's no need to feel guilty.",
+    "stem": "You come across a free e-book online. The download page says: \"Book a one-hour product presentation and the guide is yours.\" You flip through the contents, find the guide fairly ordinary, and don't much want to spend an hour on the presentation.",
+    "question": "How should you think about this?",
+    "explain": "What makes people feel they owe a favor is a benefit that comes out of nowhere: the other side gives first, and you feel you should pay back. Here the condition is stated before you take anything: an hour of listening for a guide. That is a deal, not a favor, so there is no owing, only whether it's worth it. If the guide seems ordinary and you don't want to give up the hour, don't take it; if you do take it, go and listen as agreed.",
     "options": [
      {
-      "text": "Don't go, and leave a bad review on their page to cancel out what you owe for taking the guide.",
+      "text": "They're kind enough to give it away free, and not attending would seem ungracious.",
       "correct": false,
-      "feedback": "A bad review hurts them but doesn't answer the question of whether the hour is worth it."
+      "feedback": "The condition was stated before you take anything, so this is a deal, not a kindness out of nowhere. A deal is only about whether it's worth it, not about being gracious."
      },
      {
-      "text": "Taking the guide means you owe a favor, and the hour is what you should pay back.",
+      "text": "Take it first; if you skip the presentation afterward, they can't do anything about it.",
       "correct": false,
-      "feedback": "They stated the terms on the page where you claimed it. That's an exchange laid out on the table, not a favor that turned up out of nowhere."
+      "feedback": "Taking it and not going means taking your side of a deal without paying for it. Whether it's worth it should be worked out before you take it, and if it isn't, don't take it."
      },
      {
-      "text": "Go, and buy a small product afterward; only then are you even.",
+      "text": "They give away guides to sell things, so ignore all such tricks.",
       "correct": false,
-      "feedback": "The terms only asked you to listen for an hour, not to buy anything. Counting a purchase as part of what you owe raises the price for them."
+      "feedback": "Ignoring them all also turns down exchanges that would be worth it. The condition is out in the open, so judge it on whether it's worth it, without treating them as crooks first."
      },
      {
-      "text": "Treat it as an exchange with a clear price, and decide whether to go by whether the hour is worth it.",
+      "text": "It's an exchange with a clear price: an hour for the guide. Take it if that's worth it, leave it if not.",
       "correct": true,
-      "feedback": "They wrote out the terms of the exchange themselves. You can accept or walk away, and there's no need to treat it as a favor."
+      "feedback": "They stated the condition up front, and you can accept it or not. If you haven't taken anything, you don't owe anyone."
      }
     ]
    }

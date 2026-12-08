@@ -65,7 +65,7 @@
    {
     "stem": "You run a small plant nursery. Each season you take part of your working capital to trial a new variety, and the money you make stays in the working capital to use again. Your record from past years: half the new varieties sold, making a net 3 times what they cost; the other half didn't sell, and everything put into them was lost.",
     "question": "To make your working capital grow fastest in the long run, how much should you put into trials each season?",
-    "explain": "First divide the loss rate by the multiple a win pays: 0.5÷3 is about 0.17. Then subtract that from the win rate of 0.5, which gives about a third. Success and failure are even, but a win makes three times the stake and a loss costs only the stake once, so the game favors you, though not so much that you should stake most of your money.",
+    "explain": "A win earns three times the stake and a loss costs only the stake, with even odds, so the game favors you and you should put something in. But half the seasons lose everything put in, so if you put in too much, two or three bad seasons in a row shrink the working capital so far it can hardly grow back. The best share lies between these two: the chance of winning, 0.5, minus the chance of losing, 0.5, divided by the multiple you win, 3, which comes to about 0.33. So putting about a third into trials each season makes the working capital grow fastest over time.",
     "options": [
      {
       "text": "Half the working capital, as big as the chance of selling.",

@@ -69,7 +69,7 @@
    {
     "stem": "You're setting up a risk reserve for a fish farmer. Over the past eight years, losses to fish disease were between 20,000 and 40,000 yuan a year, an average of 30,000. The farmer thinks a reserve of 60,000 yuan, twice the average loss, is enough. All of this farmer's fish are in the same pond, and the pond has a single water pump.",
     "question": "To tell whether the reserve is enough, which number do you work out first?",
-    "explain": "In eight years the whole pond never went wrong at once, so the average contains no such year. If the pump stops for a few hours and the whole pond runs short of oxygen, the loss is the value of every fish in it, far more than in past years. Work out that number first, then see how much of it 60,000 yuan covers.",
+    "explain": "For eight years the losses came from scattered fish disease, so they averaged 30,000 yuan and never passed 40,000. But all the fish are in one pond, and one pump keeps the water supplied with oxygen. If the pump stops, the whole pond runs out of oxygen and every fish can die in a night, so the loss is the value of all the stock, far more than any past year. Eight years never brought a year like that, so the average and the swings can't show it. So estimate that one worst loss first, then see how far 60,000 yuan falls short.",
     "options": [
      {
       "text": "Use the standard deviation of the eight years' losses to work out a range, and set the reserve at the top of it.",
@@ -79,7 +79,7 @@
      {
       "text": "Estimate the loss from the whole pond running short of oxygen once, then see how far short the reserve is.",
       "correct": true,
-      "feedback": "With all the fish in one pond, a single accident can decide the whole year's loss. Only by estimating that number first can you tell whether the reserve is enough or far short."
+      "feedback": "All the fish are in one pond, kept alive by one pump, so a broken pump means the whole pond goes at once. Estimate that one loss first; only then can you see whether 60,000 yuan is enough or nowhere near."
      },
      {
       "text": "Record fish-disease losses for a few more years, and set the reserve once there is more data.",
@@ -95,8 +95,8 @@
    },
    {
     "stem": "A trader reports on his strategy: for the past thirty-six months it made a small profit every month, the monthly returns barely moved, and by the average and the standard deviation the return-to-risk ratio looks excellent. The strategy collects small fees every month for taking on other people's payouts when prices swing sharply. He suggests you double your investment.",
-    "question": "What do these thirty-six months of records show?",
-    "explain": "The steady small income each month and the one big payout when things turn extreme come from the same source. Thirty-six calm months only show that an extreme month hasn't come yet; they can't tell you how much the worst month would lose. Before doubling, you need to know that number.",
+    "question": "Having heard him out, how should you read this record?",
+    "explain": "This strategy collects a small fee every month, and the price of that is a big payout when prices swing hard. In thirty-six months prices never swung hard, so the record shows only fees coming in and no payouts, and the monthly returns barely move. A standard deviation worked out from this record measures only the calm months; it can't measure the month that pays out. One big swing could wipe out three years of income at once. So before doubling, estimate how much the worst single payout would be.",
     "options": [
      {
       "text": "Monthly swings this small show the strategy's risk is low, so you can put in more.",
@@ -116,14 +116,14 @@
      {
       "text": "The record has no extreme months, so before adding more, estimate how much the worst one would lose.",
       "correct": true,
-      "feedback": "The kind of month missing from the record is exactly the kind in which this strategy loses the most. Estimate how big it is first, then decide how much to put in."
+      "feedback": "The kind of month missing from the record is exactly the month this strategy pays out the most. Estimate how much that one would cost first, then decide how much to put in."
      }
     ]
    },
    {
     "stem": "You're ordering work uniforms for the purchasing department of a clothing factory. The factory has 2,000 adult male workers, and you have the heights measured when they were hired. You plan to use the average and the standard deviation of height to set how many of each size to order. The purchasing manager worries that if someone especially tall turns up, the sizes won't be enough.",
     "question": "Setting sizes this way, how should you see the manager's worry?",
-    "explain": "Among 2,000 people there will be a few who are especially tall, but both how many there are and how tall they are fall within what the bell curve predicts, so ordering a few of the largest size in proportion is enough. Height never produces a person dozens of times the usual value. What really needs checking is whether the data came from these 2,000 people.",
+    "explain": "Height is capped by bones and growth: the tallest people are only thirty or forty centimeters above average, and nobody is several times taller than an ordinary person. So the few very tall men among the two thousand fall, in both number and height, inside the range the average and standard deviation predict. Set the sizes by those proportions and a few of the largest size get ordered anyway, which is just right for them. A fat tail is a worry for quantities that can come in dozens of times bigger than usual at a stroke, like accident losses; height isn't one of them.",
     "options": [
      {
       "text": "No need to worry: the average and standard deviation are enough, so set the proportions by them.",
@@ -141,9 +141,9 @@
       "feedback": "Height has no extremes dozens of times the usual value. Extra largest sizes would only sit in the storeroom."
      },
      {
-      "text": "Record the tallest few people separately, because one person could make up half the total.",
+      "text": "Be worried: the tallest few will pull the average up, so all the sizes will come out too big.",
       "correct": false,
-      "feedback": "Uniforms are counted per person, and the tallest person can't make up half the total."
+      "feedback": "A few tall men can't move the average: five men each 30 centimeters taller, spread over two thousand, raise it by less than a millimeter. Height has no extreme big enough to drag the whole along."
      }
     ]
    }

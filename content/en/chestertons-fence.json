@@ -92,7 +92,7 @@
    {
     "stem": "Every Monday at 8 a.m., the whole factory stops its machines for ten minutes. It began ten years ago, when the old equipment often leaked oil and had to be checked during the stop. The old equipment has all been replaced, the new equipment has automatic leak alarms, and the original problem really is gone. The workshop director wants to drop the ten minutes.",
     "question": "Before dropping it, what else should be checked first?",
-    "explain": "The original problem being solved doesn't mean nobody relies on these ten minutes any more. Whatever other steps happen during this stop will need time found for them elsewhere once it's dropped.",
+    "explain": "The ten minutes were set up to check for oil leaks, and the leaks really are gone. But a fixed stop every week, kept for ten years, quietly gets taken over by other jobs: cleaning, changing materials and shift handovers all like to be scheduled while the machines are off. So before dropping it, find out who still does what in those ten minutes, find those jobs another time, and then drop it.",
     "options": [
      {
       "text": "How satisfied workers are with the Monday-morning stop",
@@ -100,9 +100,9 @@
       "feedback": "Satisfaction is only a feeling; it can't show what work this stop is carrying."
      },
      {
-      "text": "Whether the new equipment really leaks less oil than the old",
+      "text": "How much more the factory could produce each week without the stop",
       "correct": false,
-      "feedback": "The new equipment has automatic alarms, and the question has already settled the leaks; what needs checking is something else."
+      "feedback": "The extra output is the benefit of dropping it. Counting only the benefit can't show who else this ten-minute stop is still working for."
      },
      {
       "text": "Whether other factories have dropped stops like this one",

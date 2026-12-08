@@ -64,28 +64,28 @@
   "questions": [
    {
     "stem": "Company rules say that purchase contracts must be signed by both the purchasing manager and the finance manager. Both managers report to the same vice president, and both their year-end bonuses are tied to the same cost-cutting target. The vice president wants a supplier with personal connections to win the contract, and the two managers sign it one after the other.",
-    "question": "Why didn't the two signatures stop this contract?",
-    "explain": "The number of signatures isn't the strength of the check. When both people's futures are decided by the vice president, two signatures are just one wish of the vice president. For two signatures to work, the people signing must not both be under the sway of the same person.",
+    "question": "The board wants the two signatures to really be able to stop contracts like this. What should it change?",
+    "explain": "Two signatures can stop a contract only if one of the signers dares to say no. But both managers report to the vice president and their careers are in his hands, so whoever says no to a contract he wants pays for it, and both signed. Behind the two signatures stands one person's wish. Have the finance manager report to the audit committee and be reviewed by it, and he can say no without fearing the vice president; then his signature can really stop a contract.",
     "options": [
      {
-      "text": "The approval process for contracts is too short; there should be more approval steps.",
+      "text": "Add three more approvers, so a contract takes effect only when all five have signed.",
       "correct": false,
-      "feedback": "With more steps, as long as each one answers to the same person, each one still lets it through."
+      "feedback": "If the new approvers also report to the vice president, one word from him gets all five to sign. More people, but the same person still has the final say."
      },
      {
-      "text": "The two managers have had no training in purchasing compliance, so they don't know which suppliers are a problem.",
+      "text": "Give both managers purchasing-compliance training so they can spot problem suppliers.",
       "correct": false,
-      "feedback": "The question doesn't say the two didn't know; it says they signed in the face of the vice president's wishes. Training supplies knowledge, not the backbone to say no."
+      "feedback": "What the two lacked when signing wasn't knowledge but the nerve to say no: with their careers in the vice president's hands, they wouldn't block him even if they spotted the problem."
      },
      {
-      "text": "Both managers' jobs and bonuses are decided by the vice president, so the two signatures really express one person's will.",
+      "text": "Have the finance manager report to the audit committee, which also sets his reviews and bonus.",
       "correct": true,
-      "feedback": "Whether it can be stopped depends on whether the people signing dare to say no. Both fear the same person, so nobody is willing to pay the price of saying no."
+      "feedback": "His career is no longer in the vice president's hands, so saying no costs him nothing, and the second signature becomes a real second pair of eyes."
      },
      {
-      "text": "The contract is too large; two signatures aren't enough, and it should go up to five people.",
+      "text": "Have the vice president himself also sign any large contract.",
       "correct": false,
-      "feedback": "If the added people also report to the vice president, one word from him gets all five to sign. The number of people doesn't change who has the final say."
+      "feedback": "That signature comes from the very person who wants the connected supplier to win; it lets him approve himself."
      }
     ]
    },

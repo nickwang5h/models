@@ -94,56 +94,56 @@
     ]
    },
    {
-    "stem": "In a community choir, each person sings one voice part, and the choir is switching from a three-part piece to an eight-part one. If any one part is missing, the whole piece falls apart. The group chat posts every evening who has confirmed for rehearsal, so communication is no problem. Each member is 95% likely to show up on time. As the members go from 3 to 8, fewer and fewer turn up; everyone feels the group won't be complete, so they don't want to come.",
-    "question": "Why is it harder to get everyone together once there are more members?",
-    "explain": "The chance that everyone shows up is each person's chance multiplied together: about 86% for 3 people, about 66% for 8. The lower the chance of a full group, the more each person feels that coming won't lead to singing, so even fewer come.",
+    "stem": "A community choir switches from three-part songs to eight-part songs, with one person on each part; if any one is missing, the whole song can't be sung. Everyone wants to sing well, and each member is about 95% likely to show up on time to any rehearsal. Since the switch to eight parts, rehearsals often can't get everyone together, and fewer and fewer people come.",
+    "question": "Since the switch to eight parts, why is it getting harder and harder to get everyone together?",
+    "explain": "Each person is 95% likely to show up. For all three to be there, you multiply three times: about 86%. For all eight, you multiply eight times: only about 66%, so one rehearsal in three falls short. Everyone can feel this, and when they think the trip may be wasted, they are less willing to come. With fewer people coming, the chance of a full rehearsal falls further, and people want to come even less. Everyone wants to cooperate, but because they can't count on the others coming, they all fall back on going their own way.",
     "options": [
      {
-      "text": "Each person's chance of showing up multiplies together, so the more people, the lower the chance that all of them come.",
+      "text": "The chance all eight show up is much lower than for three, and each person, afraid of a wasted trip, is less willing to come.",
       "correct": true,
-      "feedback": "0.95 multiplied 8 times is about 66%, lower than with 3 people. Seeing that number, everyone is less sure that if they come, they'll get to sing."
+      "feedback": "Every extra person who must be there multiplies in another 95%. The chance all eight show up is only about 66%, and as more people fear a wasted trip, even fewer come."
      },
      {
-      "text": "With more people, each member's contribution to the performance is diluted, so they can't be bothered to come.",
+      "text": "With more people, each one feels one fewer won't matter, so they slack off and stay home.",
       "correct": false,
-      "feedback": "Here one missing part ruins the whole piece, so each person's contribution isn't diluted; it matters more."
+      "feedback": "Here, missing any one part means the song can't be sung, so each person matters more. People stay away because they fear the others won't come and their own trip will be wasted."
      },
      {
-      "text": "With more people, messages travel more slowly, and people don't know who has come and who hasn't.",
+      "text": "Each person is 95% likely to show up, so the group should come together whatever its size; fewer coming means people's attitude has gotten worse.",
       "correct": false,
-      "feedback": "In the question, the group chat posts confirmations every evening; messages are no problem."
+      "feedback": "Each person is reliable, but the chance all eight are there together is a product: 0.95 multiplied eight times is only about 66%. Nobody got lazy; the gaps come from the multiplication."
      },
      {
-      "text": "With more people, some members sing worse and drag down the overall quality.",
+      "text": "Among eight people there are always one or two unreliable ones, and they drag everyone down.",
       "correct": false,
-      "feedback": "Nothing in the question points to differences in skill. It's hard to get together because one missing part means the piece can't be sung."
+      "feedback": "Everyone is equally 95% likely to show up; nobody is especially unreliable. With more people, the chance that everyone is there simply drops."
      }
     ]
    },
    {
     "stem": "Two neighboring flower shops plan to join a shared delivery platform on the same day. If both join, each makes 8,000 yuan a month in profit; if only one joins, its delivery van runs half empty and it loses 2,000 a month; if neither joins, each keeps making 3,000. The platform has announced that 90% of shops that paid the joining fee went live on schedule. The other shop paid its fee yesterday.",
     "question": "You own the shop that hasn't paid yet. What should you do now?",
-    "explain": "Joining together is best, and joining alone loses the most. The platform says 90% of shops that paid the fee went live on schedule, and the other shop paid yesterday, so the chance is far above the 50% bar.",
+    "explain": "If you join, there are two outcomes: the other shop also goes live and you make 8,000 yuan a month, or it doesn't and you lose 2,000 yuan. If you don't join, you keep a sure 3,000 yuan. Call the chance that the other shop goes live p; joining makes 8000p − 2000(1 − p) yuan a month on average, and for that to beat 3,000 yuan, p must be over one half. The other shop has already paid its joining fee, and 90% of shops that pay go live on time, far over one half, so you should join. Cooperation like this often gets stuck on the fear that the other side will let you down; when the other side pays first, it takes that fear away for you.",
     "options": [
      {
-      "text": "Join, because joining together brings in 8,000 yuan a month, the best deal of all.",
+      "text": "Join: if both shops join, each makes 8,000 yuan a month, the best of all the outcomes.",
       "correct": false,
-      "feedback": "This ignores the loss if the other shop doesn't go live. It only pays if you're sure enough the other will stay."
+      "feedback": "This looks only at the best outcome. If the other shop doesn't go live, you lose 2,000 yuan a month, so whether it pays depends on how likely the other shop is to go live."
      },
      {
-      "text": "Don't join, because as long as the other might back out, losing 2,000 alone is worse than making 3,000.",
+      "text": "Don't join: if there's any chance the other shop won't go live, you could lose 2,000 yuan a month.",
       "correct": false,
-      "feedback": "You have to work it out with the probability: if the other is more than half likely to go live, the expected value beats the 3,000 you make now."
+      "feedback": "This looks only at the worst outcome. You have to add up the two outcomes, weighted by how likely each is, and compare that with a sure 3,000 yuan."
      },
      {
-      "text": "Wait another month to see whether the other shop really goes live.",
+      "text": "Join: joining pays as long as the chance the other shop goes live is above 30%.",
       "correct": false,
-      "feedback": "The other shop has already paid; waiting only drags things out until it loses patience first."
+      "feedback": "30% is too low. If the other shop goes live with a 30% chance, joining makes only 1,000 yuan a month on average, less than not joining."
      },
      {
-      "text": "Join, because 90% of shops that paid the fee went live on schedule, far above the bar of one half.",
+      "text": "Join: the other shop is about 90% likely to go live, far above the half you need for it to pay.",
       "correct": true,
-      "feedback": "The expected value of joining is 8000p − 2000(1−p), which beats 3,000 only if p is above one half. Going live 90% of the time is far above that bar."
+      "feedback": "Joining makes 8000p − 2000(1 − p) yuan a month on average; for that to beat 3,000 yuan, p only needs to be over one half. The other shop has paid, and 90% is far over that line."
      }
     ]
    }

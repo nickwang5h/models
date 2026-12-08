@@ -65,7 +65,7 @@
    {
     "stem": "Year-end bonuses come out, and you get 40,000 yuan. You hear that a colleague at the same level on your team got 60,000, and you feel bad for a whole week. The same day you hear that a director in another department got 300,000, and you barely feel a thing.",
     "question": "What is the most direct reason the colleague's extra 20,000 stings more than the director's extra few hundred thousand?",
-    "explain": "Your colleague has similar experience to yours and does the same work, so his getting more touches how you rate yourself. The director is far from you, and his number has nothing to do with you.",
+    "explain": "You measure yourself against a colleague on your team at your level: same seniority, same work, so when he gets 60,000 and you get 40,000, that 20,000 seems to say you're worse than him. The director's position and work are far from yours, and you never measured yourself against him, so his extra few hundred thousand says nothing about you. Whether a gap stings depends on whose gap it is, much more than on its size.",
     "options": [
      {
       "text": "You don't know what the director's job involves, so it's hard to judge what he should get.",
@@ -78,9 +78,9 @@
       "feedback": "The director got several hundred thousand more, a bigger amount, and it got no reaction, so the amount isn't the key."
      },
      {
-      "text": "Your colleague is like you, so what he gets touches how you rate yourself.",
+      "text": "Your colleague matches you in seniority and work, so his bigger bonus seems to say you're not as good.",
       "correct": true,
-      "feedback": "The closer someone is to you, the more easily you use them to measure yourself. When someone is far away, a gap just as big doesn't sting."
+      "feedback": "The more someone is like you, the more you measure yourself against them. His extra 20,000 measures you as falling short; the director is too far away to measure yourself against."
      },
      {
       "text": "The director's bonus comes from a different budget and has nothing to do with yours.",
@@ -119,7 +119,7 @@
    {
     "stem": "You and your neighbor bought your homes in the same year. He built a beautiful terrace, and every time you walk past it you feel uneasy. Later a leak made him tear the terrace down, and that evening you felt at ease. But within a few days you were eyeing someone else's garage.",
     "question": "Why didn't the ease last?",
-    "explain": "His terrace is gone, but your home is no better. The gap that bothered you got smaller, but what you want didn't grow, so as soon as the next thing to compare with turns up, the sting comes back.",
+    "explain": "Envy booked your neighbor's extra terrace as a loss of your own. When the terrace came down, that loss was cleared, so you felt at ease that evening. But your own home gained nothing: it's no more comfortable and no nicer. As long as you measure yourself by what others have, the next person with a nice garage books a new loss. Ease that comes from someone else getting worse can't last until the next comparison.",
     "options": [
      {
       "text": "His terrace is gone, but your home isn't any more comfortable for it.",
@@ -127,14 +127,14 @@
       "feedback": "The other person lost something, but what you have is exactly as it was, and that kind of ease doesn't hold up for long."
      },
      {
-      "text": "You feel guilty about your neighbor's bad luck, and the guilt outweighs the ease.",
+      "text": "You worry your own house might leak too, and the worry soon outweighs the ease.",
       "correct": false,
-      "feedback": "The question says you \"felt at ease that evening\" and then turned to someone else's garage. Nothing suggests guilt."
+      "feedback": "Worry can cost you sleep, but you turned straight to someone else's garage, and what you watch is still something others have and you don't."
      },
      {
-      "text": "A garage is worth more than a terrace, so the new target makes you feel worse.",
+      "text": "You feel gloating is mean, so you deliberately push the ease down.",
       "correct": false,
-      "feedback": "The question gives nothing comparing what the two are worth. The bad feeling comes from finding a new thing to compare with."
+      "feedback": "Pushing the ease down wouldn't turn your eyes to someone else's garage. You start comparing again because your own home hasn't gained anything."
      },
      {
       "text": "Ease takes longer to build up; a few days isn't enough.",

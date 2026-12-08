@@ -69,7 +69,7 @@
    {
     "stem": "You are looking at a monthly ranking of return rates for 40 community pharmacies across the province. In fact, every pharmacy's true return rate is 5%; the only difference is monthly sales. The smallest shop has about twenty orders a month, the biggest around two thousand.",
     "question": "What kind of pharmacy is most likely to be at the top and at the bottom of the ranking?",
-    "explain": "The true return rate is the same everywhere, so differences in rank come only from the number of orders. The fewer orders, the more easily a few returns push the share very high or very low; the big shops' shares all crowd around 5%.",
+    "explain": "All forty shops have the same true return rate, 5%, so any difference in rank can only come from luck. A small shop with about twenty orders a month should average 1 return; two extra returns make it 15%, and none at all makes it 0, so its share jumps to either end. A big shop with two thousand orders should average 100 returns; a dozen extra moves its share by less than one percentage point. So the top and bottom of the table are both small shops, and the big ones crowd the middle around 5%.",
     "options": [
      {
       "text": "The few with the smallest sales: few orders make their shares swing the widest, so they fill both ends.",
@@ -82,9 +82,9 @@
       "feedback": "The big shops' shares stay near 5%, crowded in the middle of the ranking, nowhere near the top or the bottom."
      },
      {
-      "text": "The few with the biggest sales: more orders and better management, so they fill both ends.",
+      "text": "The few with the biggest sales: more orders mean more chances of a few extra returns, so they fill both ends.",
       "correct": false,
-      "feedback": "In the question every shop's true return rate is the same, so management makes no difference; more orders only bring the share closer to 5%."
+      "feedback": "With many orders, a few extra returns are spread over two thousand, and the share hardly moves. The shares that swing widely belong to the shops with few orders."
      },
      {
       "text": "Shops of every size are spread at random; sales and rank are unrelated.",
@@ -123,7 +123,7 @@
    {
     "stem": "You're playing a board game with friends, using a standard six-sided die. You've rolled twelve times in a row without a single six, and a friend says, \"A six is due now.\"",
     "question": "What is your chance of rolling a six next?",
-    "explain": "A die has no memory; every roll starts fresh. The twelve misses will slowly be diluted by the rolls that come after, without the next roll having to make up for them.",
+    "explain": "A die has no memory: it doesn't know what the last twelve rolls were, and each roll gives every face the same chance, so a six is one in six. \"A six is due\" reads the law of large numbers backward: over many rolls the share of sixes gets close to one in six because thousands of later rolls dilute these twelve, not because extra sixes come along to make up for them.",
     "options": [
      {
       "text": "Less than one in six: this die is just having a bad day.",
@@ -136,9 +136,9 @@
       "feedback": "A die keeps no accounts. The first twelve rolls have not changed the conditions for the next one."
      },
      {
-      "text": "Hard to say: you'd have to roll a few hundred more times to know whether the die is fair.",
+      "text": "Hard to say: no six in twelve rolls means the die may be faulty, so check it first.",
       "correct": false,
-      "feedback": "The question says it's a standard die, so the rules are known; there's no need to guess the chance from a record."
+      "feedback": "A sound die goes twelve rolls without a six about 11% of the time, so it happens about once in ten board-game nights and is nothing unusual. The next roll is still one in six."
      },
      {
       "text": "Still one in six: twelve misses haven't changed the next roll.",

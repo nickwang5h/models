@@ -67,29 +67,29 @@
   ],
   "questions": [
    {
-    "stem": "You are an account manager at a software company. A supermarket brand with forty stores has used your inventory software for six years, and every store's product codes, restocking rules and supplier payments are connected to it. A new vendor has similar features and a 30% lower annual fee, but switching would take four months of cleaning up data and retraining staff, and might interrupt restocking. After customer service, system maintenance and the cost of capital, your company still makes a steady surplus on the account.",
-    "question": "Why can your company keep this surplus?",
-    "explain": "The customer weighs the whole cost of moving, not just the annual fee. Copying the features is not enough: to win the customer, the new vendor also has to make the savings outweigh the cost of moving.",
+    "stem": "You are an account manager at a software company. A supermarket brand with forty stores has used your inventory software for six years, and every store's product codes, restocking rules and supplier payments are connected to it. A new vendor has similar features and a 30% lower annual fee, but switching would take four months of cleaning up data and retraining staff, and might interrupt restocking. After customer service, maintenance and the cost of the money invested, your company still makes a steady surplus on this account every year.",
+    "question": "The new vendor plans to win this customer with a 30% lower annual fee. What is the most likely outcome?",
+    "explain": "Whether the customer switches depends on the whole bill: it would save 30% on the annual fee, but switching once means four months of cleaning up data and retraining, and maybe interrupted restocking. That cost is bigger than several years of fee savings, so the customer doesn't want to leave. To take the account, the new vendor would have to pay that cost for the customer and earn it back slowly from a lower fee, which hardly adds up. When coming in doesn't pay for a rival, your surplus on this account is safe.",
     "options": [
      {
-      "text": "Six years of history already prove the customer will keep renewing, so a switch won't happen.",
+      "text": "The customer soon leaves: with similar features, the cheaper vendor always wins.",
       "correct": false,
-      "feedback": "The renewal record only shows the customer hasn't left so far. It doesn't show what leaving would cost them."
+      "feedback": "This compares only the fees. The customer weighs the fee plus the cost of switching once: four months of upheaval and a risk of empty shelves, which the 30% savings would take years to make up."
      },
      {
-      "text": "The lower annual fee may not cover the customer's total cost of moving, and the new vendor has to make up for that first.",
+      "text": "The customer most likely stays; to win it, the new vendor would have to pay the cost of switching out of its own pocket.",
       "correct": true,
-      "feedback": "Moving takes four months and could interrupt restocking. The rival has to convince the customer that switching won't leave it worse off."
+      "feedback": "The customer stays because switching once costs more than the fee savings. If the new vendor pays that cost, it first loses a large sum and then has to earn it back slowly from a lower fee, a sum that is hard to make work."
      },
      {
-      "text": "As long as the new vendor is willing to pay for the move, every customer will switch, and the barrier to competition is gone.",
+      "text": "You must cut your fee by 30% right away, or you will lose the surplus on this account.",
       "correct": false,
-      "feedback": "Paying for the move is an extra cost to the new vendor, which it has to earn back from later revenue. Having money to spend doesn't make spending it worthwhile."
+      "feedback": "This treats the rival's price as your floor. As long as switching is costly, the customer won't risk empty shelves for a 30% lower fee, so you don't need to follow the price all the way down."
      },
      {
-      "text": "The features are similar, so customers will gradually move to the cheaper vendor; the lower price wins.",
+      "text": "The customer stays for now, then moves its stores over one by one within a year or two.",
       "correct": false,
-      "feedback": "The customer compares the fee plus the cost of moving. Four months of data cleanup and training and the interrupted restocking count too."
+      "feedback": "This assumes moving in stages avoids the cost. The forty stores share one system for product codes, restocking and payments; moving in stages means running two systems side by side, which is even more upheaval."
      }
     ]
    },
@@ -121,29 +121,29 @@
     ]
    },
    {
-    "stem": "In an industrial park, Company A supplies gas to the nearby factories through underground pipes that are already laid, and after maintenance and the cost of capital it still makes a steady surplus. Company B delivers the same kind of gas by tanker truck. To lay its own pipe network, B would first have to put up a large sum for construction, and the park's current demand is only enough for one network to earn back its investment.",
-    "question": "Why is it hard for B to take a share of A's surplus?",
-    "explain": "B is able to build a network, but the business it could take wouldn't earn back the cost of building it. Profit only has a chance to last when a rival's sums don't work.",
+    "stem": "In an industrial park, Company A supplies gas to the factories through underground pipes it has already laid, and after maintenance and the cost of the money invested it makes a steady surplus every year. Company B delivers the same kind of gas by tanker truck, at a much higher cost. A second pipe network would cost tens of millions of yuan, and at the park's current demand two networks sharing it could never earn that back, so B has never laid one. Next year a batch of new factories moves into the park, and gas demand will double.",
+    "question": "What will most likely happen to A's surplus?",
+    "explain": "A keeps its surplus because B's sums for coming in don't work out: a network costing tens of millions of yuan, shared between two companies at today's demand, would never pay back for either. Once demand doubles, the same construction cost is spread over twice the business, and a second network can pay for itself. When B's sums work out, it lays pipes and comes in, splitting customers with A and pushing prices down. So a bigger park can make A's moat shallower, and part of its surplus is taken.",
     "options": [
      {
-      "text": "A's pipe network cost a lot, and the bigger the investment, the longer the advantage lasts.",
+      "text": "It holds steady: the pipes are laid, and the bigger the investment, the longer the advantage lasts.",
       "correct": false,
-      "feedback": "How much was spent has to be weighed against demand and returns. An expensive facility can also be just a heavy cost."
+      "feedback": "How much A invested isn't the point; what matters is whether B's sums for coming in work out. With demand doubled, those sums change."
      },
      {
-      "text": "Both sell the same kind of gas, so customers mainly compare prices, and A can only hold on by cutting prices.",
+      "text": "It doubles: demand doubles, A is the only supplier, so its surplus doubles too.",
       "correct": false,
-      "feedback": "They deliver in different ways, so their costs differ too. To undercut A, B still has to count the cost of trucking and of building a network."
+      "feedback": "With demand doubled, a second network can earn back its cost too. Once B's sums work out, it will lay one, and A won't have the doubled business to itself for long."
      },
      {
-      "text": "B can take losses at first and earn back its investment once the customers come over.",
+      "text": "It's unaffected: B's tankers cost too much ever to compete with pipes.",
       "correct": false,
-      "feedback": "The park's demand is limited, and customers switching doesn't add to total demand. The construction cost would still have to be earned back from that limited business."
+      "feedback": "Expensive tankers are B's situation today. With demand doubled, B can drop the tankers and lay its own pipes, and its costs come close to A's."
      },
      {
-      "text": "What B would spend copying the network is hard to earn back from the park's current demand.",
+      "text": "Part of it will be taken: with demand doubled, a second network can earn back its cost, so B will come in.",
       "correct": true,
-      "feedback": "When B does its sums for getting in, it finds that a second network's returns can't cover the construction cost, so A's cost advantage holds."
+      "feedback": "A moat depends on the rival's sums for coming in. With demand doubled, those sums go from losing to paying off, so B comes in to take a share."
      }
     ]
    }

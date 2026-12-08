@@ -88,7 +88,7 @@
    {
     "stem": "You coach a billiards team, and your players' chance of beating the other side's top player in any one game is only 40%. You get to choose the final's format: a single game, or best of seven.",
     "question": "To give your team the best chance of winning the title, which should you choose?",
-    "explain": "For the side whose chance per game is under half, the more games there are, the more secure the stronger team's advantage. In a single game you have 40%; in best of seven, only about 29%.",
+    "explain": "Each game is like a draw where you win four times in ten. Play one game, and your chance of the title is that four in ten. The more games you play, the closer the result comes to each side's true odds: winning four of seven when you take each game only four times in ten needs luck several times over. Worked out, your chance of winning a best-of-seven final is only about 29%. So the weaker side should choose the format with fewer games, where chance can help it more.",
     "options": [
      {
       "text": "You'll lose either way, because the opponent is stronger overall.",

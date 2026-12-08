@@ -67,36 +67,36 @@
   ],
   "questions": [
    {
-    "stem": "A food factory often has packages that aren't properly sealed. The veteran technician can always readjust the machine in time to meet that day's delivery. So the supervisor cancels the operators' training in adjusting the machine and has the veteran take over directly; the operators also gradually forget the checks they used to know how to do. Lately, the veteran has been handling this kind of fault more and more often.",
-    "question": "What will happen to this factory next?",
-    "explain": "The veteran's adjustments pushed down the delivery crisis, and also made the supervisor feel the training could be canceled. The operators got less practice, and the skills they had faded, so next time the veteran is needed even more.",
+    "stem": "At a food factory, the sealing machine often fails to seal properly. Every time, the senior technician readjusts it and the day's delivery goes out on time. Since the technician has it covered, the supervisor cancels the operators' training on adjusting the machine, and whenever a seal goes wrong, the technician is called straight away.",
+    "question": "Six months later, what is this factory most likely to look like?",
+    "explain": "The technician can always save the day, deliveries go out, so the supervisor decides the operators don't need to learn to adjust the machine. From then on, every failed seal goes to the technician, the operators never adjust it themselves, and their skill fades. Next time it fails, they are even less able to deal with it and have to call him again. The better the quick fix works, the more it crowds out practice on the real cause, and the more the factory depends on it.",
     "options": [
      {
-      "text": "Add more checks on finished products, so faulty ones won't get out, and the factory will depend less on the veteran.",
+      "text": "Add a spot check of finished goods; bad packs won't get out, and the factory will lean on the technician less.",
       "correct": false,
-      "feedback": "Checks can only stop faulty products; the faults still happen, and the veteran still has to readjust the machine."
+      "feedback": "A spot check only stops bad packs; the seals still fail, and the technician still has to be called. It stops the result without touching the cause, so the dependence doesn't shrink at all."
      },
      {
-      "text": "The veteran saves the deliveries, the operators lose their practice, and next time they depend on him even more.",
+      "text": "The technician is busier than ever: the operators get no practice, so every fault has to wait for him.",
       "correct": true,
-      "feedback": "Someone solves the fault in front of them, but the ability to handle it alone is falling. The operators' fading check skills are the evidence that the dependence is deepening."
+      "feedback": "Each call to the technician is one less chance for the operators to do it themselves. The rustier they get, the more he has to be called, and the more the factory can't do without him."
      },
      {
-      "text": "After watching the veteran adjust the machine so often, the operators will gradually learn it themselves, even with the training canceled.",
+      "text": "The operators watch the technician every day and will pick it up on their own over time.",
       "correct": false,
-      "feedback": "Watching is not the same as doing it yourself. And in the question, the operators are even losing the checks they used to do, with no sign of learning."
+      "feedback": "Watching someone adjust a machine is different from doing it yourself. The supervisor gave every hands-on chance to the technician, so the operators only get rustier."
      },
      {
-      "text": "Stop the veteran from taking over; under delivery pressure the operators will learn to adjust the machine themselves, with no need for training.",
+      "text": "The technician will get ever more practiced, so sealing faults will become rarer.",
       "correct": false,
-      "feedback": "Taking away the support doesn't bring back skills that have already faded. Under delivery pressure there will be more faults, not fewer, and someone still has to coach them."
+      "feedback": "However fast he gets, he is still just fixing the machine each time it fails. Nobody is looking into why the seals fail, so faults won't drop because his hands are quicker."
      }
     ]
    },
    {
     "stem": "You plan to buy a home next year, and you used to check your asset mix and your spending plan for the next three years every quarter. After you hired an adviser, every time the market fell sharply, the adviser simply gave you a list of what to buy and sell. Your anxiety quickly calmed down, so you dropped the quarterly check. Two years later, you can't say which assets can go toward next year's down payment, and with any market swing you have to wait for the adviser's instructions.",
     "question": "What would do the most to improve this situation?",
-    "explain": "The buy-and-sell lists eased your anxiety, and they also gradually took over your own judgment of what the money is for. What needs to come back is that judgment; you don't have to fire the adviser.",
+    "explain": "Each time the adviser handed you a list, your anxiety calmed right down, so the quarterly check felt optional and you stopped doing it. Without the check, you could say less and less about which money was for the home, so every swing meant waiting for the adviser, and you depended on him more and more. To break the loop, bring back the thing that got crowded out: check the plan yourself every quarter. The adviser can stay for emergencies, as long as you first say how each change affects the money for the home.",
     "options": [
      {
       "text": "Switch to an adviser with better past returns, and still let the adviser decide all buying and selling.",
@@ -106,7 +106,7 @@
      {
       "text": "Fire the adviser and decide all buying and selling yourself, relearning judgment from real gains and losses.",
       "correct": false,
-      "feedback": "Taking away all the support at once leaves your faded judgment carrying the risk directly, and may not even train the money planning."
+      "feedback": "Taking away all the support at once leaves your rusty judgment carrying the risk alone, and the next sharp fall may well have you selling in a panic. What needs to come back is checking your spending plan, and that doesn't require firing the adviser."
      },
      {
       "text": "Have the adviser get in touch more often, giving new advice right away with every market swing.",
@@ -121,29 +121,29 @@
     ]
    },
    {
-    "stem": "A residential complex hires a licensed company every year to inspect its elevators. The property management office has always logged problems, checked the inspection reports and overseen the repairs, and the quality of that work hasn't slipped. Someone says: after years of outsourcing, residents still can't inspect elevators, which shows the complex has lost the ability to solve safety problems on its own.",
+    "stem": "A residential complex hires a licensed company every year to inspect its elevators. The property management office logs faults itself, understands the inspection reports and keeps after the repair company until problems are fixed, and it has always done this carefully. Residents have never learned to inspect elevators. Someone says: after all these years of outsourcing, residents still can't inspect them, which shows the complex now depends on outsiders and is less and less able to keep itself safe.",
     "question": "What should we make of this claim?",
-    "explain": "The necessary judgment and oversight haven't faded, and outsourcing hasn't crowded out any spending on fixing causes. There's no loop where the more you use it, the more you need it.",
+    "explain": "Elevator inspection happens once a year and takes real expertise. Residents never could do it, and years of outsourcing made nobody's skills fade. What the complex itself has to do is keep watch: log faults, read the reports, follow up on repairs, and property management has always done that. A quick fix makes you need it more and more only when it crowds out a skill you should keep practicing; here nothing has been crowded out. So hiring experts year after year is just a normal division of labor.",
     "options": [
      {
-      "text": "Residents not knowing how to inspect isn't a loss of ability. Property management is still overseeing it, so long-term outsourcing holds up.",
+      "text": "Residents not knowing how to inspect isn't a loss of ability. Property management still keeps watch, so long-term outsourcing is fine.",
       "correct": true,
-      "feedback": "Rare, highly specialized inspections can be outsourced for the long term, as long as property management can still understand the reports and keep an eye on the repairs."
+      "feedback": "The inspection happens once a year and takes real expertise, so handing it to experts is normal. Outsourcing hasn't crowded out the logging, report reading and follow-up that property management should do, so there's no loop of needing it more the more you use it."
      },
      {
       "text": "If inspection fees rise year after year, that shows the complex is depending more and more on the outside company.",
       "correct": false,
-      "feedback": "Rising prices are a budget issue; they don't prove that judgment and oversight have faded."
+      "feedback": "Rising fees tell you about prices and budgets, not about whose skills have faded. Whether dependence has grown shows in whether property management can still read the reports and follow up on repairs."
      },
      {
-      "text": "Outsourcing every year shows the complex can't solve things on its own, so it should gradually take the work back and do it itself.",
+      "text": "Hiring outsiders every year shows the complex can't solve things on its own, so it should gradually take the work back.",
       "correct": false,
-      "feedback": "You can't conclude a lack of ability from outsourcing; here, property management's checking and oversight have gone on all along."
+      "feedback": "Treat every use of experts as dependence and you end up taking back work you shouldn't be doing. What has to stay with the complex is keeping watch, and property management has done that all along."
      },
      {
-      "text": "The outside company having to come every year is itself evidence of dependence, so residents should be trained to inspect it themselves.",
+      "text": "The outside company having to come every year is itself evidence of dependence, so residents should be trained to inspect elevators.",
       "correct": false,
-      "feedback": "Needing experts doesn't mean ability has been weakened; specialized inspection doesn't need to become a resident's skill."
+      "feedback": "Residents never had this skill, and outsourcing didn't make it fade. Teaching them to inspect elevators costs effort and fills no gap."
      }
     ]
    }

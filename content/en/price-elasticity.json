@@ -65,7 +65,7 @@
    {
     "stem": "A commuter ferry route raises its fare from 20 yuan to 22. At the same time, one boat goes in for repairs, the daily capacity drops from 1,500 passengers to 1,200, and the number actually carried also drops from 1,500 to 1,200. During the repairs every sailing is full, and some people at the pier still can't get on. A news report says the 10% fare rise cut passenger numbers by 20%.",
     "question": "Does this claim hold up?",
-    "explain": "Fewer sales can mean buyers don't want to buy, or the seller can't supply. Here the number carried is capped by capacity, so it can't measure how passengers react to the fare rise. To judge the fare's effect, you'd need to look at how many buy when capacity isn't limited.",
+    "explain": "The report blames the rise for 20% fewer passengers. But in this period the ferry is full every day and people are still left on the pier, so the missing passengers are missing because there is one boat fewer and no room for them. How sensitive riders are to the fare shows in how many fewer people want to ride; right now more people want to ride than there are seats, so this record can't measure it. To judge the effect of the fare, wait until the repairs are done and capacity isn't capped, then see how passenger numbers change.",
     "options": [
      {
       "text": "Passenger numbers fell by twice as much as the fare rose, which shows passengers are very sensitive to the rise.",
@@ -73,9 +73,9 @@
       "feedback": "The 20% is how much the number of people the boats can hold went down, not how much less passengers chose to buy. Dividing it by 10% gives a ratio that measures capacity."
      },
      {
-      "text": "Total daily fares have already fallen; put the fare back down and passenger numbers will recover to 1,500.",
+      "text": "The fare rose 10% yet daily fare takings fell, which shows the rise lost money.",
       "correct": false,
-      "feedback": "The boats are full and people still can't get on. Even with the old fare, daily capacity is still 1,200, so passenger numbers can't recover."
+      "feedback": "Takings fell because the ferry can carry only 1,200 a day. With the boats full and people still left behind, the rise drove away nobody who could have boarded, and each seat now brings in 2 yuan more."
      },
      {
       "text": "Commuters can hardly give up traveling, so it's safe to infer that the fare rise has little effect.",
@@ -92,7 +92,7 @@
    {
     "stem": "You raise the price of an online course from 199 yuan to 249. Before the rise you sold 100 a month; after it, monthly takings are 4% lower. Each sale costs about 60 yuan in teaching-assistant grading and the platform's cut, and your business partner wants to reverse the price rise.",
     "question": "Before reversing it, what should you do first?",
-    "explain": "Lower takings don't mean lower profit: each sale you lost would have cost 60 yuan too. After the rise you sell about 77, making 189 yuan on each, about 14,500 in all; before it, you sold 100 at 139 yuan each, 13,900 in all. The profit actually went up.",
+    "explain": "Before the rise you sold 100 a month for 19,900 yuan. After it, takings are 4% lower, about 19,100 yuan, which at 249 yuan each is about 77 sales. Each sale costs 60 yuan, so before the rise each made 139 yuan, 13,900 yuan in all; after it each makes 189 yuan, about 14,500 yuan for 77. Takings fell, yet profit rose by about 600 yuan, because each of the twenty-odd sales you lost would also have cost you 60 yuan.",
     "options": [
      {
       "text": "Takings have already fallen, so profit must have fallen too; there's no need to work out anything else.",
@@ -119,12 +119,12 @@
    {
     "stem": "You raise the price of a membership service by 10% and measure that sales fell only 4%, a ratio of 0.4. Your boss concludes that since the ratio is below 1, doubling the price will surely raise takings too.",
     "question": "Is your boss right?",
-    "explain": "The ratio was measured around a small price rise. When the price doubles, buyers are in a different situation, so the old ratio can't be applied directly; it has to be measured again.",
+    "explain": "The 0.4 was measured at a 10% rise: a rise that small drives away only the few people who care most about price. Doubling the price is different. It crosses the limit of many more people, so those who found the price acceptable before also look for something else or just stop buying, and sales fall by a much bigger share. So the ratio measured at a 10% rise can't be carried over to a doubling. To learn what doubling would do, try it first on a small group of customers.",
     "options": [
      {
       "text": "No. The ratio is only accurate around a small rise; doubling the price needs a new measurement.",
       "correct": true,
-      "feedback": "After the price doubles, buyers are in a different situation, and the 0.4 measured at a 10% rise can't simply be carried over."
+      "feedback": "Doubling the price crosses many people's limit, so the share who leave changes, and the 0.4 measured at a 10% rise can't be carried over."
      },
      {
       "text": "Yes. A ratio below 1 means takings will grow however much the price goes up.",
@@ -139,7 +139,7 @@
      {
       "text": "Yes. Doubling the price will only cut sales by 40%, so takings will still rise.",
       "correct": false,
-      "feedback": "How far sales fall depends on how big the rise is. A 10% rise losing 4% doesn't mean doubling the price loses only 40%."
+      "feedback": "Losing 4% at a 10% rise doesn't mean losing only 40% at double the price. The more the price rises, the more people's limits it crosses, and sales tend to fall faster."
      }
     ]
    }

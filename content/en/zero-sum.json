@@ -72,12 +72,12 @@
     "explain": "Before, they spent 200,000 yuan between them; after sharing, the line plus the salary comes to 170,000, so together they save 30,000. The 140,000-yuan line costs 60,000 less than 200,000, and the new salary has to be taken out of that 60,000.",
     "options": [
      {
-      "text": "15,000 yuan.",
+      "text": "15,000 yuan: the two companies split the saving in half.",
       "correct": false,
       "feedback": "That's the half each company gets. The question asks how much the two gain together."
      },
      {
-      "text": "30,000 yuan.",
+      "text": "30,000 yuan: their total spending drops from 200,000 to 170,000 yuan.",
       "correct": true,
       "feedback": "Before, they spent 200,000 yuan in total; now the line and the salary come to 170,000, so together they save 30,000."
      },
@@ -87,7 +87,7 @@
       "feedback": "After sharing, total spending drops from 200,000 to 170,000 yuan. The money isn't changing hands between the two companies; they really are spending less."
      },
      {
-      "text": "60,000 yuan.",
+      "text": "60,000 yuan: the line costs drop from 200,000 to 140,000 yuan.",
       "correct": false,
       "feedback": "This only counts the line, which saves 60,000, and forgets the new 30,000 salary."
      }
@@ -121,29 +121,29 @@
     ]
    },
    {
-    "stem": "A department has only one manager position open this year, and two coworkers both want it. At the same time, the company has given them both the same new project; if it succeeds, both get a bonus.",
-    "question": "In which of these do the two people's gains and losses add up to a fixed total?",
-    "explain": "There's only one manager position: if one gets it, the other can't. The total is fixed. The project, reviewing each other's work and the night shifts can all leave both better off at once, or both worse off.",
+    "stem": "Your department has only one manager's post to fill this year, and you and a colleague both want it. The company has also given the two of you a new project to do together; if it succeeds, each of you gets a 20,000-yuan bonus. You are wondering whether to bring your own client contacts into the project.",
+    "question": "Which way of thinking gets the sums right?",
+    "explain": "The same working relationship often holds two kinds of things at once. There is only one manager's post: if you get it, he doesn't, so your gains and losses add up to a fixed total. That's zero-sum. The project is different: if it succeeds, you each get 20,000 yuan, and bringing in your client contacts makes success likelier, so you both gain. That's positive-sum. Mix the two into one sum, and you either hold back on the project and both get less, or think there's no need to compete for the post. Keep them apart, and you see you should give your best to the project and still compete fairly for the post.",
     "options": [
      {
-      "text": "Making the new project succeed together, so both get bonuses.",
+      "text": "Every point he gains is a point I lose, so keeping my contacts to myself is safest.",
       "correct": false,
-      "feedback": "If the project succeeds, both get bonuses at the same time; one's gain doesn't cancel the other's."
+      "feedback": "This treats the project like the post. If the project succeeds, you each get 20,000 yuan, and what he gets isn't taken from you; hold back your contacts and the project fails, and you both get less."
      },
      {
-      "text": "Agreeing to take turns on night shifts so each gets a full night's sleep.",
+      "text": "Since working together makes the pie bigger, there's no need to compete for the post either.",
       "correct": false,
-      "feedback": "Taking turns gives both of them better rest; it's not one gaining at the other's expense."
+      "feedback": "The project can grow; the post can't: one post goes to one person. Working together doesn't turn that into something you both get."
      },
      {
-      "text": "Competing for the one manager position.",
+      "text": "The post is win-lose, but on the project you can both gain, so the two need separate sums.",
       "correct": true,
-      "feedback": "There's only one position. If one gets it, the other can't."
+      "feedback": "There is one post, so if one of you gets it the other doesn't; if the project succeeds, both get bonuses. Keep the two sums apart and you can see that cooperating on the project pays."
      },
      {
-      "text": "Reviewing each other's drafts, saving each of them time on rework.",
+      "text": "It depends on who puts in more: whoever does less is taking advantage of the other.",
       "correct": false,
-      "feedback": "Reviewing each other's work means less rework for both; both are better off at once, not one at the other's expense."
+      "feedback": "Who puts in more affects what feels fair, but not the total of gains and losses. If the project succeeds, you each get 20,000 yuan, and nobody has taken anything from the other."
      }
     ]
    }

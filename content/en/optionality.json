@@ -139,7 +139,7 @@
      {
       "text": "Ask the agent for an extension, and get the full six months' use out of the 20,000 yuan first.",
       "correct": false,
-      "feedback": "There's no extension clause in the question, so the right is void when it expires; and waiting a few more days won't close the gap between the price and what the home is worth."
+      "feedback": "Waiting a few more days won't make the home worth 3 million yuan again. The right is valuable because you can say no once you see clearly, and you already see clearly."
      }
     ]
    }

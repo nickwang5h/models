@@ -63,85 +63,85 @@
   ],
   "questions": [
    {
-    "stem": "You represent a renovation company bidding to refurbish a school building. A rule went out in the company's internal group chat: no proposal priced below 800,000 yuan may be submitted, anyone who quotes lower without permission makes up the difference out of their own bonus, and not even the general manager can change this rule. The client's purchasing manager doesn't know about the rule, and in meetings he keeps pressing you to come down to 700,000.",
-    "question": "Why didn't this rule stop him pushing the price down?",
+    "stem": "You are bidding for a decorating company on the renovation of a school building. Your company has a rule: no quote below 800,000 yuan may be submitted, anyone who quotes lower on their own pays the difference out of their personal bonus, and not even the general manager may make an exception. At the meetings, the client's purchasing manager keeps asking you to come down to 700,000 yuan. You have told him several times that you really can't go lower, and he still won't let it go.",
+    "question": "You want him to stop pushing the price down. Which step works best?",
     "options": [
      {
-      "text": "The client doesn't know about the rule, so he still expects you to give way, and pushing on price costs him nothing.",
+      "text": "Show him the rule as written and point out that not even the general manager can change it.",
       "correct": true,
-      "feedback": "A constraint only changes the other side's prediction when they can see it. He doesn't know about it, so he still works on the basis that you'll give way."
+      "feedback": "He keeps pushing because he expects you to give way. Once he sees the rule, he knows a quote below 800,000 yuan can't even be submitted, so pushing saves him nothing, and he stops."
      },
      {
-      "text": "The client's purchasing side cares more about price than quality, so he won't let go of the price.",
+      "text": "Take a harder tone and tell him 800,000 yuan is the absolute limit.",
       "correct": false,
-      "feedback": "The question says nothing about what the client prefers. He pushes on price because he doesn't know your floor is locked."
+      "feedback": "However hard your tone, all he has is your word. Sellers call a price their absolute limit all the time in a negotiation; he can't check it, so he still expects you to give way."
      },
      {
-      "text": "Making up the difference only comes out of a personal bonus, not the company, so the rule itself doesn't carry enough weight.",
+      "text": "Come down to 760,000 yuan as a show of good faith, then say this is your last concession.",
       "correct": false,
-      "feedback": "Whether it carries enough weight depends on how the other side does the sums. In the question not even the general manager can change the rule, so the constraint itself is firm."
+      "feedback": "This step tells him exactly that your floor can move. He will keep pushing and wait for your next \"last concession\"."
      },
      {
-      "text": "The client thinks that, to win the project, the company will quietly cover the difference for the employee when the time comes.",
+      "text": "Ask the general manager to come and tell him about similar projects the company has done.",
       "correct": false,
-      "feedback": "That is only a guess about the client, and there's no sign of it in the question. He pushes on price because he has never seen the rule."
+      "feedback": "Past projects answer whether the work is worth the price. What he is judging is whether you will come down further; that hasn't changed, so he keeps pushing."
      }
     ],
-    "explain": "A constraint only counts if the other side can see it. However tightly the rule locks you in, the client hasn't seen it, so he still bids as if you'll give way. Put the rule on the table, and the pressure on price will stop."
+    "explain": "The client keeps pushing because he expects you to give way: when a seller says \"we can't go lower\", it is often just a negotiating position. So however firmly you say it, he won't believe it. With the written rule on the table, he can see for himself that a quote below 800,000 yuan can't even be submitted, and the general manager can't make an exception. Pushing harder can't save him a single yuan, so he stops. For a commitment to hold the other side back, two things must both be true: they can see it, and you really can't change it."
    },
    {
-    "stem": "You are the general manager of an internet company. At a sales meeting you announce that the regional manager whose quarterly results come last will be demoted to an ordinary salesperson from the next month. You have nobody at all who could replace him. In the third quarter, the East China regional manager comes last, and he goes on planning next quarter's client visits as usual.",
-    "question": "Why is he so sure of himself?",
+    "stem": "You are the general manager of an internet company. Last quarter you announced at a sales meeting that the regional manager whose results come last will be demoted to an ordinary salesperson the following month. But you have nobody who could take over a region. This quarter the East China manager comes last, and he goes on planning next quarter's client visits as if the rule had nothing to do with him.",
+    "question": "You want your managers to take this rule seriously. What should you do first?",
     "options": [
      {
-      "text": "The rule was only announced out loud at the meeting, and he thinks it doesn't count without a written notice.",
+      "text": "Turn the demotion rule into a written policy and have every manager sign it.",
       "correct": false,
-      "feedback": "The question doesn't mention any written notice. His confidence comes from your having nobody to replace him."
+      "feedback": "Once it's signed, you would still have nobody to run the region after demoting him. He is watching whether you will act when the time comes, and paperwork doesn't change that."
      },
      {
-      "text": "He can see that demoting him would leave you with nobody to do the job, so you may not really act when the time comes.",
+      "text": "First hire or train someone who could step in at any time, then apply the rule.",
       "correct": true,
-      "feedback": "A threat is carried out only by really acting when the time comes. If carrying it out hurts you, he assumes you won't act."
+      "feedback": "The managers shrug it off because they can see demoting one of them would hurt you first. With someone ready to take over, acting no longer hurts you, and your words carry weight."
      },
      {
-      "text": "He isn't clear which measure the ranking uses, so he isn't sure he counts as last.",
+      "text": "Make the punishment harsher: fire the manager who comes last instead of demoting him.",
       "correct": false,
-      "feedback": "He clearly came last and is still planning as usual; the issue isn't that he's unclear about the measure."
+      "feedback": "Firing him hurts you even more than demoting him: the region is still left without a manager, and you lose a person too. The more acting hurts you, the surer he is that you won't."
      },
      {
-      "text": "His pay would barely change after a demotion, so the punishment is too light for him.",
+      "text": "Repeat the rule at the next meeting, in a sterner tone.",
       "correct": false,
-      "feedback": "The question gives no change in pay. He is sure of himself because he sees that carrying out this rule would cost you."
+      "feedback": "However harsh you sound, all he hears is words. What carrying it out would cost you hasn't changed, so he keeps planning on your not acting."
      }
     ],
-    "explain": "Whether a threat is believable depends on whether carrying it out would cost you. Demoting him would first cost you the only person you can use, so he is sure you won't act. Get a replacement ready first, and then your words carry weight."
+    "explain": "For \"last place gets demoted\" to mean anything, you have to really act when the time comes. But demoting the East China manager leaves that region with nobody in charge, and the first person that hurts is you. He can see this, so he is sure you will find a reason not to act, and he goes on planning as usual. Writing the rule down, making the punishment harsher or saying it more sternly doesn't change the fact that acting hurts you first. Get someone ready to take over, so that carrying out the rule no longer costs you, and then the rule will scare people."
    },
    {
-    "stem": "You rent out a flat and promise the tenant no rent increase for three years. The contract says so, and then adds: \"In the event of major changes in the market, both parties may negotiate an adjustment.\"",
-    "question": "How will the tenant see this promise?",
+    "stem": "You rent out a flat. The lease says the rent won't go up for three years, followed by one sentence: \"In the event of a major change in the market, the landlord may adjust the rent.\" The lease doesn't say what counts as a \"major change\".",
+    "question": "How will the tenant see this promise of three years without a rent rise?",
     "options": [
      {
-      "text": "The contract says in black and white that the rent won't rise for three years, so the tenant will treat it as settled.",
+      "text": "The lease says in black and white that the rent won't rise for three years, so the tenant will treat it as settled.",
       "correct": false,
-      "feedback": "The added line about negotiating an adjustment leaves the opening for a rent rise in your hands, so the tenant won't treat it as settled."
+      "feedback": "The sentence after it lets you adjust the rent whenever you like, which empties the promise before it; the tenant won't treat it as settled."
      },
      {
-      "text": "The contract doesn't spell out the penalty for breaking it, so the tenant won't take the promise seriously at all.",
+      "text": "You wrote the exception in openly, so the tenant will think you're honest and trust you more not to raise the rent.",
       "correct": false,
-      "feedback": "Whether there is a penalty isn't the point here. The point is that the clause leaves an opening that you decide on."
+      "feedback": "Honesty doesn't change who holds the switch. However openly the exception is written, whether the rent goes up is still your call, so he can only discount the promise."
      },
      {
-      "text": "It's up to you whether to use that opening, so the tenant will only half believe the promise.",
+      "text": "Whether the rent goes up is still your call, so the tenant will only half believe the promise.",
       "correct": true,
-      "feedback": "The key to undoing it is in your hands, so the tenant has to consider that you might use it someday, and in his eyes the promise doesn't count."
+      "feedback": "You decide what counts as a \"major change\", so if you want a rise you can always find a reason. With the switch in your hand, the promise doesn't bind you."
      },
      {
-      "text": "The tenant only looks at your usual reputation; the contract's wording won't affect his judgment.",
+      "text": "The tenant only goes by your reputation; how the lease is worded won't affect his judgment.",
       "correct": false,
-      "feedback": "All he has is this contract, and the opening left in its wording directly affects how he sizes you up."
+      "feedback": "Your reputation matters to him, but he also has this lease. It leaves a gap that you control, and he will certainly count that when he sizes you up."
      }
     ],
-    "explain": "A promise that leaves an opening, with the opening in your hands, isn't locked at all. \"Both parties may negotiate an adjustment\" leaves the decision on raising the rent with you, so the tenant can only half believe three years without a rise."
+    "explain": "What the tenant cares about is whether his rent will go up in these three years. The lease says the landlord may adjust it and doesn't say what counts as a major change, so you are the one who decides. As long as you want a rise, you can always find a reason, so \"three years without a rise\" doesn't bind you. The tenant can see this, so he only half believes the promise. Strike out that sentence, or state that the rent can change only if some public index rises by a set amount, and the promise counts."
    }
   ]
  },

@@ -67,29 +67,29 @@
   ],
   "questions": [
    {
-    "stem": "A brand sells a smart litter box at close to cost and makes its money on the special cat litter that goes with it each month. Six months after launch, it has shipped 80,000 units, and sales of the special litter are under 30% of what was expected. In user surveys, feedback on price was lukewarm, and nobody mentioned other brands' litter; in customer service records, \"the cat won't go in\" and \"we've put it away\" come up again and again.",
-    "question": "What is the most direct reason litter sales are low?",
-    "explain": "Restocking only happens while the machine is in use. Shipping machines doesn't mean refills get used up: a machine put away in a storeroom won't buy a single bag of litter.",
+    "stem": "A brand sells a smart litter box at close to cost and makes its money on the special cat litter that goes with it each month. Six months after launch, it has shipped 80,000 units, and sales of the special litter are under 30% of what was expected. In customer service records, \"the cat won't go in\" and \"we've put it away\" come up again and again.",
+    "question": "The company wants to lift litter sales. What should it do first?",
+    "explain": "This business depends on the box staying in use and the litter being bought bag after bag. The service records show many boxes have been put away: the cat won't go in, so the owner stops using it. An idle box uses no litter, so there is nothing to restock. So a price cut, a chip, or selling more boxes won't help; first the cats have to be willing to use the box. The money given up by selling the box cheap only comes back if the box keeps being used.",
     "options": [
      {
-      "text": "Other brands' litter took away the original brand's restocking.",
+      "text": "Cut the price of the special litter by 30%, so users are happy to restock.",
       "correct": false,
-      "feedback": "Nobody in the surveys mentioned other brands' litter; there's no evidence the restocking went elsewhere."
+      "feedback": "A price cut helps people who still use the box and find the litter too dear. The service records say the boxes have been put away, and a box in a cupboard uses no litter however cheap it is."
      },
      {
-      "text": "The special litter is priced too high, so users find it too expensive to restock.",
+      "text": "Put a chip in the litter so no other brand can make litter that fits.",
       "correct": false,
-      "feedback": "Users' feedback on price was lukewarm; price isn't what they complained about."
+      "feedback": "A chip stops restocking from going to other brands. The problem now is that there is no restocking at all: the boxes sit idle and use not a single bag."
      },
      {
-      "text": "Many of the machines are no longer being used, so the need to restock never arises.",
+      "text": "Call back the users who put their boxes away, and first solve the cat refusing to go in.",
       "correct": true,
-      "feedback": "\"The cat won't go in\" and \"we've put it away\" show the machines are sitting idle. Idle machines don't use litter, so there's no restocking."
+      "feedback": "Restocking happens only while the box is in use. Get the cats to use it first; once the boxes are running, the litter sells bag after bag."
      },
      {
-      "text": "Not enough units have shipped yet; ship tens of thousands more and litter sales will naturally catch up.",
+      "text": "Push marketing harder and ship tens of thousands more boxes while the going is good.",
       "correct": false,
-      "feedback": "Newly shipped machines may get put away just the same. Sales are low because each machine brings in little restocking, and more units won't change that ratio."
+      "feedback": "The new boxes will run into cats refusing to go in too. Each box brings in little restocking, so the more boxes, the more discount sunk into them."
      }
     ]
    },
@@ -126,7 +126,7 @@
     "explain": "The sums for each machine depend on how much filament the user goes through, how much of it is bought from the original brand, and how much each spool leaves. Users already have a cheaper place to buy, so to win back restocking, the original filament needs a reason to buy it that third parties can't offer.",
     "options": [
      {
-      "text": "Give the original filament benefits third parties can't offer, such as automatic recognition of print settings and replacement if a print fails.",
+      "text": "Give the original filament a benefit third parties can't offer, such as replacing it free after a failed print.",
       "correct": true,
       "feedback": "This gives users a reason to keep buying the original brand and wins back restocking that was going to third parties."
      },

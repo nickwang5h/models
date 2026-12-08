@@ -65,7 +65,7 @@
    {
     "stem": "Members of a mushroom-picking co-op either hand in everything they pick to the shared basket (Give) or quietly keep half (Keep). The weekly scores are as follows (the numbers are made up; yours, then the other person's way): Give with Give 6, Keep with Give 6, Give with Keep 2, Keep with Keep 3. Ways that score higher get copied by more members. At first everyone gave, then a few keepers slipped in.",
     "question": "What will happen to these few keepers next?",
-    "explain": "A keeper meeting a giver gets the same as givers meeting each other, so this step doesn't separate them. You then have to compare keepers meeting each other with givers meeting keepers.",
+    "explain": "When the first few keepers slip in, nearly everyone they meet is a contributor: keepers and contributors both score 6, so nobody seems to gain. But as keepers multiply, they start meeting each other: two keepers get 3 each, while a contributor who meets a keeper gets only 2. So every meeting with a keeper puts the keeper 1 point ahead. Keepers always average a little more than contributors, more and more people copy them, and in the end they replace contributing. Everyone contributing gives everyone 6, the best outcome, yet it can't hold, because it can't keep out the few who slip in.",
     "options": [
      {
       "text": "Giving has the highest total score, so everyone giving will last.",
@@ -92,7 +92,7 @@
    {
     "stem": "An island has only one ferry, and it runs only on Thursdays. For years the island's stallholders have held their market on Thursdays. The mayor says, \"In all these years nobody has changed the day, which shows that a Thursday market has stood up to tests from other days and is the way to make the most money.\"",
     "question": "Where does this reasoning go wrong?",
-    "explain": "On other days there is no ferry at all, so the stallholders have no other choice. A Thursday market has never been compared with any other way of doing things.",
+    "explain": "A way of doing things holds up only by comparison: while it is common, someone tries something else and the one who switched loses out. On this island only Thursdays have a ferry; other days bring no boat and no customers, so the stallholders can't change the day at all. With nobody trying, nothing has been compared; years without change show only that change is impossible, not that Thursday earns the most.",
     "options": [
      {
       "text": "There's no ferry on other days, so the day can't be changed, and there's been no comparison.",
@@ -105,9 +105,9 @@
       "feedback": "More years won't help. The ferry only runs on Thursdays, so changing the day is never an option."
      },
      {
-      "text": "There are too many stallholders on Thursdays, which shows Thursday's earnings are actually low.",
+      "text": "All the stallholders crowd onto Thursdays and compete for customers, which shows Thursday actually earns the least.",
       "correct": false,
-      "feedback": "Nothing in the question hints that earnings are low. The stallholders are all there on Thursdays because only Thursdays have a ferry."
+      "feedback": "Nothing in this reasoning tells you how crowded it is or how much anyone earns. The problem is that other days have no ferry, so there is nothing to compare against."
      },
      {
       "text": "The stallholders are just copying each other, and copying doesn't count as comparing earnings.",
@@ -119,7 +119,7 @@
    {
     "stem": "Your workplace runs a commuter bus in two runs, early and late; a run that gets too few riders is cut. Each ride pays off as follows (the numbers are made up; bigger is better): if everyone takes the early run, each gets 4; if everyone takes the late run, each gets 3; if you're out of step with the majority, you get 1. Right now 30% of colleagues take the late run and 70% the early run. At this point, early riders get 3.1 on average and late riders 1.6. Colleagues copy whoever gets more.",
     "question": "Over the next few months, how will the share of riders on the two runs move?",
-    "explain": "The early run pays more, so more people will copy it. Each person who moves to the early run raises the early run's average and lowers the late run's, so the trend keeps going the same way.",
+    "explain": "Right now the early run averages 3.1 and the late run 1.6, so the early run pays better and late riders copy it. Each person who switches makes the early run more crowded with the majority, so early riders are out of step less often and the early run's score rises further; the late run, with fewer riders, scores lower still. The gap keeps widening until everyone rides early. Had most people started on the late run, the same logic would push everyone to the late run: whichever side has more people keeps gaining more.",
     "options": [
      {
       "text": "The share stops at 30%, and each run keeps its part.",
@@ -127,9 +127,9 @@
       "feedback": "3.1 is well above 1.6. More people will copy the better-paying early run, so the share starts moving."
      },
      {
-      "text": "The share taking the late run climbs back up toward 60%.",
+      "text": "The late run's share will climb back up: the early run gets crowded, so some will switch to the late run.",
       "correct": false,
-      "feedback": "30% is on the other side of the 60% dividing line. The early run pays more, so the share moves further and further from 60%."
+      "feedback": "Crowding is already in the payoffs: the early run scores 3.1, still above the late run's 1.6, so nobody has a reason to switch to the late run."
      },
      {
       "text": "The two runs' payoffs gradually even out, and each gets half.",

@@ -65,12 +65,12 @@
    {
     "stem": "You're ordering drinking water for an in-person event, 500 ml a bottle. The organizers expect 300 to 500 people to come, each drinking 1 to 2 bottles during the event. The storeroom has 200 bottles now.",
     "question": "Are these 200 bottles enough?",
-    "explain": "Take the low end of both the number of people and how much each drinks, and you still need 300 bottles, already more than the 200 in the storeroom; however wide the range, that conclusion doesn't change.",
+    "explain": "To answer \"enough or not\", you only need one number: the fewest bottles you could need. Take the low end of the crowd, 300 people, and the low end of drinking, 1 bottle each: that is 300 bottles, already more than the 200 in the warehouse. If the most frugal case isn't covered, every other case is worse. So however wide the range, you don't need to wait for the exact numbers; you can decide now: order more.",
     "options": [
      {
-      "text": "Yes: if they run out, someone can just go and buy more.",
+      "text": "Yes: the 1 to 2 bottles each are spread over the whole event, so 200 are never needed at once.",
       "correct": false,
-      "feedback": "That's a fix after the fact; the question asks whether 200 bottles are enough as they are, and the low end of 300 bottles already says no."
+      "feedback": "How much people drink at any one moment doesn't matter; a bottle drunk is gone, so what counts is the total for the event: at least 300 bottles."
      },
      {
       "text": "Can't tell: the range from 300 to 1,000 is too wide, so you have to wait for the exact numbers to judge.",
@@ -85,19 +85,19 @@
      {
       "text": "Yes: fewer people usually come than expected, and not everyone drinks a whole bottle.",
       "correct": false,
-      "feedback": "Nothing suggests fewer people will come than the low end expected; 300 people, 1 bottle each, is already the lowest case the question gives."
+      "feedback": "The low end already allows for fewer people and less drinking: 300 people at 1 bottle each is the most frugal case given, and it is still more than 200."
      }
     ]
    },
    {
     "stem": "You take the national average of 4 books bought per person a year and multiply by this city's 500,000 people to get 2 million books. Then, at the 5% share you expect a new online bookstore to get, you estimate first-year sales of 100,000 books. The store is promoted only to university students, and the city has about 80,000 students.",
     "question": "Which step of this estimate should be fixed first?",
-    "explain": "The value of each factor has to refer to the same group of people. The bookstore's customers are the 80,000 students, so both the population and the books bought per person have to be the figures for this group.",
+    "explain": "The shop only advertises to university students, so the only people who will buy are those 80,000 students. Yet the estimate starts from the city's 500,000 people and the national average of 4 books, which counts more than 400,000 people who will never come as customers. However you adjust the share or discount the result, you are still multiplying over the wrong group. Swap in the 80,000 students and what students buy first; only then do the later multiplications mean anything.",
     "options": [
      {
-      "text": "Double the final result and treat it as a cautious upper limit.",
+      "text": "Keep the method and take 20 percent off the result, to leave a margin.",
       "correct": false,
-      "feedback": "Doubling the result doesn't answer who these people are; the population base is still 500,000."
+      "feedback": "A discount only changes the size of the result, not the wrong group it was worked out for: most of the 500,000 people will never be this shop's customers."
      },
      {
       "text": "Look up the books bought per person in three more cities and use the average instead of 4.",
