@@ -17,7 +17,7 @@
  "later": {
   "born": 1889,
   "status": "refined",
-  "now": "Activation energy is still the first yardstick for how much a reaction dislikes the cold. It is a number fitted to a whole batch of reactions, not one hill every molecule has to climb, and in multistep reactions it can even be negative.",
+  "now": "Activation energy is still the first yardstick for how much a reaction dislikes the cold. The value measured in experiments is a number fitted to a whole batch of reactions, not one hill every molecule has to climb, and in multistep reactions it can even be negative.",
   "steps": [
    {
     "year": 1935,

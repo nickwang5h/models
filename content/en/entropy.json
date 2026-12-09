@@ -63,7 +63,7 @@
    {
     "field": "Energy",
     "title": "The larger half of the heat goes out the cooling tower",
-    "text": "A power plant that burns fuel boils water into high-temperature steam to drive a turbine. Once the steam has pushed the turbine, it has to be condensed, handing its heat to cooling water and the air, and only about 40% of the heat becomes electricity. This larger half of the heat must be dumped. Heat will only flow from hot to cold, and work can only be drawn from it along the way; without a cold end, the machine stops. What engineers can do is make the hot end hotter. The new units at Japan's Isogo power plant heat their steam to 600 degrees Celsius, raising efficiency from about 40% in the old units to about 45%."
+    "text": "A power plant that burns fuel boils water into high-temperature steam to drive a turbine. Once the steam has pushed the turbine, it has to be condensed, handing its heat to cooling water and the air, and only about 40% of the heat becomes electricity. This larger half of the heat must be dumped. Heat will only flow from hot to cold, and work can only be drawn from it along the way; without a cold end, the machine stops. What engineers can do is make the hot end hotter. The new units at Japan's Isogo power plant heat their steam to 600 degrees Celsius, raising efficiency from 38% in the old units to 43%."
    },
    {
     "field": "Medicine",
