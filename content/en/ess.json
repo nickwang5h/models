@@ -22,7 +22,7 @@
    {
     "year": 1996,
     "who": "Sinervo and Lively",
-    "text": "In a western US lizard, the side-blotched lizard, males have orange, blue or yellow throats. The three ways of playing are like rock-paper-scissors. Orange takes blue's mates, blue guards its mate and blocks yellow, and yellow disguises itself as a female and slips into orange's large territory. They built an evolutionarily stable strategy model from field parameters and predicted that the proportions of the three colors would swing back and forth. Six years of field data did show the swing. When any one type is rare, it can squeeze into another, and when it is common, a third type squeezes it out. In those six years no type held.",
+    "text": "In a western US lizard, the side-blotched lizard, males have orange, blue or yellow throats. The three ways of playing are like rock-paper-scissors. Orange takes blue's mates, blue guards its mate and blocks yellow, and yellow disguises itself as a female and slips into orange's large territory. Sinervo and Lively built an evolutionarily stable strategy model from field parameters and predicted that the proportions of the three colors would swing back and forth. Six years of field data did show the swing. When any one type is rare, it can squeeze into another, and when it is common, a third type squeezes it out. In those six years no type held.",
     "src": "Sinervo & Lively 1996, Nature 380:240–243"
    },
    {
@@ -34,7 +34,7 @@
    {
     "year": 2004,
     "who": "Nowak and others",
-    "text": "In an infinitely large population, a state of all defectors generally holds. They worked it out again for finite populations. A single tit-for-tat cooperator can also take hold by luck and then spread through its advantage. Under the right conditions this chance is larger than that of a new variant that is neither good nor bad. Stability judged only for infinite populations does not always hold with a few dozen or a few hundred individuals.",
+    "text": "In a game where two players repeatedly choose to cooperate or defect, a state of all defectors generally holds if the population is infinitely large. They worked it out again for finite populations. A single tit-for-tat cooperator can also take hold by luck and then spread through its advantage. Under the right conditions this chance is larger than that of a new variant that is neither good nor bad. Stability judged only for infinite populations does not always hold with a few dozen or a few hundred individuals.",
     "src": "Nowak, Sasaki, Taylor & Fudenberg 2004, Nature 428:646–650"
    }
   ]
