@@ -14,6 +14,31 @@
   "origin": "The Marquis de Condorcet worked out the jury theorem in an essay in 1785. The diversity prediction theorem was laid out in full by Scott Page in his 2007 book *The Difference*; the equation is an algebraic identity, true whatever each person guesses. Galton wrote up the guessing contest in a short article published in 1907 under the title \"Vox Populi\" (the voice of the people).",
   "limits": "Averaging works best when each person estimates a number from their own information: counting beans, guessing a weight, forecasting sales. If everyone has read the same report, or has heard other people's answers first, the guesses bunch together, diversity shrinks to zero, and any number of people amounts to one person. The same happens if you ask a hundred people from very different backgrounds and they all repeat what one analyst's report says."
  },
+ "later": {
+  "born": 2007,
+  "status": "refined",
+  "now": "The equation always holds, but it doesn't say that the more varied the better. People have to estimate independently and know something about the subject for their disagreement to help, and a bias that everyone shares can't be averaged away by any number of people.",
+  "steps": [
+   {
+    "year": 2011,
+    "who": "Lorenz and others",
+    "text": "They asked 144 people to estimate several quantities over five rounds. In some groups, after each round people saw the average or all of the others' answers and then revised their own estimates. In the groups that saw others' answers, the estimates bunched together and the disagreement shrank, but the average did not get more accurate, and each person became more confident. Once people's errors line up with each other, the term in the equation that cancels errors disappears, and no one notices.",
+    "src": "Lorenz, Rauhut, Schweitzer & Helbing 2011, PNAS 108(22):9020–9025"
+   },
+   {
+    "year": 2014,
+    "who": "Thompson",
+    "text": "In the same book, Page also described the \"diversity trumps ability\" theorem, from a 2004 paper by him and Hong, and used it to urge people not to hire only the top scorers. The mathematician Thompson redid the simulation. Ten randomly chosen problem-solving programs beat the ten best ones, but ten picked to differ from each other as much as possible did worse than the median of the random groups. She argued that what won was randomness, not diversity, and that once the mistakes in the theorem are corrected, all that is left is a statement that is obvious.",
+    "src": "Thompson 2014, Notices of the American Mathematical Society 61(9):1024–1030"
+   },
+   {
+    "year": 2019,
+    "who": "Grim and others",
+    "text": "They ran Hong and Page's simulation on problems with different degrees of ruggedness. When the problem was like random jumping, the random group still won. But when the problem was even a little smooth, so that someone who did well in one spot also did well in a neighboring one, the group of the strongest won instead. When the set of ways of solving the problem was widened, the diverse group came out ahead again. Who wins depends on what the problem looks like and how wide the pool of people is.",
+    "src": "Grim, Singer, Bramson, Holman, McGeehan & Berger 2019, Philosophy of Science 86(1):98–123"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

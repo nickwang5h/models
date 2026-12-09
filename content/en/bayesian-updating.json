@@ -14,6 +14,25 @@
   "origin": "Bayesian updating comes from probability theory. In 1763, Richard Price edited and published a paper Thomas Bayes left when he died, on how to infer an unknown probability from observed results; Pierre-Simon Laplace then developed the same method independently and extended it.",
   "limits": "The method is most reliable when two numbers can both be trusted: how common this evidence is under each explanation, and the starting point. Quality control, screening tests and fault-finding are all like this. If the list of candidates leaves out the real cause, the method can only share out confidence among those on the list, and so it pushes you toward the wrong side: you compare only a loose part and old wiring, and miss a software bug. If the starting point is an offhand guess of 30%, reporting 64.7% after multiplying by the likelihood ratio just dresses a guess up in precise-looking clothes."
  },
+ "later": {
+  "born": 1763,
+  "status": "holds",
+  "now": "Old odds times the strength of the evidence give new odds, and that rule hasn't changed in over two hundred years. Today the work goes into where the starting point and the strength come from, and complex models are left to computers that sample their way to the answer.",
+  "steps": [
+   {
+    "year": 1774,
+    "who": "Laplace",
+    "text": "Laplace wrote down the same method of reasoning backward from results to causes, and used it to estimate an unknown proportion, or to fix a true value from several measurements with errors. The historian of statistics Stigler called this paper the most influential in the field before 1800. It was the first widely read version of the method, and the method spread from there.",
+    "src": "Laplace 1774, Mémoire sur la probabilité des causes par les événements; Eng. trans. in Stigler 1986, Statistical Science 1(3):359–363"
+   },
+   {
+    "year": 1990,
+    "who": "Gelfand and Smith",
+    "text": "When a model has many unknowns, working out the new belief from the formula means computing an integral that is almost impossible to compute, so Bayesian methods could long be used only on simple problems. They showed that if a computer draws samples again and again by a set of rules, the big pile of samples approximates the new belief for each unknown. From then on even complex models could be updated in the Bayesian way, and the method spread through statistical practice.",
+    "src": "Gelfand & Smith 1990, Journal of the American Statistical Association 85(410):398–409"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

@@ -14,6 +14,19 @@
   "origin": "In 1885 Francis Galton reported on the height records he had collected from more than two hundred families. He multiplied the mother's height by 1.08 to convert it to a male height, then averaged it with the father's to get the parents' height. In families where the parents were very tall, the grown children were on average a bit shorter than the parents; where the parents were very short, the children were on average a bit taller. His 1886 paper was titled \"Regression towards Mediocrity in Hereditary Stature.\"",
   "limits": "Regression to the mean shows up most in numbers that have luck mixed in and are measured again and again: monthly sales, readings from a health checkup, crop yields from a field. If the process has been changed, or someone has practiced for six months, the steady level itself has moved, and the old average is no longer where things should fall back to. Regression is not payback either. Next time, luck only goes back to ordinary; it does not swing the other way to settle a debt. In 1913 the roulette wheel at the Monte Carlo casino came up black twenty-six times in a row. More and more people bet on red, but every spin was a new one."
  },
+ "later": {
+  "born": 1885,
+  "status": "holds",
+  "now": "This is a statistical certainty and still holds exactly as it did. When you see something extreme fall back, don't look for a cause first. Compare with a similar group that got no treatment, and take out the fall-back before you talk about an effect.",
+  "steps": [
+   {
+    "year": 1933,
+    "who": "Hotelling",
+    "text": "Horace Secrist, a statistics professor, wrote a book saying that firms become more and more alike in mediocrity. His evidence was that the group with the highest profits in the first years did worse later, and the group with the lowest did better. In his review, Hotelling pointed out that if you split firms by one year's results, both groups will drift toward the middle afterward. This is a statistical certainty and doesn't show that competition makes firms alike. The book became the standard bad example of the regression fallacy, and any study that groups by extreme results first and then looks at later change has to take regression out first.",
+    "src": "Hotelling 1933, Journal of the American Statistical Association 28(184):463"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

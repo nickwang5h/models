@@ -14,6 +14,31 @@
   "origin": "Expected value comes from the early days of probability theory, and it started as a way to split stakes. In 1654 Pascal and Fermat wrote letters to each other about how to divide the prize when a game of chance is stopped halfway. Their answer was to split it by each player's chance of winning from that point on. In 1657 Christiaan Huygens organized these methods into *On Reasoning in Games of Chance*, one of the earliest works of probability theory.",
   "limits": "When the options can be measured with the same ruler, such as money or time, and you can afford to lose on every outcome, the average is the best ruler. Choices where one try could knock you out of the game are not among them, and no average, however high, is a reason to take them. When the chances themselves are guesses, precision after the decimal point is just decoration. People who take the average as a guarantee for this one try will say the sums were wrong when they lose."
  },
+ "later": {
+  "born": 1654,
+  "status": "refined",
+  "now": "For choices you can afford to lose and repeat many times, still pick by the average. When one try could hurt badly, first turn the money into what it is worth to you before averaging, and when you bet again and again, look at how fast your bankroll grows over time.",
+  "steps": [
+   {
+    "year": 1738,
+    "who": "Daniel Bernoulli",
+    "text": "A game has you flip a coin until the first heads, and the prize doubles with every extra flip. The average prize is infinite, yet nobody will pay a lot to play. Bernoulli said that people care about the good that money brings, and each doubling of money adds only one more unit of good, so a prize worth dozens of times more counts for little in the average. From then on, what you average is not the amount of money but what the money is worth to that person.",
+    "src": "Bernoulli 1738, Commentarii Academiae Scientiarum Imperialis Petropolitanae 5:175–192 (Eng. trans. Econometrica 1954, 22(1):23–36)"
+   },
+   {
+    "year": 1944,
+    "who": "von Neumann and Morgenstern",
+    "text": "They proved that if a person's preferences follow a few consistent rules, such as liking A over B and B over C and so also liking A over C, then that person's choices amount to this: give every outcome a score for its good, then pick the option with the highest score averaged by chance. Choosing by the average was no longer just a way to count money. It became the standard economists use for rational choice.",
+    "src": "von Neumann & Morgenstern 1944, Theory of Games and Economic Behavior, Princeton University Press"
+   },
+   {
+    "year": 1956,
+    "who": "Kelly",
+    "text": "Kelly studied a gambler who receives the result of a contest ahead of time, but the tip is sometimes wrong. Betting the whole bankroll each time earns the most on average, but with enough bets it almost surely ends in losing everything. He worked out that betting a fixed fraction of the bankroll each time makes it grow fastest in the long run: with a 60% chance of winning an even-money bet, you bet 20%. When you bet again and again, what you compare is how fast your bankroll grows, not how much each bet earns on average.",
+    "src": "Kelly 1956, Bell System Technical Journal 35(4):917–926"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

@@ -14,6 +14,37 @@
   "origin": "The base rate comes from probability and statistics and has no single originator. In 1973 Daniel Kahneman and Amos Tversky, in *On the Psychology of Prediction*, studied how people ignore it. In the classic engineer-and-lawyer experiment, people read a short description of someone and guessed whether that person was an engineer or a lawyer. When the proportions of the two jobs in the sample were swapped, their guesses barely changed: they went only by whom the description sounded like. Later, Bent Flyvbjerg used the actual outcomes of similar projects to forecast new ones, which he called reference class forecasting.",
   "limits": "Whether a past rate can be used depends on whether the key conditions have changed between the old cases and the new one, such as whether it's the same production process or the same set of rules. Once the rules change, the old rate of violations says nothing about this year; you need records under the new rules, and if there aren't any, admit you aren't sure. A founder who wants to prove a project is safe picks only successful peers as the base, which naturally pushes the starting point up: he has the answer first, then chooses the group to fit it."
  },
+ "later": {
+  "born": 1973,
+  "status": "refined",
+  "now": "Before judging, look at how common the thing is among cases like this one. That rule hasn't changed. Turning percentages into \"out of a thousand people, how many\" helps both laypeople and doctors get the answer right, though those who get it right are still a minority.",
+  "steps": [
+   {
+    "year": 1995,
+    "who": "Gigerenzer and Hoffrage",
+    "text": "On the same screening question, they rewrote the percentages as counts of people, for example \"10 out of 1,000 people are sick, and 8 of them test positive.\" Many more college students who had never studied probability got it right. A 2017 study that pooled the results of 35 papers gave the averages: about 4% got it right when the question used percentages, and about 24% when it used counts. Ignoring the base rate depends a great deal on how the information is written, and counts reduce it noticeably, but it is far from gone.",
+    "src": "Gigerenzer & Hoffrage 1995, Psychological Review 102(4):684–704; McDowell & Jacobs 2017, Psychological Bulletin 143(12):1273–1312"
+   },
+   {
+    "year": 1996,
+    "who": "Koehler",
+    "text": "Koehler reread decades of research and concluded that people almost always use base rates, only to different degrees depending on how the question is written. People use them most when they have learned the base rate from repeated experience, or when it is written in counts of people. He also pointed out that real-world base rates are often unreliable themselves, so using Bayes' formula rigidly to call people right or wrong is not appropriate.",
+    "src": "Koehler 1996, Behavioral and Brain Sciences 19(1):1–17"
+   },
+   {
+    "year": 2000,
+    "who": "Hoffrage and others",
+    "text": "They extended the counts format to experts. Doctors and other professionals get percentage questions wrong just as easily, and with counts the difficulty drops noticeably. The paper went on to discuss what this way of writing is good for in medicine, in courtrooms and in classrooms. The base rate had been a reasoning test for ordinary people, and it became a way to teach experts how to talk about numbers with others.",
+    "src": "Hoffrage, Lindsey, Hertwig & Gigerenzer 2000, Science 290(5500):2261–2262"
+   },
+   {
+    "year": 2007,
+    "who": "Barbey and Sloman",
+    "text": "They reviewed the evidence from the different camps and argued that people ignore base rates because they judge by association and don't work out what contains what in the question. If a question lets people see clearly the nesting of \"everyone, the sick among them, and the ones who test positive among the sick,\" the neglect shrinks. On this account, counts work because they put the nesting in front of the eyes. Gigerenzer's side holds that the human mind is naturally used to counting people. Both views still exist side by side.",
+    "src": "Barbey & Sloman 2007, Behavioral and Brain Sciences 30(3):241–254"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

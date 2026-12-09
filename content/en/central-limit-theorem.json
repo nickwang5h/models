@@ -14,6 +14,31 @@
   "origin": "In 1733, Abraham de Moivre found that when a coin is tossed many times, the number of heads can be approximated by a bell curve. In 1810, Pierre-Simon Laplace extended the result to totals of all kinds of independent influences. In 1920, George Pólya first called it the \"central limit theorem,\" in the title of a paper.",
   "limits": "The bell shape fits best for quantities built up from many small independent influences, such as measurement errors or total exam scores. When a single item can make up most of the total, no bell appears: add up the wealth of a few thousand people, and one very rich person makes up most of it, so the spread stays lopsided. The influences also have to be independent of each other, so that their deviations can cancel out. In 1992, when Hurricane Andrew hit Florida, the same storm pushed tens of thousands of small insurance policies into paying out at the same time, and several insurers went bankrupt as a result."
  },
+ "later": {
+  "born": 1733,
+  "status": "holds",
+  "now": "The theorem is solid, and measurement errors and sample polls are still worked out by it. Before using it, check two things: whether any single term is big enough to swing the total, and remember that the more skewed the data, the more terms you need to add.",
+  "steps": [
+   {
+    "year": 1922,
+    "who": "Lindeberg",
+    "text": "Lindeberg gave a condition wider than earlier ones. In rough terms, as the number of terms grows, a large swing in any one term makes up only a negligible share of the total swing. If it holds, the sum tends toward a bell shape, even when the terms are distributed differently. Feller later proved that when no single term dominates, this condition is also necessary. \"Many independent small factors\" now had a standard that could be checked term by term.",
+    "src": "Lindeberg 1922, Mathematische Zeitschrift 15:211–225"
+   },
+   {
+    "year": 1937,
+    "who": "Lévy and others",
+    "text": "When the tails of the terms are so fat that the variance is infinite, then apart from a few borderline cases the sum no longer tends toward a bell shape. It tends toward a family of stable distributions with very fat tails, and the bell is only the thinnest-tailed member of that family. Several mathematicians passed this along for more than ten years, and Lévy published the complete proof in a book in 1937. This extension tied the central limit theorem to fat tails, and in 1963 Mandelbrot used stable distributions to describe cotton prices.",
+    "src": "Lévy 1937, Théorie de l'addition des variables aléatoires, Gauthier-Villars"
+   },
+   {
+    "year": 1941,
+    "who": "Berry and Esseen",
+    "text": "Each of the two independently worked out an upper bound on the error of the bell-shaped approximation. It shrinks with the square root of the number of terms and grows with how skewed the data is. An approximation that is good enough after a few dozen flips of a fair coin needs nearly a hundred times as many draws for something that has only a one percent chance, to make the bound just as small. \"A sample over thirty can be treated as a bell\" is not a theorem: the more skewed the data, the more terms you need.",
+    "src": "Berry 1941, Transactions of the AMS 49(1):122–136; Esseen 1942, Arkiv för Matematik, Astronomi och Fysik A28:1–19"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

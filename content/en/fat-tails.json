@@ -14,6 +14,31 @@
   "origin": "The mathematical form of the normal distribution comes from Abraham de Moivre's approximation of the binomial distribution in 1733, and in 1809 Carl Friedrich Gauss used it to handle measurement errors. In 1896 Vilfredo Pareto found that the high-income end of the income distribution is thick and long. In 1963 Benoit Mandelbrot studied cotton prices and found that big rises and falls were far more frequent than the normal model predicted. In 2007 Nassim Nicholas Taleb's *The Black Swan* brought the problem to general readers.",
   "limits": "Height, body temperature and the size of machined parts are held in check by physics or by how they're made, and the average and standard deviation are enough. They stop being enough when losses can grow together across connected systems, as when one disaster sets off a huge number of insurance claims at once. A fat tail also doesn't mean the average or the standard deviation must fail to exist; some fat-tailed distributions have both. Taking five calm years of records as proof that \"nothing big will happen\" is a mistake: not having met a big event doesn't mean the losses have a ceiling."
  },
+ "later": {
+  "born": 1963,
+  "status": "refined",
+  "now": "Extreme rises and falls are much more common than the bell curve says, and that still stands. Today the effort goes into measuring how fat the tail is, not deciding on a power law from a single chart, and allowing for big swings that come in clusters.",
+  "steps": [
+   {
+    "year": 1982,
+    "who": "Engle",
+    "text": "Mandelbrot had already noticed in 1963 that big price changes are often followed by big ones and small by small. Engle's model lets today's size of swing depend on the size of swings over the previous days. The change in each period can still be a bell shape, but the width of the bell keeps changing. Calm periods and turbulent periods mixed together make the whole record show fat tails, and risk changed from one fixed number to a number that changes all the time.",
+    "src": "Engle 1982, Econometrica 50(4):987–1007"
+   },
+   {
+    "year": 1998,
+    "who": "Gopikrishnan and others",
+    "text": "They used about 40 million price changes from the three largest US stock markets over two years to measure how fat the tails of stock price changes are. When the size of a move doubles, the chance of exceeding it falls to about one eighth, which is a third-power decline. Mandelbrot had estimated about the 1.7th power, so fat that the variance doesn't exist. A third-power tail is still much fatter than a bell, but its variance is finite, so the average and the standard deviation can still be computed.",
+    "src": "Gopikrishnan, Meyer, Amaral & Stanley 1998, European Physical Journal B 3(2):139–140"
+   },
+   {
+    "year": 2009,
+    "who": "Clauset, Shalizi and Newman",
+    "text": "Many studies plotted data on log-log axes, declared a power law when they saw a straight line, and took the slope of the line as the exponent. The three showed that an exponent estimated this way can be far off, and that it can't tell whether the data is a power law at all, so they gave a set of statistical tests. Using them to recheck 24 data sets claimed to be power laws, some held up and some were ruled out.",
+    "src": "Clauset, Shalizi & Newman 2009, SIAM Review 51(4):661–703"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

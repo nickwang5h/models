@@ -14,6 +14,37 @@
   "origin": "Karl Pearson developed modern correlation analysis in the 1890s, and Ronald Fisher set out the design of randomized experiments systematically in the 1920s and 1930s. In 1948 Britain's Medical Research Council published its trial of streptomycin for treating tuberculosis, seen as a milestone of the modern randomized controlled trial.",
   "limits": "Where you can't draw lots, you have to find groups that have already been sorted for you. In 1854, the water pipes of two water companies in South London crisscrossed the same streets, and which company's water each home used had been decided by landlords or residents back when the two companies were competing for customers. When Snow looked into it, he could see no difference between the houses or the residents on the two sides; it was as if someone had drawn lots for him. The difference between the two companies was their water source: one took its water from the Thames downstream of the sewage outlets, the other upstream. In the first seven weeks of the outbreak, homes using the downstream water had 315 deaths per 10,000 houses, while those using the upstream water had only 37.\n\nA conclusion from drawing lots also only covers the people in that trial. Using \"correlation is not causation\" to throw out all evidence is a misuse: when the evidence is incomplete, keep looking."
  },
+ "later": {
+  "born": 1896,
+  "status": "refined",
+  "now": "A correlation alone can't settle cause, but observational data is not useless. Draw lots if you can. If you can't, look for a grouping that already exists, or first draw who affects whom and then decide which people to compare.",
+  "steps": [
+   {
+    "year": 1974,
+    "who": "Rubin",
+    "text": "Rubin defined the effect of a treatment as the difference between two results for the same person: with the treatment and without it. Each person can take only one path, so the other result is never seen, and inferring cause is really filling in this missing half of the data. Drawing lots works because it makes the two groups stand in for each other on average, and observational data can support causal conclusions too, as long as it achieves the same thing.",
+    "src": "Rubin 1974, Journal of Educational Psychology 66(5):688–701"
+   },
+   {
+    "year": 1986,
+    "who": "LaLonde",
+    "text": "An American job training program had assigned people by drawing lots, so comparing those who joined with those who weren't drawn gave the true effect of the training. LaLonde pretended there had been no lottery and compared the participants with ordinary people from a national survey. Many of the statistical methods in common use then could not recover that number. From then on, a method for observational data first had to pass a test: recover the known answer on data that has a lottery answer.",
+    "src": "LaLonde 1986, American Economic Review 76(4):604–620"
+   },
+   {
+    "year": 1994,
+    "who": "Imbens and Angrist",
+    "text": "When you can't draw lots, you can look for an outside factor that splits people the way a lottery would and affects the result only through that one path. The two made clear that an effect worked out this way belongs only to the people whose behavior that factor changed, and can't be carried over directly to everyone. In 2021 the two and Card shared the Nobel Prize in economics for their work on natural experiments.",
+    "src": "Imbens & Angrist 1994, Econometrica 62(2):467–475"
+   },
+   {
+    "year": 1995,
+    "who": "Pearl",
+    "text": "Pearl used a diagram of arrows to show who affects whom, then used a set of rules to decide which variables the two groups must be balanced on if you want to find cause from observational data. The same diagram also shows which variables make things worse when you balance on them. \"The more variables you control for, the safer you are\" no longer holds.",
+    "src": "Pearl 1995, Biometrika 82(4):669–688"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

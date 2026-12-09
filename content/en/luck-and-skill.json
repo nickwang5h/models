@@ -14,6 +14,25 @@
   "origin": "The mathematics behind separating luck from skill comes from probability and statistics, and no single person proposed it. In his 2012 book *The Success Equation*, the investment researcher Michael Mauboussin lined up all kinds of activities on a line from pure skill to pure luck, and gave the test of whether you can lose on purpose. He also used professional sports to explain the \"paradox of skill\": the closer people are in skill, the more results depend on luck.",
   "limits": "This way of separating the two works best for activities where conditions are comparable and you can watch again and again. Losing on purpose only tells you whether there is skill; it can't measure what share. And the loss only counts if it comes from playing in the normal way. Pulling out your network cable, or fouling on purpose and being ruled to have lost, works by stepping outside the game, and says nothing about whether the game itself involves skill. Heavy luck doesn't mean no skill either: in bridge, how good each hand is depends on the deal, yet over time experts still score higher than beginners."
  },
+ "later": {
+  "born": 2012,
+  "status": "holds",
+  "now": "How much of a result is luck can now be measured from data. The simplest way is to split a season in half. When there are enough games, people who led in the first half and still lead in the second are mostly there on skill.",
+  "steps": [
+   {
+    "year": 2018,
+    "who": "Getty and others",
+    "text": "They split a season into a first and second half and looked at whether those who won a lot in the first half still won a lot in the second. From that they gave a score from zero to one, where zero is like a coin flip, all luck. Among several professional leagues, basketball sits closest to the skill end and hockey closest to luck, and mutual funds fall between 0 and 0.5. \"Could you lose on purpose?\" can only tell whether there is skill at all. This score measures how much of the result is skill.",
+    "src": "Getty, Li, Yano, Gao & Hosoi 2018, SIAM Review 60(4):869–887"
+   },
+   {
+    "year": 2022,
+    "who": "Harvey and Liu",
+    "text": "In 2010, Fama and French tested mutual funds by simulation and concluded that very few funds earn more than the market by enough to pay their own fees. Harvey and Liu pointed out that this test samples too little, so some funds that truly earn a lot more often go unrecognized, while another popular test often mistakes luck for skill. On the same data, how much luck there is changes with the method of testing.",
+    "src": "Harvey & Liu 2022, Journal of Finance 77(3):1921–1966"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

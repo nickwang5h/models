@@ -14,6 +14,25 @@
   "origin": "The arithmetic mean had long been the usual way to calculate. Francis Galton used the word \"median\" in 1881, and in 1883, in *Inquiries into Human Faculty and Its Development*, he explained how to take the middle value in order. In 1985 Gould published \"The Median Isn't the Message,\" which is about this very experience of his.",
   "limits": "When you're asking about an ordinary person's situation and the data has a few very large values, the median is the steadiest. When the data falls into two clusters far apart, neither number works. If half the rents are 1,000 and half are 9,000, the mean is 5,000; the median, the average of the two households right in the middle, is also 5,000, and not one household is anywhere near it. The common fault lies with whoever reports the number: they pick the one that looks good, for instance reporting pay as \"an average of 10,000,\" and readers then take it to be the median."
  },
+ "later": {
+  "born": 1881,
+  "status": "holds",
+  "now": "Use the mean for totals and the median to ask where the typical person is. That division of labor hasn't changed. When the data is mixed with wild values, there are also robust methods in between the two.",
+  "steps": [
+   {
+    "year": 1964,
+    "who": "Huber",
+    "text": "Huber studied how to estimate the center when a few wild values get mixed into the data. In his compromise method, values near the center count by the square of their distance, as with the mean, while values far away count only by their distance, so the pull of a wild value is capped. The mean and the median no longer had to be an either-or, and between them there was a whole family of adjustable methods.",
+    "src": "Huber 1964, Annals of Mathematical Statistics 35(1):73–101"
+   },
+   {
+    "year": 1971,
+    "who": "Hampel",
+    "text": "Hampel formally defined the breakdown point: the share of bad values in the data at which a statistic can be dragged arbitrarily far. The mean's breakdown point is zero, since one wild value is enough, and the median fails only when bad values make up half. \"The mean gets pulled away by extreme values\" now had a scale that lets methods be compared, and when choosing a method you first ask how many tenths of bad data it can stand.",
+    "src": "Hampel 1971, Annals of Mathematical Statistics 42(6):1887–1896"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {
