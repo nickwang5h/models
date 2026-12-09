@@ -14,6 +14,37 @@
   "origin": "Thought experiments have a long tradition in philosophy and physics, with no single founder. In 1638, in *Two New Sciences*, Galileo used light and heavy bodies tied together to challenge the old account of falling. In 1907 Einstein started from the situation of a person in free fall, and later developed it into the equivalence principle, that is, \"gravity and acceleration are the same thing.\"",
   "limits": "Thought experiments work best when you want to check whether rules and concepts hang together and you can't run a real experiment. If the imagined scene deletes the very thing you want to study, nothing follows from it. Say you want to know what the interactions on a social platform are worth, but you start by imagining that every user leaves. Once the users go, the interactions go too, and there's nothing left to reason about. A sneakier fault is to quietly write the reaction you hope for into the premise and then present what follows as a discovery: first assume \"every customer will notice the new label,\" then announce that sales will rise."
  },
+ "later": {
+  "born": 1638,
+  "status": "refined",
+  "now": "A thought experiment is still a good way to test whether a set of claims hangs together, but its conclusion is only as reliable as its premises. When it rests on intuition, changing the wording or the order of the question changes the answer.",
+  "steps": [
+   {
+    "year": 1996,
+    "who": "Norton",
+    "text": "Norton argues that every thought experiment is an argument in disguise. It starts from premises taken from experience and moves step by step to a conclusion. The picture in the scene only helps you imagine it, and removing it would not change the conclusion. On this view, a thought experiment does not open a separate path to nature inside the head, and anyone using one should lay out its premises and check them one by one. Many people think this goes too far, and the argument is still not settled.",
+    "src": "Norton 1996, Canadian Journal of Philosophy 26(3):333–366"
+   },
+   {
+    "year": 2001,
+    "who": "Weinberg and others",
+    "text": "In a Gettier case, someone has good reasons to believe something, and happens to be right by luck. Most philosophers think such a person does not truly know. The three researchers put cases like this to university students in the US from different ethnic backgrounds, and reported that East Asian students more often answered that the person does know. Philosophers often treat their own intuitions as evidence. If intuitions change with culture, that evidence does not hold up. Experimental philosophy is often said to start from here.",
+    "src": "Weinberg, Nichols & Stich 2001, Philosophical Topics 29(1):429–460"
+   },
+   {
+    "year": 2015,
+    "who": "Seyedsayamdost, Kim, Yuan, Machery and others",
+    "text": "Seyedsayamdost repeated the experiment of Weinberg and others with four sets of data, some with larger samples than the original. He still found no significant difference in answers between ethnic groups or income levels. Kim and Yuan repeated it the same year with an East Asian sample 2.5 times the size of the original study, and found no difference either. In 2017, Machery and others saw in Brazil, India, Japan and the US that people generally think someone who is right by luck does not know. The cultural difference first reported could not be replicated.",
+    "src": "Seyedsayamdost 2015, Episteme 12(1):95–116; Kim & Yuan 2015, Episteme 12(3):355–361; Machery et al. 2017, Noûs 51(3):645–664"
+   },
+   {
+    "year": 2015,
+    "who": "Schwitzgebel and Cushman",
+    "text": "They put two kinds of questions to professional philosophers and to scholars in other fields. One was dilemmas like the trolley problem. The other was the same disease-control plan described as how many people would be saved or how many would die, and which one to choose. When only the order or the wording changed, the philosophers' answers changed with it, as much as the comparison group's did. Thinking longer, or saying they knew the problem well, made no difference. For a thought experiment that rests on intuition, try several ways of asking before you draw a conclusion.",
+    "src": "Schwitzgebel & Cushman 2015, Cognition 141:127–137"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

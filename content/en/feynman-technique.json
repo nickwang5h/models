@@ -14,6 +14,31 @@
   "origin": "Feynman himself never laid down any steps; the name comes from the weight he put on explaining physics to outsiders. The four-step routine was put together later by writers on learning, and Scott Young has presented it under this name. Psychology has related evidence: in 2002, Rozenblit and Keil had people first rate how well they understood everyday devices such as zippers and flush toilets, then explain one in detail; when they rated themselves again, their scores went down.",
   "limits": "The Feynman technique is best for testing whether a chain of cause and effect holds together: how a set of rules works, how a reaction happens. Explain it once and the gaps show. Skills of the hands, like riding a bike or swimming, don't rest on a chain of causes; however clearly you explain them, you still have to practice. Cutting out key conditions so an outsider can follow bends the explanation out of shape. Turn \"vaccination lowers your risk of getting sick\" into \"get the shot and you won't get sick,\" and the outsider does understand, but what they understand is wrong."
  },
+ "later": {
+  "born": 1989,
+  "status": "holds",
+  "now": "Explaining something in an outsider's words to find where you don't understand it holds up as a method, and it works best for checking a chain of cause and effect. It finds gaps but does not make things stick. To remember something, you still need self-testing and review spaced over several days.",
+  "steps": [
+   {
+    "year": 2002,
+    "who": "Rozenblit and Keil",
+    "text": "They ran twelve studies comparing which kinds of knowledge people overrate themselves on most. The overrating was strongest for explaining how things work, and much weaker for facts, procedures and stories. So explaining something out loud is best at showing gaps in a chain of cause and effect. It does not show gaps in memorized facts and steps.",
+    "src": "Rozenblit & Keil 2002, Cognitive Science 26(5):521–562"
+   },
+   {
+    "year": 2013,
+    "who": "Dunlosky and others",
+    "text": "They rated the evidence for ten common study methods. Practice testing and spaced practice were rated high utility. Self-explanation, which means explaining to yourself why as you study, was rated only moderate, because it had been tested too little in real classrooms. Explaining is good for finding what you don't understand. To remember it for good, self-testing and spaced review are more reliable.",
+    "src": "Dunlosky, Rawson, Marsh, Nathan & Willingham 2013, Psychological Science in the Public Interest 14(1):4–58"
+   },
+   {
+    "year": 2021,
+    "who": "Crawford and Ruscio",
+    "text": "In 2013, Fernbach and others reported that when people explained how a policy works, they felt they understood it less, and their positions became more moderate. Crawford and Ruscio repeated it three times, two of them almost exactly as the original, each with three or four hundred people and with the plan registered in advance. Feeling that they understood less appeared again. Moderate positions did not. Explaining can show people what they don't understand. Hoping it will also change their views as a side effect did not pan out.",
+    "src": "Crawford & Ruscio 2021, Psychological Science 32(4):611–621"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

@@ -14,6 +14,25 @@
   "origin": "In 1859 John Stuart Mill wrote in *On Liberty*: \"He who knows only his own side of the case, knows little of that.\" Anatol Rapoport proposed a rule: first restate your opponent accurately, then rebut; in 2013 Daniel Dennett made the rule widely known in *Intuition Pumps*. Steelmanning itself still lacks direct experimental tests. Related evidence comes from a 1984 experiment by Lord and colleagues: when people imagined the opposite result before weighing the evidence, their bias shrank.",
   "limits": "Steelmanning works best in discussions where the disagreement is real and the facts can be checked. If the other person's claim rests on wrong facts, strengthening it for them only polishes a wrong statement; what you should do is check the facts. Understanding is not giving ground: when the evidence on the two sides is very uneven, you can understand fully and still oppose completely. When you face a threat or someone trying to block you, protect yourself first; you don't need to work out their reasons for them first."
  },
+ "later": {
+  "born": 1960,
+  "status": "holds",
+  "now": "State the other side's reasons until they would nod, then judge. This is still how it is used today. It lacks direct experiments. Related evidence shows that actively imagining the opposite corrects bias better than reminding yourself to be fair.",
+  "steps": [
+   {
+    "year": 1984,
+    "who": "Lord and others",
+    "text": "There is no direct experiment on steelmanning itself. The closest is this study. People judged evidence that went against their own position. One group was only told to be as fair as they could, and another was asked to imagine the opposite might be true. The second group corrected more of its bias. To correct a bias, you have to actually think through the other side, and reminding yourself to be fair is not enough.",
+    "src": "Lord, Lepper & Preston 1984, Journal of Personality and Social Psychology 47(6):1231–1243"
+   },
+   {
+    "year": 2013,
+    "who": "Dennett",
+    "text": "Rapoport's 1960 principle was written for settling conflicts. It asks you to restate the other side's position until they are satisfied, then to find the range in which their claim holds. Dennett turned it into four steps to take before criticizing someone. First, state their position so clearly and fairly that they say, \"Thanks, I wish I had put it that way.\" Second, list the points you both agree on. Third, say what you have learned from them. Only last, rebut. The name \"Rapoport's Rules\" was Dennett's own, and other authors have used it since.",
+    "src": "Dennett 2013, Intuition Pumps and Other Tools for Thinking, W. W. Norton, \"Rapoport's Rules\""
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

@@ -14,6 +14,12 @@
   "origin": "Gary Klein introduced the premortem in the *Harvard Business Review* in 2007. He based it on a 1989 experiment by Deborah Mitchell, J. Edward Russo and Nancy Pennington: people who treated an outcome as having already happened came up with more reasons, and more specific ones.",
   "limits": "A premortem suits projects like opening a business, launching a product or running a big event best: the plan is final but there's still time to change it, and the people involved each know one part of it. When nobody knows the ins and outs of the trade, the causes of death can only be imagined. A room full of people will jointly make up a nice-sounding story, and you'd do better to go and fill in the missing information first. If the person in charge turns the meeting into a hunt for blame, so that whoever wrote a reason has to answer for it, next time nobody will be willing to write."
  },
+ "later": {
+  "born": 2007,
+  "status": "holds",
+  "now": "Once a plan is settled, assume it has already failed and have everyone write down why. This is still how it is used today. It does get people to name more risks. How much it raises the success rate has not been measured with a controlled experiment.",
+  "steps": []
+ },
  "use": {
   "uses": [
    {

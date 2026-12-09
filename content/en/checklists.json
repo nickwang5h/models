@@ -14,6 +14,37 @@
   "origin": "No single person invented the checklist. Its modern use matured step by step in aviation, and the 1935 crash of the Boeing Model 299 is the starting point most often cited. In 2008 the World Health Organization introduced its Surgical Safety Checklist, and the surgeon Atul Gawande helped lead the work. In 2009 Haynes and colleagues published a study in *The New England Journal of Medicine* comparing eight hospitals before and after they used the checklist; the results also included changes in how the teams communicated.",
   "limits": "Checklists suit work whose steps are known, that comes up again and again, and where missing a step is costly, such as preparing a flight or handing over equipment. Faced with a fault no one has seen before, a checklist can only hold the known baseline; it can't discover new problems. If an organization responds to every incident by tracking down who didn't tick a box, staff gradually tick only to protect themselves, and nobody really looks at anything."
  },
+ "later": {
+  "born": 1935,
+  "status": "refined",
+  "now": "A checklist still catches mistakes where people know the job but skip a step. The benefit comes from the team actually stopping before a key step and checking it together. Hand out a form and force people to tick boxes, and the result can be no better than using nothing.",
+  "steps": [
+   {
+    "year": 2006,
+    "who": "Pronovost and others",
+    "text": "They took five practices for inserting central venous catheters in 103 intensive care units in Michigan, such as washing hands first and using full sterile protection during insertion, and printed them on one checklist. A day with a catheter in a patient counts as one catheter-day. Bloodstream infections fell from 7.7 per 1,000 catheter-days to 1.4 a year and a half later. The checklist became famous in hospitals, though it was rolled out together with training and feedback on infection data.",
+    "src": "Pronovost et al. 2006, New England Journal of Medicine 355(26):2725–2732"
+   },
+   {
+    "year": 2013,
+    "who": "Dixon-Woods and others",
+    "text": "More than 200 intensive care units in England followed the Michigan approach, and infections did fall. But the fall was no faster because of the program, and it could not be separated from the national decline already under way. Researchers visited 17 of the participating units. Only 8 understood that the checklist was meant to be checked on the spot during insertion. Some units treated it as a form to check afterward. Only 2 used it on the spot from start to finish. The same checklist in a different place, with nobody using it on the spot, was just a piece of paper.",
+    "src": "Dixon-Woods, Leslie, Tarrant & Bion 2013, Implementation Science 8:70"
+   },
+   {
+    "year": 2014,
+    "who": "Urbach and others",
+    "text": "The Canadian province of Ontario encouraged all hospitals to use a surgical safety checklist. These researchers compared 101 hospitals for three months before and three months after, more than 200,000 operations in all. Death in the hospital or within 30 days after surgery went from 0.71% to 0.65%, and complications from 3.86% to 3.82%. Neither change was significant. The large drop that Haynes and others reported in 2009 did not appear when a policy pushed the whole province to use the checklist.",
+    "src": "Urbach et al. 2014, New England Journal of Medicine 370(11):1029–1038"
+   },
+   {
+    "year": 2015,
+    "who": "Haugen and others",
+    "text": "They ran a randomized controlled trial at two hospitals in Norway. Five surgical departments started using the checklist one after another in an order set by lottery, and departments whose turn had not come served as the control. More than 4,000 operations were compared. The complication rate fell from 19.9% to 11.5%, and the average hospital stay was 0.8 days shorter. The benefit of the checklist holds up under random assignment, so it is not just an artifact of before-and-after comparisons.",
+    "src": "Haugen et al. 2015, Annals of Surgery 261(5):821–828"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

@@ -14,6 +14,19 @@
   "origin": "In his 1929 collection *The Thing*, the English writer G. K. Chesterton used the image of a fence set across a road. A reformer who can't see what it's for should first find out why it's there, and only then talk about taking it down. This is not a conclusion drawn from experiments; later people took it up as a way of thinking, used to examine old rules.",
   "limits": "It suits old arrangements whose origin is unknown and whose removal would affect other people: check first, then remove. When a rule is hurting people right now, stop it first and check afterward. Taking \"it's been here so many years\" as evidence that it makes sense is a misuse. Old rules can also come from prejudice or from the private interests of a few, and if checking shows that, you can take them down with an easy mind."
  },
+ "later": {
+  "born": 1929,
+  "status": "holds",
+  "now": "Before tearing down an old rule, find out what it was put there to stop. People still do this today when they change institutions or delete old code. If you find that it has long been useless, or that it only protects the private interest of a few, tear it down.",
+  "steps": [
+   {
+    "year": 2010,
+    "who": "Joseph Henrich and Natalie Henrich",
+    "text": "They studied which sea fish pregnant and nursing women in Fiji are forbidden to eat. The taboos mainly cover the most poisonous kinds. A woman who keeps them has about 30% less chance of fish poisoning during pregnancy, and about 60% less while nursing. The same set of taboos also includes some that give no such protection, and they were passed down all the same. So the useful and the useless rules in an old tradition are mixed together, and you can only check them one by one.",
+    "src": "Henrich & Henrich 2010, Proceedings of the Royal Society B 277(1701):3715–3724"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

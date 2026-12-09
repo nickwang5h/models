@@ -14,6 +14,19 @@
   "origin": "This framework comes from the practice of running companies. In Amazon's 2015 letter to shareholders (released in 2016), Jeff Bezos wrote that big decisions that are hard to reverse belong to one kind and reversible decisions to another, and that the two kinds should be handled at different speeds and through different processes. The idea spread through Amazon's practice; no widely accepted classic experiment has proved it on its own.",
   "limits": "The distinction only tells you how much effort to put into a decision; it doesn't judge for you which option is better. It works best for decisions where the cost of backing out can be worked out clearly and problems can be spotted in time. Being able to stop is not the same as being able to restore: delete a message, and the screenshots don't come back; shut down a system, and the leaked data doesn't come back. When things are urgent, you have to act first even if the action can't be taken back, because by the time you've checked everything it will be too late."
  },
+ "later": {
+  "born": 2016,
+  "status": "holds",
+  "now": "Most decisions are two-way doors, ones you can walk back through. The common mistake is to handle them with the slow process meant for one-way doors. First work out how much it costs to undo and how soon you would notice a mistake, then decide how much effort to spend.",
+  "steps": [
+   {
+    "year": 2017,
+    "who": "Bezos",
+    "text": "In the next year's shareholder letter he brought up two-way doors again and added a second rule, about how fast to decide. Most decisions should be made when you have about 70% of the information you wish you had. By the time you have 90%, you are probably already slow. The reasoning is that people who are good at correcting mistakes pay less for being wrong than you would think, while being slow always costs something. The doors mark which decisions can be made fast. The 70% rule gives a measure for how fast.",
+    "src": "Bezos 2017, Amazon.com 2016 Letter to Shareholders"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {
