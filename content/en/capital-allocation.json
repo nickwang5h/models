@@ -14,6 +14,31 @@
   "origin": "Capital allocation comes from corporate finance and business management, and no single person is credited with coming up with it. Buffett discussed it at length in his 1987 letter to Berkshire shareholders: people who are good at running a business and become CEOs also have to learn to decide where the money goes.",
   "limits": "It's most useful when you have a sum of money you're free to use and can estimate how much each use would bring back, as at a company's year-end investment meeting or with a household's savings at the end of the year. Schools and hospitals don't aim at cash, so comparing only cash returns misses what they really want; first write down clearly what you want to improve. Money booked as sales that customers haven't paid yet isn't in your hands now; investing it is the same as borrowing."
  },
+ "later": {
+  "born": 1987,
+  "status": "holds",
+  "now": "Every sum of money should be compared, by the extra return it earns, with the best other use for it. That rule has not changed. It most often goes wrong when a company has too much cash, or when divisions compete for funds.",
+  "steps": [
+   {
+    "year": 1997,
+    "who": "Lamont",
+    "text": "In 1986 oil prices crashed and oil companies suddenly had less cash. Lamont found that their subsidiaries unrelated to oil also cut investment sharply, by more than was normal in their own industries. The deepest cuts came at the subsidiaries that had been subsidized by the rest of the company the year before. Where money goes depends on how much is left in headquarters' pocket, not only on whether the project itself pays.",
+    "src": "Lamont 1997, Journal of Finance 52(1):83–109"
+   },
+   {
+    "year": 1999,
+    "who": "Harford",
+    "text": "Jensen proposed in 1986 that when managers have spare cash, they like to put it into projects with too low a return rather than give it back to shareholders. Harford tested this with data. Companies with excess cash make more acquisitions, often in businesses outside their own field. Each extra dollar of excess cash led to about 7 cents of shareholder value destroyed by acquisitions, and the operating performance of the merged business also declined.",
+    "src": "Harford 1999, Journal of Finance 54(6):1969–1997"
+   },
+   {
+    "year": 2000,
+    "who": "Rajan and others",
+    "text": "They studied US diversified companies from 1980 to 1993. When divisions were similar in size and opportunity, money flowed from divisions with poor opportunities to those with good ones. The more the divisions differed, the fiercer the internal fight for power became. Money then flowed instead to the least efficient division, and the company was worth less.",
+    "src": "Rajan, Servaes & Zingales 2000, Journal of Finance 55(1):35–80"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

@@ -14,6 +14,25 @@
   "origin": "Jacob Bernoulli's *Ars Conjectandi* (*The Art of Conjecturing*), published in 1713, proved that the share of successes in independent repeated trials approaches a fixed probability. In 1837 Poisson called this result \"the law of large numbers.\" Kerrich's coin tossing was only a demonstration; what guarantees the result is the mathematical proof.",
   "limits": "Counting tries tells you most when the repeats are independent and the rules don't change: tossing coins, rolling dice, a big batch of insurance policies that have nothing to do with each other. A thousand clicks from one person are not independent of each other, and they are not a thousand customers. If the rules changed when a site was redesigned and the records from before and after are mixed together, what you estimate is a blend of the two periods. If the sample is skewed, no number of tries will wash that out. In 1936 the American magazine *The Literary Digest* got back about 2.4 million survey forms and still called the presidential election wrong. The reason was that both its mailing list and the people who wrote back were different from voters as a whole."
  },
+ "later": {
+  "born": 1713,
+  "status": "holds",
+  "now": "The more times you repeat something, the steadier the ratio becomes, and that has not changed in three hundred years. It needs each trial to be unrelated to the others and the average to exist. The most common human mistake is to treat a small sample as a rule.",
+  "steps": [
+   {
+    "year": 1929,
+    "who": "Khinchin",
+    "text": "Khinchin proved that when trials are independent and follow the same rule, the sample average gets close to the mean as long as the mean exists. There is no need to also require a limit on how much the values swing. With the conditions loosened as far as they go, the boundary becomes clear. Where extreme values are so large that not even a mean exists, as with the Cauchy distribution, the average of ten thousand draws jumps around just like a single one, and more trials never steady it.",
+    "src": "Khintchine 1929, Comptes Rendus de l'Académie des Sciences 188:477–479"
+   },
+   {
+    "year": 1971,
+    "who": "Tversky and Kahneman",
+    "text": "They asked colleagues at two psychology conferences the following. A 20-person experiment gives a result that does not look like chance. If you rerun it with 10 more people, what is the probability that the result again does not look like chance? The median answer was 0.85, while a sensible estimate is about 0.48, and only 9 of 84 respondents answered between 0.4 and 0.6. Even psychologists who do research treat a small sample as a miniature of the whole.",
+    "src": "Tversky & Kahneman 1971, Psychological Bulletin 76(2):105–110"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

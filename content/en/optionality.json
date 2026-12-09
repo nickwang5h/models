@@ -14,6 +14,25 @@
   "origin": "In 1973, Fischer Black, Myron Scholes and Robert C. Merton published their work on pricing options. They took into account how long an option runs and how much the price moves around, and for the first time options had a price that could be worked out. In 1977, discussing a company's future chances to grow, Stewart Myers put forward the idea of \"real options,\" carrying this way of thinking from securities to business decisions such as factories, technology and leases.",
   "limits": "Optionality works most smoothly where a small payment up front keeps open room to look first and decide later, with the loss capped and the upside not. If the right doesn't say how long it lasts, or the other side can sell to someone else at any time, that room is just empty words. Simply saying \"let's wait and see\" doesn't keep a choice open, because nobody is holding it for you: put it off for three years and the chance has long since been signed away to someone else, and all you have left is the hesitation that kept it on your mind."
  },
+ "later": {
+  "born": 1973,
+  "status": "refined",
+  "now": "Keeping the right to look first and decide later is worth real money, and the more uncertain things are, the more it is worth waiting. For plants and projects it mostly serves as a reminder not to rush, and it rarely gives an exact price.",
+  "steps": [
+   {
+    "year": 1986,
+    "who": "McDonald and Siegel",
+    "text": "A project cannot be undone once it is started, and its payoffs and costs keep moving at random. Waiting a little lets you see more clearly, so they priced the waiting itself as an option. With parameters they thought reasonable, it only pays to start once the project's payoff, discounted to today, is about twice the cost of the investment. The old rule of starting as soon as the numbers show a profit was no longer the right one.",
+    "src": "McDonald & Siegel 1986, Quarterly Journal of Economics 101(4):707–727"
+   },
+   {
+    "year": 2005,
+    "who": "Triantis",
+    "text": "He looked back on twenty-odd years of real options in companies and concluded that the idea was a great success. Managers learned to split a big project into stages, to spend a little to buy information first, and to develop several prototypes and compare them. But formal option valuation came into regular use in only a few industries, and fell short of what people expected in the mid to late 1990s.",
+    "src": "Triantis 2005, Journal of Applied Corporate Finance 17(2):8–16"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

@@ -14,6 +14,31 @@
   "origin": "In 1949, in *The Intelligent Investor*, Graham used a partner who names a price every day to show how investors should treat the rises and falls of share prices. In 1987 Buffett retold the parable in his letter to Berkshire Hathaway shareholders, using it to show how to make use of the market's daily quotes.",
   "limits": "You can ignore the quote only if the shop itself stays the same however the quote jumps around. Companies that raise money on the strength of their share price are an exception: when the price falls, the funding dries up, the business suffers, and the quote ends up changing the company itself. Calling every fall other people's panic, and treating not selling as conviction, is using Mr. Market as a shield for yourself. A fall may also mean your value was wrong."
  },
+ "later": {
+  "born": 1949,
+  "status": "refined",
+  "now": "It is still right to buy or sell when quotes are absurd. But absurd quotes can last for months or longer. Only people who use their own money and can afford to wait get to collect this advantage.",
+  "steps": [
+   {
+    "year": 1990,
+    "who": "De Long and others",
+    "text": "They imagined a group of traders in the market whose moods swing wildly, and nobody knows whether they will be more optimistic or more pessimistic tomorrow. So Mr. Market going mad is itself a risk. Rational people do not dare to bet heavily against them, and prices can stay far from fundamental value. These traders carry a risk that they create themselves, and for that reason their average return may even be higher than that of rational people.",
+    "src": "De Long, Shleifer, Summers & Waldmann 1990, Journal of Political Economy 98(4):703–738"
+   },
+   {
+    "year": 1997,
+    "who": "Shleifer and Vishny",
+    "text": "They pointed out that in reality, the ones who correct mispricing are mostly professional funds managing other people's money. The further a price moves away, the more the fund loses on paper first, and then its investors pull money out, forcing the fund to sell when prices are cheapest. So when mispricing is at its most extreme, the force correcting it is the weakest.",
+    "src": "Shleifer & Vishny 1997, Journal of Finance 52(1):35–55"
+   },
+   {
+    "year": 2003,
+    "who": "Lamont and Thaler",
+    "text": "In March 2000, 3Com listed a small part of its subsidiary Palm and said it would distribute the other 95% to its shareholders within the year, about 1.5 Palm shares for each 3Com share. At Palm's closing price on the first day, 3Com should have been worth at least 145 dollars a share. It actually traded at 81.81 dollars, which meant the market valued the rest of 3Com's business at negative 22 billion dollars. This obvious mispricing lasted for months, because people who wanted to borrow Palm stock to sell it short could not borrow it, or could do so only at a very high price.",
+    "src": "Lamont & Thaler 2003, Journal of Political Economy 111(2):227–268"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

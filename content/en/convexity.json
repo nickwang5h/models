@@ -14,6 +14,12 @@
   "origin": "Convex functions had long been studied in mathematics, and the bent line traced by the money a price lock saves is one of them. In 1906 the Danish mathematician Johan Jensen proved that for a convex function, averaging the inputs first and then working out the result never gives more than working out the results first and then averaging. Put back into the airfare sums, leaving the fee aside for now: average first, and the fare is 800 yuan, saving 0. Average afterward: at 600 you save 0, at 1,000 you save 200, so on average you save 100. Those extra 100 yuan are what the ups and downs are worth.",
   "limits": "Convexity is most useful where the payoff is fixed in a contract or its terms, so the bend is there to see: options, royalties, insurance. If you simply hold an asset, your gains and losses move in a straight line with its price. There is no bend, and swings won't earn you anything extra. Someone also has to make good on the bend: if the party that wrote the floor can't pay, the loss you thought was capped lands back on you."
  },
+ "later": {
+  "born": 1906,
+  "status": "holds",
+  "now": "When a payoff has a bend in it, bigger swings help on average. This theorem is still used as it was. What you need to see is where the bend is, and whether the side that has to pay at the bend can be trusted.",
+  "steps": []
+ },
  "use": {
   "uses": [
    {

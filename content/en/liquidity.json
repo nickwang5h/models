@@ -14,6 +14,31 @@
   "origin": "The idea has no single inventor; it comes from the study of money and of securities trading. In 1892, in \"On the Origin of Money,\" Carl Menger used how easily goods sell to explain why people pick certain things to serve as money: the easier something is to sell, the more people are willing to accept it. In 1985, in \"Continuous Auctions and Insider Trading,\" Albert Kyle broke a market's liquidity into three parts: the price gap, depth, and how fast prices recover.",
   "limits": "For someone who must come up with money by a certain day, such as wages due next week or tuition due next month, what a thing is worth is the cash it can bring in by that day. For someone who won't need the money for a long time and can wait for the right buyer, being hard to sell costs nothing, as with a home you live in and never meant to sell. Another mistake is to look only at whether something can be sold and not at how long the money takes to arrive. With products that take days to settle after you sell, or that lock your money up for a set period, you still can't get the cash on payday."
  },
+ "later": {
+  "born": 1892,
+  "status": "refined",
+  "now": "Whether something is easy to sell depends on the day everyone wants cash at once. On that day buyers vanish together, and the depth you saw in ordinary times cannot be relied on.",
+  "steps": [
+   {
+    "year": 1986,
+    "who": "Amihud and Mendelson",
+    "text": "They showed that being hard to sell has a price. The wider a stock's gap between buying and selling quotes, the lower its price is pushed and the higher the return you can expect after buying it. But each extra bit of gap adds less and less extra return. The longer someone holds, the less trading cost they pay per year, so they are the right people to hold hard-to-sell things and collect this compensation.",
+    "src": "Amihud & Mendelson 1986, Journal of Financial Economics 17(2):223–249"
+   },
+   {
+    "year": 2009,
+    "who": "Brunnermeier and Pedersen",
+    "text": "They pointed out that dealers take on inventory by borrowing, and how much they can borrow depends on how easy the goods are to sell. So how easy a market is to trade and whether dealers can borrow are tied together. When prices fall, borrowing terms tighten, dealers take on less, goods get harder to sell, and borrowing terms tighten another turn. Liquidity can therefore dry up suddenly, and in many markets at once.",
+    "src": "Brunnermeier & Pedersen 2009, Review of Financial Studies 22(6):2201–2238"
+   },
+   {
+    "year": 2010,
+    "who": "Chen and others",
+    "text": "They studied US mutual funds. When a fund that holds hard-to-sell assets does badly, redemptions come in much faster than at a fund that holds easy-to-sell assets. Those who leave first take cash at that day's net asset value. The loss from the fund's fire sales to raise that cash is left to those who leave later, so everyone wants to be first out. In funds mostly held by large investors, this difference disappears.",
+    "src": "Chen, Goldstein & Jiang 2010, Journal of Financial Economics 97(2):239–262"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

@@ -14,6 +14,25 @@
   "origin": "No single person came up with it. Cicero's votive paintings are the oldest telling of it, and Francis Bacon told it again in 1620 in *Novum Organum*. During the Second World War, Abraham Wald, at the Statistical Research Group at Columbia University, used the planes that came back to estimate the chance of surviving a hit in each part of the plane. \"Put armor where there are fewest bullet holes\" is a later popular simplification. In 1992 Brown and colleagues brought the idea into the study of fund performance.",
   "limits": "If the people who left are not much different from the ones who stayed, the sample you have is fine to use as it is. If you can't find the people who left, count them all as good and then all as bad, and report only a range. It is also wrong to read about the bias and decide that what successful people did must be useless: a list of successful people just can't prove that it works."
  },
+ "later": {
+  "born": 1943,
+  "status": "holds",
+  "now": "Looking only at what survived makes you overestimate. That is still true today. When you analyze data like funds, where some leave every year, you need to find the missing ones and count them. The longer the period, the more it matters.",
+  "steps": [
+   {
+    "year": 1992,
+    "who": "Brown and others",
+    "text": "Some studies at the time said that funds that had done well in the past would keep doing well. Brown and others pointed out that a sample containing only the funds that survived can create that illusion all by itself. In their numerical example, the illusion was strong enough to explain the amount of persistence the evidence showed. From then on, before asking whether you can pick the good funds, you first have to ask who is missing from the sample.",
+    "src": "Brown, Goetzmann, Ibbotson & Ross 1992, Review of Financial Studies 5(4):553–580"
+   },
+   {
+    "year": 2002,
+    "who": "Carhart and others",
+    "text": "Carhart and others showed that if funds are closed after doing badly for several years in a row, then the longer the sample, the more the average performance of surviving funds is generally overstated. Using US fund data, a one-year sample overstates performance by 0.07 percentage points a year, and a sample longer than 15 years overstates it by about 1 percentage point a year. They also found that funds that were always poor had been closed early. So when looking only at survivors, the evidence that performance persists actually gets weaker, the opposite direction from what Brown and others described.",
+    "src": "Carhart, Carpenter, Lynch & Musto 2002, Review of Financial Studies 15(5):1439–1463"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

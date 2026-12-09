@@ -14,6 +14,19 @@
   "origin": "Return on invested capital comes from management accounting and corporate finance; no one person proposed it at one time. In 1914, Donaldson Brown at DuPont used return on investment to analyze the business, linking the profit margin to capital turnover. The method was later used to manage General Motors. The modern calculation divides after-tax operating profit by the capital the operations tie up.",
   "limits": "This yardstick sees most clearly in businesses whose money is mostly tied up in equipment, stock and money owed by customers. In the few years after research spending goes in, while a project is still ramping up, profit hasn't grown yet, and the ratio comes out low. Banks and insurers do business with money; money itself is what they sell, so the item \"capital tied up\" doesn't fit them. If all research is booked as that year's expense, it isn't counted as capital; old equipment depreciated down to almost nothing hardly takes up any money on the books either. Both make the capital tied up look smaller and push the return on paper up, and using it to compare two companies then gives the wrong answer."
  },
+ "later": {
+  "born": 1914,
+  "status": "holds",
+  "now": "Profit margin times turnover, compared with what the money could earn elsewhere. That yardstick is still used as it was. An unusually high return tends to fall back toward the average, so do not project it forward.",
+  "steps": [
+   {
+    "year": 2000,
+    "who": "Fama and French",
+    "text": "They tested this on data for US listed companies. Each year about 38% of the gap between a company's profitability and the average closes. The further from the average, the faster the fall back, and companies below average recover faster than companies above average fall. A return that is unusually high this year mostly will not last into the next few years.",
+    "src": "Fama & French 2000, Journal of Business 73(2):161–175"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

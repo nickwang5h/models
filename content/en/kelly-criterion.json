@@ -14,6 +14,31 @@
   "origin": "The Kelly criterion comes from information theory. John Kelly of Bell Labs published \"A New Interpretation of Information Rate\" in 1956. He proved that when you bet using information, betting the best fraction each round makes your money grow fastest in the long run. Thorp then applied it to blackjack, and in 1962 he described this way of betting in *Beat the Dealer*.",
   "limits": "The Kelly criterion works best for games like this: you can bet again and again, the win rate and the payoff have a record you can look up, and you decide how much to bet each time. Card counting is exactly such a game. A stock's returns have countless possible outcomes and can't be squeezed into a formula with only two outcomes, win or lose; it needs a more general calculation. The gains and losses of buying a home or changing jobs can't be settled as multiples of your money either. The formula also assumes that each round has nothing to do with the others and that the rules stay the same. Once the rules change, the old record is worthless."
  },
+ "later": {
+  "born": 1956,
+  "status": "refined",
+  "now": "The Kelly fraction is a ceiling on your bet, not the amount to bet. The fraction is built on an estimated win rate, so experienced people bet about half of it. They give up a quarter of the growth and avoid far deeper drawdowns.",
+  "steps": [
+   {
+    "year": 1971,
+    "who": "Samuelson",
+    "text": "Breiman proved in 1961 that if you bet the Kelly fraction and play long enough, you almost surely end up with more money than with any other betting rule. Some people took this to mean everyone should bet that way. Samuelson showed in 1971 that this does not follow. The Kelly fraction is best for only one level of risk aversion. Someone more averse to losses should bet less, however many rounds they play, and someone more willing to take risk should bet more. Kelly gives the fraction that grows money fastest in the long run, not the fraction everyone should bet.",
+    "src": "Breiman 1961, Proc. Fourth Berkeley Symp. Math. Stat. Prob. 1:65–78; Samuelson 1971, PNAS 68(10):2493–2496"
+   },
+   {
+    "year": 2006,
+    "who": "Thorp",
+    "text": "Thorp drew on decades of experience at the gambling table and in investing, and argued for betting only half the Kelly fraction. By his calculation, half-Kelly still earns three quarters of the long-run growth of full Kelly. But the chance that your stake falls by half along the way drops from one in two to one in eight. He said most people would give up that quarter of growth to sleep better.",
+    "src": "Thorp 2006, in Handbook of Asset and Liability Management, vol. 1, pp. 385–428"
+   },
+   {
+    "year": 2013,
+    "who": "Baker and McHale",
+    "text": "They pointed out that the Kelly formula treats an estimated win rate as if it were true, so real results come out worse than the paper calculation. They tested this with simulations and tennis betting data. A discounted bet beat the original formula, and they gave a discount that is easy to compute. Betting a fraction of Kelly was no longer just a rule of thumb. The less accurate the estimate of the win rate, the bigger the discount, and its size can be worked out from the estimation error.",
+    "src": "Baker & McHale 2013, Decision Analysis 10(3):189–199"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

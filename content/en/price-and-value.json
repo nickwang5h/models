@@ -14,6 +14,25 @@
   "origin": "No single person invented this distinction. In their 1934 book *Security Analysis*, Benjamin Graham and David Dodd set out the difference between market price and intrinsic value; in his 1938 book *The Theory of Investment Value*, John Burr Williams brought future dividends back to their value today. Warren Buffett later made the idea widely known through his investing in companies.",
   "limits": "For a right to collect payments, a lease or a mature business, the income can be listed and the value can be worked out. For an idea that has no income yet, every step of the forecast rests on hope, and working out a precise number is actually misleading. The value of a painting or an old keepsake lies in your own experience of it, and only your own budget can set it. Nor can the return you ask for be picked at will: the same right to collect, brought back at 4% and at 12%, differs by more than 80,000, so you could get any value you wanted."
  },
+ "later": {
+  "born": 1934,
+  "status": "refined",
+  "now": "Value is still future earnings discounted back to today. But the market's swings come mostly from changes in the return people demand, so an estimate of value is a range, not a single point.",
+  "steps": [
+   {
+    "year": 1981,
+    "who": "Shiller",
+    "text": "He took more than a hundred years of US stock market data and compared stock prices with the value, discounted back to each year, of the dividends that were actually paid afterward. In theory a stock price is just the expectation of future dividends, so it should not swing by more than a certain limit. In fact it swung five to thirteen times more than that limit. Prices moved far more than future earnings could explain.",
+    "src": "Shiller 1981, American Economic Review 71(3):421–436"
+   },
+   {
+    "year": 2011,
+    "who": "Cochrane",
+    "text": "In his presidential address to the American Finance Association, he summed up thirty years of research. People used to think that a stock's price relative to its dividend reflected what people expected future dividends to be. Now it looks as if almost all the movement in that ratio comes from changes in the return people demand. When prices are high, it is often because people are willing to accept a lower return, and the returns that follow are low too.",
+    "src": "Cochrane 2011, Journal of Finance 66(4):1047–1108"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {
