@@ -14,6 +14,31 @@
   "origin": "In 1974, Tversky and Kahneman published a paper in Science that listed \"anchoring and adjustment\" as one of several shortcuts people use when making judgments; the wheel experiment is its best-known evidence. When people work out the starting point themselves, later research has given more support to the idea that they adjust too little. When the starting point is an outside number, why it works is still debated. One explanation, that it makes information that fits it easier to call to mind, did not replicate in five experiments by Harris and colleagues in 2019.",
   "limits": "People are most easily pulled by the first number when they have nothing else to go on, and experts can't escape it either. In 1987, Northcraft and Neale had real estate agents value the same house, with each group shown a different listing price. The group shown the higher listing price also gave higher values, yet most of the agents said they hadn't used the listing price. When the starting point itself says something about the true value, it isn't a bias: last week's sale price for the same model is the right place to start. And if you open with an extreme price to control a negotiation, a buyer who has quotes from elsewhere won't bargain down from your price. They'll just turn and walk away."
  },
+ "later": {
+  "born": 1974,
+  "status": "refined",
+  "now": "Ask people to compare against a number first, and their estimates get pulled toward it. This has shown up every time in studies with thousands of people. A number that merely turned up and that nobody was asked to compare against did not pull estimates in a rerun with thousands of people.",
+  "steps": [
+   {
+    "year": 2001,
+    "who": "Epley and Gilovich",
+    "text": "They found that people adjust step by step back from a starting point only when they came up with the starting point themselves. For example, to estimate an unfamiliar number, a person first thinks of a nearby number they know and then moves up or down from it. A number handed over by the experimenter also pulls people, but participants' own accounts of their thinking contain no adjusting step, so a different process is at work. Anchoring thus has two routes, and insufficient adjustment explains only the first.",
+    "src": "Epley & Gilovich 2001, Psychological Science 12(5):391–396"
+   },
+   {
+    "year": 2014,
+    "who": "Klein and others",
+    "text": "The Many Labs replication project reran anchoring in 36 samples with more than 5,000 people. People were first told a number that was clearly too high or too low, and then asked to estimate things like the population of Chicago or the height of Mount Everest. The effect sizes on the four questions ran from 1.2 to 2.4, all far above zero, in every one of the 36 samples. Once a number is put into the question for people to compare against, its pull is very steady.",
+    "src": "Klein et al. 2014, Social Psychology 45(3):142–152"
+   },
+   {
+    "year": 2018,
+    "who": "Klein and others",
+    "text": "Many Labs 2 reran, with 6,826 people, the anchor that turns up incidentally. The same new phone was called the P97 or the P17, and people were asked to estimate its share of sales in their own country. In the original experiment, the group that saw the name with 97 guessed 6 percentage points higher. In the rerun the two groups differed by less than 1 percentage point, which cannot be told apart from zero. Whether a number that merely turns up can pull people did not repeat for this classic experiment in a sample of thousands.",
+    "src": "Klein et al. 2018, Advances in Methods and Practices in Psychological Science 1(4):443–490"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

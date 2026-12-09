@@ -14,6 +14,12 @@
   "origin": "Charlie Munger put forward this idea in his 1995 talk at Harvard, \"The Psychology of Human Misjudgment,\" and expanded on it in later revised versions. Lollapalooza is American slang for something unusually remarkable or unexpected. The effect is Munger's own summary, supported mainly by the cases and anecdotes he told; no study has given a general figure for how many times stronger several forces become when they combine.",
   "limits": "The model is most useful when authority, peers, rewards and an earlier commitment are all present at once and the result is unusually extreme. An extreme result alone doesn't prove that several mental forces added up. If a buying frenzy was caused by a system error or an order from above, follow those causes first. Another mistake is to stick a psychological label on every detail after the fact and stop once the story hangs together, without asking whether these forces were really there at the time and whether they came in the right order."
  },
+ "later": {
+  "born": 1995,
+  "status": "holds",
+  "now": "This is a claim Munger drew from cases. No study has specifically tested whether several forces together are stronger than the sum of their parts. It can remind you to look for more causes. Don't treat it as a proven rule.",
+  "steps": []
+ },
  "use": {
   "uses": [
    {

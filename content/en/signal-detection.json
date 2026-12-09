@@ -14,6 +14,25 @@
   "origin": "In World War II, radar operators had to pick out enemy planes in screens full of clutter. After the war, in the 1950s, Tanner, Swets and others at the University of Michigan applied the same mathematics to human perception. Green and Swets's 1966 book *Signal Detection Theory and Psychophysics* brought it all together.",
   "limits": "It works best where readings fall on one scale and the right answer can be checked afterward: radar echoes, X-rays, lab values. Hiring can't do this. The people you turned down never came to work, so you never know whether they would have been good, and the two mistakes can only be estimated. How well someone can tell things apart isn't a fixed skill of a person or a machine either. Put the same radiologist on an older machine with blurrier images, and the two piles of readings move closer together; holding the doctor to the scores measured on a new machine is unfair."
  },
+ "later": {
+  "born": 1954,
+  "status": "holds",
+  "now": "Move the decision line, and the two kinds of error trade off against each other. To compare how well two tests tell things apart, look at the whole curve. Medical tests and screening of all kinds use this today as it is. The rarer the target, the more you must guard against people setting the line too high.",
+  "steps": [
+   {
+    "year": 1988,
+    "who": "Swets",
+    "text": "He argued that to judge how accurate a diagnostic method is, you should look at the area under the ROC curve, because it alone does not change with where the decision line is drawn or how common the target is. With this yardstick he compared systems such as medical imaging, flaw detection in materials, weather forecasting and lie detection. He also pointed out that much of the test data was itself of doubtful quality. Today, when medical tests report accuracy, what they often report is this area, not a single percent correct.",
+    "src": "Swets 1988, Science 240(4857):1285–1293"
+   },
+   {
+    "year": 2007,
+    "who": "Wolfe and others",
+    "text": "They had people search screen after screen for a target, as in airport security and medical screening. When the target appeared in only 1% to 2% of the screens, people missed far more than when half the screens had one. Taken apart with signal detection math, people's ability to tell was unchanged. What changed was the decision line: the rarer the target, the less willing people were to report it, and several ways of urging people to move the line did not work. What did work was mixing in a short practice run where the target was common and every answer was marked right or wrong. Then the decision line held.",
+    "src": "Wolfe, Horowitz, Van Wert, Kenner, Place & Kibbi 2007, Journal of Experimental Psychology: General 136(4):623–638"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

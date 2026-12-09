@@ -14,6 +14,31 @@
   "origin": "Ebbinghaus began using himself as his subject in 1879, and in 1885 published *On Memory*, which measured the forgetting curve. In 2006 Roediger and Karpicke published their recall experiment in *Psychological Science*; the same year, Cepeda and colleagues reviewed more than three hundred experiments on spacing. In 2013 Dunlosky and colleagues rated ten study techniques, and only two, spaced review and retrieval practice, were rated \"high utility\".",
   "limits": "These two techniques work best on scattered facts you need to keep for a long time, such as words, drug names or points of law. In Roediger and Karpicke's passage experiment, a week later the recall group remembered twenty percentage points more than the rereading group. For material you can only understand through a whole chain of reasoning, the evidence for the two techniques is weaker, and there is no agreed figure for the best gap.\n\nIn practice they often go wrong in two places. One is adding new material too fast. A flashcard app that pushes in a hundred or more new words a day means every one of those words needs reviewing some days later, so the reviews falling due pile up higher and higher, and many people give up within a few weeks. The other is sneaking a look at the answer before trying to recall it. Without the effortful digging, that pass slides back into plain rereading."
  },
+ "later": {
+  "born": 1885,
+  "status": "holds",
+  "now": "Spacing your study over several days and recalling with the book closed is still the learning method with the most evidence. How long to wait depends on how long you need to remember. For a test in a week, review a day or two before. For a test in a year, review three weeks to a month before.",
+  "steps": [
+   {
+    "year": 2008,
+    "who": "Cepeda and others",
+    "text": "They taught a set of facts to more than 1,350 people, had them review after a gap of 0 days to three and a half months, and tested them as late as a year later. Measured as a share of the time until the test, the best gap keeps shrinking. For a test in a week, the best gap is two to four tenths of that week. For a test in a year, a gap of half a tenth to one tenth of the year is enough. The gap should grow with how long you need to remember, but it grows more slowly than that time.",
+    "src": "Cepeda, Vul, Rohrer, Wixted & Pashler 2008, Psychological Science 19(11):1095–1102"
+   },
+   {
+    "year": 2014,
+    "who": "Rowland",
+    "text": "He pooled the studies that compare testing with rereading. Testing generally gives firmer memory than rereading. When the first test makes you come up with the answer yourself, the benefit is larger than when you only pick the answer out from options. The harder the recall, the firmer the memory, so for self-testing it is better to write answers from memory and use question-and-answer, and rely less on multiple choice.",
+    "src": "Rowland 2014, Psychological Bulletin 140(6):1432–1463"
+   },
+   {
+    "year": 2021,
+    "who": "Chunliang Yang and others",
+    "text": "They pooled 222 studies in real classrooms, with 48,478 students. Quizzes in class raised grades by a medium amount, with an effect size of about 0.5. That is roughly enough to move a student ranked in the exact middle of the class up into the top three tenths. The size of the effect varied with whether there was corrective feedback and whether the quiz and the exam used the same type of question. Retrieval practice works in the classroom just as it does with word lists in the lab.",
+    "src": "Yang, Luo, Vadillo, Yu & Shanks 2021, Psychological Bulletin 147(4):399–435"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

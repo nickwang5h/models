@@ -14,6 +14,25 @@
   "origin": "Amos Tversky and Daniel Kahneman published a paper in 1973 proposing that people judge how frequent or likely something is by how easily examples come to mind. The letter K experiment comes from this paper. In 1991 the experiment by Schwarz and colleagues went further, showing that how hard recall feels is itself used as a basis for judgment. Gigerenzer's estimate did not measure travelers' memories directly; that people stopped flying because of those images is one explanation.",
   "limits": "Where you have plenty of experience, the setting is stable and feedback comes quickly, estimating numbers by how fast things come to mind is mostly reliable. An experienced shop assistant knows without checking the books which items people ask for every day. Once your information comes mainly from news reports and forwarded messages, this stops working, because the news picks precisely the rare events, so those are what come to mind first. It can also be misused the other way round. You hear \"none of the few dozen people around me has ever run into this\" and conclude it's rare, but a few dozen people is a very small sample."
  },
+ "later": {
+  "born": 1973,
+  "status": "refined",
+  "now": "The easier something is to recall, the more common we take it to be, and that broad point still stands. But the classic example with the letter K stops working when you change the letters and the question. The effect of judging something as rare because it is hard to recall is also smaller than first reported.",
+  "steps": [
+   {
+    "year": 1998,
+    "who": "Sedlmeier and others",
+    "text": "Tversky and Kahneman picked K, L, N, R and V, which happen to be the few consonants that more often come third in a word. Most consonants more often come first. Sedlmeier and others used a different set of letters, with vowels as well as consonants, and asked whether each letter more often comes first or second. People's judgments mostly followed the true proportions, though they guessed too high for rare letters and too low for common ones. With different letters and a different question, the systematic bias that availability should cause did not appear. And before this, the original K experiment had been redone only in a one-page short paper.",
+    "src": "Sedlmeier, Hertwig & Gigerenzer 1998, Journal of Experimental Psychology: Learning, Memory, and Cognition 24(3):754–770"
+   },
+   {
+    "year": 2018,
+    "who": "Weingarten and Hutchinson",
+    "text": "They pooled 263 experiments from 142 papers in which people listed a few examples or many examples. The standard method has a medium-sized effect. But the bias from publishing only positive results made it look up to one third bigger than it is. How hard it felt to recall explains only a third to a half of the effect. With a different method, the effect is often smaller and sometimes even reverses.",
+    "src": "Weingarten & Hutchinson 2018, Psychological Bulletin 144(3):227–283"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

@@ -14,6 +14,31 @@
   "origin": "In 1979, Kahneman and Tversky described this bias in estimates. In 1994, Buehler, Griffin and Ross published experiments in the Journal of Personality and Social Psychology: students underestimated how long their theses would take, and in one of the experiments, when students were asked to estimate this time from how long past work had actually taken them, the underestimate disappeared.",
   "limits": "The planning fallacy shows up most in one-off tasks you do yourself, with a checklist and a due date: a thesis, a renovation, a product launch. For work you repeat every day and keep your own timing records for, just schedule by the records. For things where only research will tell whether they can be done at all, there are no similar jobs whose times you can look up, so there is nothing to have left out. And not every delay is the planning fallacy's fault. When a client throws out the whole set of requirements halfway through, the job itself has changed; the estimate didn't miss anything."
  },
+ "later": {
+  "born": 1979,
+  "status": "refined",
+  "now": "In big projects, underestimates far outnumber overestimates, and nearly nine in ten transport projects go over budget. It works better to check how much similar projects actually overran and add that much, than to break your own plan into finer steps.",
+  "steps": [
+   {
+    "year": 2002,
+    "who": "Bent Flyvbjerg and others",
+    "text": "They studied 258 transport projects in 20 countries. In 86% of them the actual cost was above the budget, by 28% on average and by 45% on average for railways. Overruns have not shrunk in seventy years. They argued that mostly this was not honest error. Costs were reported low on purpose to get projects approved. Eliasson and Fosgerau argued back in 2013 that even if every estimate were unbiased, the projects picked to go ahead would mostly be those whose costs were estimated too low, so overruns would still appear. So overruns do not by themselves show that someone lied.",
+    "src": "Flyvbjerg, Holm & Buhl 2002, Journal of the American Planning Association 68(3):279–295; Eliasson & Fosgerau 2013, Transportation Research Part B 57:105–113"
+   },
+   {
+    "year": 2004,
+    "who": "Bent Flyvbjerg and the UK Department for Transport",
+    "text": "In 2004 Bent Flyvbjerg and the consulting firm COWI wrote a guidance document for the UK Department for Transport. A new project's budget should not be built up from your own list of items. Instead, check how much similar finished projects overran, and add that proportion. Under this guidance, to have an 80% chance of not going over, a road budget should be raised by 32% and a rail transit budget by 57%. By Flyvbjerg's own account, the UK Department for Transport and the Treasury decided that same year to adopt it. This is how Kahneman's advice to look at similar cases first entered the approval of big transport projects.",
+    "src": "Flyvbjerg & COWI 2004, Procedures for Dealing with Optimism Bias in Transport Planning: Guidance Document, UK Department for Transport; Flyvbjerg 2006, Project Management Journal 37(3):5–15"
+   },
+   {
+    "year": 2012,
+    "who": "Halkjelsvik and Jørgensen",
+    "text": "They reviewed the research on predicting how long things take. In the engineering and management literature, underestimates outnumber overestimates, but in psychology experiments this pattern does not appear. The common claim that people overestimate small tasks and underestimate large ones is partly a statistical artifact caused by random error. Underestimating is not a rule that holds for everyone everywhere. It depends on the kind of task, and on whether the estimate is of work hours or of a delivery date.",
+    "src": "Halkjelsvik & Jørgensen 2012, Psychological Bulletin 138(2):238–271"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

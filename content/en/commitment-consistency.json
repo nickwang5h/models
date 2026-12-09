@@ -14,6 +14,31 @@
   "origin": "Festinger proposed the theory of cognitive dissonance in 1957, and Bem proposed self-perception theory in 1967. They explain the effect from two sides: \"it is uncomfortable when words and actions don't match\" and \"we come to know ourselves by watching what we do.\" Freedman and Fraser's experiment only recorded whether residents agreed or not; it did not measure how they saw themselves, so the path through the mind is something later researchers inferred. Cialdini's 1984 book *Influence* listed commitment and consistency as one of the principles of influencing others.",
   "limits": "The pull is strongest for small things agreed to offhand, a first task taken on voluntarily, and things said in public. Carrying out a contract because you fear the penalty for breaking it is doing the math. Carrying on because circumstances changed and continuing really is better is reasons at work, and that isn't consistency either. Keeping your word also doesn't mean never changing your mind: when the only reason left is \"I said so,\" consistency has become saving face."
  },
+ "later": {
+  "born": 1966,
+  "status": "refined",
+  "now": "Get someone to agree freely to a small thing first, and a later request does succeed more often. But the pull is small. It holds up mostly for requests like charity appeals, and it disappears if the first request came with payment.",
+  "steps": [
+   {
+    "year": 1984,
+    "who": "Dillard and others",
+    "text": "They pooled the experiments on the small-then-large trick. The effect is small, with a correlation of only 0.17. Even under the best conditions it is not large, and it works only for requests like charity appeals. If the first request came with payment, the effect vanished. Self-perception theory predicts that the more effort the first thing takes, the stronger the pull on the next one. The data show no such link.",
+    "src": "Dillard, Hunter & Burgoon 1984, Human Communication Research 10(4):461–488"
+   },
+   {
+    "year": 1999,
+    "who": "Burger",
+    "text": "He went through the research on this trick and argued that agreeing to a small request sets off several mental processes at once. People learn about themselves from their own behavior, they want to stay consistent, and there is also reactance and going along with others. These pulls do not all point the same way. So the trick sometimes works, sometimes does nothing, and sometimes makes people even less willing to agree. Wanting to stay consistent is only one of the pulls. He also listed the conditions under which the trick works best.",
+    "src": "Burger 1999, Personality and Social Psychology Review 3(4):303–325"
+   },
+   {
+    "year": 2024,
+    "who": "Vaidis and others",
+    "text": "The card's point that the first step must be voluntary rests on the cognitive dissonance explanation. Vaidis and others reran the classic dissonance experiment in 39 labs with 4,898 people in all, asking people to write an essay they did not believe. Those who wrote it did change their attitudes. But there was no difference between people told the writing was their choice and people simply told to write. This rerun did not test the foot-in-the-door trick itself. Elliot Harmon-Jones and Cindy Harmon-Jones, on the dissonance side, then published a reply, so the voluntary point is still disputed.",
+    "src": "Vaidis et al. 2024, Advances in Methods and Practices in Psychological Science 7(1); Harmon-Jones & Harmon-Jones 2024, Advances in Methods and Practices in Psychological Science 7(4)"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

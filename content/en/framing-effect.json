@@ -14,6 +14,31 @@
   "origin": "In 1981 Tversky and Kahneman published \"The Framing of Decisions and the Psychology of Choice\" in *Science*. They used the \"Asian disease\" problem from the opening to show the framing effect, and explained it with prospect theory, which they had put forward in 1979. Given the exact numbers the authors set, the two wordings are equivalent. But the problem doesn't say what happens to everyone else, and some people later questioned it: participants might not have taken \"200 people will be saved\" to mean \"the other 400 will certainly die\".",
   "limits": "The framing effect explains things most cleanly when only the wording changes and not a single fact does, such as the same data written as a pass rate or as a fail rate. If the facts behind the wording change too, that's a different matter: a set meal that throws in an extra dessert has changed its price, not its wording. In real life, wording also carries information. When a shop assistant says \"there aren't many of these left\", she's telling you it sells well, and you have good reason to change your mind. Counting every rise in sales after a new name or new copy as the framing effect is taking it too far."
  },
+ "later": {
+  "born": 1981,
+  "status": "refined",
+  "now": "Describing the same outcome as a gain or as a loss changes what people choose, and this held up in a rerun with thousands of people. But the effect is about half of what was first reported, and whether the numbers in the problem read as exact values also changes it.",
+  "steps": [
+   {
+    "year": 1998,
+    "who": "Kühberger",
+    "text": "He pooled 230 effects from 136 papers, with nearly 30,000 participants in all. Overall the framing effect is small to medium, and it varies widely between studies. The biggest differences came from method. Some studies changed the point you count from, and others only made the good side or the bad side more noticeable. Some made people choose between two options, and others had them give ratings. The framing effect is real, but an effect as large as in the disease problem is not the norm.",
+    "src": "Kühberger 1998, Organizational Behavior and Human Decision Processes 75(1):23–55"
+   },
+   {
+    "year": 2014,
+    "who": "Klein and others",
+    "text": "The Many Labs replication project reran the disease problem in 36 samples with more than 6,000 people. The word \"Asian\" was taken out of the wording, and the United States was replaced with the country where the test was run. On a common effect-size scale, the original was 1.13, and the rerun gave only about 0.6, roughly half. But 31 of the 36 samples were significant on their own, and none went the opposite way.",
+    "src": "Klein et al. 2014, Social Psychology 45(3):142–152"
+   },
+   {
+    "year": 2014,
+    "who": "Mandel, Chick and others",
+    "text": "Mandel wrote \"exactly 200 people will be saved\" into the problem, and the framing effect disappeared. Written as \"at least 200 people will be saved,\" the effect came back. Most people reading the original problem already took the number to mean \"at least.\" In 2016 Chick and others first made the meaning clear with instructions and a short quiz, so that participants understood the rest would die, and the framing effect was still strong. Vague numbers make the effect bigger, but they are not its only source.",
+    "src": "Mandel 2014, Journal of Experimental Psychology: General 143(3):1185–1198; Chick, Reyna & Corbin 2016, Journal of Experimental Psychology: Learning, Memory, and Cognition 42(2):238–256"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

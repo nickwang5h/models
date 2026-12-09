@@ -14,6 +14,25 @@
   "origin": "Envy has no single originator; it belongs to psychology's research on emotions and social comparison. In 1954 Leon Festinger proposed social comparison theory: people judge themselves by comparing themselves with others, especially with people like them. In 2009 Niels van de Ven and colleagues distinguished two kinds of envy, one that pushes people to catch up and one that pushes them to pull the other person down. Charlie Munger listed envy among the tendencies behind human misjudgment and said that of the seven deadly sins, it is the one with no fun in it at all.",
   "limits": "It's most useful when someone who joined at the same time as you and was going for the same position gets promoted first. When you admire someone far away at the top of your field and only want to learn their skills, there may be no sting, and it doesn't apply. If someone really has taken what you were owed, that's not envy but a question of interests. If someone took credit for your work, ask for it to be corrected; if the promotion criteria favor people with connections, ask for them to be made public. Write off someone who's been wronged as \"just jealous,\" and their fair claim gets talked away."
  },
+ "later": {
+  "born": 1954,
+  "status": "refined",
+  "now": "Feeling bad when you compare yourself with others and lose still holds up. But after comparing, people mostly just rate themselves lower, the effect of being inspired to catch up is weak, and whether envy comes in a good kind and a bad kind is still argued.",
+  "steps": [
+   {
+    "year": 2018,
+    "who": "Gerber and others",
+    "text": "They pooled more than sixty years of social comparison research, and corrected for the bias that comes from publishing only positive results. The most common reaction is contrast. Compare yourself with someone better than you, and you rate your own ability lower and feel worse. Compare yourself with someone worse, and you rate yourself higher. The effect of being pulled upward by the other person, and so being inspired, is weak.",
+    "src": "Gerber, Wheeler & Suls 2018, Psychological Bulletin 144(2):177–197"
+   },
+   {
+    "year": 2020,
+    "who": "Crusius and others",
+    "text": "One camp holds that envy is hostile at its core and only sometimes leads to good results. Another holds that envy comes in a good kind and a bad kind. The two camps wrote a joint review that sets their views side by side. They listed where they agree and disagree, and did not decide who is right. The two-kinds view of van de Ven and others from 2009 is still one side's position, not a settled result.",
+    "src": "Crusius, Gonzalez, Lange & Cohen-Charash 2020, Emotion Review 12(1):3–21"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

@@ -14,6 +14,37 @@
   "origin": "In 1960 the sociologist Alvin Gouldner published a paper in the *American Sociological Review* that discussed the norm of reciprocity systematically. Regan's 1971 Coke experiment added experimental evidence for it. In 1984 Robert Cialdini published *Influence*, which listed reciprocity as one of a handful of basic principles that lead people to agree to requests.",
   "limits": "When the terms are laid out in advance, it is a deal, not a favor. A free test drive asks for your phone number first; you just weigh whether a phone number is worth a test drive, and after weighing it you don't feel you owe anyone. If the intent behind a gift is plain at a glance, the feeling of owing turns into wariness. In an experiment Meyer published in 2016, Christmas cards were sent to 755 strangers, and only about 2% sent one back. In a survey he went on to run, the more suspicious people found a letter from a stranger, the more they said they would not reply. If a request is so big that you'd lose out, however many gifts the other side gives you, all it gets them is a no."
  },
+ "later": {
+  "born": 1960,
+  "status": "refined",
+  "now": "Wanting to pay back a favor can be measured in real fundraising too, and the bigger the gift, the more comes back. But the pull fades fast. Asking for a lot and then backing down to a smaller request mostly gets a spoken yes.",
+  "steps": [
+   {
+    "year": 2006,
+    "who": "Gneezy and List",
+    "text": "They hired people for a few hours of library data entry or door-to-door fundraising. Some of them found out only when they arrived that the hourly pay was higher than promised. Those paid more did work harder in the first few hours, and after that did no better than the others. Counting it up, the employer would have done better to spend the extra money on hiring more people. Reciprocity at work comes fast and fades fast.",
+    "src": "Gneezy & List 2006, Econometrica 74(5):1365–1384"
+   },
+   {
+    "year": 2007,
+    "who": "Falk",
+    "text": "He mailed fundraising letters to about 10,000 potential donors. One third had no gift, one third had a small gift, and one third had a large gift. Compared with letters without a gift, the share of letters that brought a donation was 17% higher with the small gift and 75% higher with the large gift. So reciprocity can be measured outside the lab, in real fundraising, and the bigger the gift, the more comes back.",
+    "src": "Falk 2007, Econometrica 75(5):1501–1511"
+   },
+   {
+    "year": 2012,
+    "who": "Feeley and others",
+    "text": "They pooled 35 years of experiments in which a large request was made first and, after a refusal, a smaller one. For spoken agreement, the trick has a small but steady effect, with a correlation of about 0.13. For actually doing the thing, the effect is only 0.05, which cannot be told apart from zero. When the other side gives ground, you become somewhat more likely to say yes, but not much more likely to follow through.",
+    "src": "Feeley, Anker & Aloe 2012, Communication Monographs 79(3):316–343"
+   },
+   {
+    "year": 2021,
+    "who": "Genschow and others",
+    "text": "On a university campus in Cologne, Germany, they stopped more than 400 passersby and repeated Cialdini's 1975 original. First they asked each person to volunteer two hours a week for two years at a juvenile detention center. After a refusal they asked the person to take young offenders to the zoo for two hours. Of those who had first refused the large request, 51% agreed, against 38% of those who heard only the small request. In the original 45 years earlier it was 54% against 33%, so the gap was a bit smaller but pointed the same way. This too records only a spoken yes. No one followed up on whether people actually went.",
+    "src": "Genschow et al. 2021, Journal of Personality and Social Psychology 120(2):e1–e7"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {
