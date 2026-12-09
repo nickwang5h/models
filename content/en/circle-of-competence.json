@@ -14,6 +14,25 @@
   "origin": "The circle of competence is a phrase Buffett and Munger used again and again when talking about investing, and it's hard to say when it first appeared. In his 1996 letter to Berkshire Hathaway shareholders, Buffett wrote that the size of the circle is not very important; knowing its boundaries, however, is vital.",
   "limits": "Judgments whose results can be checked the same year, such as estimating yields, quoting prices or fixing cars, give plenty of chances to check, and the circle is easiest to draw clearly. When the result takes ten years to show, the circle is hard to draw accurately. A circle can also go out of date: once the rules of an industry change, twenty years of records can't cover the new conditions. Treating a title as a circle is a misuse: a famous doctor who is a master of heart surgery makes the call on a relative's property investment. All he has ever checked against results is surgery; what he is relying on is his reputation."
  },
+ "later": {
+  "born": 1996,
+  "status": "refined",
+  "now": "Draw your circle from a record of past calls checked against results. Feeling that you understand doesn't count. Judgments in a regular environment with fast results can be put inside a circle. Judgments that take ten years to play out are hard to draw.",
+  "steps": [
+   {
+    "year": 1999,
+    "who": "Kruger and Dunning",
+    "text": "They had people take tests of humor, grammar and logic, then guess their own rank. The bottom quarter beat only 12% of people on average, but guessed they had beaten about 62%. The two authors explained that people who lack a skill also lack the ability to see that they lack it. Later researchers argued that much of this pattern comes from regression to the mean and from everyone feeling above average, and that on hard tasks the best performers actually misjudge themselves more. But both sides agree that a person's gut sense of their own level can't be trusted.",
+    "src": "Kruger & Dunning 1999, Journal of Personality and Social Psychology 77(6):1121–1134; Krueger & Mueller 2002, Journal of Personality and Social Psychology 82(2):180–188; Burson, Larrick & Klayman 2006, Journal of Personality and Social Psychology 90(1):60–77"
+   },
+   {
+    "year": 2009,
+    "who": "Kahneman and Klein",
+    "text": "Kahneman studies how judgment goes wrong. Klein studies how experts get things right by intuition. Together they wrote a paper that set two conditions for trusting expert intuition. First, the environment must have enough regularity. Second, the person judging must have had the chance to learn that regularity through feedback. If either one is missing, the person's confidence says nothing about whether the judgment is right. So drawing a circle depends not only on how many years you have practiced but also on whether the task has a pattern to learn.",
+    "src": "Kahneman & Klein 2009, American Psychologist 64(6):515–526"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

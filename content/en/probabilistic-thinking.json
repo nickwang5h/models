@@ -14,6 +14,31 @@
   "origin": "Probabilistic thinking comes from probability theory, statistics and the study of decisions, and has no single founder. In 1950 the meteorologist Glenn Brier proposed a way to score probability forecasts, and from then on forecasters could test the numbers they gave against what actually happened.",
   "limits": "Numbers carry the most weight in fields like weather, insurance and sports, where the same kind of event happens again and again and there are plenty of records. In a completely new situation with no comparable record, a precise percentage just adds a decimal point to a gut feeling; then write a wide range, or write \"no reliable probability yet.\" When a project manager gives every task an odd number like 63% or 71% with no records behind it, other people will still take them as measured."
  },
+ "later": {
+  "born": 1950,
+  "status": "refined",
+  "now": "Whether your \"how sure I am\" numbers are accurate can now be measured by checking them against results, batch by batch. Even on one-off questions with no similar past cases, people who keep long track records give useful numbers.",
+  "steps": [
+   {
+    "year": 1973,
+    "who": "Murphy",
+    "text": "Murphy split Brier's score into three parts. One asks whether the numbers you give match how often things actually happen. That is calibration. One asks whether you can give different numbers for things that will happen and things that won't. That is resolution. The last part just reflects how hard the event is to predict at all. A forecaster who gives the local yearly rain rate every single day gets nearly perfect calibration but zero resolution. So being accurate takes more than calibration.",
+    "src": "Murphy 1973, Journal of Applied Meteorology 12(4):595–600"
+   },
+   {
+    "year": 2005,
+    "who": "Tetlock",
+    "text": "From 1984 to 2003, Tetlock asked 284 experts, including officials, professors and journalists, to give probabilities for political and economic developments, then scored them against what happened. The experts did only slightly better than random guessing, and often worse than a simple method that extends the current trend. A title does not show whether your numbers are accurate. A record that has been checked against outcomes does.",
+    "src": "Tetlock 2005, Expert Political Judgment, Princeton University Press"
+   },
+   {
+    "year": 2014,
+    "who": "Mellers, Tetlock and others",
+    "text": "In a multi-year geopolitical forecasting contest run by the US intelligence community, Mellers and others tested three tricks. They gave people a probability course that taught them to start from the rate for similar events. They had forecasters work in teams and talk things over. And they put the top 2% of first-year performers into elite teams. All three made forecasts better calibrated and sharper, and their team gave the most accurate forecasts among five university teams two years running. In 2025, Hauenstein and others reanalyzed the data. They argue that once other factors are controlled for, the effects of the course and of teaming shrink a great deal, and some even reverse.",
+    "src": "Mellers et al. 2014, Psychological Science 25(5):1106–1115; Hauenstein et al. 2025, Psychological Science 36(1):3–18"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

@@ -14,6 +14,19 @@
   "origin": "In 1850, Frédéric Bastiat discussed the later effects of a policy in \"That Which Is Seen, and That Which Is Not Seen.\" In 1936, the sociologist Robert Merton published \"The Unanticipated Consequences of Purposive Social Action,\" making consequences of this kind a subject of study in their own right. In 2011, Howard Marks's *The Most Important Thing* explained to investors how to think through to the second level.",
   "limits": "When several parties will adjust in response, or one action shifts several conditions at once, it's worth thinking one step further; for an action whose conditions are fixed, the first-order sum is enough. If someone next to you collapses and stops breathing, it's no time to work out chains of consequences: start chest compressions. The other misuse is taking it too far. Any decision can be spun into a string of bad consequences, and as the chain gets longer and longer, people end up afraid to do anything."
  },
+ "later": {
+  "born": 1850,
+  "status": "holds",
+  "now": "Taking one more step and asking how others will change in response is still a basic skill for setting policy and running a business. Patterns in old data shift once the rules change, so stop after two or three links.",
+  "steps": [
+   {
+    "year": 1976,
+    "who": "Lucas",
+    "text": "Lucas pointed out that an economic relationship estimated from past data records how people responded under the old policy. When the policy changes, people change what they do, and the relationship changes with it. The most common example is the Phillips curve, in which high inflation went with low unemployment. If a government tried to buy lower unemployment with permanently higher inflation, firms and workers would start to expect inflation, and the trade-off would stop working. Since then, judging a policy has meant first working out how the affected people will change their minds. You can't plug in a relationship from history as it stands.",
+    "src": "Lucas 1976, Carnegie-Rochester Conference Series on Public Policy 1:19–46"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

@@ -14,6 +14,19 @@
   "origin": "This model comes from system dynamics. It is one of the \"system archetypes\" (a handful of common cause-and-effect structures), and Peter Senge set it out systematically in *The Fifth Discipline* in 1990. It was recognized as the same cause-and-effect structure turning up again and again across many cases; there is no single founding experiment. Helen Keller's family giving in to her, and Sullivan's teaching, are a common example in systems thinking courses.",
   "limits": "This model is useful when a quick fix, while handling the emergency, also crowds out the money, time and practice that would fix the cause. Saving a life or restoring a critical service, steadying things first and repairing later, doesn't count as shifting the burden. Rare, highly specialized jobs, like hiring an auditor to check the books each year, can be left to experts for the long term without it counting either, as long as you can understand the audit opinion yourself and follow up on the fixes. Treating any help at all as dependence and pushing people to drop their support at once is using the model wrongly."
  },
+ "later": {
+  "born": 1990,
+  "status": "holds",
+  "now": "Treat the root cause today exactly as this structure says. After you switch to the real fix, results often dip before they climb, so ride out the dip and don't retreat to the quick fix.",
+  "steps": [
+   {
+    "year": 2001,
+    "who": "Repenning and Sterman",
+    "text": "Repenning and Sterman studied why process improvement keeps failing at many companies. They found that managers often blame low output on workers not trying hard enough, so they push for faster work, and workers squeeze out the time for maintenance and improvement. Output rises at once, which convinces managers they were right, while equipment and processes slowly get worse. Their model also shows that moving time back to improvement makes output fall first and then rise, the exact reverse of the quick fix, which rises first and then falls.",
+    "src": "Repenning & Sterman 2001, California Management Review 43(4):64–88"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

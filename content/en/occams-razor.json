@@ -14,6 +14,25 @@
   "origin": "The name honors William of Ockham, a 14th-century English philosopher who kept using the idea of \"plurality should not be posited without necessity\" in his arguments; the Latin maxim passed down under his name was a summary made by later writers. In 1687, Newton put this idea into Book 3 of the *Principia*: the first edition listed it as Hypothesis 1, and the second edition of 1713 renamed it Rule 1 of reasoning. He used one law of gravity to explain falling bodies, the Moon and the planets all at once.",
   "limits": "When several explanations work equally well for the same set of facts, Occam's razor is best for tracking down faults and deciding where to check first. It only sets the order; it doesn't prove what's true. A saying passed around among doctors puts it the other way: a patient can have as many diseases as they please. Explaining every symptom with one disease is the least effort, but not necessarily right. Turning \"check this one first\" into \"it's this one\" is the favorite mistake of people who lean on the razor."
  },
+ "later": {
+  "born": 1317,
+  "status": "refined",
+  "now": "When troubleshooting, check the explanation that asks you to believe the least first. That still works well today. In modeling, simplicity can now be priced: each extra parameter has to buy enough extra fit to earn its place.",
+  "steps": [
+   {
+    "year": 1974,
+    "who": "Akaike",
+    "text": "To help statistical models predict well, Akaike set up a scoring formula, later called the Akaike information criterion. The better a model describes the data in hand, the lower its score, and every adjustable parameter adds 2 points. The lower score wins. By this accounting, one more parameter is worth keeping only if the measure of fit (the log-likelihood) rises by at least 1. Simplicity now had a price.",
+    "src": "Akaike 1974, IEEE Transactions on Automatic Control 19(6):716–723"
+   },
+   {
+    "year": 1992,
+    "who": "Jefferys and Berger",
+    "text": "Using probability theory, they showed that favoring simplicity is not a matter of taste. It appears on its own when you update your confidence on evidence. The more outcomes an explanation can accommodate, the thinner its confidence is spread, so even when it is right it gains little. Take the extra 43 arcseconds per century in Mercury's orbit. General relativity has no adjustable parameter and calculates that number straight from the theory. Newtonian gravity needs an adjustable correction term added. The odds in favor of general relativity come to about 28 to 1.",
+    "src": "Jefferys & Berger 1992, American Scientist 80(1):64–72"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

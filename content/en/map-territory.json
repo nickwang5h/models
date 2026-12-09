@@ -14,6 +14,19 @@
   "origin": "In 1931 Korzybski said \"A map is not the territory it represents,\" and in 1933 he built it into his general semantics in the book *Science and Sanity*. His view was that words and ideas are like maps: they show only part of the world.",
   "limits": "When a decision is small and can be undone, a rough map is enough: you ask the way with a sketch, and if you go wrong you turn around. The worst case is when all you have are numbers someone else has summed up, and you have to make a decision you can't take back. You can't see what they left out, and if it goes wrong you can't turn around. Someone who reads \"the map is not the territory\" and then treats all data as waste paper and trusts only their gut is using a map too, and one that leaves out even more."
  },
+ "later": {
+  "born": 1931,
+  "status": "holds",
+  "now": "This reminder is still used exactly as it was. First ask which decision the map was drawn for, then go back to the ground and check what it leaves out. Piling on more detail won't give you a correct map.",
+  "steps": [
+   {
+    "year": 1976,
+    "who": "Box",
+    "text": "The statistician Box wrote that all models are wrong, so adding detail endlessly will never get you a correct model. What you should do is watch where the errors matter, and when there is a tiger outside, don't worry about the mice. He later put it as: all models are wrong, but some are useful. The question changed from whether the map is right to whether the map is wrong in a way that matters for this job.",
+    "src": "Box 1976, Journal of the American Statistical Association 71(356):791–799"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

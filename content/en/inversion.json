@@ -14,6 +14,12 @@
   "origin": "Inversion comes from solving math problems and from everyday reasoning, and nobody is credited with inventing it. Carl Gustav Jacobi, a 19th-century German mathematician, is said to have often told his students, \"Invert, always invert.\" When he worked on elliptic functions, he did exactly that: he looked at a kind of integral that was hard to calculate the other way around, and the function he got by turning it around was much easier to use. Munger borrowed Jacobi's line and applied it to investing and life decisions, and that 1986 commencement speech is the best-known example. This card is about Munger's kind of inversion: first list the ways to ruin something, then block them one by one.",
   "limits": "For things where one wrong step can't be taken back, like buying a home, a long trip or major surgery, asking backward works best: you can say where it would fail, and you can do something about it. Writing a novel or making a new product is different. Avoid everything readers or users might dislike, and all you get is something with nothing wrong with it, which isn't necessarily something people love to read or use. Asking backward can also trap you. Someone about to start a business lists their worries, and as long as one of twenty items is unsolved, they won't begin. But the ways a new business can fail can't all be counted, so the list just keeps getting longer and the shop never opens."
  },
+ "later": {
+  "born": 1986,
+  "status": "holds",
+  "now": "List how a project could crash, then block each way, and it still works exactly as before. It works best when the ways to fail can be counted. To use it in a team, hold a pre-mortem before work starts.",
+  "steps": []
+ },
  "use": {
   "uses": [
    {

@@ -14,6 +14,25 @@
   "origin": "In 1934, Karl Popper published *Logik der Forschung* (The Logic of Research) in Vienna. In it he proposed falsifiability as the line between empirical science and non-science. The English translation of 1959 was titled *The Logic of Scientific Discovery*. He later recalled that Eddington's eclipse observations of 1919 showed him that Einstein's prediction could be judged wrong, while some theories popular around him could be made to fit whatever happened. Historians since then have argued over how Eddington chose which data to keep and which to drop.",
   "limits": "Claims about facts, such as whether a drug works or whether a process got faster, are what falsifiability tests best. \"People ought to be honest\" is a value judgment, and the real world can't rule on it. If you say a coin has a fifty percent chance of landing heads, one toss can't refute it, heads or tails. Popper used falsifiability to place psychoanalysis outside science, and later readers often took this to mean \"what can't be falsified is nonsense.\" He himself only said it wasn't empirical science."
  },
+ "later": {
+  "born": 1934,
+  "status": "refined",
+  "now": "Saying in advance what result would count as you being wrong is still the first question to ask of any claim. But one failed prediction can't overturn a whole theory, and falsifiability alone can't draw the line between science and non-science.",
+  "steps": [
+   {
+    "year": 1970,
+    "who": "Lakatos",
+    "text": "Lakatos pointed out that scientists never throw out a theory just because one prediction fails. Mercury's orbit did not match what Newtonian gravity calculated, and astronomers knew it for decades, but they kept using Newton until Einstein's theory came along. He proposed judging a whole series of theories that replace one another. A series that keeps predicting surprising new facts is progressing. A series that only patches things up after the fact is degenerating.",
+    "src": "Lakatos 1970, in Lakatos & Musgrave (eds.), Criticism and the Growth of Knowledge, Cambridge University Press, 91–196"
+   },
+   {
+    "year": 1983,
+    "who": "Laudan",
+    "text": "Laudan went through the standards that have been offered for separating science from non-science and concluded that none holds up, falsifiability included. By that standard, astrology, which makes testable predictions, should count as science, just wrong science. A double-blind test in Nature in 1985, designed with the help of astrologers, gave results no better than guessing. Today philosophers agree almost completely when judging whether a particular doctrine is pseudoscience, but there is almost no agreement on any general standard for drawing the line.",
+    "src": "Laudan 1983, in Cohen & Laudan (eds.), Physics, Philosophy and Psychoanalysis, Reidel, 111–127; Carlson 1985, Nature 318:419–425"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

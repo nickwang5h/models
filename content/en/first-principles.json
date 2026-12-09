@@ -14,6 +14,12 @@
   "origin": "In the *Posterior Analytics*, Aristotle discussed where knowledge should start. He argued for starting from some points that don't need to be proved by any other statement, and deriving the rest of knowledge from them. Later these starting points came to be called first principles. Euclid's *Elements*, which derives a whole system of geometry from its postulates, is the accepted model example.",
   "limits": "First principles works best when the goal is clear, the starting points can be checked, and there is still room to change how things are done: when the reasons behind an old rule have changed, it's time to act. On the other hand, when a plane has a fault, the crew has a well-tested checklist in hand, and working things out from scratch on the spot would only lose time. A harder mistake to spot is treating an unchecked assumption as a fact. Counting only the cost of the parts and announcing you can sell at half the price amounts to setting assembly, shipping and after-sales service all at zero; however neat the reasoning, it rests on nothing."
  },
+ "later": {
+  "born": -350,
+  "status": "holds",
+  "now": "This old method is still used exactly as it was. First ask what a custom is trying to solve, then break the problem down to facts that have been measured and checked, and reason up from there. If the starting point was never checked, a tidy chain of reasoning is empty.",
+  "steps": []
+ },
  "use": {
   "uses": [
    {

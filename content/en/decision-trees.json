@@ -14,6 +14,25 @@
   "origin": "In 1961 Howard Raiffa and Robert Schlaifer wrote statistical decision theory up as a textbook; in 1968 Raiffa's *Decision Analysis* turned decision trees, working back from the tips, and the value of information into one method, and it became an introductory course in business schools. In a 1994 talk at the business school of the University of Southern California, Charlie Munger said that the shared quantitative homework of first-year students at Harvard Business School was the decision tree. The Pennzoil and Texaco case became a worked example in decision analysis textbooks.",
   "limits": "Decision trees work best when a matter can be split into a few steps and the outcomes and chances at each step can be estimated: drilling a well, a trial for a new drug, whether to go to court. Each extra layer multiplies the number of branches, and chances further out can only be guessed, so the decimals you get look precise but are still guesses. A tree can only pick the best among the branches you've drawn. If you draw only two branches for a home renovation, \"full-service\" and \"part-service,\" then however carefully you work it out, you can't pick the branch you didn't draw: \"do the kitchen and bathroom first, and the rest next year.\""
  },
+ "later": {
+  "born": 1961,
+  "status": "refined",
+  "now": "Working backward from the outcomes and weighting by probability is still the backbone of decision analysis. When you pick the option with the highest estimate from several, the chosen one is usually overrated, so shrink the estimates first.",
+  "steps": [
+   {
+    "year": 1981,
+    "who": "Howard and Matheson",
+    "text": "They introduced the influence diagram. A few boxes and circles show the choices to make, the things you are unsure about, and the goal. Arrows show what influences what, and what you already know when you decide. On a tree, every uncertain event with two outcomes doubles the number of branch ends, so ten events give 1,024 branches. In an influence diagram, each one adds just one node. Decision analysts could now use an influence diagram to sort out the structure first, then let a computer expand the tree.",
+    "src": "Howard & Matheson 1981, Influence Diagrams; repr. Decision Analysis 2(3):127–143 (2005)"
+   },
+   {
+    "year": 2006,
+    "who": "Smith and Winkler",
+    "text": "They pointed out that every option's estimate carries an error. Even if the errors are unbiased, the option with the highest estimate will on average be worth less than its estimate. They called this the optimizer's curse. For example, suppose three options are each really worth 5 million, and each is estimated separately with an error whose standard deviation is 1 million. The one with the highest estimate will on average be overestimated by about 850,000. Their remedy is to pull each estimate back toward the average, and the rougher the estimate, the further it is pulled.",
+    "src": "Smith & Winkler 2006, Management Science 52(3):311–322"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {
