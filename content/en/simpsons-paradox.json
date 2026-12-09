@@ -76,7 +76,7 @@
    },
    {
     "id": "correlation-causation",
-    "sees": "You find that orders placed with a discount code have a lower repeat-purchase rate. Split into new and returning customers, and in both groups the people who used a code repeat more. Simpson's paradox shows that a total can mislead, but it doesn't say how to split; correlation is not causation reminds you to check what decided who used a code in the first place. Returning customers buy again anyway, yet fewer of them use codes. Check that first, then decide how to split."
+    "sees": "You find that orders placed with a discount code have a lower repeat-purchase rate. Split into new and returning customers, and in both groups the people who used a code repeat more. Simpson's paradox shows that a total can mislead, but the numbers alone can't tell you which table to trust; correlation is not causation reminds you to check what decided who used a code in the first place. Returning customers buy again anyway, yet fewer of them use codes. Check that first, then decide how to split."
    }
   ],
   "questions": [
