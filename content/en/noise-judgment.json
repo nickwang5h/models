@@ -1,0 +1,175 @@
+{
+ "id": "noise-judgment",
+ "name": "Noise in Judgment",
+ "en": "判断噪声",
+ "discipline": "psychology",
+ "one_line": "Give the same case to different people, or one person on another day, and the judgments differ a lot.",
+ "story": "Fifty federal judges in the Second Circuit sentence the same set of files; one heroin case gets anywhere from one year to ten, and in 16 of 20 cases they can't even agree on prison",
+ "shallow": {
+  "scene": "In the spring of 1974, fifty federal judges in New York, Connecticut and Vermont took part in an experiment. Over six weeks, they received presentence reports on the same set of real cases, with names and places changed, and each wrote down, in their usual way, the sentence they would give.\n\nFor the same file, the sentences differed startlingly. A cab driver over 40 with seven prior convictions pleaded guilty to selling heroin once: the harshest judge gave ten years, the most lenient one year. In a case of extortionate lending plus tax evasion, the middle sentence was ten years, the lightest three years, and the heaviest twenty years plus a 65,000-dollar fine. In 16 of the 20 representative cases, the judges couldn't even agree on whether the defendant should go to prison.\n\nHow heavy a sentence a defendant got depended largely on which judge he happened to draw.",
+  "plain": "Noise in judgment means this: the same case ought to get the same judgment, but in practice the results scatter widely depending on who is judging, or on when the same person judges. Bias is when everyone errs in the same direction, for example all sentencing too harshly; noise is when each errs in their own way, some too harsh and some too lenient.\n\nGrading exams is an example. The same essay gets 42 points from one teacher and 50 from another; the same teacher grading in the morning and late at night can differ by a few points too. Those points depend on whom the essay landed with and when, not on how good it is. Each teacher sees only the grades they gave and thinks them fair, so noise rarely gets noticed."
+ },
+ "deep": {
+  "mechanism": "### Scatter is itself error\n\nHow wrong a set of judgments is is often measured by the mean squared error: take how far each judgment is from the right answer, square it, and average. Call the mean squared error $E$; it splits exactly into two parts, bias $B$ and noise $N$:\n\n$$E = B^2 + N^2$$\n\nBias is how far the average of the judgments is from the right answer; noise is how widely the individual judgments scatter around that average, measured by the standard deviation. Suppose the fair sentence for a kind of case is five years, and the judges also give five years on average, so the bias is zero; but if individual judges vary by three years up or down, the mean squared error is still 9. The average is right, yet each defendant is wrong in their own way.\n\nMeasuring noise doesn't require knowing the right answer: give the same cases to several people to judge on their own and see how widely the results scatter. This is called a noise audit. Bias can be calculated only once the truth comes out; noise can be measured on the spot.\n\n### Three layers of noise\n\nLevel noise is when some people consistently judge harshly and others consistently leniently. Pattern noise is when a particular person is especially strict on a certain kind of case and especially lenient on another. Occasion noise is when the same person judges differently at different times, for example changing a diagnosis when looking at the same slide again a few months later.\n\n### Judge separately first, then combine\n\nWhen several people judge independently, without talking to each other, and you average their judgments, their random errors partly cancel out: when their noise is about the same size, averaging four people cuts the noise in half. Breaking an overall judgment into several parts, scoring each separately and combining them at the end, also guards against passing impressions. One step further is a formula: in 1970, Lewis Goldberg fitted a simple formula to each of 29 clinical psychologists' own past judgments, and 26 of them were outperformed by their own formula. The formula remembered what they cared about, but had no moods and no fatigue.",
+  "origin": "In 2016, Daniel Kahneman, Andrew Rosenfield, Linnea Gandhi and Tom Blaser wrote in *Harvard Business Review* that differences in judgment about a single matter, which ought to agree but vary by person and by time, should be called noise, and they proposed the noise audit. In 2021, Kahneman, Olivier Sibony and Cass Sunstein published *Noise*, which splits error into two parts, bias and noise. Earlier evidence includes the 1974 sentencing experiment in the US Second Circuit, and the research Paul Meehl began gathering in 1954 showing statistical formulas beating clinical judgment.",
+  "limits": "Noise counts as error only for judgments that ought to agree: the same insurance policy should get the same price, the same slide should get the same diagnosis; when choosing startup ideas or judging works of art, differing opinions are exactly what you want. Rules and formulas can hold noise down, but they lock bias in place unchanged. After the US federal sentencing guidelines took effect in 1987, the difference in average sentences that two typical judges gave for similar cases fell from about 17% to about 11%, and judges' room to weigh each case on its own shrank with it."
+ },
+ "later": {
+  "born": 2016,
+  "status": "refined",
+  "now": "For a given kind of judgment, first run a noise audit to measure how much people differ from each other and from one time to another; then hold it down by averaging independent judgments, scoring in parts, or using formulas, while watching whether the formula locks bias in place.",
+  "steps": [
+   {
+    "year": 2018,
+    "who": "Kleinberg and others",
+    "text": "They compared judges with a machine learning model using New York City bail data. Deciding whom to release by the model's risk ranking, with the number jailed held the same, could cut the number of people who skipped court or reoffended after release by up to 24.7%; with no increase in people getting into trouble, it could cut the number jailed by up to 41.9%, while also narrowing racial gaps. For a prediction repeated every day, like bail, a single uniform yardstick can do much better than judges each going by their own judgment.",
+    "src": "Kleinberg, Lakkaraju, Leskovec, Ludwig & Mullainathan 2018, Quarterly Journal of Economics 133(1):237–293"
+   },
+   {
+    "year": 2019,
+    "who": "Obermeyer and others",
+    "text": "They examined a risk-scoring algorithm widely used in the US health system: at the same score, Black patients were sicker than white patients. The reason was that the algorithm predicted medical spending, and Black patients usually got less care and spent less. Once this was corrected, the share of Black patients selected for extra care would rise from 17.7% to 46.5%. The formula had no noise, but its bias was applied identically to everyone.",
+    "src": "Obermeyer, Powers, Vogeli & Mullainathan 2019, Science 366(6464):447–453"
+   }
+  ]
+ },
+ "use": {
+  "uses": [
+   {
+    "use": "explain",
+    "text": "When two branches of the same bank quote very different rates to the same customer, first check how each of the two loan officers judges, before guessing who is playing favorites."
+   },
+   {
+    "use": "design",
+    "text": "When designing a review process, have reviewers score on their own and hand in their scores first, then meet to discuss, so the first person to speak doesn't pull everyone one way."
+   },
+   {
+    "use": "act",
+    "text": "Before giving employees their year-end ratings, take out the ratings you gave employees at the same level last year and compare, to see whether you're running easier or harder overall this time."
+   }
+  ],
+  "examples": [
+   {
+    "field": "Insurance",
+    "title": "Same policy, prices more than half apart",
+    "text": "In 2016, Kahneman and his coauthors described in *Harvard Business Review* a noise audit at an insurance company: underwriters each priced the same set of policies. The median difference between any two people's quotes was 55% of their average quote. Here's what 55% looks like: one person quotes 9,500 dollars, another 16,700 dollars. When claims adjusters set payouts for the same set of claims, the median difference was 43%. Kahneman and his coauthors also asked 828 senior executives across industries how much such expert judgments would differ; their median answer was just 10%."
+   },
+   {
+    "field": "Medicine",
+    "title": "Same doctor, same slide",
+    "text": "In 2017, Joann Elmore and colleagues asked 187 pathologists in 10 US states to read skin biopsy slides, and at least eight months later had some of them look at the same slides again. Of the slides first read as moderately atypical, only 35% got the same diagnosis the second time; of those read as severely atypical or melanoma in situ, about 60% were consistent. Same person, same slide, and at another time the conclusion changed."
+   },
+   {
+    "field": "Hiring",
+    "title": "Score first, then go into the meeting",
+    "text": "You manage hiring at your company. It used to be that three interviewers each talked with a candidate, then sat down together to discuss, and often whoever spoke first set the tone. You changed the process: agree on four skills in advance, have each interviewer score each skill separately and write it down before going into the meeting, and finally rank candidates by the average of the four scores. Afterward, the gaps between interviewers' scores for the same person shrank, and the arguments in the meeting turned from impressions to specific evidence on a particular skill."
+   }
+  ],
+  "ask": [
+   "If the same material went to another equally qualified person, how different would their conclusion be from mine? Have we actually tried?",
+   "Was this judgment affected by things unrelated to the case, such as order, time of day or mood?",
+   "Could we write down our judgments separately before meeting, or break the judgment into parts and score each one?"
+  ],
+  "with": [
+   {
+    "id": "diversity-prediction",
+    "sees": "The diversity prediction theorem says the more spread out people's guesses are, the more accurate their average. That doesn't contradict noise in judgment: spread cancels out only if the judgments are actually averaged. A defendant in court draws only one judge, so that judge's scatter isn't canceled by anyone and becomes error. That's why one way to reduce noise is exactly to have several people judge separately and then average."
+   },
+   {
+    "id": "checklists",
+    "sees": "A checklist guards against skipping steps; reducing noise guards against the same steps leading to different conclusions. The two are often used together: the checklist sets which items to look at every time, the scoring sheet sets how to score each item, and together they mean that if a different person does it, the conclusion won't differ much."
+   },
+   {
+    "id": "linear-regression",
+    "sees": "Linear regression gives each of several factors a weight and calculates a prediction. Fit it to an expert's past judgments, and the formula you get is often more accurate than the expert: it keeps what the expert cares about and drops the random ups and downs of each individual judgment."
+   },
+   {
+    "id": "signal-noise",
+    "sees": "The noise on the signal-to-noise card is the fluctuation in an instrument's readings; noise in judgment is the fluctuation in the conclusions people reach. The remedies are alike: for readings, measure several times and average; for judgments, have several people judge separately and average. Measure once or ask only one person, and the signal drowns in the fluctuation."
+   }
+  ],
+  "questions": [
+   {
+    "stem": "You run small-business loan approvals at a bank, with eight loan officers each covering a region. You want to know how inconsistent their decisions are, but it takes years to find out whether a loan defaults.",
+    "question": "To measure right now how inconsistent the approvals are, what's the most direct way?",
+    "explain": "What you want to measure is whether the same application gets different decisions depending on whom it lands with. That only needs the eight people to look at the same set of applications: pull a batch from last year's applications, hide the original decisions, and have each person review them again on their own; the more widely the decisions scatter, the more inconsistent they are. This doesn't require knowing which loans will eventually default, so it can be done on the spot. Looking at default rates means waiting years, and the customers in each region differ to begin with.",
+    "options": [
+     {
+      "text": "Wait three years and compare default rates on each person's loans; whoever's are higher judges worse.",
+      "correct": false,
+      "feedback": "Default rates take years, and each person's region has different customers to begin with, so any difference can't be separated into the people versus the customers."
+     },
+     {
+      "text": "Tally each person's approval rate; similar approval rates mean they judge consistently.",
+      "correct": false,
+      "feedback": "The same approval rate can mean approving completely different people. Only by having everyone judge the same set of applications can you see whether their decisions agree."
+     },
+     {
+      "text": "Have all eight write down their approval criteria; matching criteria mean matching decisions.",
+      "correct": false,
+      "feedback": "Written criteria and what people actually do when judging are two different things; with the same criteria, different people given the same application still decide differently."
+     },
+     {
+      "text": "Pull a batch of last year's applications, hide the decisions, and have all eight review them separately.",
+      "correct": true,
+      "feedback": "Give the same applications to eight people, and how widely their decisions scatter is how inconsistent they are, with no need to wait for defaults."
+     }
+    ]
+   },
+   {
+    "stem": "A venture capital firm looks at a dozen or so projects a week. Three partners listen to the pitches together, discuss on the spot, and vote by show of hands. Looking back, they find that the same kind of project often passed one week and failed the next, and the decision depended heavily on who spoke first and how many projects into the discussion it came.",
+    "question": "To make the decisions more stable, which step is the most effective to change?",
+    "explain": "That the decision depends on who speaks first and where a project falls in the order shows that random elements unrelated to the project have crept into the judgment. When the three discuss on the spot, the first to speak sets the tone and the other two follow, so three judgments become one. Have the three each write down a score and reasons first, then discuss; the three judgments don't influence each other, and only then can their random errors partly cancel out.",
+    "options": [
+     {
+      "text": "After each pitch, have the three each write down a score and reasons, hand them in, then discuss.",
+      "correct": true,
+      "feedback": "Writing first, separately, keeps the three judgments from influencing each other, so their random parts can cancel out when combined."
+     },
+     {
+      "text": "Have the most senior partner decide alone, so opinions don't clash.",
+      "correct": false,
+      "feedback": "With one person judging, nobody cancels out his own ups and downs from this week to next, and the decision still follows mood and order."
+     },
+     {
+      "text": "Bring in two more partners to listen and discuss together; more people see more.",
+      "correct": false,
+      "feedback": "There are more people, but when discussing on the spot everyone still follows whoever speaks first, so the judgments stay tied together and can't cancel out."
+     },
+     {
+      "text": "Hear each project pitch one more time; the better you know it, the steadier the judgment.",
+      "correct": false,
+      "feedback": "More detail makes a more complete story, but things unrelated to the project, like who speaks first and where it falls in the order, still have their effect."
+     }
+    ]
+   },
+   {
+    "stem": "Two companies each have five reviewers giving scores. Company A sends each expense claim to just one reviewer, assigned at random by rotation, who decides whether it's reimbursed; in an audit, when the five each reviewed the same batch of claims, their decisions differed widely. Company B has the five reviewers each score a batch of new product ideas and picks a few to try; the five people's scores also differ widely.",
+    "question": "How should you view these two kinds of difference?",
+    "explain": "At company A, each claim is decided by just one reviewer, so whether it's reimbursed depends on whom it lands with; the differences among the five fall on each employee, and that's error that should be held down. Company B wants a few ideas worth trying, and reviewers seeing things differently gives different ideas a chance to be noticed; picking from the combined scores at the end, the differences are actually useful. Whether scatter should be held down depends on whether the case ought to get one consistent conclusion.",
+    "options": [
+     {
+      "text": "Both should hold it down: inconsistent scores show the reviewers aren't good enough.",
+      "correct": false,
+      "feedback": "Company B is picking ideas, which doesn't call for agreement; differing views let more ideas get noticed. The differences alone don't show anyone isn't good enough."
+     },
+     {
+      "text": "Neither needs to act: average the five people's scores and the differences cancel out.",
+      "correct": false,
+      "feedback": "At company A, each claim passes through just one reviewer and isn't averaged; whoever an employee draws, that's the decision."
+     },
+     {
+      "text": "Company A should hold its differences down; at company B, differing views can stay.",
+      "correct": true,
+      "feedback": "Identical expense claims should be handled identically, so the differences are error; when picking ideas, differing views are actually useful."
+     },
+     {
+      "text": "Company B's differences matter more: product ideas set the company's direction, so views should be unified.",
+      "correct": false,
+      "feedback": "Picking ideas is about not missing good ones; having each person look separately and then combining finds more than unifying views from the start."
+     }
+    ]
+   }
+  ]
+ }
+}

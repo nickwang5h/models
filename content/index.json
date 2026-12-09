@@ -2412,6 +2412,39 @@
    "tier": "core",
    "year": "2006",
    "story": "2006 年劳森请人补画自行车的车架、脚踏和链条，64 位不常骑车的人里 44% 把链条画错"
+  },
+  {
+   "id": "reference-class-forecasting",
+   "name": "外部视角",
+   "en": "Outside View",
+   "discipline": "thinking",
+   "one_line": "先别看这件事有多特别，先查一批同类事后来实际怎样。",
+   "rank": 215,
+   "tier": "core",
+   "year": "1996",
+   "story": "1996 年芝加哥五家临终关怀机构，343 位医生估 468 位病人还能活多久，平均估长 5.3 倍，越熟悉病人估得越偏"
+  },
+  {
+   "id": "calibration-superforecasting",
+   "name": "校准与超级预测",
+   "en": "Calibration and Superforecasting",
+   "discipline": "thinking",
+   "one_line": "预测写成几成把握、事后记分，几年下来才看得出谁真的准。",
+   "rank": 216,
+   "tier": "adv",
+   "year": "2011",
+   "story": "2011 年起美国情报界办地缘政治预测比赛，第一年最准的 60 人编成超级预测者队，此后两年不退反进"
+  },
+  {
+   "id": "noise-judgment",
+   "name": "判断噪声",
+   "en": "Noise in Judgment",
+   "discipline": "psychology",
+   "one_line": "同一件事交给不同的人，甚至同一个人换一天，判出来也会差很多。",
+   "rank": 217,
+   "tier": "core",
+   "year": "1974",
+   "story": "1974 年第二巡回区 50 位联邦法官判同一批卷宗，同一桩海洛因案从一年判到十年，20 案中 16 案连该不该坐牢都不一致"
   }
  ]
 }

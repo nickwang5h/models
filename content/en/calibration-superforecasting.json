@@ -1,0 +1,187 @@
+{
+ "id": "calibration-superforecasting",
+ "name": "Calibration and Superforecasting",
+ "en": "校准与超级预测",
+ "discipline": "thinking",
+ "one_line": "Put forecasts as odds and score them, and after a few years you see who's really accurate.",
+ "story": "The US intelligence community runs a geopolitical forecasting tournament; the 60 best from the first year become superforecaster teams and get better, not worse, over the next two years",
+ "shallow": {
+  "scene": "In the fall of 2011, IARPA, the US intelligence community's advanced research agency, launched a forecasting tournament. Thousands of volunteers answered questions online such as: will Italian Prime Minister Silvio Berlusconi leave office before January 1, 2012? For each question they gave a probability, could change it at any time, and were scored on the outcome once it was known.\n\nAt the end of the first year, the University of Pennsylvania team picked the 60 best performers from its groups, called them superforecasters, and put them into five teams of twelve. The researchers themselves weren't sure what would happen: if the good scores were mostly luck, these people would slip back to the middle of the pack in the second year.\n\nOver the next two years, the superforecasters got more accurate. The strong performers who just missed the cut and stayed on ordinary teams slid back instead.",
+  "plain": "Calibration means that the things you say are 70% likely end up happening about 70% of the time over the long run. To find out whether you're calibrated, you have to write forecasts as numbers with deadlines and score them against what happens. Superforecasters are the small group who stayed at the top after years of being scored this way.\n\nYou can keep a forecasting log: each week, write down a few things that will be settled the next week and how sure you are, such as \"I'll get the quote by Friday, 70%.\" When the outcome is known, lose points by how far off you were: you said 70% and it happened, so you were off by 0.3 and lose its square, 0.09 points; it didn't happen, so you were off by 0.7 and lose 0.49 points. The lower the score, the better. After a few months, you'll know what your spoken 70% is really worth."
+ },
+ "deep": {
+  "mechanism": "### Under this scoring, telling the truth pays best\n\nThe penalty described above is called the Brier score, and it leaves no room for gaming. Suppose a kind of event really happens 70% of the time. Report your true 70%, and you lose $0.7\\times0.09+0.3\\times0.49=0.21$ points per question on average. Report 100%, and you lose nothing when it happens and 1 point when it doesn't, 0.3 points on average. Shrink it to 50%, and you lose 0.25 points every time. Reporting what you really believe loses the least, so the scoring itself pushes people to say how sure they really are.\n\n### A high score in one year may be luck; years in a row is skill\n\nWhen thousands of people answer hundreds of questions, someone always lands near the top by chance. To tell luck from skill, look at the next year: the lucky ones slip back to the middle. The superforecasters got more accurate in their second and third years, which luck can't explain. When comparing scores, the researchers also adjusted each question's score against how everyone did on that question, so people who picked only easy questions gained no edge.\n\n### Accurate forecasters are precise, update often, and update in small steps\n\nSuperforecasters used 57 different probabilities on average; others used about 30. When the researchers rounded superforecasters' forecasts to the nearest tenth, their scores got worse; other people's forecasts had to be rounded down to just four levels before it made a difference. They also updated often: in the first year they gave 2.77 forecasts per question on average, others about 1.5. An analysis of four years of data found that the most accurate people updated often and changed their number only a little each time; those who rarely updated but jumped a lot when they did, and those who never touched a forecast once made, both did worse. This way of updating is also a sign that picks out the best forecasters, and their edge doesn't come entirely from the updating itself: the small-step updaters' first forecasts were already more accurate than other people's.",
+  "origin": "In 1950, the meteorologist Glenn Brier proposed a way to score probability forecasts. In 2005, Philip Tetlock published his nearly twenty-year study of forecasts by 284 experts: most experts did only slightly better than guessing. From 2011 to 2015, IARPA, the US intelligence community's advanced research agency, ran a geopolitical forecasting tournament, and the Good Judgment Project led by Tetlock and Barbara Mellers was the most accurate in the first two years. In 2015 they published their research on superforecasters, and the same year Tetlock and Dan Gardner published the book *Superforecasting*.",
+  "limits": "Scoring works only for questions with a deadline and a clear answer to whether the thing happened; every question in the tournament spelled out its deadline and what counted as happening. A question like \"Will artificial intelligence change education?\" can't say when it will be settled or what counts, so it can't be scored, and you can't practice on it. You also need enough questions: if you forecast only a dozen times a year, your ranking is mostly luck. Top forecasters who switch fields have to be scored again: whether someone accurate on geopolitics is accurate on pandemics takes a while of fresh scoring to find out."
+ },
+ "later": {
+  "born": 1950,
+  "status": "refined",
+  "now": "Write forecasts as probabilities with deadlines and keep score batch by batch with the Brier score; to find accurate people, look at several years of results in a row, then combine everyone's numbers weighted by their track records.",
+  "steps": [
+   {
+    "year": 2015,
+    "who": "Mellers and others",
+    "text": "They reported what happened when the best performers each year were put together on elite teams: these people didn't slip back to the middle in either of the next two years, and their improvement was far bigger than what came from giving everyone debiasing training or putting everyone on teams. They also compared superforecasters with everyone else: superforecasters scored higher on reasoning tests, gave more precise numbers, and updated more often. Accurate people can be picked out of a crowd by open scoring and then brought together.",
+    "src": "Mellers et al. 2015, Perspectives on Psychological Science 10(3):267–281"
+   },
+   {
+    "year": 2017,
+    "who": "Atanasov and others",
+    "text": "They randomly assigned more than 2,400 people to two formats, a prediction market and a prediction poll, and compared them on 261 questions over two seasons. Simply averaging the poll answers was less accurate than market prices; but after weighting people by their track records, giving newer answers more weight than older ones, and applying a calibration correction, the team poll's combined forecast beat the market. Gathering a group's probabilities doesn't have to mean running a market.",
+    "src": "Atanasov et al. 2017, Management Science 63(3):691–706"
+   },
+   {
+    "year": 2018,
+    "who": "Friedman and others",
+    "text": "Using 888,328 forecasts from the tournament, they tested what happens when numeric probabilities are coarsened into the few levels that words like \"almost certain\" or \"likely\" stand for: accuracy dropped every time. The loss didn't show up only for extreme probabilities, short-term questions or a few top forecasters. When diplomatic and intelligence reports give only verbal phrases, they throw away information the forecasters actually had.",
+    "src": "Friedman, Baker, Mellers, Tetlock & Zeckhauser 2018, International Studies Quarterly 62(2):410–422"
+   },
+   {
+    "year": 2025,
+    "who": "Hauenstein and others",
+    "text": "They reanalyzed the first two years of tournament data using item response theory. Traits related to how people answer questions could by themselves separate superforecasters from everyone else, so for now it's unclear whether superforecasters are better at judgment itself or at how they answer.",
+    "src": "Hauenstein, Thomas, Illingworth & Dougherty 2025, Psychological Science 36(1):3–18"
+   }
+  ]
+ },
+ "use": {
+  "uses": [
+   {
+    "use": "predict",
+    "text": "Someone on your team always says \"it'll definitely work.\" Ask them to write down how sure they are and a deadline every time; after six months, compare their Brier score with everyone else's before deciding whose view to weigh more next time."
+   },
+   {
+    "use": "design",
+    "text": "When your company makes quarterly forecasts, have several people give probabilities on their own first, then combine them weighted by each person's past scores, instead of meeting to agree on one number."
+   },
+   {
+    "use": "act",
+    "text": "When you see news that bears on one of your forecasts, move the probability a few points that same day, instead of waiting until just before the outcome and making one big change."
+   }
+  ],
+  "examples": [
+   {
+    "field": "Intelligence",
+    "title": "Analysts who were too cautious",
+    "text": "At the Intelligence Assessment Secretariat of Canada's Privy Council Office, internal reports had to give each forecast a confidence on a scale of 0 to 10. David Mandel and Alan Barnes checked 1,514 forecasts made by the Middle East and Africa division between 2005 and 2011 against what happened: 94% landed on the right side, and calibration was good too. The remaining error was being too cautious: the analysts could tell events apart well, but the numbers they gave weren't close enough to 0 and 10."
+   },
+   {
+    "field": "Management",
+    "title": "The newcomer at the top of the leaderboard",
+    "text": "You're a regional manager at a food delivery platform. Every Monday, you ask six station managers each to give probabilities for a few things this week: will rainy-day orders top 20,000, will the new store launch on schedule. Each is scored with the Brier score once the outcome is known, and after three months you rank them. First place isn't the loudest veteran but a newcomer whose numbers are precise and who often updates midweek. From then on, before making the schedule, you look at her numbers first."
+   },
+   {
+    "field": "Personal life",
+    "title": "The family forecasting notebook",
+    "text": "Every Sunday, you and your high school daughter each write down how sure you are about a few things next week: will it rain on Wednesday, will the package arrive before Friday, will she score above 85 on her math test. After a month you tally the scores, and you're behind, because you often write 0 and 100; she often writes 35 or 60, and updates midweek too. From the second month on, you start adjusting your own numbers on Wednesday after checking the weather forecast."
+   }
+  ],
+  "ask": [
+   "Does this forecast spell out a deadline and what counts as happening? When it's due, could someone else tell at a glance whether it was right?",
+   "Of the things I've said were 70% likely, how many actually happened?",
+   "When did I last change this number? How many points should the news since then move it?"
+  ],
+  "with": [
+   {
+    "id": "probabilistic-thinking",
+    "sees": "Probabilistic thinking explains why you should write how sure you are as a number, then multiply it by the cost of being wrong. This card goes one step further: the numbers you write down have to be checked and scored on schedule before you know whether they deserve trust. An unscored 60% and a 60% proven reliable by years of scoring carry completely different weight when you make a decision."
+   },
+   {
+    "id": "overconfidence",
+    "sees": "Overconfidence says that when people say 90%, it often comes true only 70% of the time. Scoring is how you measure that gap and then narrow it bit by bit: the Brier score punishes a forced 100% hardest, and after a few months of scoring, the confidence you state drifts toward how often you're actually right."
+   },
+   {
+    "id": "bayesian-updating",
+    "sees": "Bayesian updating says that when new evidence comes in, you change your view by as much as the evidence is worth. What superforecasters do is the everyday version of this: move a few points as soon as news arrives, move less when the news counts for less, and don't wait to pile it up and make one big change. In the tournament data, people who updated often and in small steps were the most accurate."
+   },
+   {
+    "id": "outcome-bias",
+    "sees": "Outcome bias says people like to judge a decision by a single result. A single missed forecast is the same: something you said was 80% likely not happening doesn't show you were wrong. To judge whether someone forecasts well, you need hundreds of scored questions, as in the tournament; looking at one outcome is scoring luck."
+   }
+  ],
+  "questions": [
+   {
+    "stem": "Your company runs an internal forecasting leaderboard scored with the Brier score: take how far the probability you gave was from the outcome (1 if it happened, 0 if not), square it, and lose that many points; the fewer points lost, the higher your rank. A colleague says he has a trick: for anything he's privately 70% sure of, he always reports 100%, \"if I'm right I lose nothing, and I look decisive.\" Suppose his 70% is exactly right, and such events happen exactly 70% of the time over the long run.",
+    "question": "If he reports his way, what happens to his score over the long run?",
+    "explain": "These events happen 70% of the time and don't happen 30% of the time. Reporting 100%, he loses nothing on the 70% that happen, but a full 1 point each time on the 30% that don't, 0.3 points per question on average. Reporting his true 70%, he loses 0.09 when it happens and 0.49 when it doesn't, 0.21 points per question on average. So forcing 100% actually loses more; this scoring is designed so that reporting what you really believe pays best.",
+    "options": [
+     {
+      "text": "Worse: each time one of the 30% doesn't happen he loses a full point, more on average than reporting honestly.",
+      "correct": true,
+      "feedback": "The penalty is the square of the gap; reporting 70% as 100% saves a little, nowhere near enough to make up for losing a full point when it doesn't happen."
+     },
+     {
+      "text": "Better: he loses nothing on the 70% that happen, saving a lot compared with losing 0.09 each time at 70%.",
+      "correct": false,
+      "feedback": "That counts only the 70% that happen. On the 30% that don't, he loses a full point each time, and on average that's more than reporting honestly."
+     },
+     {
+      "text": "About the same: 100% and 70% differ by only 0.3, and after squaring the difference in penalty is small.",
+      "correct": false,
+      "feedback": "The big difference is on the times it doesn't happen: reporting 70% loses 0.49, reporting 100% loses a full point; on average that's 0.09 more lost per question."
+     },
+     {
+      "text": "Hard to say: the score depends on how many of these events happen by chance, not much on how he reports.",
+      "correct": false,
+      "feedback": "These events happen exactly 70% of the time over the long run; chance gets evened out over many questions, and what's left of the difference comes from how he reports."
+     }
+    ]
+   },
+   {
+    "stem": "A consulting firm has 200 analysts each give probabilities on 100 questions over a year, ranked by Brier score. The analyst in first place is far more accurate than average. The partners want to make her chief forecaster, and from now on have her alone give clients the numbers.",
+    "question": "Before making this decision, what should they check first?",
+    "explain": "With 200 people each answering 100 questions, even if everyone were equally skilled, someone would land in first place by chance. One year's ranking can't tell whether she was lucky or really accurate. The most direct test is to look at another year: if she is still near the top on a new batch of questions, luck can hardly explain it. Credentials, how confident she sounds, or how well her reasons are written can't replace this test.",
+    "options": [
+     {
+      "text": "Whether her degree and industry experience are the highest in the firm.",
+      "correct": false,
+      "feedback": "Credentials don't show whether her numbers are accurate. To tell luck from skill, look at how she does on the next batch of questions."
+     },
+     {
+      "text": "Whether most of her numbers were above 70%, showing she's confident.",
+      "correct": false,
+      "feedback": "Bold numbers don't mean accurate numbers. Under this scoring, the bolder the number, the more you lose when it misses."
+     },
+     {
+      "text": "Whether in a second year, on a new batch of questions, she still ranks near the top.",
+      "correct": true,
+      "feedback": "Out of 200 people someone always comes first by chance; if she's still near the top the next year, luck can't explain it."
+     },
+     {
+      "text": "Whether the reasons she wrote afterward for the big questions she got right are convincing.",
+      "correct": false,
+      "feedback": "Anyone can write reasons after the fact, and a lucky hit can be explained just as persuasively; it says nothing about whether she'll be right next time."
+     }
+    ]
+   },
+   {
+    "stem": "Two colleagues are both forecasting \"Will the competitor release a new version before June 30?\" and their numbers are scored every day. A reports 40% in March and doesn't change it after that, saying he doesn't want to be pushed around by scraps of news. B also starts at 40%: seeing the competitor hiring testers, he moves to 47%; seeing their launch event postponed, he moves to 42%. By mid-June he has changed it seven times, each time by only a few points.",
+    "question": "Going only by how each changes his number, whose numbers should the company trust more in future forecasts?",
+    "explain": "A doesn't touch his number once it's made; B moves a few points with each piece of news. In data from large tournaments, the most accurate people are exactly like B, updating often and in small steps; those who stick with their first number, and those who make one big change after a long wait, both do worse. This edge doesn't come entirely from the updating itself: the small-step updaters' first numbers tend to be more accurate already. So how someone updates is a signal of who has skill, and worth weighing when choosing whom to trust.",
+    "options": [
+     {
+      "text": "Trust A more: holding one number for three months shows he has his own view and isn't swayed by scraps of news.",
+      "correct": false,
+      "feedback": "Sticking with your first number doesn't show a firm view. In the tournament data, people who kept confirming their first judgment did worse."
+     },
+     {
+      "text": "Trust B more: updating often, a few points at a time, is a signal of skill in large scored data.",
+      "correct": true,
+      "feedback": "In the tournament data the most accurate people updated often and in small steps, and the small-step updaters' first numbers were also more accurate; the habit helps you spot who has skill."
+     },
+     {
+      "text": "Trust them equally: updating is just a personal habit, and only who's right on the deadline counts.",
+      "correct": false,
+      "feedback": "How people update goes consistently with how they score; it isn't just personality. Being right or wrong on one deadline is mostly luck and can't show who has more skill."
+     },
+     {
+      "text": "Trust neither much: reliable people wait until enough news piles up, then change by 20 or 30 points at once.",
+      "correct": false,
+      "feedback": "People who made one big change after a long wait also did worse in the tournament: for months in between they reported stale numbers, and the big jump easily overshoots."
+     }
+    ]
+   }
+  ]
+ }
+}

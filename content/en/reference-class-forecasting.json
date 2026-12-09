@@ -1,0 +1,181 @@
+{
+ "id": "reference-class-forecasting",
+ "name": "Outside View",
+ "en": "外部视角",
+ "discipline": "thinking",
+ "one_line": "Before asking what makes this case special, check how a batch of similar cases actually turned out.",
+ "story": "In five Chicago hospices, 343 doctors estimated how long 468 patients had left; on average they overestimated by 5.3 times, and the better they knew the patient, the further off they were",
+ "shallow": {
+  "scene": "In 1996, Nicholas Christakis and Elizabeth Lamont of the University of Chicago spent 130 days at five hospice programs in the city. Whenever a doctor referred a patient, they asked that doctor for one number: how much longer the patient would live. 343 doctors wrote down answers for 468 patients.\n\nThe median patient actually lived just 24 days. On average, the doctors' estimates were 5.3 times the real figure; only one in five came within a third of the truth, and more than six in ten were too long.\n\nThe better a doctor knew the patient, the less accurate the estimate: the longer they had known each other and the more recently they had last met, the bigger the error. The doctors who had the most details about a patient gave the numbers furthest from what happened.",
+  "plain": "The outside view estimates something like this: set aside whatever is special about it, find a batch of similar cases whose outcomes are already known, see how long they really took, how much they really cost, how many of them worked out, and use that as your starting point. Then look at how this case is stronger or weaker than those, and move the number up or down a little. Applied to project budgets, it's called reference class forecasting.\n\nSay you want to open a bakery at the entrance to your neighborhood and figure it will pay for itself in six months. The outside view first has you count: of the small shops opened on this street in the last few years, how many made it through the first year? That share already includes rent going up, staff quitting and a competitor opening next door, and your plan includes none of them."
+ },
+ "deep": {
+  "mechanism": "### The more details, the more it looks like an exception\n\nWhen people estimate something, they look first at the thing itself: this patient seems in good spirits, this team is strong. Each extra detail makes the story more complete and makes it look more likely to go smoothly. But these details rarely tell you how bad the outcome could get. The study at the top found only that doctors who knew their patients better were further off; it didn't look into why. That more details make a smoother story is one explanation that makes sense. The outside view skips the storytelling and asks straight away how similar cases ended: how long did patients referred to hospice actually live? That number already contains the turns the doctor can't foresee.\n\n### Similar enough, and enough of them\n\nChoosing the similar cases takes the most care. Bent Flyvbjerg's rule is that the group should be broad enough to hold enough cases to show a spread, and narrow enough that they really are comparable. For a bakery, every restaurant and food business in the country is too broad, and only the one shop your aunt ran is too few; small shops of similar size in the same city fit better. When you aren't sure, group the cases two or three different ways and work it out each time: if the results are close, the starting point is solid; if they're far apart, this thing is simply hard to estimate, and you should leave a wider margin.\n\n### Start from the average of similar cases, then move by how much the details are worth\n\nThe method Kahneman and Tversky gave in 1979: take the average of the similar cases, then move part of the way toward your intuitive estimate; how far you move depends on how well this kind of detail has predicted outcomes in the past. Call the average of similar cases $A$ and your intuitive estimate $G$; the final estimate $E$ is\n\n$$E = A + r\\,(G - A)$$\n\n$r$ is between 0 and 1. If this kind of detail has never predicted well, $r$ is 0 and you report the average of similar cases; only if it has always been accurate is $r$ 1, and you report your intuition. Suppose similar small shops take 14 months on average to pay for themselves, and your gut says 6 months. Optimistic judgments like this before opening a shop have had only a little predictive power in the past, so take $r=0.25$, which gives $14 - 0.25\\times8 = 12$ months. When you give a range, make it as wide as the range of similar cases.",
+  "origin": "The outside view comes from research on judgment and decision making. In 1979, Daniel Kahneman and Amos Tversky proposed a way to correct intuitive predictions: first find the spread of outcomes for similar cases, then pull the intuitive estimate toward the average of those cases. In 1993, Kahneman and Dan Lovallo, writing in *Management Science*, called estimating from the case itself the inside view and estimating from how similar cases ended the outside view. From 2004 on, Bent Flyvbjerg applied it to project budgets and called it reference class forecasting.",
+  "limits": "The outside view works best where there are many similar cases with full records, such as project budgets, small business survival and patient prognosis. For something truly without precedent, the similar cases you scrape together aren't similar enough, and the number you get only looks precise. The spread of similar cases may also have a long tail: among IT projects, a few overrun their budgets several times over, so you need to look at the worst tenth, not just the average. And the similar cases can be picked too conveniently: if you only count shops that succeeded as your comparison, your starting point is still too optimistic."
+ },
+ "later": {
+  "born": 1979,
+  "status": "refined",
+  "now": "To estimate time, budget or the chance of success, start from the actual results of a batch of similar cases, look at the whole spread and its worst end, then adjust a little for what's particular about this case.",
+  "steps": [
+   {
+    "year": 2012,
+    "who": "Lovallo, Clarke and Camerer",
+    "text": "They ran one test on private equity investments and one on movie box office. Investors who estimated a deal from only the few similar deals they knew best did worse than those who first listed a whole batch of similar deals and looked at how they turned out. To estimate a new film's box office, picking comparable films by how similar they were to the new one and working from them beat a regression model. The outside view went from applying a rough average to choosing a batch of cases by how alike they are.",
+    "src": "Lovallo, Clarke & Camerer 2012, Strategic Management Journal 33(5):496–512"
+   },
+   {
+    "year": 2016,
+    "who": "Batselier and Vanhoucke",
+    "text": "Using data from real construction projects, they compared reference class forecasting with two methods common in project management: Monte Carlo simulation run task by task, and earned value management, which extrapolates from the work already done. For both cost and duration, reference class forecasting was the most accurate. It was no longer just an approval rule for transport agencies; it could be used for the schedules and budgets of ordinary projects too.",
+    "src": "Batselier & Vanhoucke 2016, Project Management Journal 47(5):36–51"
+   },
+   {
+    "year": 2022,
+    "who": "Flyvbjerg and others",
+    "text": "Pooling 5,392 IT projects, they found that cost overruns follow a power law: most overrun a little, a few overrun enormously, and the tail is very long. Treating overruns as a normal distribution, looking only at the average and the usual spread around it, badly underestimates the chance of an overrun several times over. When you use the outside view for projects like these, the starting point should be the worst few tenths of the similar cases, not just the average.",
+    "src": "Flyvbjerg, Budzier, Lee, Keil, Lunn & Bester 2022, Journal of Management Information Systems 39(3):607–639"
+   }
+  ]
+ },
+ "use": {
+  "uses": [
+   {
+    "use": "predict",
+    "text": "A friend says he can finish his new book in a year. First ask the publisher how many years similar books usually take from contract to manuscript, then hear why this one will be faster."
+   },
+   {
+    "use": "communicate",
+    "text": "When you tell investors how long the shop will take to pay back, first show the spread of payback times for similar shops, then explain why you'll beat the median. They can tell which part is data and which part is your judgment."
+   },
+   {
+    "use": "design",
+    "text": "When each project at your company closes, record its budget, actual cost and duration in one shared table, and look that table up for the starting point the next time a project is approved."
+   }
+  ],
+  "examples": [
+   {
+    "field": "Information technology",
+    "title": "The one in six under the average",
+    "text": "In 2011, Flyvbjerg and Alexander Budzier published figures in *Harvard Business Review* on 1,471 IT projects: the average cost overrun was 27%, which doesn't look alarming. But one project in six spun out of control, and these overran their costs by 200% on average and their schedules by almost 70%. If you look only at the average when you use similar projects as your starting point, you'd think a 30% margin is enough; only after seeing the whole spread do you know that the one in six is what you really have to guard against."
+   },
+   {
+    "field": "Transport",
+    "title": "Two sets of books for Edinburgh's trams",
+    "text": "In October 2004, the Scottish Parliament asked the engineering firm Arup to review the budget for Edinburgh's Tram Line 2. The project's backers started from a base cost of 255 million pounds, added a 25% contingency, and reported about 320 million pounds. Arup instead used the uplift that Britain's Department for Transport set from the spread of overruns on similar rail projects: to be 80% sure of not going over budget, you'd need 400 million pounds. It also warned that, with the project still at an early stage, even this figure was probably too low."
+   },
+   {
+    "field": "Law",
+    "title": "How long arbitration takes",
+    "text": "You're a lawyer, and a client asks how long it will take to get paid in a labor arbitration. Going by the procedure, filing, hearing and award add up to four months. Instead, you go through the similar cases your firm closed in recent years and line up the months each took from filing to payment: the middle one took nine months, and the slowest dragged on past two years, all because the other side contested the award in court. You tell the client nine months is the starting point; and since the other company has a habit of appealing, it could be longer."
+   }
+  ],
+  "ask": [
+   "Which batch of cases is this one similar to? Can I find twenty or thirty examples whose outcomes are already known?",
+   "What were the fastest, the slowest and the middle among them, and where does the worst tenth fall?",
+   "The reasons I think this one is better than its peers: have they actually predicted outcomes among those peers in the past?"
+  ],
+  "with": [
+   {
+    "id": "planning-fallacy",
+    "sees": "The planning fallacy explains why people estimate too short: they follow their own steps forward, and the plan has no box for waiting on others or redoing work. The outside view gives the fix: instead of breaking the steps down finer, take the actual time similar jobs took as the starting point. Put together, the numbers on a schedule come first from the record of similar jobs, and your own steps only explain why this one might be faster or slower than that starting point."
+   },
+   {
+    "id": "base-rate",
+    "sees": "The base rate answers whether something will happen: what share of similar cases ran into it. The outside view applies the same idea to how much and how long, and wants the whole spread of how much similar cases cost and how many months they slipped. To judge whether a shop will survive its first year, look at the base rate; to judge how much money to keep on hand until it pays back, look at the spread of payback times for similar shops."
+   },
+   {
+    "id": "regression-to-mean",
+    "sees": "Regression to the mean says that after one extreme performance, the next is usually closer to average. The step in the outside view that pulls toward the average of similar cases is doing regression on purpose while estimating: the less reliable your details are, the further you pull. For a new hire who dazzled in the interview, start from the average performance of similar new hires, then move up a little according to how well interviews have predicted in the past."
+   },
+   {
+    "id": "fat-tails",
+    "sees": "Fat tails means some distributions have extreme values so large that the average can't be trusted. When the outside view meets similar cases with fat tails, such as IT projects, reporting the average of similar cases isn't enough: look at the figure for the worst tenth, and have a way out ready for that tail, such as launching in stages or being able to stop at any time."
+   }
+  ],
+  "questions": [
+   {
+    "stem": "You manage bed scheduling at a hospital. A surgeon says the new kind of knee operation he has started doing lets patients go home five days after surgery, half the time of the old operation. The hospital has done this new operation only three times, all by him, and all three patients left within five days. Public registry data from similar hospitals across the country already cover more than 2,000 of these operations, with each patient's length of stay.",
+    "question": "When scheduling beds for the new operation, how should you set the starting point?",
+    "explain": "The hospital's three cases are too few, and they are also this surgeon's very first operations, so they say little about future patients. The 2,000-plus cases nationwide are the same operation, and their lengths of stay already include infections, complications and other things he hasn't run into yet, so use the spread of those figures as the starting point. Then look at whether your hospital's patients are younger or sicker than the national ones, and adjust up or down from the starting point.",
+    "options": [
+     {
+      "text": "Go by his three cases and allow five days each: he knows his own skill and this operation best.",
+      "correct": false,
+      "feedback": "Three cases are too few, and they were his first few operations, ones he chose himself; infections and complications haven't come up yet. Good skill can justify adjusting down, but not setting the starting point."
+     },
+     {
+      "text": "First look at the spread of stays across the 2,000-plus national cases, then adjust for how your patients differ.",
+      "correct": true,
+      "feedback": "The stays of 2,000-plus cases already contain the turns that three cases couldn't meet; use them as the starting point, then adjust for your hospital's patients."
+     },
+     {
+      "text": "Take the midpoint of five days for the new operation and ten for the old: seven and a half covers both risks.",
+      "correct": false,
+      "feedback": "Taking the midpoint just splits the difference between two numbers. It doesn't use this operation's own record, and it can't say where seven and a half comes from."
+     },
+     {
+      "text": "Allow the old operation's ten days: the new one isn't proven yet, so better to allow extra days.",
+      "correct": false,
+      "feedback": "The old operation isn't the same operation; using it as the comparison picks the wrong starting point. The 2,000-plus records of the new operation are the comparable cases."
+     }
+    ]
+   },
+   {
+    "stem": "A venture capital partner likes an early-stage team: the founder is a serial entrepreneur, the product demo is stunning, and three large customers are already trying it. He says he knows this team inside out and is 70% sure it will pass 100 million in revenue within two years. Of the 40 companies at the same stage the fund invested in before, three passed 100 million within two years. All three had large customers trying the product when the fund invested, and 12 of the 40 had that. When the partners invested in those 40, what they valued most was also the founder and the demo.",
+    "question": "How should he revise his 70%?",
+    "explain": "Only three of 40 made it, under one in ten; that's the starting point. Large customers trying the product did separate success from failure somewhat in the past: of the 12 that had it, three succeeded, about one in four, so you can move up from under one in ten to around a quarter. The founder and the demo were rated highly for all 40 at the time and didn't separate the winners from the rest, so they shouldn't add anything more. 70% is far from what similar cases suggest.",
+    "options": [
+     {
+      "text": "Keep 70%: the 40 companies were all different, this team is clearly stronger, and the old data doesn't apply.",
+      "correct": false,
+      "feedback": "This is exactly estimating from the case itself. Each of the 40 was thought to have something special at the time, and most didn't make it; why this one would be the exception has to be shown with a record."
+     },
+     {
+      "text": "Do a few more rounds of due diligence and get to know the team better, and the 70% will be more reliable.",
+      "correct": false,
+      "feedback": "More details make the story more complete and the confidence higher, but impressions of founders and demos didn't separate winners from the rest in the past. Another round would only make the 70% feel more believable."
+     },
+     {
+      "text": "Change it straight to 3 divided by 40, about 7.5%: apart from the old data, nothing should be trusted.",
+      "correct": false,
+      "feedback": "The old data also contains a usable detail: three of the 12 with large customers trying the product succeeded. That signal separated success from failure before, so you should move up."
+     },
+     {
+      "text": "Start from under one in ten, move up for the large customers trying it, and stop at around a quarter.",
+      "correct": true,
+      "feedback": "Use the share among similar cases as the starting point and move up only for the strength that really separated success from failure before; the estimate lands near how similar cases ended."
+     }
+    ]
+   },
+   {
+    "stem": "You're in charge of migrating an old system at your company, and the team estimates 2 million yuan. You dig up the records of 20 similar migration projects the company has done: 16 went over budget by less than 30%, four went over by more than 100%, and one of those went over by 400%. Averaged across all 20, the overrun was about 50%.",
+    "question": "To set the budget and fallback plan for this migration, which arrangement holds up best?",
+    "explain": "Of the 20 similar projects, most overran by less than 30%, but one in five went over by more than double, and the worst by four times. The 50% average lumps the two kinds of project together and looks like neither. So set the budget by how most projects went, and then, by how the worst four went, decide a cutoff in advance: if you've spent a certain amount and still haven't reached a given milestone, launch in stages or stop and re-estimate.",
+    "options": [
+     {
+      "text": "Go by the 50% average overrun and budget 3 million yuan; that figure already averages in the good and the bad.",
+      "correct": false,
+      "feedback": "The 50% average mixes two kinds of project: most won't need that much, and the bad few need far more. The four that went over by more than double can't be covered by budgeting a bit extra."
+     },
+     {
+      "text": "Budget 2.6 million yuan: the four that more than doubled were accidents, and data without them fits this one better.",
+      "correct": false,
+      "feedback": "Those four are real outcomes among similar projects too; dropping them assumes this one won't hit them. One in five can't be called an accident."
+     },
+     {
+      "text": "Budget 2.6 million yuan by most projects, and by the worst few, set in advance when to stage or stop.",
+      "correct": true,
+      "feedback": "How most projects went sets the budget, how the worst few went sets the cutoff; both ends of the spread are covered."
+     },
+     {
+      "text": "Break the migration into finer tasks and price each one; that fits this project better than old records.",
+      "correct": false,
+      "feedback": "However finely you break it down, you're still estimating how you plan to do it; the turns that sent similar projects over by double have no box in the task list."
+     }
+    ]
+   }
+  ]
+ }
+}
