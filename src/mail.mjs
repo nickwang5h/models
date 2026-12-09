@@ -8,7 +8,7 @@
 // Broadcast named models-today-YYYY-MM-DD; a second call finds it by name and does nothing.
 // Addresses are kept only with Resend; nothing here logs or stores them. See docs/email.md.
 import { utcDate, today } from './daily.mjs';
-import { SITE, dayLinks, entryHtml } from './today.mjs';
+import { DAY_WORDS, SITE, caseTitle, dayLinks, entryHtml } from './today.mjs';
 import { escape } from '../public/quiz.mjs';
 
 const MAX_BYTES = 24 * 1024;
@@ -258,20 +258,25 @@ ${footer}`);
 }
 
 export function dailyMailText(day, site = SITE) {
-  const { date, card, question } = day;
+  const { date, card, question, example } = day;
+  const w = DAY_WORDS.zh;
   const to = dayLinks(day, site, 'mail');
   return [
     `思维模型 · 今日一卡 · ${date}`,
     '',
     `${card.name}（${card.en ?? ''}）`,
     card.one_line,
-    `读整张卡：${to.card}`,
     '',
+    ...(card.plain ? [w.why, card.plain, ''] : []),
+    w.quiz,
     question.stem,
     question.question,
     ...question.options.map((option, n) => `${'ABCD'[n]}. ${option.text}`),
     '',
     `去网页作答，看解析：${to.quiz}`,
+    '',
+    ...(example ? [caseTitle(example), example.text, ''] : []),
+    `读整张卡：${to.card}`,
     '',
     '每天一封。退订：{{{RESEND_UNSUBSCRIBE_URL}}}',
   ].join('\n');

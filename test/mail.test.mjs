@@ -247,6 +247,17 @@ test('the mail body reads well without HTML too', () => {
   assert.match(dailyMailHtml(day), /<h1[^>]*>卡/);
 });
 
+test('the mail gives the reason, the quiz, then one more case before the card link', () => {
+  const rich = Object.fromEntries(Object.entries(data).map(([id, card]) => [id, { ...card, plain: '道理正文', examples: [{ field: '医疗', title: '外科医生', text: '例子正文' }] }]));
+  const day = today(rich, '2026-11-05');
+  const text = dailyMailText(day);
+  assert.ok(text.includes('\n道理\n道理正文\n\n考考你\n'), text);
+  assert.ok(text.includes('\n举一反三 · 医疗：外科医生\n例子正文\n\n读整张卡：'), text);
+  const html = dailyMailHtml(day);
+  assert.ok(html.indexOf('道理正文') < html.indexOf('去网页作答') && html.indexOf('去网页作答') < html.indexOf('例子正文'));
+  assert.doesNotMatch(dailyMailText(today(data, '2026-11-05')), /道理|举一反三/);
+});
+
 test('the mail links pass through /c/mail, which leads to the card for its day and to /today for answering', () => {
   const day = today(data, '2026-11-05');
   const link = 'https://models.wuhua.app/c/mail?d=2026-11-05';

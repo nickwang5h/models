@@ -38,7 +38,7 @@ export const subButton = () => `<button class="letter" type="submit">${ENVELOPE}
 // for the count of requests (src/count.mjs). Hidden without scripts (the form needs them), when the site cannot send, and for a
 // reader who has confirmed in this browser. The daily mail is Chinese only, so English pages have none.
 export const subAfter = (place) => `<aside class="sub after" aria-label="邮件订阅" data-mail data-lazy hidden><h2>每天一张，发到邮箱</h2>
-<p class="say">一张卡的一句话、一道题，和读整张卡的链接。每封信都能退订。</p>
+<p class="say">一张卡的一句话和道理、一道题、一个别处的例子，和读整张卡的链接。每封信都能退订。</p>
 <form data-subscribe data-place="${place}"><input name="email" type="email" required maxlength="254" autocomplete="email" aria-label="邮箱" placeholder="you@example.com"><span class="trap" aria-hidden="true"><input name="website" tabindex="-1" autocomplete="off"></span>${subButton()}</form>
 <p class="done" data-subscribe-status role="status" aria-live="polite"></p>
 <p class="rss">不想留邮箱，可以用 <a href="/feed.xml">RSS</a>。</p></aside>`;

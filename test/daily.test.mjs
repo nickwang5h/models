@@ -1,8 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { EPOCH, addDays, cycleOrder, dailyPick, dayNumber, isDate, recentDates, secondsLeft, today, todayJson, utcDate } from '../src/daily.mjs';
+import { EPOCH, addDays, cycleOrder, dailyPick, dayNumber, dayText, isDate, recentDates, secondsLeft, texToText, today, todayJson, utcDate } from '../src/daily.mjs';
 import { createFeedHandler, createTodayHandler, createTodayJsonHandler } from '../src/handlers.mjs';
-import { atomFeed, entryHtml, subscribePage, todayPage } from '../src/today.mjs';
+import { DAY_WORDS, atomFeed, caseTitle, entryHtml, subscribePage, todayPage } from '../src/today.mjs';
 
 const question = (n) => ({
   stem: `情境 ${n} <i>`, question: `问题 ${n}？`, explain: '解析',
@@ -159,4 +159,50 @@ test('/today sends a phone to the card for that day, replacing itself in the his
   const head = html.split('</head>')[0];
   assert.ok(head.includes(`<script>if (matchMedia('(max-width:720px)').matches) location.replace('/m/${day.id}?day=2026-11-05');</script>`));
   assert.match(html.split('</head>')[1], /<div class="qs" data-today-quiz>/);
+});
+
+// The longer day: the card's plain explanation (道理), the quiz, and one of its examples (举一反三), rotating by cycle.
+const example = (n) => ({ field: `领域 ${n}`, title: `标题 ${n} <b>`, text: `例子 ${n} & 正文` });
+const rich = Object.fromEntries(ids.map((id) => [id, { ...data[id], plain: `道理 ${id} <i>`, examples: [example(0), example(1)] }]));
+
+test('the day carries the plain explanation and one example, the n-th cycle showing each card its n-th example', () => {
+  const first = today(rich, EPOCH);
+  assert.deepEqual(first.example, example(0));
+  assert.deepEqual(today(rich, addDays(EPOCH, ids.length)).example, example(1));
+  assert.deepEqual(today(rich, addDays(EPOCH, 2 * ids.length)).example, example(0));
+  assert.deepEqual(today(rich, addDays(EPOCH, -1)).example, example(1));   // cycle -1 wraps to the last example
+  const body = todayJson(first, 'https://models.wuhua.app');
+  assert.equal(body.plain, `道理 ${first.id} <i>`);
+  assert.deepEqual(body.example, example(0));
+  // An older questions.json, without these fields, still gives every field it gave before, and empty new ones.
+  const old = todayJson(today(data, EPOCH), 'https://models.wuhua.app');
+  assert.equal(old.plain, '');
+  assert.equal(old.example, null);
+  for (const key of ['date', 'id', 'name', 'en', 'one_line', 'discipline', 'url', 'page', 'question_index', 'question']) assert.ok(key in old, key);
+});
+
+test('the build gives the day plain text: inline TeX becomes Unicode, prices stay', () => {
+  assert.equal(texToText('连乘：$0.99^{20}\\approx0.82$。'), '连乘：0.99²⁰≈0.82。');
+  assert.equal(texToText('$0.7^5\\approx17\\%$'), '0.7⁵≈17%');
+  assert.equal(texToText('about $8\\times10^{67}$ ways'), 'about 8×10⁶⁷ ways');
+  assert.equal(texToText('it costs $5 and $10'), 'it costs $5 and $10');
+  const card = { shallow: { plain: '有 $10^{17}$ 种' }, use: { examples: [{ field: '医疗', title: '题', text: '正文', extra: 1 }] } };
+  assert.deepEqual(dayText(card), { plain: '有 10¹⁷ 种', examples: [{ field: '医疗', title: '题', text: '正文' }] });
+});
+
+test('/today, the feed and the mail show the reason, the quiz and the example, escaped, in that order', () => {
+  const day = today(rich, '2026-11-05');
+  const page = todayPage(day, '2026-11-05', ids.length).split('</head>')[1];
+  const html = entryHtml(day);
+  for (const out of [page, html]) {
+    const at = [`道理 ${day.id} &lt;i&gt;`, '考考你', '问题', `举一反三 · ${day.example.field}：${day.example.title.replace('<', '&lt;').replace('>', '&gt;')}`, '例子'].map((part) => out.indexOf(part));
+    assert.ok(at.every((n, k) => n > 0 && (k === 0 || n > at[k - 1])), `${at} in ${out}`);
+    assert.ok(out.includes('&amp; 正文'));
+  }
+  assert.equal(caseTitle({ field: 'Medicine', title: 'The surgeon' }, 'en'), 'Another case · Medicine: The surgeon');
+  assert.deepEqual([DAY_WORDS.en.why, DAY_WORDS.en.quiz], ['Why', 'Quiz']);
+  // A day without them reads as before.
+  const plain = entryHtml(today(data, '2026-11-05'));
+  assert.doesNotMatch(plain, /道理|举一反三/);
+  assert.doesNotMatch(todayPage(today(data, '2026-11-05'), '2026-11-05', ids.length), /<h2>(道理|举一反三)/);
 });

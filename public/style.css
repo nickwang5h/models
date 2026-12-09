@@ -924,6 +924,10 @@ html.rvwait .foot,html.rvwait #review .empty{visibility:hidden}
 .qs .more a{color:var(--accent);font-weight:600}
 .empty{color:var(--ink3)}
 .day .pn{margin-top:40px}
+.day .dpart{margin-top:32px}
+.day .dpart h2{font-size:var(--fs-19);font-weight:600;margin:0 0 8px}
+.day .dpart p{margin:0;max-width:40em}
+.day .dpart + .qs .q{margin-top:12px}
 @media (max-width:720px){
   .plainpage{padding-top:28px}
   .plainpage h1{font-size:var(--fs-32)}

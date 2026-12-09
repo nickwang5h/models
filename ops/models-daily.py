@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""One mental model a day from models.wuhua.app to Telegram: the card's name, summary and link, then a quiz on it.
+"""One mental model a day from models.wuhua.app to Telegram: the card's name, summary, reason, one case from another
+field and link, then a quiz on it.
 Then it asks the site to send the same card to the email subscribers.
 
 The card of the day is the site's 今日一卡: the script reads /today.json?date=<UTC date>, the same pick that /today,
@@ -26,6 +27,7 @@ TODAY = ' · '.join(f'<a href="{url}">{name}</a>' for name, url in (('日课', '
 ENV = os.path.expanduser('~/vps-msg.env')
 SENT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sent.json')
 KEYS = 'ABCD'
+LIMIT = 4096   # Telegram's longest message; counted here on the HTML source, which is never shorter than what shows
 # Cloudflare turns away urllib's default User-Agent.
 AGENT = 'models-daily/2 (+https://models.wuhua.app)'
 
@@ -74,12 +76,44 @@ def call(token, method, payload):
     return answer
 
 
+def fit(text, room):
+    """The text, HTML-escaped, in at most `room` characters: cut at the end with an ellipsis when it is longer."""
+    escaped = html.escape(text)
+    if len(escaped) <= room:
+        return escaped
+    low, high = 0, len(text)
+    while low < high:   # the longest start of the text that still fits once escaped, with its ellipsis
+        mid = (low + high + 1) // 2
+        if len(html.escape(text[:mid].rstrip())) + 1 <= room:
+            low = mid
+        else:
+            high = mid - 1
+    return html.escape(text[:low].rstrip()) + '…'
+
+
+def intro_message(day):
+    """The card: its name and one line, the reason (`plain`) and one case from another field (`example`), then the link.
+    A /today.json from before those fields gives the old short intro. Over Telegram's limit the case is cut first."""
+    head = f"<b>今日模型：{html.escape(day['name'])}</b>\n{html.escape(day['one_line'])}\n\n"
+    tail = f"<a href=\"{html.escape(day['url'])}\">读整张卡</a>\n\n今天的十分钟：{TODAY}"
+    plain = day.get('plain') if isinstance(day.get('plain'), str) else ''
+    example = day.get('example') if isinstance(day.get('example'), dict) else None
+    why = f"<b>道理</b>\n{html.escape(plain)}\n\n" if plain.strip() else ''
+    if example and all(isinstance(example.get(key), str) and example[key].strip() for key in ('field', 'title', 'text')):
+        label = f"<b>举一反三 · {html.escape(example['field'])}：{html.escape(example['title'])}</b>\n"
+        room = LIMIT - len(head + why + label + tail) - 2
+        case = label + fit(example['text'], room) + "\n\n" if room > 40 else ''
+    else:
+        case = ''
+    if len(head + why + case + tail) > LIMIT:   # the reason alone is too long: keep its start
+        why = f"<b>道理</b>\n{fit(plain, LIMIT - len(head + tail) - 12)}\n\n"
+    return head + why + case + tail
+
+
 def messages(day):
     """The intro, the quiz poll and its plain-text fallback for one /today.json answer."""
     question = day['question']
-    intro = (f"<b>今日模型：{html.escape(day['name'])}</b>\n{html.escape(day['one_line'])}\n\n"
-             f"<a href=\"{html.escape(day['url'])}\">读整张卡</a>\n\n"
-             f"今天的十分钟：{TODAY}")
+    intro = intro_message(day)
     right = next(n for n, option in enumerate(question['options']) if option['correct'])
     poll = {'question': f"{question['stem']}\n{question['question']}", 'options': [option['text'] for option in question['options']],
             'type': 'quiz', 'correct_option_id': right, 'explanation': question['options'][right]['feedback']}

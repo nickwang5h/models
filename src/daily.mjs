@@ -54,13 +54,38 @@ export function dailyPick(ids, date) {
   return { date, id: cycleOrder(unique, cycle)[position], cycle };
 }
 
-// The whole day from questions.json ({id: {name, en, one_line, discipline, questions}}): the card and its question.
+// The whole day from questions.json ({id: {name, en, one_line, discipline, plain, examples, questions}}): the card, its
+// question and one of its examples. The n-th cycle shows each card's n-th example, as it does its questions; a card
+// without examples (an older questions.json) gives `example: null`.
 export function today(data, date) {
   const { id, cycle } = dailyPick(Object.keys(data), date);
   const card = data[id];
-  const count = card.questions.length;
-  const questionIndex = ((cycle % count) + count) % count;
-  return { date, id, card, questionIndex, question: card.questions[questionIndex] };
+  const nth = (count) => ((cycle % count) + count) % count;
+  const questionIndex = nth(card.questions.length);
+  const examples = Array.isArray(card.examples) ? card.examples : [];
+  const example = examples.length ? examples[nth(examples.length)] : null;
+  return { date, id, card, questionIndex, question: card.questions[questionIndex], example };
+}
+
+// The cards write a little inline TeX ($0.99^{20}\approx0.82$); the daily channels show text, not KaTeX, so the build
+// turns it into plain Unicode (0.99²⁰≈0.82). Only a $…$ span holding \, ^, _ or { counts as math, so prices stay.
+const SUPERSCRIPT = { 0: '⁰', 1: '¹', 2: '²', 3: '³', 4: '⁴', 5: '⁵', 6: '⁶', 7: '⁷', 8: '⁸', 9: '⁹', '-': '⁻', '+': '⁺' };
+const TEX = { approx: '≈', times: '×', cdot: '·', le: '≤', leq: '≤', ge: '≥', geq: '≥', neq: '≠', pm: '±', infty: '∞', to: '→' };
+const raise = (text) => ([...text].every((c) => c in SUPERSCRIPT) ? [...text].map((c) => SUPERSCRIPT[c]).join('') : `^${text}`);
+export function texToText(text) {
+  return String(text).replace(/\$([^$]*[\\^_{][^$]*)\$/g, (_, tex) => tex
+    .replace(/\\([a-zA-Z]+)\s*/g, (all, name) => TEX[name] ?? name)
+    .replace(/\\([%$&#_{}])/g, '$1')
+    .replace(/\^\{([^{}]*)\}|\^(\S)/g, (_, group, one) => raise(group ?? one))
+    .replace(/[{}]/g, ''));
+}
+
+// What a day needs from a card beyond its name and questions: the plain explanation and the worked examples, as text.
+export function dayText(card) {
+  return {
+    plain: texToText(card.shallow?.plain ?? ''),
+    examples: (card.use?.examples ?? []).map(({ field, title, text }) => ({ field: texToText(field), title: texToText(title), text: texToText(text) })),
+  };
 }
 
 // The last `days` dates up to and including `date`, newest first, never before EPOCH.
@@ -68,12 +93,15 @@ export function recentDates(date, days) {
   return Array.from({ length: days }, (_, n) => addDays(date, -n)).filter((d) => d >= EPOCH);
 }
 
-// The answer /today.json gives: everything the Telegram push and the email need, including the correct option.
+// The answer /today.json gives: everything the Telegram and Discord pushes need, including the correct option, the
+// card's plain explanation (`plain`) and the day's example (`example`: {field, title, text} or null).
 export function todayJson(day, site) {
-  const { date, id, card, questionIndex, question } = day;
+  const { date, id, card, questionIndex, question, example = null } = day;
   return {
     date, id, name: card.name, en: card.en ?? '', one_line: card.one_line, discipline: card.discipline ?? '',
     url: `${site}/m/${id}?day=${date}`, page: `${site}/today?date=${date}`, question_index: questionIndex, question,
+    // Added later; a consumer that predates them ignores them, and one that reads them falls back when they are empty.
+    plain: card.plain ?? '', example,
   };
 }
 

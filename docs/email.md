@@ -8,14 +8,14 @@
 
 - 从 `EPOCH`（2026-10-22）起按 UTC 日计数，每 `ids.length` 天为一轮；
 - 每轮把全部卡片按 `(轮次, id)` 的 FNV-1a 哈希排序，一天一张，一轮之内不重复，下一轮换一个顺序；
-- 第 n 轮出每张卡的第 n 道题（超出题数就从头轮回）。
+- 第 n 轮出每张卡的第 n 道题，配第 n 个例子（超出题数、例子数就从头轮回）。
 
 增删卡片会改变一轮的长度，之后的日子随之重排；已经发生的日子对所有读者都一样，这就够了。网页、Atom 源、邮件和 Telegram 都从同一次部署的 `questions.json` 计算，所以同一个 UTC 日它们一定给出同一张卡。
 
 | 路径 | 由谁生成 | 内容 |
 |---|---|---|
-| `/today` | `functions/today.js` | 当天的卡：名称、一句话、链接、当天那道题（可作答）。`?date=YYYY-MM-DD` 可回看 30 天 |
-| `/today.json` | `functions/today.json.js` | 同一天的数据，含正确答案；`?date=` 可取任意一天。Telegram 脚本读它 |
+| `/today` | `functions/today.js` | 当天的卡：名称、一句话、链接，「道理」（卡片的 `shallow.plain`）、当天那道题（可作答）、「举一反三」（当天那个 `use.examples`）。`?date=YYYY-MM-DD` 可回看 30 天 |
+| `/today.json` | `functions/today.json.js` | 同一天的数据，含正确答案，以及 `plain`（道理）和 `example`（`{field, title, text}`，当天的例子）；`?date=` 可取任意一天。Telegram 脚本和 Discord Bot 读它 |
 | `/feed.xml` | `functions/feed.xml.js` | Atom 1.0，最近 14 天，每天一条，不含答案 |
 | `/subscribe` | `build.mjs`（静态页） | 订阅表单，提交到 `/api/subscribe` |
 
