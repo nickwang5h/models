@@ -14,6 +14,31 @@
   "origin": "This comes from combinatorics, and no single person is credited with first describing it. In his 1950 paper \"Programming a Computer for Playing Chess,\" Claude Shannon estimated that a typical game of chess has about $10^{120}$ possible sequences of moves, showing that checking them one by one is hopeless.",
   "limits": "However many candidates there are, they are only a burden when each one has to be checked. When the items' scores simply add up and don't affect each other, picking the best of each item gives the best overall. A common mistake is to cry explosion whenever a few factors come together. In fact $n$ factors have only $n(n-1)/2$ pairs between them, which grows as a square, far slower than $2^n$. When you need to prove a plan is the best, cutting branches by rule of thumb won't do: the best answer may be in one of the branches you cut."
  },
+ "later": {
+  "born": 1950,
+  "status": "holds",
+  "now": "Every extra choice multiplies the count by another round, and that arithmetic hasn't changed. The worst case usually can't be avoided, yet the problems at hand can often be solved. By cutting branches in bulk on principle, even very large practical problems can be worked out to the end.",
+  "steps": [
+   {
+    "year": 1971,
+    "who": "Cook and Karp",
+    "text": "Cook proved that deciding whether a set of logical conditions can all be satisfied at once (the SAT problem) is among the hardest of a large class of problems: if it has a fast method, then every problem in the class does. The next year Karp placed 21 common combinatorial problems in the same class, including the knapsack problem and the problem of finding a route that visits every point and returns to the start. To this day no one has found a fast method for them, and no one has proved that none exists. Exponential explosion went from a hunch to a classification you can check first.",
+    "src": "Cook 1971, Proceedings of STOC '71:151–158; Karp 1972, Complexity of Computer Computations:85–103"
+   },
+   {
+    "year": 1999,
+    "who": "Marques-Silva and Sakallah",
+    "text": "They made a SAT solver trace the cause whenever it ran into a contradiction, and record the cause as a new rule, so that a whole family of similar branches could be skipped from then on. In 2001 Chaff, by Moskewicz and others, made this approach faster, running ten to a hundred times faster than earlier solvers on hard test problems. The worst case is still exponential, but practical problems with hundreds of thousands of variables, such as verifying chip designs, can often be solved to the end.",
+    "src": "Marques-Silva & Sakallah 1999, IEEE Transactions on Computers 48(5):506–521"
+   },
+   {
+    "year": 2006,
+    "who": "Applegate and others",
+    "text": "Using the Concorde program, they solved a traveling salesman problem with 85,900 points, that is, they found the shortest route that visits every point, and proved that no shorter route exists. The points came from a chip design at Bell Labs, and the number of possible routes, written out, has more than three hundred thousand digits. They did not compare routes one by one. They used linear programming to compute a lower bound on the length, which ruled out whole families of routes that could not be better. The computation took the equivalent of 136 years on one processor.",
+    "src": "Applegate, Bixby, Chvátal & Cook 2006, The Traveling Salesman Problem: A Computational Study, Princeton University Press"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

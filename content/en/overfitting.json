@@ -14,6 +14,37 @@
   "origin": "Overfitting comes from statistical modeling and later became a core problem in machine learning; no single person is credited with proposing it. In 1974 the statistician Mervyn Stone made a systematic study of cross-validation: setting aside part of the data in turn for testing, and using the test scores to choose and assess prediction rules. The classic demonstration is polynomial fitting like the spring: a high-degree curve passes through every old point with its errors, yet on new points it loses to a simpler curve.",
   "limits": "Overfitting is a problem only when you use limited data to infer cases you haven't seen. When all you need is a faithful record of what happened, every detail should be kept. Complexity itself is not the illness: with enough data and the right constraints, a complex model can predict more accurately. When a new system or a new population changes a relationship that used to be stable, predictions fail too, but that is the world changing; the model didn't learn the old samples wrongly. Cut parameters from every complex model on sight, and what you cut may be the real pattern."
  },
+ "later": {
+  "born": 1974,
+  "status": "refined",
+  "now": "Flukes in old data can fool you, so you still need to test on data you haven't touched. But complexity is no longer a crime in itself: big models that fit the training data to zero error are often very accurate on new data.",
+  "steps": [
+   {
+    "year": 2015,
+    "who": "Dwork and others",
+    "text": "If you change your rules after seeing your test scores, the more you change them, the more the test data starts to look like practice questions. Dwork and others borrowed a method for protecting privacy: when testing, report only scores with a little random noise added. Then the same test data can stand up to many rounds of back-and-forth changes. They proved that, in theory, the number of questions that can be answered reliably this way can grow exponentially with the amount of data, while reporting the scores directly lets it grow only linearly.",
+    "src": "Dwork et al. 2015, Science 349(6248):636–638"
+   },
+   {
+    "year": 2017,
+    "who": "Zhang and others",
+    "text": "They randomly shuffled all the labels in an image classification dataset, and mainstream neural networks could still memorize the training set perfectly. The same held when the images were replaced with pure noise, and when the usual tricks against overfitting were added, the networks could still memorize it. Yet the same networks, trained on the true labels, classify new images very accurately. The old explanation, which measures complexity by the number of parameters, cannot say why they don't overfit.",
+    "src": "Zhang, Bengio, Hardt, Recht & Vinyals 2017, ICLR 2017"
+   },
+   {
+    "year": 2019,
+    "who": "Belkin and others",
+    "text": "They made a model bigger step by step and watched how its error on new data changed. At first the error first falls and then rises, as the textbooks say, and it is highest at the point where the model is just big enough to pass through all the training data. Make the model bigger still, and the error falls again. They saw this \"double descent\" curve across many kinds of models and data. \"Stop once it gets complex enough\" holds only before that peak.",
+    "src": "Belkin, Hsu, Ma & Mandal 2019, PNAS 116(32):15849–15854"
+   },
+   {
+    "year": 2020,
+    "who": "Bartlett and others",
+    "text": "In linear regression they gave exact conditions for when fitting noisy training data to zero error can still predict almost as well as possible. The key is that there are far more parameters than data points, and far more directions that don't matter for prediction than there are data points. The noise is spread over those directions and can't hurt the prediction. When the conditions are not met, fitting to zero error still does harm.",
+    "src": "Bartlett, Long, Lugosi & Tsigler 2020, PNAS 117(48):30063–30070"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

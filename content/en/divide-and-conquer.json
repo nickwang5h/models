@@ -14,6 +14,31 @@
   "origin": "Divide and conquer has no single inventor. Around 1945, John von Neumann wrote merge sort for an early computer. In 1965 James Cooley and John Tukey published the fast Fourier transform, which cut the amount of computing from the square of the number of items to the number of items times the number of layers. Later it was found that Carl Friedrich Gauss had already used the same way of splitting in the early nineteenth century.",
   "limits": "Divide and conquer works best when each piece, once done, can be joined directly to the others without going back to change anything, as in sorting, counting votes or counting log entries. It fails when the pieces change each other's conditions. Cut a map in half and find the shortest route around each half, and putting them together may not give the shortest route on the whole map, because how you go through one half depends on where you come in from the other. If a job is divided among several departments but nobody writes down how the results join up, what the departments hand in won't fit together."
  },
+ "later": {
+  "born": 1945,
+  "status": "holds",
+  "now": "Splitting a problem into smaller copies of itself and putting the answers back together is still used as is, and a clever split can save far more than you'd expect. How fast it runs shows in how many pieces, how big each piece is, and what it costs to put them back.",
+  "steps": [
+   {
+    "year": 1962,
+    "who": "Karatsuba and Ofman",
+    "text": "In 1960 Kolmogorov guessed, at a seminar, that multiplying two n-digit numbers needs at least n² single-digit multiplications. Within a week, a 23-year-old student, Karatsuba, cut each number into a front half and a back half, and used 3 multiplications of half the length in place of 4. Nested layer on layer, this takes only about n to the power 1.58 multiplications. By that estimate, multiplying two numbers of a thousand digits each drops from a million steps to about sixty thousand. Even multiplication, which looked as if nothing could be saved, can be saved on if you split it the right way.",
+    "src": "Karatsuba & Ofman 1962, Doklady Akademii Nauk SSSR 145:293–294"
+   },
+   {
+    "year": 1969,
+    "who": "Strassen",
+    "text": "Multiplying two matrices of n rows and n columns the textbook way takes n³ multiplications, and people once thought it could not be done with fewer. Strassen found that multiplying two matrices of two rows and two columns takes only 7 multiplications, not 8. Cut a big matrix into four blocks and use this layer after layer, and the count drops to about n to the power 2.81. Each layer skips one block, and with many layers the savings snowball into the main part. That is why it pays off only on very large matrices.",
+    "src": "Strassen 1969, Numerische Mathematik 13(4):354–356"
+   },
+   {
+    "year": 1980,
+    "who": "Bentley and others",
+    "text": "They found one general way to solve the formulas that add up the total cost for problems of the kind \"split into k pieces, shrink each piece to 1/c of the original, then spend f(n) to put them back.\" Textbooks later called it the master theorem. Compare which grows faster, the number of pieces or the cost of putting them back, and you can read off the total cost directly. If putting them back is cheap, the number of pieces decides. If the two are about equal, multiply by one more factor for the number of layers. When you design a new algorithm, you don't have to work it out from scratch each time.",
+    "src": "Bentley, Haken & Saxe 1980, ACM SIGACT News 12(3):36–44"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

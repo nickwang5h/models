@@ -14,6 +14,37 @@
   "origin": "In 1909, the Danish mathematician Erlang, working for the Copenhagen Telephone Company, studied how many lines were needed so that calls coming in at random would not often find the line busy. That was the start of queueing theory. In 1961, Kingman gave an approximate formula for the wait at a single window running close to full load. It tied together, in one formula, how busy the window is, how much arrival times and service times vary, and how long people wait on average. The formula was later used in computer performance and in production management.",
   "limits": "A single window, random arrivals, first come first served: that kind of line fits this curve best. In systems where customers leave after waiting too long, the formula will put the wait too high, because once impatient people leave, the line gets shorter. Treating \"80% busy\" as a safety line that holds everywhere is a mistake. How much slack to leave depends on how irregular arrivals and service times are, and how long you are willing to let people wait."
  },
+ "later": {
+  "born": 1909,
+  "status": "refined",
+  "now": "When one window is busy eight or nine tenths of the time, waiting multiplies. That is still true. With many windows it is different: leave some spare room in proportion to the square root, and even at 95% busy most people don't wait.",
+  "steps": [
+   {
+    "year": 1961,
+    "who": "Little",
+    "text": "He proved a relationship that hardly depends on any conditions. As long as the system is stable over the long run, the average number of people in the system equals the number who arrive per minute times the average number of minutes each person stays. It doesn't matter whether arrivals are random, how long service takes, or in what order people are served. If 2 people arrive per minute and there are 10 people inside on average, each person stays 5 minutes on average. You can use it as a check even when you know nothing about the details of the line.",
+    "src": "Little 1961, Operations Research 9(3):383–387"
+   },
+   {
+    "year": 1981,
+    "who": "Halfin and Whitt",
+    "text": "They studied systems with very many windows, such as a call center with hundreds of agents, and found a way to staff them so that agents are busy and there is little waiting. The number of agents equals the average number of calls in progress at once, plus a few multiples of its square root. With 400 calls in progress on average, staff 420 agents. The agents are busy about 95% of the time, and only about two in ten callers have to wait. The more windows there are, the smaller the share of spare room you need. If you use the curve for a single window to staff a big system, you will staff many more people than needed.",
+    "src": "Halfin & Whitt 1981, Operations Research 29(3):567–588"
+   },
+   {
+    "year": 1996,
+    "who": "Vvedenskaya and others; Mitzenmacher",
+    "text": "Each worked independently on the case of many lines side by side, where each arriving person looks at d lines chosen at random and joins the shortest one. Looking at two random lines instead of one improves the waiting time exponentially. Looking at three instead of two is better only by a constant factor. By Mitzenmacher's formula, at 99% busy, looking at one line means waiting 100 service times on average, and looking at two means only about 5. One extra look cuts most of the waiting.",
+    "src": "Vvedenskaya, Dobrushin & Karpelevich 1996, Problems of Information Transmission 32(1):15–27; Mitzenmacher 1996, PhD thesis, University of California, Berkeley; Mitzenmacher 2001, IEEE Transactions on Parallel and Distributed Systems 12(10):1094–1104"
+   },
+   {
+    "year": 2002,
+    "who": "Garnett and others",
+    "text": "The Erlang formula that call centers often use assumes that callers will wait as long as it takes. In the 1940s Palm had already added customers who hang up after waiting too long to the model. Today it is called Erlang-A. Garnett and others worked it out fully and derived rules of thumb for staffing large call centers. People who leave when they can't wait shorten the line, and from then on that effect had a formula of its own, so you no longer have to discount the old formula by gut feeling.",
+    "src": "Garnett, Mandelbaum & Reiman 2002, Manufacturing & Service Operations Management 4(3):208–227"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

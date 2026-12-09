@@ -14,6 +14,31 @@
   "origin": "Signal-to-noise ratio started as a quantity used by communications engineers: signal power divided by noise power, a measure of how clear the sound on a telephone or radio is. In 1948, in \"A Mathematical Theory of Communication,\" Claude Shannon proved that for a given bandwidth, the higher the signal-to-noise ratio, the faster a channel can reliably send data. But the rate grows more and more slowly: raise the signal-to-noise ratio tenfold and the rate grows by less than tenfold.",
   "limits": "Instrument readings, controlled tests of a website redesign and your daily weight can all be measured again and again, and their noise stays roughly the same size. That is where signal-to-noise ratio works best. An election happens only once, so you can't average out the noise by measuring a few more times. And there is no ready-made ruler for what counts as noise: if in a meeting every number you don't like gets filed as noise, signal-to-noise ratio becomes a respectable way of brushing off disagreement."
  },
+ "later": {
+  "born": 1948,
+  "status": "holds",
+  "now": "A change counts only if it is several times bigger than the usual ups and downs, and that rule is still used as is. Small studies that find a significant effect often overstate how big it is.",
+  "steps": [
+   {
+    "year": 1993,
+    "who": "Berrou and others",
+    "text": "Shannon proved only that at every signal-to-noise ratio there is an upper limit on transmission speed. He did not say how to come close to it. Berrou and others proposed Turbo codes, in which two decoders pass their judgments back and forth, and for the first time a practical code came close to that limit. It was later built into 3G and 4G phone standards, and the limit went from a line on paper to a target engineers could reach.",
+    "src": "Berrou, Glavieux & Thitimajshima 1993, Proceedings of ICC '93 2:1064–1070"
+   },
+   {
+    "year": 2001,
+    "who": "Chung and others",
+    "text": "The low-density parity-check codes (LDPC codes) that Gallager proposed in 1960 had been neglected for years. Chung and others designed a new way to build them. On a channel with binary input and Gaussian noise, their code, with the code length taken to be infinite, comes within 0.0045 decibels of Shannon's limit in theory, which is a gap of only about one part in a thousand in signal-to-noise ratio. In a simulation with a code ten million bits long, the measured gap was also only about 0.04 decibels. On this kind of channel the limit had almost been touched, and today Wi-Fi and 5G data transmission use this kind of code.",
+    "src": "Chung, Forney, Richardson & Urbanke 2001, IEEE Communications Letters 5(2):58–60"
+   },
+   {
+    "year": 2013,
+    "who": "Button and others",
+    "text": "They pooled 49 meta-analyses in neuroscience published in 2011, that is, reports that combine many studies of the same question. The median statistical power of the studies came out at just 21%: when an effect was real, about four times in five the study failed to detect it. At power this low, the few studies that happened to find a \"significant\" result mostly had noise on their side, and the size of the effect was often overestimated. In 2017 Nord and others redid the calculation for 730 of those studies. Power varied a great deal, with a median of 50% for psychology studies and only 11% for candidate gene studies.",
+    "src": "Button et al. 2013, Nature Reviews Neuroscience 14(5):365–376; Nord et al. 2017, Journal of Neuroscience 37(34):8051–8061"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

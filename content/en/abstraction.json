@@ -14,6 +14,31 @@
   "origin": "No single person invented this approach; it matured step by step in software design. In 1972, David Parnas published \"On the Criteria To Be Used in Decomposing Systems into Modules,\" comparing two ways of splitting up a program that builds a keyword index. Split by processing steps, every step uses the same data format directly, and changing one place means touching the whole thing. Split by design decisions, each module hides one decision that might change, such as how the data is stored; a change then lands in only one place, and the work is also easy to divide up.",
   "limits": "This approach works most smoothly when each part changes on its own and the parts rarely pull on each other, such as replaceable suppliers and software services. When the product's direction changes every week, fixing interfaces early turns untested guesses into rules both sides have to keep. Interfaces can also hide what matters most: if a buyer only looks at the certificate of conformity the supplier sends with the goods and never tests samples, then the day the certificate says the goods pass while the goods are faulty, this interface misses the case that matters most."
  },
+ "later": {
+  "born": 1972,
+  "status": "holds",
+  "now": "Hiding the decisions that may change inside a module and showing only a well-defined interface is still the basic way to build big systems. An interface should say not only what you can call, but what users can count on.",
+  "steps": [
+   {
+    "year": 1974,
+    "who": "Liskov and Zilles",
+    "text": "They proposed the abstract data type: a type is defined only by the operations it can do, and how it stores things inside is something its users can neither see nor touch. The language CLU, which Liskov designed soon after, built this into the language itself. Parnas's information hiding had depended on programmers' discipline, and from then on the programming language kept the rule for them. Modules and encapsulation in many later languages were influenced by it.",
+    "src": "Liskov & Zilles 1974, SIGPLAN Notices 9(4):50–59"
+   },
+   {
+    "year": 1994,
+    "who": "Liskov and Wing",
+    "text": "For one type to stand in for another, it is not enough that the function names and parameters match. Every property that users can prove about the original type must still hold after the new type is swapped in. Liskov put this forward in 1987, and in 1994 she and Wing wrote it as a strict definition, later called the Liskov substitution principle. An interface went from \"which functions you can call\" to \"what behavior you can count on.\"",
+    "src": "Liskov & Wing 1994, ACM Transactions on Programming Languages and Systems 16(6):1811–1841"
+   },
+   {
+    "year": 2012,
+    "who": "MacCormack and others",
+    "text": "They compared several pairs of software with similar functions. One product of each pair came from a team whose members were scattered and loosely connected, and the other came from a closely connected team. The products of the loosely connected teams were clearly more modular. Module boundaries grow to follow how teams communicate, and this old observation, called Conway's law, now had data behind it. If you want clear interfaces, you have to design the division of work along with them.",
+    "src": "MacCormack et al. 2012, Research Policy 41(8):1309–1324"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

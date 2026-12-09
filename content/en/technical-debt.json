@@ -14,6 +14,31 @@
   "origin": "In 1992 Ward Cunningham wrote an experience report about developing WyCash, a portfolio management system. He compared shipping a first version and then revising the code once you understand more to borrowing money, and the extra work of always working around old code to interest. So debt doesn't only come from rushing on purpose: code written as well as it could be at the time also becomes debt once understanding deepens later. The source is a report on development practice, not a controlled experiment.",
   "limits": "The metaphor is most useful when a system has to live for several years and the same spot has to be changed again and again. A one-off script that is thrown away after it runs has no later changes, so it has no interest. Calling all the ugly code a predecessor wrote technical debt is a different use of the term: ugly code that nobody touches again doesn't owe anyone anything."
  },
+ "later": {
+  "born": 1992,
+  "status": "refined",
+  "now": "You can borrow technical debt, but you need to keep a record of it and set aside time to pay it back, and interest is paid only where you will have to make changes later. Debt isn't owed only in code: the data and dependencies of machine learning systems pile up debt too.",
+  "steps": [
+   {
+    "year": 2015,
+    "who": "Sculley and others",
+    "text": "Sculley and others at Google pointed out that machine learning systems owe debt in more places than code. Other systems quietly start using a model's output, so changing one thing disturbs many others. The model's recommendations in turn change the data it will learn from later. A prediction system that can be built quickly then keeps costing a lot to maintain, and the idea of debt spread from code to the data and the whole system.",
+    "src": "Sculley et al. 2015, Advances in Neural Information Processing Systems 28"
+   },
+   {
+    "year": 2016,
+    "who": "Avgeriou and others",
+    "text": "Scholars who study technical debt gave it a shared definition at a Dagstuhl seminar: a design or implementation that saves effort in the short term but makes later changes more costly or even impossible. The definition limits the effect of debt to qualities inside the system, such as maintainability. The debt may be one you are paying on right now, or a contingent liability that comes due only when you actually have to make a change in the future.",
+    "src": "Avgeriou, Kruchten, Ozkaya & Seaman 2016, Dagstuhl Reports 6(4):110–138"
+   },
+   {
+    "year": 2022,
+    "who": "Tornhill and Borg",
+    "text": "Using the CodeScene tool, they gave code health scores to 30,737 files in the internal code bases of 39 companies, and compared the highest and lowest. The files with the worst quality had 15 times more defects than the files with high quality, and fixing an issue took on average 124% more time. The longest fix time was 9 times as long. This is a single set of observational data, the tool comes from a company founded by the first author, and it has not been independently reproduced. Still, the interest had now been measured in real code bases.",
+    "src": "Tornhill & Borg 2022, Proceedings of TechDebt 2022:11–20"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

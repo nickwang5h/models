@@ -14,6 +14,37 @@
   "origin": "This problem later became known as the secretary problem: an employer interviews applicants one after another and must hire or reject each on the spot. In 1960 Martin Gardner introduced it in his column in Scientific American, and from there it spread; in 1961 Dennis Lindley published a mathematical analysis. The 1/e share comes from a proof: work out the chance of success for every number of people let go, then find the largest.",
   "limits": "The method only holds when the number of options is known, the order is random, a rejection can't be undone, and only first place counts. When you shop online and can put several items in your cart at once, or other people's offers stay open for a few days, just set the candidates side by side and compare them. If you want \"good enough\" rather than \"the best,\" setting a line you'll accept is simpler. Carrying \"let the first 37% go\" over to the love choices of a whole life is copying the answer to one problem onto a different problem."
  },
+ "later": {
+  "born": 1960,
+  "status": "refined",
+  "now": "The 37% rule in the original problem is a theorem, but when the conditions are relaxed the answer changes: if you can see real scores, fewer people should be passed over. When real people choose, they often stop too early.",
+  "steps": [
+   {
+    "year": 1964,
+    "who": "Chow and others",
+    "text": "They changed the goal from wanting only the very best to wanting the hired person's average rank to be as high as possible. The best strategy is to relax the standard in stages. First pass over about 26% of the people and hire only someone who sets a new record. After about 45%, hire the top two as well. After about 56%, hire the top three as well, and so on. With many people, the person hired ranks 3.87th on average, and the first stage is three tenths shorter than the 37% of the original problem.",
+    "src": "Chow, Moriguti, Robbins & Samuels 1964, Israel Journal of Mathematics 2(2):81–90"
+   },
+   {
+    "year": 1966,
+    "who": "Gilbert and Mosteller",
+    "text": "The original problem lets you know only who is better than whom. They studied the case where you can see each person's true score and know roughly how scores are distributed. The best strategy is a passing line that gradually drops as fewer people remain, and if someone scores very high, you can hire even the first person. With many people, the chance of hiring the very best rises from 37% to about 58%.",
+    "src": "Gilbert & Mosteller 1966, Journal of the American Statistical Association 61(313):35–73"
+   },
+   {
+    "year": 1984,
+    "who": "Bruss",
+    "text": "The original problem requires knowing in advance how many people there will be. Bruss proved that you don't need the number, as long as you know how they arrive over a period of time. The method is to pass over the first 1/e of the time rather than the first 1/e of the people, then hire the first one who sets a new record. However many people finally come, the chance of hiring the best is at least 1/e. For example, if applicants arrive at random, evenly through a year, you watch for a little over four months first.",
+    "src": "Bruss 1984, Annals of Probability 12(3):882–889"
+   },
+   {
+    "year": 2006,
+    "who": "Bearden and others",
+    "text": "They ran experiments in which subjects played the secretary problem: they saw applicants one by one by relative rank, scored higher the better the person they hired, and then each person's choices were compared with the computed best strategy. In both rounds of experiments the subjects stopped too early. In another task, which was about estimating, subjects overestimated how good the early arrivals really were, and did not give enough weight to those not yet seen, which may be one reason for stopping too early.",
+    "src": "Bearden, Rapoport & Murphy 2006, Management Science 52(9):1437–1449"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

@@ -14,6 +14,31 @@
   "origin": "In a 1948 paper, Claude Shannon worked out the lower limit for lossless coding: the fewest digits each letter needs on average. In the example where A makes up half, 1.75 digits is exactly that limit. In 1965 Andrey Kolmogorov proposed that how much information a piece of data holds depends on the length of the shortest program that can produce it. In 1978 Jorma Rissanen proposed the minimum description length principle: when choosing a model, add up the length of the rule plus the exceptions, and pick the shortest.",
   "limits": "Data with lots of repetition, a lopsided spread, or values that depend on what came before compresses best. A record of coin tosses won't compress, because there was never a pattern in it. Nor can a lossless method make every input shorter. There are so many possible strings of a thousand digits that there aren't enough shorter strings to go around, so two inputs must end up as the same short string, and when you decompress you can't tell them apart. Lossy compression means deciding first what to throw away: delete a rare fault from an incident report, and the report gets shorter, but whoever investigates loses the clue."
  },
+ "later": {
+  "born": 1948,
+  "status": "holds",
+  "now": "If something can be compressed, you have found more of its patterns, and that is still true today. The view now is that prediction and compression are the same thing: the better you guess the next character, the shorter the result.",
+  "steps": [
+   {
+    "year": 1977,
+    "who": "Ziv and Lempel",
+    "text": "Huffman's method first needs to know how often each letter appears. Ziv and Lempel proposed compressing while reading: when a piece has appeared before, write down only how far back to count and how many characters to copy. It needs no statistics in advance, and given enough data it compresses as well as a code that knew the statistics beforehand. The compression in ZIP, PNG and gzip today is built on it.",
+    "src": "Ziv & Lempel 1977, IEEE Transactions on Information Theory 23(3):337–343"
+   },
+   {
+    "year": 1987,
+    "who": "Witten and others",
+    "text": "A Huffman code gives each letter a whole number of bits. A letter that makes up nine tenths of the text still takes at least 1 bit, though by Shannon's lower limit it should take only about 0.15 bits. Arithmetic coding writes the whole message as a single number, so each letter can take a fraction of a bit, and the compression comes close to the limit. Witten and others turned it into a practical program. They also pointed out that it fully separates \"guessing the probability of the next letter\" from \"writing it as bits,\" so swapping in a model that guesses better makes the compression better too.",
+    "src": "Witten, Neal & Cleary 1987, Communications of the ACM 30(6):520–540"
+   },
+   {
+    "year": 2024,
+    "who": "Delétang and others",
+    "text": "They connected Chinchilla 70B, a large language model trained mainly on text, to arithmetic coding and used it as a compressor. It compressed ImageNet image patches to 43.4% of their original size, where PNG managed only 58.5%. It compressed LibriSpeech audio to 16.4%, where FLAC managed only 30.3%. This count does not include the size of the model itself, but it shows that skill at prediction is skill at compression, so the compression rate has also become a yardstick for measuring models.",
+    "src": "Delétang et al. 2024, ICLR 2024"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {
