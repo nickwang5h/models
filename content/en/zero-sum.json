@@ -17,24 +17,24 @@
  "later": {
   "born": 1928,
   "status": "holds",
-  "now": "When the total is fixed, the fight is over how to split it, and one side's gain is the other's loss. That has not changed. The more common mistake is to see something that could grow as a fixed pie.",
+  "now": "When the total is fixed, the fight is over how to split it, and one side's gain is the other's loss. That has not changed. A common mistake is to see something that could grow as a fixed pie.",
   "steps": [
    {
     "year": 2003,
     "who": "Palacios-Huerta",
-    "text": "He used penalty kick records from professional soccer to test von Neumann's minimax theorem. By the theorem, the chance of scoring should be the same whether the kicker aims left or right. Which way a kick goes should also not depend on the last kick. Professional kickers and goalkeepers met both conditions. He called this the first time both had been confirmed together in real games. At least on penalty kicks, experts really do keep their opponents guessing wrong.",
+    "text": "He used penalty kick records from professional soccer to test von Neumann's minimax theorem. By the theorem, if a kicker uses both sides, the chance of scoring should be the same whether he aims left or right. Which way a kick goes should also not depend on the last kick. Professional kickers and goalkeepers met both conditions. He called this the first time both had been confirmed together in real games. At least on penalty kicks, the professionals' choices match what the theorem predicts.",
     "src": "Palacios-Huerta 2003, Review of Economic Studies 70(2):395–415"
    },
    {
     "year": 2010,
     "who": "Meegan",
-    "text": "He showed 556 undergraduates the grades of the first 19 students in a course that graded on absolute scores. They had to guess the grade of the 20th student. When many of the earlier students had high grades, students more often guessed that the 20th would get a low one, as if the high grades were running out. In fact one student's A does not take away anyone else's. When many earlier students had low grades, nobody guessed higher grades because of it. He called this error, which appears only when good things are being handed out, zero-sum bias.",
+    "text": "He showed undergraduates the grades of the first 19 students in a course that graded on absolute scores. They had to guess the grade of the 20th student. In an experiment with 556 students, when many of the earlier students had high grades, students more often guessed that the 20th would get a low one, as if the high grades were running out. In fact one student's A does not take away anyone else's. Another 308 students saw many low grades among the earlier ones, and as a group they did not guess higher grades because of it. He called this error, which appears only when good things are being handed out, zero-sum bias.",
     "src": "Meegan 2010, Frontiers in Psychology 1:191"
    },
    {
     "year": 2015,
     "who": "Różycka-Tran and others",
-    "text": "They built a questionnaire that measures how strongly a person believes that one person's gain can only come from another's loss. They gave it in 37 countries. The more strongly people and countries believed this, the more they saw dealings with others as a win-or-lose fight over limited resources. Scores differed from country to country with culture and economic conditions. Zero-sum thinking went from a judgment about one situation to a worldview that can be measured.",
+    "text": "They built a questionnaire that measures how strongly a person believes that one person's gain can only come from another's loss. They gave it in 37 countries. The more strongly people and countries believed this, the more they saw dealings with others as a win-or-lose fight over limited resources. Average scores differed from country to country and went along with culture and economic conditions. Zero-sum thinking went from a judgment about one situation to a worldview that can be measured.",
     "src": "Różycka-Tran, Boski & Wojciszke 2015, Journal of Cross-Cultural Psychology 46(4):525–548"
    }
   ]
