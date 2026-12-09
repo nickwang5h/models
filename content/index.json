@@ -2379,6 +2379,39 @@
    "tier": "core",
    "year": "1966",
    "story": "1966 年鲍莫尔和鲍恩发现美国表演艺术一年亏约 2500 万美元，四个人演一首贝多芬四重奏仍要 40 分钟，和 1826 年一样"
+  },
+  {
+   "id": "quasi-experiments",
+   "name": "自然实验与准实验",
+   "en": "Natural Experiments and Quasi-Experiments",
+   "discipline": "math",
+   "one_line": "没法抽签做实验时，就去找一件碰巧把人分成两组的事。",
+   "rank": 212,
+   "tier": "adv",
+   "year": "1992",
+   "story": "1992 年新泽西把最低时薪从 4.25 提到 5.05 美元，卡德和克鲁格拿隔河的宾州快餐店当对照，涨薪一边相对多出约 2.8 个人手"
+  },
+  {
+   "id": "information-cascades",
+   "name": "信息级联",
+   "en": "Information Cascades",
+   "discipline": "society",
+   "one_line": "人人都跟着前面的人走，自己知道的就没人用了，一群人可以一起错。",
+   "rank": 213,
+   "tier": "adv",
+   "year": "2010",
+   "story": "美国肾移植等候名单上，病人只知道一颗肾被前面的人拒过、不知道原因，就更倾向于跟着拒"
+  },
+  {
+   "id": "illusion-of-explanatory-depth",
+   "name": "解释深度错觉",
+   "en": "Illusion of Explanatory Depth",
+   "discipline": "psychology",
+   "one_line": "你以为懂一样东西怎么运转，一让你一步步讲，才发现只懂个大概。",
+   "rank": 214,
+   "tier": "core",
+   "year": "2006",
+   "story": "2006 年劳森请人补画自行车的车架、脚踏和链条，64 位不常骑车的人里 44% 把链条画错"
   }
  ]
 }

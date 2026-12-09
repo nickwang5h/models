@@ -1,0 +1,179 @@
+{
+ "id": "illusion-of-explanatory-depth",
+ "name": "Illusion of Explanatory Depth",
+ "en": "解释深度错觉",
+ "discipline": "psychology",
+ "one_line": "You think you know how something works, until you try to explain it step by step.",
+ "story": "Lawson asks people to fill in the frame, pedals and chain on a bicycle sketch, and 44% of 64 people who rarely cycle draw the chain wrong",
+ "shallow": {
+  "scene": "Rebecca Lawson, a psychologist at the University of Liverpool in England, gave people a sketch of a bicycle with the two wheels drawn in and the frame, pedals and chain left blank. She asked them to fill these in, then pick the right drawing from four options. Everyone has seen a bicycle thousands of times, so adding three things looks easy.\n\nThe first group of 64 people rarely rode bikes, and 44% of them drew the chain wrong. Some ran the chain around both the front and back wheels; built that way, the front wheel couldn't turn. After drawing, they looked at the four options and picked one, and 36% still chose the wrong chain.\n\nLawson later found 65 people who cycled regularly, and only 6% of them drew the chain wrong. People who don't ride see bicycles go past every day and never think about how the parts connect, until they have to draw it themselves.",
+  "plain": "Every day you press the flush button on the toilet and feel you know what's going on. Now suppose someone asks you to explain it step by step: when you press it, which part in the tank moves first? Why does the water stop by itself once it reaches a certain level? Most likely you'll get stuck at the second step. That's the illusion of explanatory depth: with things we're used to seeing and using, like zippers, toilets and refrigerators, we feel we understand how they work, and only when asked to go through the causes from the beginning do we find we have only a rough idea. Having seen it and being able to use it get mistaken for understanding it."
+ },
+ "deep": {
+  "mechanism": "### Rate yourself, explain, rate again, and the score drops\n\nLeonid Rozenblit and Frank Keil asked people to rate how well they understood things like zippers and flush toilets. Then they had them write down, step by step, how the thing works, and rate themselves again afterward. Scores generally fell. Say you gave yourself 5 on zippers, and when you reach \"how the slider makes the two rows of teeth lock together\" all you can write is \"you push it and it closes.\" You'd change your score to 3. You learned nothing new in between; the 2 points that dropped should never have been there.\n\n### People misjudge only \"how it works\"\n\nRate first and test afterward in the same way, and people judge facts, the steps for doing something, and story plots much more accurately. Whether you know the capital of Iceland is clear the moment you think; whether you can boil dumplings, you know from having done it; whether you remember a film's plot is clear once you tell it from start to finish. How things work is different: it's layer inside layer, and if you can name the first layer, you assume the layers beneath it are there too. Things whose parts you can see fool you most easily. A bicycle's chain and frame are right in front of you, and looking at them feels like understanding, when really you've only memorized what they look like.\n\n### Explain it once, and the gaps show\n\nTo test for this illusion, don't ask yourself how sure you are; that sureness is exactly what the illusion inflates. Write the chain of causes out link by link, and at each link ask \"and then what?\" When filling in the bicycle, ask: when you push the pedals, how does the force reach the wheels? The chain connects the pedals and the back wheel. And the front wheel? The front wheel has to turn left and right, so the chain can't be connected to it. The link where you get stuck is where you need to look things up.",
+  "origin": "The name comes from Leonid Rozenblit and Frank Keil, psychologists at Yale University, who published 12 studies in *Cognitive Science* in 2002. The first 6 showed that people's self-rated understanding of how everyday devices and natural phenomena work dropped clearly after they explained them. The later ones compared this with facts, procedures and stories, and found that the overestimation was concentrated in knowledge of \"how it works.\" In 2004 Candice Mills and Keil saw the same illusion in second and fourth graders.",
+  "limits": "This illusion matters most when you have to judge something by understanding its chain of causes: fixing things, evaluating a policy, investing in an industry you don't understand. For merely using things it doesn't matter. You can flush a toilet without knowing how it works, and the whole of society relies on everyone understanding only a small piece and leaving the rest to people who know. Experts are less affected: people who cycle regularly draw the chain wrong much less often. Using it as a debating weapon to declare that the other person \"doesn't understand at all\" is a misuse: explain anything once, and everyone shows gaps."
+ },
+ "later": {
+  "born": 2002,
+  "status": "refined",
+  "now": "Feeling you understand and being able to explain are often far apart, and explaining it once shows the gap. Having looked things up, or knowing that experts understand, both make people feel they understand more. Before deciding, walk through the causes yourself from the beginning.",
+  "steps": [
+   {
+    "year": 2010,
+    "who": "Alter, Oppenheimer, Zemla",
+    "text": "They found that the more abstractly people think about something, the more they overestimate how much they understand; get people to think concretely first, and the illusion shrinks. They also measured the same overestimation on voting issues, extending the illusion from mechanical devices and natural phenomena to social and political topics.",
+    "src": "Alter, Oppenheimer & Zemla 2010, Journal of Personality and Social Psychology 99(3):436–451"
+   },
+   {
+    "year": 2015,
+    "who": "Fisher, Goddu, Keil",
+    "text": "Across nine experiments, people who had just searched online felt they had more knowledge in their heads, and when looking at brain scan images, they even imagined their own brains as more active. People counted what they could look up as what they understood. The easier searching gets, the more easily this illusion is fed.",
+    "src": "Fisher, Goddu & Keil 2015, Journal of Experimental Psychology: General 144(3):674–687"
+   },
+   {
+    "year": 2016,
+    "who": "Sloman, Rabb",
+    "text": "In four experiments, researchers described unfamiliar natural phenomena; half the people were told scientists had already figured them out, the other half that they hadn't yet. The first half rated their own understanding higher, even though no one had read any explanation. Other people's understanding got credited to their own account, which means the illusion is not only a personal flaw but also comes from a division of labor in which everyone relies on others to understand.",
+    "src": "Sloman & Rabb 2016, Psychological Science 27(11):1451–1460"
+   },
+   {
+    "year": 2023,
+    "who": "Meyers and colleagues",
+    "text": "In three preregistered studies, after people first explained how a zipper works, their self-ratings for completely unrelated things, like how snow forms, dropped too. For twenty years the explanation had been that explaining shows you the gaps in that particular thing; this result shows that explaining also makes people pull back their confidence across the board. The mechanism needs rewriting, and the use gets wider, not narrower.",
+    "src": "Meyers, Gretton, Budge, Fugelsang & Koehler 2023, Judgment and Decision Making 18:e24"
+   }
+  ]
+ },
+ "use": {
+  "uses": [
+   {
+    "use": "act",
+    "text": "Before deciding on something you think you understand, spend five minutes writing down how it works, link by link. The link where you can't go on is where you need to ask someone or look things up; get it clear, then decide."
+   },
+   {
+    "use": "communicate",
+    "text": "When arguing with someone, rather than asking \"how sure are you,\" ask them to explain how the thing happens step by step. When they can't go on, they'll see the gap themselves, and you don't have to point it out."
+   }
+  ],
+  "examples": [
+   {
+    "field": "Investing",
+    "title": "The battery stock's second link",
+    "text": "You want to put a big position into a company making solid-state batteries, feel you understand the industry, and rate yourself a 7. Before placing the order you write down: what makes its batteries better than today's, why they aren't yet mass-produced, and which step is holding back costs. You can write the first, the second gets only \"the process is hard,\" and you can't go further. You change your score to 3 and buy only a fifth of what you'd planned."
+   },
+   {
+    "field": "Work",
+    "title": "The refund flow at the review meeting",
+    "text": "At a review meeting you're the one who signs off on launching a new customer-service chatbot, and you feel you've seen right through the plan. Before the meeting you try writing down which systems a customer's refund request passes through after it leaves the chatbot. When you reach \"after it's handed to a human, who creates the refund order,\" you can't answer. You hold off signing and arrange for the engineer in charge to walk you through that part."
+   },
+   {
+    "field": "Family health",
+    "title": "How the blood pressure pill works",
+    "text": "You always felt you understood the blood pressure medicine your father takes, until he asked: how does this pill bring blood pressure down, and why can't I just stop whenever I like? All you can answer is \"it relaxes the blood vessels,\" and you have no answer to the second question. At the next checkup you take both questions written on paper to ask the doctor, and back home you explain it all to your father from the beginning."
+   }
+  ],
+  "ask": [
+   "Can I explain step by step how it works, with every step connecting to the next?",
+   "Does my confidence come from being able to explain it myself, or from having seen it, looked it up, or knowing someone understands it?",
+   "At which link can I only say \"it just works that way\"?"
+  ],
+  "with": [
+   {
+    "id": "overconfidence",
+    "sees": "Overconfidence says people's confidence generally runs ahead of their results, and you see it only by checking a batch of confidence levels written down in advance against what happened. The illusion of explanatory depth names one specific source: taking having seen and used something for understanding how it works. Checking against results means waiting for them; explaining once can be done on the spot. Use them together: explain once to remove the obvious overestimates, then check against results."
+   },
+   {
+    "id": "feynman-technique",
+    "sees": "The Feynman technique is a practice: close the book, explain it in plain words, and when you get stuck, go back and look it up. The illusion of explanatory depth is the experimental evidence behind it, telling you why the practice works and where: it lights up the gaps in a chain of causes, but not facts you memorized wrong or skills in your hands."
+   },
+   {
+    "id": "circle-of-competence",
+    "sees": "A circle of competence has to be drawn from a record checked against results, one by one; feeling you understand doesn't count. The illusion of explanatory depth shows why \"feeling you understand\" is least reliable: the things you see and use every day are the easiest to let into the circle. Before drawing the circle, explain each item once, and leave outside it whatever you can't explain the causes of."
+   }
+  ],
+  "questions": [
+   {
+    "stem": "A colleague handles the company's travel expense claims and says he knows \"inside out\" how the system works out allowances, rating himself nine out of ten. You want to know whether he really understands it, to decide whether to hand him next month's job of changing the rules.",
+    "question": "Which way of asking would best test how much he really understands?",
+    "explain": "The nine he gave himself is exactly the feeling being tested, so asking about his confidence again will only get the same number. How many claims he's handled, or how many rates he remembers, shows he's familiar with the system, not that he knows how it works out the amount step by step. Ask him to start from submitting a claim and explain, link by link, how the system reaches the final figure; the link where he can't go on will show itself, and that is exactly the part that changing the rules will touch.",
+    "options": [
+     {
+      "text": "Ask him again how confident he is about taking on the rule changes.",
+      "correct": false,
+      "feedback": "Self-rated confidence is exactly the number the illusion inflates. Ask again and you hear the same feeling; it doesn't measure how much he understands."
+     },
+     {
+      "text": "Ask how many expense claims he has handled and checked over the past two years.",
+      "correct": false,
+      "feedback": "Handling many shows familiarity, not understanding. Using something every day is exactly what makes people take having seen and used it for understanding how it works."
+     },
+     {
+      "text": "Ask him to start from submitting a claim and explain step by step how the system works out the allowance.",
+      "correct": true,
+      "feedback": "Make him explain the chain of causes link by link, and where he can't go on will show itself, which is also exactly the part the rule changes will touch."
+     },
+     {
+      "text": "Ask him to recite on the spot the hotel and meal allowance rates for each city.",
+      "correct": false,
+      "feedback": "This tests whether he remembers numbers. People judge facts accurately; reciting the rates doesn't show he knows how the system puts those numbers together."
+     }
+    ]
+   },
+   {
+    "stem": "A friend first rates their knowledge of four things, then explains each from the beginning, and rates again afterward. The four are: the capitals of China's provinces; how to make tomato and egg stir-fry; the plot of Titanic; how the fridge at home keeps things cold.",
+    "question": "Which score is most likely to drop the most?",
+    "explain": "Provincial capitals are facts: you either know them or you don't, and a moment's thought makes it clear, so the self-rating was accurate from the start. Tomato and egg stir-fry you've made, so you have a good sense of whether you can make it; tell a film's plot from start to finish and whether you remember it is obvious. How a fridge keeps cold is a chain of causes, layer inside layer. Seeing the fridge every day, and feeling the cold when the door opens, makes you feel you understand it; when you reach how the refrigerant carries heat away, you usually get stuck, so this one drops the most.",
+    "options": [
+     {
+      "text": "The capitals of China's provinces.",
+      "correct": false,
+      "feedback": "Provincial capitals are facts: you know them or you don't, and a moment's thought makes it clear. The first rating was already accurate, so it won't drop much after explaining."
+     },
+     {
+      "text": "How to make tomato and egg stir-fry.",
+      "correct": false,
+      "feedback": "With cooking steps, having done it tells you whether you can. The self-rating rests on real experience of making it, so explaining usually changes little."
+     },
+     {
+      "text": "The plot of Titanic.",
+      "correct": false,
+      "feedback": "A story has a beginning and an end; whether you remember it is clear once you tell it from the start. People rate this kind of knowledge quite accurately."
+     },
+     {
+      "text": "How the fridge keeps things cold.",
+      "correct": true,
+      "feedback": "Cooling is causes layered inside causes. Seeing the fridge every day makes you feel you understand it, and you get stuck as soon as you reach how heat is carried away, so the score drops the most."
+     }
+    ]
+   },
+   {
+    "stem": "Your housing estate's residents' group chat is arguing over whether to vote out the elevator maintenance company. Dozens of owners say they are \"very clear where the problem is,\" and the two sides are fighting hard. You're on the owners' committee and are organizing a meeting to discuss it next week.",
+    "question": "What should you do before the meeting to make the discussion most likely to get down to facts?",
+    "explain": "When owners say they're \"very clear,\" it's mostly because they ride the elevator every day and have heard about a few breakdowns, so they feel they understand. Ask each speaker to first write down which step the current company is doing badly and which step would change with a new one; where they can't go on will show. At the meeting, time can then go to checking those few points, for example by pulling up the maintenance records, instead of seeing who shouts loudest.",
+    "options": [
+     {
+      "text": "Hold an anonymous poll in the group chat first to see how many are on each side.",
+      "correct": false,
+      "feedback": "A poll only counts who backs which side; it can't test who has really worked out the problem. Everyone feels they're clear, and the vote count won't show where the gaps are."
+     },
+     {
+      "text": "Post both maintenance companies' brochures in the group and ask everyone to read them before the meeting.",
+      "correct": false,
+      "feedback": "Reading the material makes people feel they understand more, but they'll still get stuck explaining the causes. What you've read easily gets counted as what you understand, and the gaps stay hidden."
+     },
+     {
+      "text": "Ask owners who will speak to each write down beforehand which step is going wrong now and which would change with a new company.",
+      "correct": true,
+      "feedback": "Make people write out the causes step by step, and where they can't go on will show; at the meeting you can check those points against the maintenance records."
+     },
+     {
+      "text": "Invite only the few most confident owners to speak, to save time.",
+      "correct": false,
+      "feedback": "The most confident people aren't necessarily the ones who understand most. Riding the elevator every day makes people feel clear, and high confidence is exactly what this illusion looks like."
+     }
+    ]
+   }
+  ]
+ }
+}

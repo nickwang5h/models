@@ -1,0 +1,180 @@
+{
+ "id": "information-cascades",
+ "name": "Information Cascades",
+ "en": "信息级联",
+ "discipline": "society",
+ "one_line": "When everyone follows the people ahead, what each person knows goes unused, and a whole crowd can be wrong together.",
+ "story": "On the US kidney waiting list, patients learn only that a kidney was turned down before them, not why, and become more likely to turn it down too",
+ "shallow": {
+  "scene": "In the United States, a donated kidney is offered down the waiting list, one suitable patient at a time, and once it leaves the donor's body it can be transplanted for only about two days. If the people ahead say no, the next patient learns that the kidney has been turned down, but not why.\n\nThe person ahead might have had a fever that day, or it might have been a religious holiday; the reason may have had nothing to do with the kidney. But everyone further down sees only \"turned down,\" and reasons: the person before me and their doctor probably spotted something wrong. The more people turn it down, the less willing later patients are to take it.\n\nA marketing scholar at MIT analyzed US kidney transplant data and found that patients do infer a kidney is bad from earlier refusals, and become more likely to refuse it themselves. The university's article about the study noted that while kidneys are always in short supply, about one in ten donated kidneys goes unused after several patients have turned it down.",
+  "plain": "At the start of term you pick an elective, and the system shows how many people have already signed up for each course. An older student told you \"Data Visualization\" is well taught, but it has 3 people, and \"Film Appreciation\" already has 80. You figure 80 people can't all be wrong, and switch. Of those 80, maybe only the first few chose it for a convenient time slot; the rest were like you, looked at the numbers, and set aside what they'd heard. Everyone sensibly takes account of the people before them, and as a result later people stop using their own information. That is an information cascade. The headcount keeps climbing, but the information inside it stopped growing long ago."
+ },
+ "deep": {
+  "mechanism": "### Once the first two choose the same, the third should follow\n\nA new restaurant opens, and it's equally likely to be good or bad. Each passerby has one private piece of news, say a friend's review, which is right two times in three. Passersby can see whether the people ahead went in, but not what news they had. The first person can only go by their own news. If the second person's news says the opposite, the two cancel out; assume they go by their own. The third person sees both go in, so knows both pieces of news said \"good.\" Even if their own says \"bad,\" it's two against one, and going in is the sensible choice. From here on, whether this person goes in no longer reveals their news. The fourth person faces the same picture and goes in too. Everyone's news after that is buried.\n\n### Two wrong pieces of news at the start can carry everyone off\n\nSay the restaurant is actually bad. The chance that the first two both get wrong news is a third times a third, one in nine, and the line goes in from then on. The chance both get the right news is four in nine, and the line stays out. The four-in-nine chance of one right and one wrong just starts things over. Followed to the end, the chance the whole line goes the wrong way is one-ninth against five-ninths: one time in five. If a hundred people laid their news on the table and voted, the chance the majority would be wrong is under one in a thousand. What a cascade wastes is the dozens of pieces of news that were never spoken.\n\n### A long line on a thin base flips at a touch\n\nA long line holds only the news of the first two or three people, so it can't withstand one new public piece of news. A health inspection notice, or one regular customer saying the food is bad, may outweigh the whole line; later people turn away, and the line breaks up in no time. Kidney transplants work the same way: once the reasons for earlier refusals are shared, later patients can set aside the refusals that had nothing to do with the kidney and don't have to follow them.",
+  "origin": "In 1992 the economists Sushil Bikhchandani, David Hirshleifer and Ivo Welch introduced \"information cascades\" in the *Journal of Political Economy*, using them to explain why fashions and customs can line up quickly and then suddenly change direction. The same year, Abhijit Banerjee independently published a similar herding model in the *Quarterly Journal of Economics*. In 1997, Lisa Anderson and Charles Holt brought it into the lab: subjects took turns guessing which urn a set of balls came from, each seeing only one ball and the guesses of those before them.",
+  "limits": "The model explains most when people see only others' choices and not their reasons, and the options are few: take it or not, buy or not, go in or not. When people can give reasons or fine-grained scores, later people can read the earlier people's news from them, and cascades have a hard time forming. Not all following the crowd is a cascade either: everyone using the same chat app is because their friends are on it; more users is a benefit in itself, which has nothing to do with guessing who knows more. Reading every lopsided result as blind following is also a misuse; the people ahead may really have each looked for themselves."
+ },
+ "later": {
+  "born": 1992,
+  "status": "refined",
+  "now": "When you see a crowd choose the same thing, first count how many chose on their own news. Have earlier people state their reasons, or have everyone write down their judgment before anything is made public, and cascades have a hard time forming.",
+  "steps": [
+   {
+    "year": 1997,
+    "who": "Anderson, Holt",
+    "text": "Subjects took turns guessing which urn a set of balls came from, and the one ball each drew pointed to the right urn two times in three. Once the earlier guesses were two votes apart, most later subjects followed, even when their own ball pointed the other way. The cascade the model described was seen in a lab for the first time; most rounds that opened up such a gap formed a cascade.",
+    "src": "Anderson & Holt 1997, American Economic Review 87(5):847–862"
+   },
+   {
+    "year": 2000,
+    "who": "Smith, Sørensen",
+    "text": "In the original model each piece of news has a ceiling on its weight, so the first two votes can outweigh anyone. They proved that if someone occasionally gets news of overwhelming weight, such as having seen the kitchen with their own eyes, that person will go against the line, and a wrong line will sooner or later be turned around. Whether a crowd can stay wrong together for long depends on whether anyone holds hard enough evidence.",
+    "src": "Smith & Sørensen 2000, Econometrica 68(2):371–398"
+   },
+   {
+    "year": 2007,
+    "who": "Goeree, Palfrey and colleagues",
+    "text": "They had a long string of subjects guess in turn, much longer than earlier experiments. Cascades formed and then quickly broke, and after a while formed again; when the line flipped, it was mostly from wrong to right. Subjects gave their own news more weight than the model said they should, which made the group learn faster, and cascades were far shorter-lived than theory predicted.",
+    "src": "Goeree, Palfrey, Rogers & McKelvey 2007, Review of Economic Studies 74(3):733–762"
+   },
+   {
+    "year": 2010,
+    "who": "Eyster, Rabin",
+    "text": "They imagined people making a naive mistake: assuming everyone ahead chose on their own news, without realizing that people in the middle were just following. Then the first few people's news gets counted again and again, so even when everyone holds plenty of news, the line has some chance of choosing wrong together, and grows more confident the longer it follows. On average, watching others actually leaves people worse off.",
+    "src": "Eyster & Rabin 2010, American Economic Journal: Microeconomics 2(4):221–243"
+   }
+  ]
+ },
+ "use": {
+  "uses": [
+   {
+    "use": "explain",
+    "text": "When a product or an opinion suddenly has everyone chasing it, then suddenly no one mentions it, people haven't necessarily changed their minds. Of those chasing it, maybe only the first few chose on their own judgment, and one new public piece of news is enough to flip it."
+   },
+   {
+    "use": "design",
+    "text": "When you need a group to make a judgment, have each person write down their conclusion and reasons first, and only discuss openly once everyone has handed theirs in. If people state their views in turn out loud, the later ones hear two or three earlier views agree and put their own away."
+   }
+  ],
+  "examples": [
+   {
+    "field": "Finance",
+    "title": "New shares sell fast, or fail fast",
+    "text": "In 1992 Welch used the same reasoning to explain new share issues: shares are sold to investors in batches, and later buyers can see whether earlier ones bought. If the first few buy, later ones set aside their own judgment and buy too; if the first few don't, later ones don't either. So an issue either sells out quickly or fails quickly, and companies would rather price a bit low so that the first few buy."
+   },
+   {
+    "field": "Housing",
+    "title": "The flat on the market for six months",
+    "text": "You like a secondhand flat with good light and a good layout. The agent says it has been on the market for six months, and the dozen or so groups who viewed it made no offer. Instead of walking away, you ask why the first two groups didn't offer: one thought it was too far from work, the other couldn't afford it. Everyone after them had already heard, before viewing, that no one had offered. You count those dozen \"no offers\" as two pieces of news that had nothing to do with the flat itself, and make an offer on your own judgment."
+   },
+   {
+    "field": "Hiring",
+    "title": "Interviewers speaking in turn",
+    "text": "You sit on your company's hiring committee, where five interviewers say \"hire\" or \"don't hire\" out loud, in order. Going through last year's records, you find nearly every decision was five to zero: whatever the first said, the rest followed. This year you change the rule: each person first submits a conclusion and reasons in the system, and no one can see anyone else's until all are in. Fewer decisions are one-sided, and many candidates' reviews split three to two."
+   }
+  ],
+  "ask": [
+   "Of all the people who chose this, how many chose on their own news, and how many chose after watching those ahead?",
+   "Am I seeing other people's choices, or their reasons?",
+   "Is the news I hold being buried because I followed others?",
+   "Is there a new public piece of news weighty enough to outweigh the whole line?"
+  ],
+  "with": [
+   {
+    "id": "social-proof",
+    "sees": "Social proof says that when people aren't sure, they look at what others do; it's about a psychological tendency. Information cascades say that even if everyone calculates coolly, following is rational, so even a group of unemotional experts can end up lined up behind each other. Taken together, the two cards show two kinds of following: following out of nerves, and following after doing the sums. The second can't be fixed by telling people to stay calm; the reasons have to be made public."
+   },
+   {
+    "id": "preference-falsification",
+    "sees": "In preference falsification, people disagree inside but go along out loud, because they fear the cost. In an information cascade, people set aside their own judgment because they really believe the people ahead know more. Both look lopsided from the outside. One way to tell them apart is to ask once anonymously: if opinions spread out once it's anonymous, it's preference falsification; if people still follow the same choice, it's probably a cascade."
+   },
+   {
+    "id": "diversity-prediction",
+    "sees": "The diversity prediction theorem says that when people estimate independently, the average beats the individual, and the more they disagree, the more errors cancel. An information cascade breaks exactly that independence: later people copy earlier choices, disagreement shrinks to zero, and a hundred people hold only two or three pieces of news. To get the benefit of a crowd, have people make their judgment before they see anyone else's."
+   }
+  ],
+  "questions": [
+   {
+    "stem": "You're choosing dinner in a strange city. Two barbecue places sit side by side, and before you set out you read a review saying the one on the left is better. At the door, the right one is full and the left one has a single table. Your companion says, \"So many people chose the right one, there must be a reason.\"",
+    "question": "To judge how much the full room on the right tells you, what should you most want to find out?",
+    "explain": "A full room looks like dozens of recommendations, but if later customers all went in because they saw people inside the right one, going in used none of their own news, and those dozens of people amount only to the judgment of the first few. So you need to find out whether customers chose separately or followed the people before them. Only then do you know which weighs more: the full room or the review you read.",
+    "options": [
+     {
+      "text": "Whether most customers on the right walked in because they saw people already inside.",
+      "correct": true,
+      "feedback": "If most later customers followed others in, the full room holds only the judgment of the first few, and it may weigh no more than your review."
+     },
+     {
+      "text": "How many customers the right one has, and how many times more than the left.",
+      "correct": false,
+      "feedback": "Headcount doesn't tell you the weight. Customers who followed others in used none of their own news; however many there are, they amount only to the first few people's judgment."
+     },
+     {
+      "text": "Whether the customers on the right look like locals or tourists.",
+      "correct": false,
+      "feedback": "Locals also follow a full room in. Who they are only suggests they might know more; it doesn't show they chose on what they know this time."
+     },
+     {
+      "text": "How long ago the review you read was written.",
+      "correct": false,
+      "feedback": "That only checks your own piece of news; it doesn't say how much the full room weighs. To weigh the full room, you need to know how many inside judged for themselves."
+     }
+    ]
+   },
+   {
+    "stem": "A new noodle shop has a long line outside every day for a week, and office workers nearby have all queued there. On the eighth day, a local food blogger posts that the noodles are too soft and the broth is ordinary. The next day at lunch, only a few people are in line.",
+    "question": "What is the most reasonable explanation for the line collapsing in a day?",
+    "explain": "Most people in the long line queued because they saw others queuing; they didn't use their own judgment, and the whole line held only the first few people's news. A line like that has a thin base, and one new public, specific piece of news is weighty enough to outweigh it. Later people go by the post instead, and the line collapses. You don't need to assume the noodles got worse, or that everyone blindly trusts the blogger.",
+    "options": [
+     {
+      "text": "The blogger is famous, people are used to listening to authorities, and believe whatever he says.",
+      "correct": false,
+      "feedback": "Fame isn't the key. If the long line hadn't held only a few people's judgment to begin with, one post couldn't have toppled a week of queuing."
+     },
+     {
+      "text": "The line was mostly people queuing because others were, so it held little news, and one new public piece of news outweighed it.",
+      "correct": true,
+      "feedback": "Most people in line were following those ahead, so the line weighed only as much as the first few people's judgment, and one specific public review was enough to turn later people away."
+     },
+     {
+      "text": "Most people who queued already thought it wasn't good but were too embarrassed to say so, and the post said it for them.",
+      "correct": false,
+      "feedback": "That's disagreeing inside and staying quiet, which would need evidence that they were unhappy all along. The collapse in the line alone doesn't require assuming everyone was saying one thing and thinking another."
+     },
+     {
+      "text": "A week after opening, the noodles really did get worse.",
+      "correct": false,
+      "feedback": "Nothing suggests the quality changed. Same bowl of noodles, two very different lines: what changed was the news people could see."
+     }
+    ]
+   },
+   {
+    "stem": "At your company's project review meetings, six reviewers say \"approve\" or \"reject\" out loud, one after another in seating order. Going through a year of records, you find that 90% of projects ended six to zero, and whatever the first reviewer said, nearly everyone after followed.",
+    "question": "To make the review results more reliable, which change would help most?",
+    "explain": "Once the first and second reviewers speak, the later ones, even if they see things differently, sensibly assume the people ahead see more clearly, and follow. So the six votes hold only the first two people's judgment. Have each person write down a conclusion and reasons first, and make them public only once all are in: then everyone's news gets used, and six votes are six judgments.",
+    "options": [
+     {
+      "text": "Have the most senior reviewer speak first, to set the direction for discussion.",
+      "correct": false,
+      "feedback": "That would make things more one-sided. The more weight the first voice carries, the more the later ones set aside their views and follow."
+     },
+     {
+      "text": "Increase the reviewers from six to ten, so the result is more representative.",
+      "correct": false,
+      "feedback": "More people still follow. As long as views are stated in turn out loud, the four added reviewers will mostly echo those ahead, adding very little news."
+     },
+     {
+      "text": "Ban reviewers from talking privately before the meeting, but keep speaking in order.",
+      "correct": false,
+      "feedback": "Private talk isn't the problem. When views are stated in turn at the meeting, later reviewers still hear earlier conclusions and still follow."
+     },
+     {
+      "text": "Each reviewer first submits a conclusion and reasons; discussion opens once all are in.",
+      "correct": true,
+      "feedback": "When everyone writes theirs down first, no one sees anyone else's conclusion, each reviewer's judgment gets recorded, and six votes are six pieces of news."
+     }
+    ]
+   }
+  ]
+ }
+}

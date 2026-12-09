@@ -1,0 +1,180 @@
+{
+ "id": "quasi-experiments",
+ "name": "Natural Experiments and Quasi-Experiments",
+ "en": "自然实验与准实验",
+ "discipline": "math",
+ "one_line": "When you can't run a lottery, find something that split people into two groups by chance.",
+ "story": "New Jersey raises the minimum wage from 4.25 to 5.05 dollars an hour; Card and Krueger use fast-food shops across the river in Pennsylvania as the comparison, and the New Jersey side comes out about 2.8 workers per shop ahead",
+ "shallow": {
+  "scene": "On April 1, 1992, New Jersey raised its minimum wage from 4.25 to 5.05 dollars an hour. The textbook says that when labor gets more expensive, fast-food shops hire fewer people. But just counting staff in New Jersey before and after the raise tells you little, because the economy was warming or cooling over the same year and changing staff numbers too.\n\nThe economists David Card and Alan Krueger phoned 410 fast-food restaurants, places like Burger King and KFC, once before the raise and once after. Some were in New Jersey; the rest were in eastern Pennsylvania, across the Delaware River. Pennsylvania's minimum wage didn't change. Both sides sold the same burgers and lived through the same economy.\n\nThe New Jersey shops ended up with slightly more staff on average, while the Pennsylvania shops lost more than two people each. Subtract one change from the other, and the side that raised wages came out almost three workers ahead, the opposite of what the textbook predicted.",
+  "plain": "The supermarket downstairs moves its members' day from Wednesday to Saturday starting in March, and sure enough, Saturdays get busier. But the weather is warming up, and every supermarket is busier on weekends. The shop across the street didn't change its members' day, so you look at how much its Saturdays grew. Only the extra growth on top of that belongs to the members' day. When you can't assign people by lottery, you look for something that happened to split people into two groups that are alike in everything else, and use it to read cause and effect. That is a natural experiment, or quasi-experiment. There are three common ways to find one: compare before-and-after changes against a comparison group, compare people just on either side of a cutoff, or borrow an outside event that pushes people around the way a lottery would."
+ },
+ "deep": {
+  "mechanism": "### The comparison group draws \"what would have happened\" for you\n\nBefore the raise, New Jersey's fast-food shops averaged 20.4 full-time-equivalent workers; afterward, 21.0, up 0.6. Over the same period, the Pennsylvania shops went from 23.3 to 21.2, down 2.2. Without the raise, New Jersey should have lost 2.2 like Pennsylvania; instead it gained 0.6, so the side that raised wages came out about 2.8 workers ahead. Subtracting twice like this is called difference-in-differences. It rests on one assumption: without the raise, the two states would have risen and fallen together. What you can check is the years before, to see whether the two trends really ran parallel.\n\n### People on either side of a cutoff differ only by a little luck\n\nIsraeli schools divide classes by an old rule: once a grade has more than 40 pupils, it must be split. A grade of 40 is one class of 40; a grade of 41 becomes two classes of about twenty. Schools with 40 and 41 pupils have no reason to differ in family background or teachers, yet one has classes almost twice the size of the other. In 1999, Joshua Angrist and Victor Lavy compared test scores from 1991, and in fourth and fifth grade the side with smaller classes scored clearly higher. The danger for this method is people who can move to the other side of the line, so first check whether there is an odd pile-up of cases just around the cutoff.\n\n### A lottery-like push moves only some people\n\nIn the early 1970s, the United States set the order of the Vietnam War draft by birthdays drawn in a lottery. Men with low numbers were more likely to serve, but some failed the medical and never went, and some with high numbers volunteered. Suppose the low-number group had an enlistment rate 15 percentage points higher and earned 300 dollars a year less on average. Then 300 divided by 0.15 means each man the number pushed into the army lost 2,000 dollars a year. That figure belongs only to the men who served \"because their number came up early,\" and it also requires that the number affect earnings only through military service. Using this method in 1990, Angrist estimated that in the early 1980s white veterans earned about 15% less than men who hadn't served.",
+  "origin": "The math of instrumental variables first appeared in an appendix to a 1928 book on tariffs on animal and vegetable oils by the economist Philip Wright. In 1960 the psychologists Donald Thistlethwaite and Donald Campbell compared students who just made and just missed the score cutoff for a scholarship award, pioneering regression discontinuity; in 1963 Campbell and Julian Stanley set out these quasi-experimental designs systematically. Card and Krueger's 1994 minimum-wage study made difference-in-differences a standard tool, and in 2021 Card shared the Nobel Prize in economics with Angrist and Guido Imbens.",
+  "limits": "These methods read cause best when a policy lands in one place at one point in time and there are similar places nearby it didn't touch. If the authors can't say why the comparison group is comparable, the result is only a correlation. Even the fast-food study was argued over for years: other economists recomputed it from the shops' payroll records and found New Jersey's employment fell relative to Pennsylvania's; Card and Krueger checked again with government employment statistics and saw no fall. An effect found at a cutoff also applies only to people near the cutoff: what you learn comparing schools of 40 and 41 pupils doesn't carry over to a village school of 15."
+ },
+ "later": {
+  "born": 1928,
+  "status": "refined",
+  "now": "When you can't run a lottery, this is the main way to read cause and effect from data. Every conclusion rests on an assumption you can't see, so first ask why the comparison group is comparable, then see whether the authors tested that assumption.",
+  "steps": [
+   {
+    "year": 1995,
+    "who": "Bound, Jaeger, Baker",
+    "text": "In 1991 Angrist and Krueger used quarter of birth as the push to estimate how much more a year of school earns. Bound and colleagues swapped quarter of birth for fake numbers generated at random, and the estimates came out nearly the same as with the real ones. When the push is only loosely tied to years of schooling, the estimate gets pulled back toward the old bias of ordinary regression, and nothing on the surface shows it. Since then, anyone using instrumental variables is expected first to report how strong the push is.",
+    "src": "Bound, Jaeger & Baker 1995, Journal of the American Statistical Association 90(430):443–450"
+   },
+   {
+    "year": 2019,
+    "who": "Angrist, Lavy and colleagues",
+    "text": "They redid the 40-pupil split with a large Israeli sample from 2002 to 2011, and the effect of class size on scores was gone. In the new data, enrollment counts near the split cutoff showed signs of being adjusted by hand; working out enrollment from pupils' birthdays to get around that, the result was still zero. The same cutoff can show an effect in one era and none in another.",
+    "src": "Angrist, Lavy, Leder-Luis & Shany 2019, American Economic Review: Insights 1(3):309–324"
+   },
+   {
+    "year": 2020,
+    "who": "Brodeur and colleagues",
+    "text": "They gathered more than 21,000 test results from 25 leading economics journals and looked at whether results bunched up just on the side of being statistically significant. Papers using instrumental variables had the worst problem, difference-in-differences came next, and randomized experiments and regression discontinuity were much milder. Designs that all go by \"quasi-experiment\" leave authors very different room to pick their results.",
+    "src": "Brodeur, Cook & Heyes 2020, American Economic Review 110(11):3634–3660"
+   },
+   {
+    "year": 2021,
+    "who": "Goodman-Bacon",
+    "text": "Policies often roll out in batches, with places starting at different times. He proved that the difference-in-differences regression commonly used here is really a weighted average of every pairwise comparison, and some of those use places already affected by the policy as the comparison. When the effect changes over time, the estimate is biased and can even flip sign. Since then, studies of batch rollouts have switched to newer estimators that compare batch by batch.",
+    "src": "Goodman-Bacon 2021, Journal of Econometrics 225(2):254–277"
+   }
+  ]
+ },
+ "use": {
+  "uses": [
+   {
+    "use": "reason",
+    "text": "When you read a claim like \"this policy raised employment by 3%,\" first find out who the comparison group is and why it is comparable: the state next door, people just under a cutoff, or people who lost a lottery. A claim with no comparison group you can name is only a before-and-after correlation."
+   },
+   {
+    "use": "design",
+    "text": "If you run a department rolling out a new system, launch it in batches: try it in half the stores for three months while the other half carry on, then compare the before-and-after changes. Set the order by lottery or by store number, and don't let the keenest managers pick first."
+   }
+  ],
+  "examples": [
+   {
+    "field": "Medicine",
+    "title": "Children born in the Hunger Winter",
+    "text": "From the autumn of 1944 until the German surrender in May 1945, the cities of the western Netherlands went through a famine that started and ended abruptly. Which stage of pregnancy a child was at when the famine hit depended on the month it was conceived, which no one could choose. In 1976, researchers went through the military medical exams of about 300,000 19-year-old men, and those who went hungry in early pregnancy had a clearly higher rate of obesity. A 2021 reanalysis of more than 370,000 records found that men exposed to hunger in early pregnancy had about a 30% higher risk of being overweight at 19, and the extra risk showed up only among sons of manual workers in the big western cities."
+   },
+   {
+    "field": "Law",
+    "title": "Which judge you get",
+    "text": "Some American courts assign bail hearings by a rotating schedule, so which judge a defendant gets is close to luck, and judges vary in how strict they are. Will Dobbie, Jacob Goldin and Crystal Yang used the judge's strictness as the push, comparing defendants who drew strict judges with those who drew lenient ones. They found that being held before trial clearly raises the chance of being convicted, mostly because more people plead guilty, and that those who were held were later less likely to have a job in the formal economy."
+   },
+   {
+    "field": "Business",
+    "title": "Just missing gold status",
+    "text": "You run the loyalty program for a coffee chain. Spend 1,000 yuan in a year and you're upgraded to a gold card, which gives one free cup a month. You want to know how many extra visits the gold card brings. Comparing all gold members with regular members won't work: people who spend more already come more often. So you look only at people who spent between 950 and 1,050 yuan last year, where the two sides probably differ by a few coffees bought for friends. You also check just below the cutoff and find an unusual number of people around 990 yuan; some topped up their spending at year's end, so you set them aside."
+   }
+  ],
+  "ask": [
+   "This group is being used as the comparison. Why should they have moved the same way as the other group?",
+   "Is there a line, a lottery or an accident that happened to put similar people on two sides?",
+   "Can people who get sorted to one side move themselves to the other?",
+   "Which people does the measured effect belong to?"
+  ],
+  "with": [
+   {
+    "id": "correlation-causation",
+    "sees": "Correlation isn't causation tells you that two things showing up together isn't enough, and that you need a lottery to spread other causes evenly. Natural experiments answer what to do when you can't run one: find the lottery the world already ran for you. The first is the alarm; the second is the map to a remedy. And every assumption the remedy rests on has to be checked again with the first one's eyes."
+   },
+   {
+    "id": "regression-to-mean",
+    "sees": "A city brings in a new policy in its worst year for crime, and crime falls the next year; part of that is just a bad year passing. That part is regression to the mean. Difference-in-differences uses other cities over the same period as the comparison, but if those cities didn't have the same bad year, the fall gets credited to the policy. So choose comparison cities that started from an equally bad place."
+   },
+   {
+    "id": "linear-regression",
+    "sees": "Linear regression puts every factor you can think of into the equation and reads the difference between people who match on all of them; whatever you left out still seeps into the result. A natural experiment doesn't rely on including everything. It relies on finding a split that has nothing to do with what you left out. The two are often used together: difference-in-differences and instrumental variables are both computed as a regression."
+   }
+  ],
+  "questions": [
+   {
+    "stem": "Province A made public high school free starting in 2024; neighboring Province B didn't. Researchers compare high school enrollment in both provinces in 2023 and 2025: A rose 6 percentage points, B rose 2, so they say free tuition added 4 points to enrollment.",
+    "question": "Which of these findings would most undermine that conclusion?",
+    "explain": "The researchers use B's rise as A's \"how much it would have risen without free tuition.\" That step requires the two provinces to move the same way without the policy. If A had been rising 2 points a year faster than B for years before, then half of those 4 points is its existing momentum, and the credit given to free tuition is too high. The provinces starting at different levels, or B rising too, doesn't matter, because subtracting looks only at the changes.",
+    "options": [
+     {
+      "text": "Province A's enrollment has always been about ten points below B's.",
+      "correct": false,
+      "feedback": "The starting level doesn't matter. The comparison is how much each province rose, not which one is higher; the gap in starting points drops out when you subtract."
+     },
+     {
+      "text": "Province B didn't make school free, and its enrollment still rose 2 points.",
+      "correct": false,
+      "feedback": "B's rise is exactly the part to subtract. It stands for the rise from the wider environment, and the method already took it out of A's rise."
+     },
+     {
+      "text": "In the three years before free tuition, A rose about 2 points a year more than B.",
+      "correct": true,
+      "feedback": "That means the provinces weren't moving together to begin with. A had its own momentum of 2 extra points a year, so part of the 4 points didn't come from free tuition."
+     },
+     {
+      "text": "Province A has twice B's population and far more schools.",
+      "correct": false,
+      "feedback": "Province size doesn't affect the comparison. Enrollment is already a share of the population, so as long as the two were moving together, different sizes still compare fine."
+     }
+    ]
+   },
+   {
+    "stem": "A university gives a first-class scholarship to new students who score 600 or more on the entrance exam. Researchers want to know how the scholarship affects grades at graduation four years later. They compare only students who scored 595 to 599 with those who scored 600 to 604, and find the scholarship side graduated with better grades. After scores are released, candidates can ask for their papers to be rechecked.",
+    "question": "Which of these findings should worry the researchers most about this comparison?",
+    "explain": "Comparing only people on either side of the cutoff relies on a student with 598 and one with 601 differing by a little luck. But candidates can ask for a recheck, so those who want the scholarship most and push hardest may get 598 moved to 600. If there are suddenly many more people just above the line than just below it, someone has moved across, and the group above the line now has extra go-getters. The difference in grades can't all be put down to the scholarship.",
+    "options": [
+     {
+      "text": "Students scoring above 600 come from much better-off families on average than those scoring 500.",
+      "correct": false,
+      "feedback": "This doesn't bear on the comparison. The study compares only people near the cutoff; the family background of students far from the line doesn't enter it."
+     },
+     {
+      "text": "There are twice as many candidates just above the cutoff as just below it.",
+      "correct": true,
+      "feedback": "Scores should be spread smoothly. A sudden doubling just above the line means some people used rechecks to get across, so the two sides no longer differ only by luck."
+     },
+     {
+      "text": "The result only speaks to students near the cutoff, not to those scoring 650.",
+      "correct": false,
+      "feedback": "That's about how far the result reaches, not an error in the comparison. An effect found near the line only ever applies near the line, and it is still trustworthy."
+     },
+     {
+      "text": "The first-class scholarship is only a few thousand yuan a year, far less than tuition.",
+      "correct": false,
+      "feedback": "A small amount would only make the effect smaller; it doesn't bias the comparison. Whether the two sides are comparable has nothing to do with how much the scholarship pays."
+     }
+    ]
+   },
+   {
+    "stem": "A researcher wants to estimate how much more people earn for a few more years of school. He can't force people to go to school, so he borrows something that happened by chance: people who grew up near a university are more likely to go to one. He uses \"distance from home to the nearest university\" as the push, and finds that going to university raises income quite a lot.",
+    "question": "Which of these, if true, would most directly make this estimate wrong?",
+    "explain": "The method requires distance to affect income only through one path: whether you go to university. But people who live near a university are mostly in cities, and city jobs pay more anyway. So even without university, the people living nearby earn more, and that difference gets counted as the payoff from university. Plenty of nearby people not going, or the effect applying only to those the distance pushed, wouldn't make the estimate wrong.",
+    "options": [
+     {
+      "text": "Many people who live near a university still don't go to one.",
+      "correct": false,
+      "feedback": "The push doesn't need everyone to follow it. As long as distance changes the share who go, you can work from that difference, and those who didn't go are already counted in the share."
+     },
+     {
+      "text": "The estimated effect applies only to people who went because they lived nearby.",
+      "correct": false,
+      "feedback": "That's how to read the result, not a miscalculation. The effect always belongs to the people the distance pushed; for people who would go no matter what, it may differ."
+     },
+     {
+      "text": "People near a university mostly live in cities, where jobs pay more anyway.",
+      "correct": true,
+      "feedback": "Distance gets to income without going through university: city people earn more even without it, and that difference is wrongly booked as the payoff from university."
+     },
+     {
+      "text": "Universities aren't spread evenly; some provinces have many and others few.",
+      "correct": false,
+      "feedback": "Uneven spread is exactly why this push works. Distances vary from place to place, which splits people into two groups; the only question is whether distance affects income by some other path."
+     }
+    ]
+   }
+  ]
+ }
+}
