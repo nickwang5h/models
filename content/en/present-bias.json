@@ -14,6 +14,37 @@
   "origin": "In 1955 Robert Strotz analyzed why people overturn their own earlier plans. In 1968 Edmund Phelps and Robert Pollak wrote down the form \"anything not today gets one more discount.\" In 1975 George Ainslie pointed out that value falls with waiting along a hyperbola: fast at first, then slowly. In Richard Thaler's 1981 questionnaire, counted per stretch of waiting, the longer people had to wait, the less compensation they asked for. In 1997 David Laibson used this form to explain saving.",
   "limits": "Present bias explains best the small things that only pay off after a while and that you can back out of at any time: saving, exercise, filing taxes. When all the options are in the future and none falls on today, it doesn't predict a flip. Not every change of mind is present bias, either. If prices change or an emergency comes up at home, changing the plan is a response to a new situation; it's present bias only when nothing at all has changed and you back out just as the moment arrives."
  },
+ "later": {
+  "born": 1955,
+  "status": "refined",
+  "now": "Pain and pleasure right in front of you get blown up. This is clearest for tasks that take effort. When measured with money the bias is small, and studies disagree widely. People who cannot see that they will change their minds put things off the longest.",
+  "steps": [
+   {
+    "year": 1999,
+    "who": "O'Donoghue and Rabin",
+    "text": "They split people into two kinds: naive people think their future selves will keep their promises, and sophisticated people know they will change their minds. For things where the pain comes first and the reward later, naive people put them off again and again, and a small bias can cause a large loss. For things where the reward comes first and the pain later, people start too early, and knowing they will change their minds makes them rush in even earlier. The same bias has different results depending on whether the pain or the pleasure comes first, and on whether people see themselves clearly.",
+    "src": "O'Donoghue & Rabin 1999, American Economic Review 89(1):103–124"
+   },
+   {
+    "year": 2012,
+    "who": "Andreoni and Sprenger",
+    "text": "They let people split a sum of money freely between two dates. This allows them to estimate both how impatient people are and how much they dislike having more at one date and less at the other. The discounting they measured was reasonable and consistent over time, with no present bias. Part of the very high impatience measured with money in earlier work came from the assumption that every dollar is worth the same.",
+    "src": "Andreoni & Sprenger 2012, American Economic Review 102(7):3333–3356"
+   },
+   {
+    "year": 2015,
+    "who": "Augenblick, Niederle and Sprenger",
+    "text": "They followed the same people over time, having them split money and also schedule how many dull tasks to do. With money they almost never changed their minds, but when scheduling tasks they clearly pushed today's work later, and the more they did so, the more willing they were to sign a deal in advance that locked in their workload. In this study present bias was much clearer for work than for money.",
+    "src": "Augenblick, Niederle & Sprenger 2015, Quarterly Journal of Economics 130(3):1067–1115"
+   },
+   {
+    "year": 2021,
+    "who": "Imai, Rutter and Camerer",
+    "text": "They pooled 220 estimates from 28 articles that used the money-splitting method. On average people do lean toward the present, but the studies differ a lot, and published results lean slightly toward exaggerating the bias. Whether the reward was money or something else was the main source of the differences, though this difference weakened once that selective publication was removed.",
+    "src": "Imai, Rutter & Camerer 2021, Economic Journal 131(636):1788–1814"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

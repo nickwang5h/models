@@ -14,6 +14,37 @@
   "origin": "Fritz Heider discussed how people explain behavior systematically in 1958. Jones and Harris ran the Castro essay experiment in 1967. Ross named the \"fundamental attribution error\" in 1977 and published the quiz experiment the same year. Hanlon's razor is a saying; it appeared in 1980 in *Murphy's Law Book Two*, compiled by Bloch. Blaming circumstances more when looking at yourself and character more when looking at others is called the actor–observer asymmetry; Malle's 2006 meta-analysis found no evidence that it holds generally and steadily.",
   "limits": "When someone else assigned the roles and tasks, the situation most needs to be counted first. When there is evidence of falsified records, clear threats or deliberate concealment, judge it as malice on that evidence, and don't go on inventing mistakes for the other person. Another way to overdo it is to demand that anyone who had a difficulty be let off: finding out the causes and holding people responsible can be done at the same time."
  },
+ "later": {
+  "born": 1977,
+  "status": "refined",
+  "now": "Checking the situation first when you see someone slip up still holds. The most solid bias is this: even when you know the person had no choice, you still read their character from what they said and did. It gets stronger when people are busy, and it appears in every country, though to different degrees.",
+  "steps": [
+   {
+    "year": 1988,
+    "who": "Gilbert and others",
+    "text": "Gilbert and others had people watch someone who looked nervous in a tense setting, or listen to someone reading a political speech they had been assigned to write. People who watched with full attention took the situation into account. People doing a second, mentally demanding task at the same time did not, and took the behavior as the person's character. Judging a person by their behavior is almost automatic, but correcting for the situation takes extra effort.",
+    "src": "Gilbert, Pelham & Krull 1988, Journal of Personality and Social Psychology 54(5):733–740"
+   },
+   {
+    "year": 1995,
+    "who": "Gilbert and Malone",
+    "text": "The two authors reviewed the bias in a systematic way and called it the correspondence bias: even when the situation fully explains the behavior, people still infer a stable character from it. They listed four sources: not seeing the situation, underestimating how much it matters, seeing the behavior as more extreme than it really is, and correcting too little afterward. The thing to guard against is the step of inferring character from a single act, not every explanation based on character.",
+    "src": "Gilbert & Malone 1995, Psychological Bulletin 117(1):21–38"
+   },
+   {
+    "year": 1999,
+    "who": "Choi, Nisbett and Norenzayan",
+    "text": "They pooled cross-cultural studies. East Asians also explain behavior by character, but they believe more in the force of the situation. When a constraint in the situation is plain to see, East Asians make this error less often than Westerners. How strong the bias is depends on culture.",
+    "src": "Choi, Nisbett & Norenzayan 1999, Psychological Bulletin 125(1):47–63"
+   },
+   {
+    "year": 2018,
+    "who": "Klein and others",
+    "text": "The large replication project Many Labs 2 repeated Miyamoto and Kitayama's 2002 experiment in dozens of countries and regions. 7,197 people read an essay on the death penalty whose position had been assigned to the writer, then guessed the writer's real attitude. Every sample guessed in line with the essay's position, and Western and non-Western samples showed equally strong bias. Miyamoto and Kitayama used the same data to compare only the U.S. and Japan. The bias was significantly larger for Americans (1,586 people) than for Japanese (75 people), so splitting the world into East and West hides differences between countries.",
+    "src": "Klein et al. 2018, Advances in Methods and Practices in Psychological Science 1(4):443–490; Miyamoto & Kitayama 2018, Advances in Methods and Practices in Psychological Science 1(4):497–498"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

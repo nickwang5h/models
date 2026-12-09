@@ -14,6 +14,37 @@
   "origin": "In that 1983 paper, Tversky and Kahneman tested this effect systematically, and the Linda problem is the best known of their questions. Their explanation was the representativeness heuristic: people judge by how much something looks like the type, not by probability. Later researchers pointed out that the word \"probable\" is easily read to mean something else. When the question was reworded to ask people to count heads, far fewer people got it wrong. Still, across many different wordings, the error keeps showing up.",
   "limits": "This idea gives the cleanest answer when one statement sits inside the other, like \"late\" and \"late because of traffic\": the second can't be more likely than the first. For two things that don't contain each other, like \"interest rates are cut next year\" and \"house prices rise next year,\" it can't tell you which is more likely. It also has nothing against specific guesses. When you're tracking down a fault, a specific guess like \"the migration script locked the table\" is easy to check and easy to rule out, so you can check it first. You just can't give it a higher chance because it is specific."
  },
+ "later": {
+  "born": 1983,
+  "status": "refined",
+  "now": "Adding a condition can only lower the probability, never raise it, and that rule does not change. People do make this mistake, and they still make it when it is turned into a bet, but they make it less when there is prize money or when several people talk it over.",
+  "steps": [
+   {
+    "year": 1999,
+    "who": "Hertwig and Gigerenzer",
+    "text": "They argued that in the Linda problem many people read \"probable\" as \"makes sense\" or \"sounds like her,\" and answering that way is not a reasoning error. They built scenarios that people read in the mathematical sense, and more people followed the rule. In their view, asking people to count heads works because \"how many\" leaves only the mathematical reading.",
+    "src": "Hertwig & Gigerenzer 1999, Journal of Behavioral Decision Making 12(4):275–305"
+   },
+   {
+    "year": 2001,
+    "who": "Mellers, Hertwig and Kahneman",
+    "text": "Hertwig and Kahneman disagreed, so they agreed on an experiment beforehand and asked Mellers to referee. The count-heads question by itself did not remove the error with any wording. The error went away only when, on top of it, the other questions between the two statements were removed and a wording was used that could not be read as \"or.\" The two still explain the result differently.",
+    "src": "Mellers, Hertwig & Kahneman 2001, Psychological Science 12(4):269–275"
+   },
+   {
+    "year": 2002,
+    "who": "Sides and others",
+    "text": "Sides and others turned the question into a bet and wrote the sentences so they could only be read as two things both being true. As many people bet on the side with more details as when they were asked about \"probability.\" Blaming the word \"probable\" for being ambiguous cannot explain everything.",
+    "src": "Sides, Osherson, Bonini & Viale 2002, Memory & Cognition 30(2):191–198"
+   },
+   {
+    "year": 2010,
+    "who": "Charness, Karni and Levin",
+    "text": "They repeated the problems from Tversky and Kahneman and offered a small prize, and the share making the error was clearly lower than in the original reports. When people answered in consultation with others, the share fell further, especially when going from groups of two to groups of three. Where there is money to be won and people to talk to, the error is not as common as in questionnaires.",
+    "src": "Charness, Karni & Levin 2010, Games and Economic Behavior 68(2):551–556"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

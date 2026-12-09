@@ -14,6 +14,37 @@
   "origin": "In 1988 Jonathan Baron and John Hershey published \"Outcome Bias in Decision Evaluation.\" They asked people to rate decisions others had made, including medical decisions. The information available beforehand was written exactly the same; only the outcome was changed. With a good outcome the decision got a higher score; with a bad outcome, a lower one.",
   "limits": "This model works best when the information and options from before the decision can still be looked up: reviews after the fact, handing out bonuses and assigning blame are all such cases. When the same person has used the same method dozens of times, the record of outcomes becomes evidence of whether the method is good; it's drawing a conclusion from only one or two outcomes that is the bias. If the information wasn't available to anyone at the time and can't be pieced together afterward, all you can do is accept that it was bad luck. But \"bad luck\" is not a shield either: anything that could have been checked at the time and wasn't still counts against the quality of the decision."
  },
+ "later": {
+  "born": 1988,
+  "status": "holds",
+  "now": "The same decision gets praised when it turns out well and blamed when it turns out badly. Large replications and real decisions in professional sports teams both confirm it. When judging a decision, cover the outcome first and look only at what was known at the time.",
+  "steps": [
+   {
+    "year": 2015,
+    "who": "Lefgren, Platt and Price",
+    "text": "They studied coaches in professional basketball in the U.S. After losing by a few points, coaches changed their strategy clearly more often than after winning by a few points. A win or loss by one or two points says nothing about how strong a team is, yet coaches still adjusted by the result, even when the loss was expected or came from things the team could not control.",
+    "src": "Lefgren, Platt & Price 2015, Management Science 61(5):1121–1136"
+   },
+   {
+    "year": 2019,
+    "who": "Gauriot and Page",
+    "text": "They picked shots in soccer that hit the post and compared them with shots from nearby positions that went in, where whether the ball went in comes down almost entirely to luck. Players who scored got better ratings after the match, and better treatment from the head coach, than players whose shots hit the post. Success that came from luck was rewarded as if it were skill.",
+    "src": "Gauriot & Page 2019, Review of Economics and Statistics 101(4):658–666"
+   },
+   {
+    "year": 2023,
+    "who": "Aiyer and others",
+    "text": "Aiyer and others preregistered their plan and repeated Baron and Hershey's first experiment with 692 people, against 20 in the original. With each person seeing only one kind of outcome, decisions with a good outcome were still rated higher, with an effect size of about 0.8 to 1.1 standard deviations. Even people who said that decisions should not be judged by outcomes were affected all the same.",
+    "src": "Aiyer et al. 2023, International Review of Social Psychology 36(1):12"
+   },
+   {
+    "year": 2023,
+    "who": "Meier, Flepp and Franck",
+    "text": "They looked at whether coaches changed their starting lineups. They reproduced the result of Lefgren and others in U.S. professional basketball, and found the same pattern in women's professional basketball, college basketball and American football leagues. In some leagues the bias has weakened over the years.",
+    "src": "Meier, Flepp & Franck 2023, Journal of Economic Psychology 99:102664"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

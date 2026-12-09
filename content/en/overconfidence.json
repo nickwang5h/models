@@ -14,6 +14,37 @@
   "origin": "In 1977, Fischhoff, Slovic and Lichtenstein used general-knowledge questions to test how accurate people are when they are extremely sure, and found that the subjects' confidence was higher than their accuracy. Svenson's 1981 driving survey carried the same effect into an everyday skill. A study Alpert and Raiffa published in 1982 showed that the high-confidence ranges people give miss too many of the true answers.",
   "limits": "Weather forecasters give a chance of rain every day and can check it the next day. With long practice, on the days they say 70%, it rains on roughly 70% of them, so their confidence lives up to their results. With very easy questions it goes the other way: people tend to state too little confidence. How certain someone looks to your face says nothing; to judge whether confidence is excessive, you have to check a batch of confidence ratings written down beforehand against the results. Pinning the label \"overconfident\" on people who disagree with you doesn't hold up either: whether their confidence lives up to their record also has to be counted before you know."
  },
+ "later": {
+  "born": 1977,
+  "status": "refined",
+  "now": "When you give a range, discount your confidence most. Ranges people call 80 to 90 percent sure often catch the truth only 30 to 60 percent of the time. Random two-choice questions show much less bias, and whether people think they beat others or fall short flips with how hard the task is.",
+  "steps": [
+   {
+    "year": 1991,
+    "who": "Gigerenzer and others",
+    "text": "Gigerenzer and others used two sets of questions. On the hand-picked general-knowledge questions of the early studies, students were on average 67% sure but right only 53% of the time. On pairs of cities drawn at random from West German cities with over 100,000 people, asking which was bigger, they were 71% sure and right 72% of the time, so the overconfidence disappeared on this set. After the hand-picked set of 50 questions, students estimated how many they had gotten right and were off by only about one question on average. So the confidence they reported question by question ran high, yet their estimate of the total was quite accurate.",
+    "src": "Gigerenzer, Hoffrage & Kleinbölting 1991, Psychological Review 98(4):506–528"
+   },
+   {
+    "year": 2000,
+    "who": "Juslin and others",
+    "text": "Juslin and others pooled the studies of two-choice general-knowledge questions and compared randomly drawn questions with questions people had picked. After removing biases that come from the method, such as the confidence scale hitting its ceiling, the pattern that overconfidence grows as questions get harder almost vanished. Nor was there any sign of a stable habit of reporting too high in people's judgment. A good part of the overconfidence seen in two-choice questions is made by the way it is measured.",
+    "src": "Juslin, Winman & Olsson 2000, Psychological Review 107(2):384–396"
+   },
+   {
+    "year": 2008,
+    "who": "Moore and Healy",
+    "text": "Moore and Healy split overconfidence into three kinds: overestimating your own performance, overestimating how you rank against others, and giving ranges that are too narrow. The first two flip with how hard the task is. On hard tasks people overestimate their performance but think they are worse than others, and on easy tasks it goes the other way. Too-narrow ranges are the most stubborn kind, so you have to say which kind of overconfidence you mean.",
+    "src": "Moore & Healy 2008, Psychological Review 115(2):502–517"
+   },
+   {
+    "year": 2013,
+    "who": "Ben-David, Graham and Harvey",
+    "text": "They used more than 13,000 forecasts of stock market returns made by U.S. company executives over ten years, and looked at the ranges the executives said they were 80% sure of. Actual returns fell inside the range only 36% of the time. Executives who gave narrow ranges for the stock market did the same for their own companies, and those companies invested more and borrowed more.",
+    "src": "Ben-David, Graham & Harvey 2013, Quarterly Journal of Economics 128(4):1547–1584"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

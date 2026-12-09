@@ -14,6 +14,31 @@
   "origin": "In 1988 Samuelson and Zeckhauser published \"Status Quo Bias in Decision Making,\" using experiments and records of real-world choices to study why people stick with the way things are. Johnson and Goldstein's 2003 paper reported effective consent rates, that is, the share of people the system counts as agreeing, not the share who in the end actually donate organs. Nor does the whole gap between Germany and Austria come from the default; the two countries differ in other rules too. The online experiment split people at random into two groups that differed only in the default, which is why that 40-point gap can be put down to the default alone.",
   "limits": "Defaults work best on matters where people have no clear preference and changing is a hassle, such as tick boxes on forms and the starting settings of a new account. People with a clear preference don't go along with them. And when changing really costs more than it gains, staying put is also a choice made with the sums done. Preselecting a paid extra, like the ringback tone at the start, so that people who don't notice pay for nothing, turns the default into a trap."
  },
+ "later": {
+  "born": 1988,
+  "status": "refined",
+  "now": "Defaults really do change what people choose, and they are among the strongest of all nudges, but the effect runs anywhere from zero to tens of percentage points. For national policies and real behavior, it is often smaller than in experiments.",
+  "steps": [
+   {
+    "year": 2014,
+    "who": "Shepherd and others",
+    "text": "Shepherd and others compared organ donation in 48 countries from 2000 to 2012, after adjusting for other differences between countries. Countries where people are donors by default had about 14 deceased donors per million people, against about 10 where people must register to consent. Living donation went the other way, about 5.5 against 9.4. Defaults did raise the number of organs donated, but nowhere near as much as the 12% against 99.98% on the registration forms.",
+    "src": "Shepherd, O'Carroll & Ferguson 2014, BMC Medicine 12:131"
+   },
+   {
+    "year": 2019,
+    "who": "Jachimowicz and others",
+    "text": "Jachimowicz and others pooled the data from 58 default studies, over 70,000 people in all. In the studies where people either choose an option or don't, a default raised the share choosing it by about 27 percentage points on average. The studies differed a lot, though: some found no effect, and two backfired. A default works best when people see it as the designer's recommendation, or as something they already have.",
+    "src": "Jachimowicz, Duncan, Weber & Johnson 2019, Behavioural Public Policy 3(2):159–186"
+   },
+   {
+    "year": 2022,
+    "who": "Mertens and others, Maier and others",
+    "text": "Mertens and others pooled more than 200 nudge studies. The kind that changes how the options are set up had the biggest effect, and defaults belong to that kind. Maier and others took the same data and removed publication bias, the inflation that comes from studies with no effect being hard to publish. The average effect of all nudges fell from about 0.43 standard deviations to 0.04. For the choice-structure kind it fell from 0.58 to 0.12, and whether it has any effect is unclear. Defaults on their own were not recalculated.",
+    "src": "Mertens et al. 2022, PNAS 119(1):e2107346118; Maier et al. 2022, PNAS 119(31):e2200300119"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

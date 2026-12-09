@@ -14,6 +14,12 @@
   "origin": "Taleb discussed the term at length and made it popular in *The Black Swan* in 2007. Psychology has a classic related experiment: in 1944 Heider and Simmel had people watch triangles and a circle moving around, and the viewers told stories of chasing, bullying and running away. The shapes were only moving; the characters and motives were all added by the people watching.",
   "limits": "The narrative fallacy is most useful as a warning when you hear someone explain why a company or an industry rose or fell. If a chain of cause and effect is backed by records, comparisons or repeated observation, it isn't the narrative fallacy however smoothly it's told. On the other hand, deciding that a moving story must be made up just because it's moving is as wrong as believing it too easily."
  },
+ "later": {
+  "born": 2007,
+  "status": "holds",
+  "now": "A story that runs smoothly only shows that it is easy to remember and tell. When you hear a nice story of rise and fall, first ask whether records and comparisons back it up, then ask what it predicts for the next time.",
+  "steps": []
+ },
  "use": {
   "uses": [
    {

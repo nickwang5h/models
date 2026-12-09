@@ -14,6 +14,37 @@
   "origin": "The contrast effect comes from psychophysics and experimental psychology, and no one is credited with first proposing it. In 1839 Michel Eugène Chevreul gave a systematic account of how neighboring colors change how each other looks. In 1964 Harry Helson's adaptation-level theory explained how past experience becomes the reference for judgment. The study of judging looks that Douglas Kenrick and Sara Gutierres published in 1980 is a classic piece of evidence in social judgment. Whether or not to watch the show in the dorm was the students' own choice, so later experiments with random assignment were run as well, and they got similar results.",
   "limits": "When you're comparing relative standing, the competitors are the right ruler: to pick the fastest runner in a race, you should compare against the others in it. To pick someone who can deliver on schedule, the ruler is what the delivery requires: beating the other candidates is no use; they have to meet the requirement. When the foil is seen as \"something else,\" the gap gets pulled wider; when it is seen as \"one of the same group,\" judgments get pulled closer instead, which is called assimilation. For example, when a school produces a famous graduate whom everyone knows, people think more highly of the whole school."
  },
+ "later": {
+  "born": 1839,
+  "status": "refined",
+  "now": "The better the one before, the worse the one in front of you looks. This has been measured in interviews, dating and the stock market, and it is large enough to change who is admitted and what prices are. When the comparison is counted as the same kind of thing, the judgment sometimes moves toward it instead.",
+  "steps": [
+   {
+    "year": 1992,
+    "who": "Schwarz and Bless",
+    "text": "They first had some people recall politicians caught in scandals, then asked them to rate politicians. When asked whether \"politicians in general\" were trustworthy, the scandal politicians were counted in that group, and the ratings dropped. When asked about three specific politicians, the scandal politicians became the yardstick, and the three looked more trustworthy. In their inclusion/exclusion model, the same comparison point produces assimilation when it is counted in and contrast when it is used as a standard, and the direction depends on how people classify it.",
+    "src": "Schwarz & Bless 1992, Personality and Social Psychology Bulletin 18(5):574–579"
+   },
+   {
+    "year": 2014,
+    "who": "Bhargava and Fisman",
+    "text": "They analyzed records of speed dating. The better looking the previous partner, the lower the chance the next one got a \"want to see again.\" The effect came only from the last few people just met, was caused almost entirely by men's ratings, and weakened somewhat with more dating experience. The contrast effect leaves the lab and changes real choices.",
+    "src": "Bhargava & Fisman 2014, Review of Economics and Statistics 96(3):444–457"
+   },
+   {
+    "year": 2018,
+    "who": "Hartzmark and Shue",
+    "text": "Hartzmark and Shue found that when another company's results announced the day before far beat expectations, today's results look ordinary and the stock price reacts less. When the other company disappointed the day before, today's look bright. In a stock market with active trading and experienced participants, prices are still thrown off by the previous piece of news.",
+    "src": "Hartzmark & Shue 2018, Journal of Finance 73(4):1567–1613"
+   },
+   {
+    "year": 2025,
+    "who": "Radbruch and Schiprowski",
+    "text": "They used large-scale data from admission and hiring interviews, where candidates were assigned to interviewers and time slots almost at random. The stronger the other people the same interviewer had interviewed, the lower the score of the person in front of them, with the previous candidate having the largest effect. The scores an interviewer gave to two consecutive candidates were negatively correlated by up to 40%, enough to change the final admission decision.",
+    "src": "Radbruch & Schiprowski 2025, Review of Economic Studies 92(2):1226–1256"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

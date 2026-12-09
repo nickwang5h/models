@@ -14,6 +14,37 @@
   "origin": "Self-serving bias is a finding that took shape gradually in research on how people explain causes; no single person is credited with it. In 1975 Miller and Ross reviewed the evidence and discussed whether the bias comes from protecting self-esteem or from the way people process information. In 2004 Mezulis and colleagues pooled 266 studies and found that overall the bias really does exist, and that its strength varies with culture and state of mind.",
   "limits": "When an outside cause has an independent record you can check, putting the cause outside is correct: for example, if a power cut stopped work, the grid has records you can check against. Using this model to push a coworker to \"look at yourself first\" just turns the bias around, and still doesn't check the records."
  },
+ "later": {
+  "born": 1975,
+  "status": "refined",
+  "now": "Taking credit for success and pushing blame for failure onto outside causes is a very large bias in Western samples, and it is clearer when the failure hurts your pride. In East Asian samples it is much smaller, and in depressed people it is very small.",
+  "steps": [
+   {
+    "year": 1999,
+    "who": "Campbell and Sedikides",
+    "text": "The two authors pooled experiments on the self-serving bias and listed 14 conditions that make it larger or smaller, such as whether the task matters, whether self-esteem is high or low, and whether people chose the task themselves. These conditions can be summed up in one rule: the more threatened people feel, the larger the bias.",
+    "src": "Campbell & Sedikides 1999, Review of General Psychology 3(1):23–43"
+   },
+   {
+    "year": 2002,
+    "who": "Duval and Silvia",
+    "text": "Taking credit for success is seen almost everywhere, but studies disagree on where failure gets pushed. Duval and Silvia found that when people are focused on themselves, they take the blame for a failure if they feel they can still improve, and push it outward only if they feel they cannot change. Pushing failure outward is sometimes a judgment that trying again would not help.",
+    "src": "Duval & Silvia 2002, Journal of Personality and Social Psychology 82(1):49–61"
+   },
+   {
+    "year": 2004,
+    "who": "Mezulis and others",
+    "text": "In the pooling by Mezulis and others, the bias averaged about 0.96 standard deviations and appeared in almost every sample, a very large effect. It was about 1.05 in U.S. samples and only 0.30 in Asian samples. It was only 0.21 in depressed people, and largest in children and older adults. The size of the bias changes with culture, age and state of mind.",
+    "src": "Mezulis, Abramson, Hyde & Hankin 2004, Psychological Bulletin 130(5):711–747"
+   },
+   {
+    "year": 2007,
+    "who": "Heine and Hamamura",
+    "text": "Heine and Hamamura pooled 91 East-West comparisons. Westerners clearly spoke well of themselves, East Asians on average showed none, and Asian Americans fell in between. A 2005 meta-analysis by Sedikides and others argued that East Asians also boost themselves, but on the qualities their group values. Whether East Asians have this bias, there is evidence on both sides to this day.",
+    "src": "Heine & Hamamura 2007, Personality and Social Psychology Review 11(1):4–27"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {
