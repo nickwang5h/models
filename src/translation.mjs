@@ -62,6 +62,11 @@ export function checkTranslation(zh, en) {
   const smallEn = [...(v.uses ?? []).map((x) => x.text), ...(v.examples ?? []).map((e) => e.text), ...(v.with ?? []).map((w) => w.sees), ...(v.questions ?? []).flatMap((q) => [q.stem, q.question, q.explain, ...(q.options ?? []).flatMap((o) => [o.text, o.feedback])])];
   smallTexts.forEach((t, n) => { if (JSON.stringify(maths(t)) !== JSON.stringify(maths(smallEn[n] ?? ''))) problems.push(`${id}: maths differ in ${t.slice(0, 20)}…`); });
   for (const [path, text] of strings(en, '', [], new Set(['en']))) if (CJK.test(text)) problems.push(`${id}: Chinese left in ${path}: ${text.match(/.{0,12}[㐀-鿿　-〿＀-￯].{0,12}/)?.[0]}`);
+  if (Boolean(zh.later) !== Boolean(en.later)) problems.push(`${id}: later added or dropped`);
+  if (zh.later && en.later) {
+    const shape = (l) => JSON.stringify([l.born, l.status, (l.steps ?? []).map((s) => [s.year, s.src])]);
+    if (shape(zh.later) !== shape(en.later)) problems.push(`${id}: later: born, status, step years or sources changed`);
+  }
   if (Boolean(zh.figure) !== Boolean(en.figure)) problems.push(`${id}: figure added or dropped`);
   if (zh.figure && en.figure) {
     if (JSON.stringify(figureShape(zh.figure)) !== JSON.stringify(figureShape(en.figure))) problems.push(`${id}: the figure draws something different (only its words may change)`);

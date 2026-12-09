@@ -590,6 +590,28 @@ h3{scroll-margin-top:24px}
 .origin .yr{font-size:var(--fs-40);line-height:1;font-weight:600;color:var(--ink);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
 .origin h3{font-size:var(--fs-13);font-weight:500;color:var(--ink3);margin:10px 0 8px;letter-spacing:.04em}
 .origin p{font-size:var(--fs-15);margin:0}
+.later{max-width:984px;margin-top:56px;padding:0 44px}
+.later .lh{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.later h2{font-size:var(--fs-19);font-weight:600;margin:0}
+.later .tag{font-size:var(--fs-13);font-weight:500;letter-spacing:.04em;padding:3px 10px;border-radius:999px;border:1px solid currentColor}
+.later[data-status=holds] .tag{color:var(--accent)}
+.later[data-status=refined] .tag{color:var(--ink2)}
+.later[data-status=disputed] .tag{color:var(--wrong)}
+.later[data-status=superseded] .tag{color:var(--wrong);background:var(--wrong-soft);border-color:transparent}
+.later .now{font-size:var(--fs-19);line-height:1.75;margin:16px 0 28px;max-width:640px;text-wrap:pretty}
+.later .steps{list-style:none;margin:0;padding:0;max-width:720px}
+.later .steps li{display:grid;grid-template-columns:72px minmax(0,1fr);column-gap:20px;position:relative;padding-bottom:22px}
+.later .steps li::before{content:"";position:absolute;left:84px;top:9px;width:9px;height:9px;border-radius:50%;background:var(--ink3);transform:translateX(-50%)}
+.later .steps li::after{content:"";position:absolute;left:84px;top:22px;bottom:0;width:1px;background:var(--rule)}
+.later .steps li:last-child::after{display:none}
+.later .steps li.born::before{background:none;border:2px solid var(--ink3);width:7px;height:7px}
+.later .steps .y{font-size:var(--fs-15);font-weight:600;font-variant-numeric:tabular-nums;text-align:right;padding-right:10px;color:var(--ink)}
+.later .steps .d{padding-left:22px;font-size:var(--fs-16);line-height:1.8;color:var(--ink2)}
+.later .steps li.born .d{color:var(--ink3);font-size:var(--fs-14)}
+.later .steps .d p{margin:0 0 .4em}
+.later .steps .who{font-weight:600;color:var(--ink)}
+.later .steps .src{font-size:var(--fs-13);color:var(--ink3);line-height:1.6}
+.toc .tl{color:var(--ink3);margin-right:2px}
 
 /* ---- using it ---- */
 .tools{padding-top:72px;max-width:984px}
@@ -718,6 +740,11 @@ h3{scroll-margin-top:24px}
   .with .pair{font-size:var(--fs-17)}
   .why{margin:0 -16px;border-radius:0;padding:32px 16px 36px}
   .why .limits{padding-left:16px}
+  .later{padding:0;margin-top:44px}
+  .later .steps li{grid-template-columns:48px minmax(0,1fr);column-gap:14px}
+  .later .steps li::before,.later .steps li::after{left:56px}
+  .later .steps .y{font-size:var(--fs-14);padding-right:4px}
+  .later .steps .d{padding-left:16px}
   .tools{padding-top:52px}
   .blk{margin-bottom:52px}
   .uses{grid-template-columns:56px 1fr}

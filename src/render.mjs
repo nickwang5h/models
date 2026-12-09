@@ -43,6 +43,26 @@ const USE_KEYS = USES.map(([key]) => key);
 const filled = (value) => typeof value === 'string' && value.trim() !== '';
 const TEXTS = [['shallow', 'scene'], ['shallow', 'plain'], ['deep', 'mechanism'], ['deep', 'origin'], ['deep', 'limits']];
 
+// 「后来」(docs/later.md): what happened to the model after it was proposed. Optional on every card.
+export const LATER_STATUS = ['holds', 'refined', 'disputed', 'superseded'];
+const THIS_YEAR = new Date().getUTCFullYear();
+export function laterProblems(later) {
+  if (later == null) return [];
+  const out = [];
+  if (!Number.isInteger(later.born) || later.born > THIS_YEAR) out.push('later.born 要是整数年份（公元前写负数）');
+  if (!LATER_STATUS.includes(later.status)) out.push(`later.status 要是 ${LATER_STATUS.join('、')} 之一`);
+  if (!filled(later.now)) out.push('later 缺 now');
+  const steps = later.steps ?? [];
+  if (!Array.isArray(steps) || steps.length > 4) out.push('later.steps 要 0–4 步');
+  else steps.forEach((step, n) => {
+    if (!Number.isInteger(step?.year) || step.year > THIS_YEAR) out.push(`later 第 ${n + 1} 步的 year 要是整数年份`);
+    else if (Number.isInteger(later.born) && step.year < later.born) out.push(`later 第 ${n + 1} 步早于 born`);
+    else if (n && step.year < steps[n - 1].year) out.push(`later 第 ${n + 1} 步的年份比上一步早`);
+    for (const key of ['who', 'text', 'src']) if (!filled(step?.[key])) out.push(`later 第 ${n + 1} 步缺 ${key}`);
+  });
+  return out;
+}
+
 // The content schema (README, 卡片格式), checked by the build and by test/content.test.mjs.
 export function validate(index, cards) {
   const errors = [];
@@ -82,6 +102,7 @@ export function validate(index, cards) {
       if (!filled(w?.sees)) errors.push(`${id}：use.with 里的 ${w?.id} 缺 sees`);
     }
     if (card.figure != null) for (const problem of figureProblems(card.figure)) errors.push(`${id}：${problem}`);
+    for (const problem of laterProblems(card.later)) errors.push(`${id}：${problem}`);
     const questions = use.questions ?? [];
     if (questions.length < 2) errors.push(`${id}：至少要 2 道题`);
     questions.forEach((q, n) => {
@@ -145,6 +166,22 @@ export function listData(index, cards, lang = 'zh') {
 }
 
 const md0 = (text) => markdown(text, { inline: true });
+// A year as a reader writes it: 公元前 for negative years.
+export const yearText = (year, lang = 'zh') => (year < 0 ? T[lang].yearBC(-year) : String(year));
+// The 「后来」block under 「为什么」: the status, the one line for today, and the steps since the model was born.
+export function laterBlock(later, lang = 'zh') {
+  const t = T[lang];
+  const steps = later.steps ?? [];
+  return `<section class="later" id="s-later" data-status="${escape(later.status)}">
+<div class="lh"><h2>${t.later}</h2><span class="tag">${escape(t.laterStatus[later.status])}</span></div>
+<p class="now">${md0(later.now)}</p>
+<ol class="steps">
+<li class="born"><span class="y">${escape(yearText(later.born, lang))}</span><span class="d">${t.laterBorn}</span></li>
+${steps.map((s) => `<li><span class="y">${escape(yearText(s.year, lang))}</span><div class="d"><p class="who">${escape(s.who)}</p>${markdown(s.text)}<p class="src">${escape(s.src)}</p></div></li>`).join('\n')}
+</ol>
+</section>`;
+}
+
 const toc = (target, html, cls = '') => `<li><a href="#${target}" data-t="${target}"${cls ? ` class="${cls}"` : ''}>${html}</a></li>`;
 
 // `siblings` are the cards of the same discipline in rank order, for the previous and next links. An English page
@@ -176,7 +213,7 @@ ${toc('s-scene', `${year ? `<span class="ty">${escape(year)}</span>` : ''}<span 
 <li class="gap" aria-hidden="true"></li>
 ${heads.map((t, n) => toc(`m${n}`, md0(t))).join('\n')}
 <li class="gap" aria-hidden="true"></li>
-${toc('s-uses', use.uses.map((u) => USE_NAME[u.use]).join(' · '))}
+${card.later ? toc('s-later', `<span class="tl tl-${escape(card.later.status)}">${t.later}</span> ${escape(t.laterStatus[card.later.status])}`) + '\n' : ''}${toc('s-uses', use.uses.map((u) => USE_NAME[u.use]).join(' · '))}
 ${use.examples.map((e, n) => toc(`s-ex${n}`, escape(e.title))).join('\n')}
 ${use.with.map((w, n) => toc(`s-w${n}`, `<span class="tx">×</span>${escape(cards[w.id].name)}`)).join('\n')}
 ${toc('s-quiz', `<span class="tq" aria-label="${t.questionsCount(use.questions.length)}">${use.questions.map(() => '<i></i>').join('')}</span>`)}
@@ -196,6 +233,7 @@ ${sim ? simBlock(card.id, sim, lang) : ''}
 <div class="main">${mechanism}<div class="limits">${markdown(deep.limits)}</div></div>
 <aside class="origin">${originYear ? `<div class="yr">${originYear}</div>` : ''}${markdown(deep.origin)}</aside>
 </section>
+${card.later ? laterBlock(card.later, lang) : ''}
 
 <section class="tools" id="s-use">
 <div class="blk ua" id="s-uses">

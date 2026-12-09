@@ -77,6 +77,10 @@ export const T = {
     reviewAgain: '再来一组',
     again: '重抽',
     reset: '还原',
+    later: '后来',
+    laterBorn: '提出',
+    laterStatus: { holds: '仍然站得住', refined: '修正和推广', disputed: '有争议', superseded: '已被取代' },
+    timeline: '模型年谱',
   },
   en: {
     site: 'Mental Models',
@@ -133,5 +137,9 @@ export const T = {
     reviewAgain: 'Another round',
     again: 'Reroll',
     reset: 'Reset',
+    later: 'Since then',
+    laterBorn: 'Proposed',
+    laterStatus: { holds: 'Still holds', refined: 'Refined', disputed: 'Disputed', superseded: 'Superseded' },
+    timeline: 'Timeline',
   },
 };
