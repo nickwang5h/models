@@ -14,6 +14,37 @@
   "origin": "Alfred Marshall introduced the elasticity of demand, that is, price elasticity, in his *Principles of Economics* in 1890. By turning changes in both sales and price into percentages and comparing those, you can put a bottle of water and a car side by side.",
   "limits": "Price elasticity is measured accurately in markets where buyers can choose freely and prices are out in the open. For prices adjusted only once a year, such as contract prices and membership fees, it takes a long time before you can see how buyers react. For goods sold on status and quality, a price rise is itself a good signal, and the number of buyers may rise instead of fall, so the rule \"elasticity below 1 means more money\" doesn't hold. An elasticity measured on one product and one group of buyers will also be wrong if you carry it over to other products or buyers."
  },
+ "later": {
+  "born": 1890,
+  "status": "refined",
+  "now": "Whether a price rise brings in more money still depends on whether sales fall faster or slower than the price rises. But elasticity is hard to measure well. How noticeable the price is, and whether buyers stock up ahead of time, both change the number you get.",
+  "steps": [
+   {
+    "year": 1927,
+    "who": "Working",
+    "text": "Working pointed out that plotting yearly prices and quantities as a scatter and fitting a line through them does not necessarily give a demand curve. Each point is where demand and supply met at that time, and when demand moves more than supply, the line traces supply more than demand. Computing elasticity straight from sales data will go wrong. You need price changes that moved only supply and left demand alone.",
+    "src": "Working 1927, Quarterly Journal of Economics 41(2):212–235"
+   },
+   {
+    "year": 2009,
+    "who": "Chetty and others",
+    "text": "In the US, sales tax is added at checkout and the shelf price does not include it. In one supermarket they put tax-inclusive price tags on some goods, and sales of those goods fell by about 8%. They also looked at alcohol. When the excise tax, which is already in the shelf price, rose by a certain amount, people bought less than when the sales tax added at checkout rose by the same amount. For the same money, what people can see makes them pull back more than what they can't. Elasticity depends not only on how high the price is but on where it is shown.",
+    "src": "Chetty, Looney & Kroft 2009, American Economic Review 99(4):1145–1177"
+   },
+   {
+    "year": 2012,
+    "who": "Havranek and others",
+    "text": "They pooled published gasoline price elasticities from many countries. Journals rarely print estimates that are insignificant or positive, but often print absurdly large negative ones, so the published average elasticity is about twice the corrected one. After the correction, the long-run elasticity is about -0.31 and the short-run about -0.09. That means when the gasoline price rises 10%, short-run use falls only about 1%, so gasoline is harder to cut by raising prices than people usually think.",
+    "src": "Havranek, Irsova & Janda 2012, Energy Economics 34(1):201–207"
+   },
+   {
+    "year": 2017,
+    "who": "Coglianese and others",
+    "text": "Gasoline price and quantity affect each other, so a direct regression makes the elasticity look too small. Switching to changes in gasoline taxes gives numbers that are unreasonably large. They found the reason. Buyers fill up more before a tax rise and hold off before a tax cut. Once those earlier and later purchases are counted, the measured elasticity is much smaller. After a single price rise, the short-run change has to be split into how much is real cutting back and how much is only buying at a different time.",
+    "src": "Coglianese, Davis, Kilian & Stock 2017, Journal of Applied Econometrics 32(1):1–15"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

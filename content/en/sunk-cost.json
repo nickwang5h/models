@@ -14,6 +14,37 @@
   "origin": "In *The Theory of Political Economy* in 1871, William Stanley Jevons had already stated plainly that what was spent in the past cannot decide what something is worth from now on. In 1985 the psychologists Hal Arkes and Catherine Blumer published *The Psychology of Sunk Cost*. In their theater season-ticket experiment, people who had been randomly given a discount went to fewer plays in the first half of the season than people who had paid full price. The ticket money had long been paid, yet those who paid more went more often. The Concorde story later gave this way of thinking another name: the Concorde fallacy.",
   "limits": "Sunk cost works best when a project is half done, the money already spent can't be recovered, and only two paths are left: carry on or stop. If the money can still be refunded or resold, or stopping means paying a penalty, those amounts change with today's choice and have to be counted; of the old bill, only the part that truly can't come back is sunk. Using sunk cost as a slogan for quitting is a different mistake: a project losing money doesn't mean it should stop. What you look at is still the account from today on."
  },
+ "later": {
+  "born": 1871,
+  "status": "refined",
+  "now": "Money that can't be recovered should not decide the next step, and that still holds. People do cling to past spending, more or less depending on the kind of decision. When the past spending carries information or ties to your reputation, looking at it is not necessarily a mistake.",
+  "steps": [
+   {
+    "year": 2010,
+    "who": "McAfee and others",
+    "text": "They argue that in many situations it makes sense to let past spending shape a decision. The past spending may reveal something about the project, quitting halfway may make others trust you less later, and money and time are limited, so what was already spent changes what you can still do. Before you accuse someone of the sunk cost fallacy, check whether these three are present.",
+    "src": "McAfee, Mialon & Mialon 2010, Economic Inquiry 48(2):323–336"
+   },
+   {
+    "year": 2015,
+    "who": "Roth and others",
+    "text": "Pooling 98 measurements from published studies, they found that the sunk cost effect clearly exists, and older people fall for it less than younger people. How big it is depends on the kind of decision. In one kind the money is already paid and the question is whether to use the thing, such as whether to go to a show you bought a ticket for. In the other kind a project is half done and the question is whether to keep putting money in. In the first kind, the longer the gap between paying and deciding, the weaker the effect.",
+    "src": "Roth, Robbert & Straus 2015, Business Research 8(1):99–138"
+   },
+   {
+    "year": 2018,
+    "who": "Sweis and others",
+    "text": "They designed two matching foraging tasks for mice, rats and humans, and watched when each gave up waiting. In all three, the longer they had already waited, the less willing they were to leave. Only the time after they had decided to keep waiting counted, not the time spent hesitating before deciding. This bias is separate from weighing the options beforehand, and it shows up in all three species.",
+    "src": "Sweis et al. 2018, Science 361(6398):178–181"
+   },
+   {
+    "year": 2021,
+    "who": "Ronayne and others",
+    "text": "Subjects first worked to earn a lottery ticket, then could swap it for a ticket that was clearly better. Even so, 23% kept the worse one. Not wanting to give up something already in hand explained only about a third of this, and people who took one more step to think before answering did it less. After other distractions were ruled out, the effect remained, but only in a minority of people.",
+    "src": "Ronayne, Sgroi & Tuckwell 2021, Journal of Economic Behavior & Organization 186:318–327"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

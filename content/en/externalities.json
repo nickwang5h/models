@@ -14,6 +14,31 @@
   "origin": "Alfred Marshall discussed external economies in his 1890 *Principles of Economics*. In his 1920 *The Economics of Welfare*, Arthur Pigou systematically compared private returns with social returns, that is, your own books against the books that count other people too, and argued for using taxes and subsidies to bring the two into line.",
   "limits": "Externalities are clearest with things like smoke, noise and infectious disease: the consequences land on people who weren't part of the deal, and nobody pays for them. Consequences the person bears themselves don't count: a smoker harms his own lungs, and it's secondhand smoke that's the externality. A shop next door cutting prices and taking your customers doesn't count either, since the money you lose ends up in the customers' pockets. When the harm to others can't be pinned down, any charge becomes a price picked out of thin air."
  },
+ "later": {
+  "born": 1920,
+  "status": "refined",
+  "now": "The harm done to others doesn't enter the books of the person who causes it, and that root problem remains. Taxes are not the only fix. Let the parties bargain if they can reach a deal, and if they can't, emission permits and carbon taxes have both shown real results.",
+  "steps": [
+   {
+    "year": 1960,
+    "who": "Coase",
+    "text": "Coase pointed out that an externality takes two parties meeting. A factory's smoke damages its neighbors, but if the factory is made to stop, the loss lands on the factory. If bargaining costs almost nothing, the two sides will reach the same efficient arrangement no matter which side the law gives the right to. Later writers called this the Coase theorem. What Coase himself cared about more is that bargaining always costs something. So first ask what one round of bargaining costs the parties, and only if they can't agree turn to taxes and regulation, which cost money too.",
+    "src": "Coase 1960, Journal of Law and Economics 3:1–44"
+   },
+   {
+    "year": 2013,
+    "who": "Schmalensee and Stavins",
+    "text": "A 1990 US law capped sulfur dioxide emissions from power plants, and the emission permits could be bought and sold. The two looked back over twenty years. From 1990 to 2004, plant emissions fell 36%, while coal-fired generation rose 25% over the same period, and costs were at least 15% lower than if each plant had been told how to cut. The system was set up to fight acid rain, but over 95% of the benefits later estimated came from people breathing in fewer fine particles. Lawmakers had not counted on a gain that large.",
+    "src": "Schmalensee & Stavins 2013, Journal of Economic Perspectives 27(1):103–122"
+   },
+   {
+    "year": 2019,
+    "who": "Andersson",
+    "text": "Sweden added a carbon tax and value-added tax on transport fuel. He built a Sweden without the tax by combining several similar developed countries as a comparison. Real Sweden's transport carbon dioxide emissions fell by nearly 11%, mostly because of the carbon tax itself. Gasoline use responded to the carbon tax about three times as much as to an ordinary price rise, so using the usual price elasticity to estimate the effect of a carbon tax would greatly underestimate it.",
+    "src": "Andersson 2019, American Economic Journal: Economic Policy 11(4):1–30"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

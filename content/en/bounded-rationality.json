@@ -14,6 +14,37 @@
   "origin": "In 1955, Simon published \"A Behavioral Model of Rational Choice\" in the Quarterly Journal of Economics. In 1956, in \"Rational Choice and the Structure of the Environment\" in Psychological Review, he used \"satisficing\" to sum up this way of choosing. The term \"bounded rationality\" only came into use with his book Models of Man in 1957. He won the Nobel Prize in economics in 1978.",
   "limits": "Satisficing suits decisions like these best: there are many options, each extra look costs money and time, and choosing a bit worse costs little. Picking a restaurant, finding a place to rent and hiring for an ordinary job are all like this. It doesn't work for something you're facing for the first time. Having seen few examples, you can't say what good enough means, and wherever you set the bar is a guess. Some people also set the bar very low and use \"good enough\" as an excuse not to think: when hiring, they sign the first person who can do the work and even skip checking on them during the probation period."
  },
+ "later": {
+  "born": 1955,
+  "status": "refined",
+  "now": "People can't work everything out, and they stop at an option that is good enough. That still holds. Later work split into two paths. One looks at what mistakes mental shortcuts cause, and the other looks at the settings where simple rules beat careful calculation.",
+  "steps": [
+   {
+    "year": 1974,
+    "who": "Tversky and Kahneman",
+    "text": "They described three mental shortcuts people often use when unsure. One is judging by how much something looks like a type, one is judging by how easily examples come to mind, and one is starting from a number at hand and adjusting up or down. These shortcuts save effort and mostly work, but they cause errors that are systematic and can be predicted in advance. From then on bounded rationality had a second focus. It asked not only how people save effort but also where saving effort goes wrong.",
+    "src": "Tversky & Kahneman 1974, Science 185(4157):1124–1131"
+   },
+   {
+    "year": 1996,
+    "who": "Gigerenzer and Goldstein",
+    "text": "Following Simon's idea of stopping at what is good enough, they designed a class of algorithms that judge from a single reason. One of them, called Take the Best, uses the most reliable clue to tell the options apart, stops there, and ignores the rest of the information. In computer-simulated inference contests, its speed and accuracy matched or beat thorough methods such as multiple regression. A shortcut is not only a fallback for when you can't compute. In the right environment it is itself a good method.",
+    "src": "Gigerenzer & Goldstein 1996, Psychological Review 103(4):650–669"
+   },
+   {
+    "year": 2011,
+    "who": "Caplin and others",
+    "text": "In a choice experiment where options had to be looked at one by one, most subjects went down the list one at a time and stopped at the first one that cleared the bar in their minds. This is exactly the satisficing Simon described. When the decision setting changed, the subjects' bar and the order in which they looked changed in regular ways. Satisficing went from a figure of speech to behavior that experiments could measure and predict.",
+    "src": "Caplin, Dean & Martin 2011, American Economic Review 101(7):2899–2922"
+   },
+   {
+    "year": 2014,
+    "who": "Gabaix",
+    "text": "Gabaix wrote down a kind of optimization that looks only at the important variables. A person first draws a simplified picture of the world, ignores minor prices and factors altogether, and then picks the best option within that picture. Rewriting demand and market equilibrium with it, the demand response to prices that don't stand out is unusually small, and the textbook welfare theorem, which says markets reach the best outcome by themselves, generally no longer holds. Bounded rationality went from a description to a model that can be worked out alongside standard economics.",
+    "src": "Gabaix 2014, Quarterly Journal of Economics 129(4):1661–1710"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

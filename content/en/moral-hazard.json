@@ -14,6 +14,31 @@
   "origin": "\"Moral hazard\" is an old term in the insurance business, already in use in the nineteenth century, and not coined in one go by any economist. In 1963 Kenneth Arrow discussed how health insurance changes the way people behave; in 1968 the economist Mark Pauly explained this change with economic analysis. In 1979 Bengt Holmström studied how contracts should be designed when actions are hidden. The RAND Health Insurance Experiment provided the classic evidence from randomly assigned groups.",
   "limits": "Deals where the protection is already in hand and what the other side does is hard to check, such as insurance, commissions and guarantees, all fall within what it explains. Flight-delay insurance doesn't: whether the plane is late is out of the passenger's hands, and buying the insurance won't make the flight any later. Where what people do can be checked item by item, it has little to say either. Counting everything extra people do once they're protected as waste is a misreading: patients go for the treatment they need only once they have health insurance, and founders dare to try only once they have a safety net."
  },
+ "later": {
+  "born": 1963,
+  "status": "refined",
+  "now": "When someone backs you up, people use more of the protection and take less care, and randomized experiments can measure this. But making people pay more themselves does not cut only waste. People also skip care they should have had.",
+  "steps": [
+   {
+    "year": 2013,
+    "who": "Aron-Dine and others",
+    "text": "The RAND experiment ran from 1974 to 1981 and randomly assigned different out-of-pocket shares to about two thousand families, more than 5,800 people, in six places. It left behind one often-cited number. When the out-of-pocket price rises 10%, medical spending falls about 2%. Aron-Dine and others went back over it with methods from thirty years later. They showed that how the number was first computed does not match how it was later used. Insurance contracts have several tiers, with one price below the deductible, one above it and one after the cap, so a single elasticity can't summarize them, and using it to predict other plans will go wrong.",
+    "src": "Aron-Dine, Einav & Finkelstein 2013, Journal of Economic Perspectives 27(1):197–222"
+   },
+   {
+    "year": 2015,
+    "who": "Baicker and others",
+    "text": "The standard moral hazard model says people use too much care because their out-of-pocket price is below the cost, so how much they are willing to pay is enough to work out the gains and losses. Baicker and others point out that people also make mistakes, which they call behavioral hazard. When the out-of-pocket price is very low, even treatments with clear benefits often go unused, and when people pay in full, useless treatments still get bought. Once this is counted, the gains and losses worked out from demand alone can be off by orders of magnitude, or even have the wrong sign, so out-of-pocket prices should be set by the value of the treatment.",
+    "src": "Baicker, Mullainathan & Schwartzstein 2015, Quarterly Journal of Economics 130(4):1623–1667"
+   },
+   {
+    "year": 2017,
+    "who": "Brot-Goldberg and others",
+    "text": "A large US company that pays its employees' medical costs itself moved all its employees from a plan with free care to a high-deductible plan. Spending across the company fell 11.8% to 13.8%. All of the drop came from people getting less care. None of it came from shopping around, and two years later they still had not learned to compare prices. The care that was cut included preventive checks that may have been useful and imaging that may have been unnecessary.",
+    "src": "Brot-Goldberg, Chandra, Handel & Kolstad 2017, Quarterly Journal of Economics 132(3):1261–1318"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

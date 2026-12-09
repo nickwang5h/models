@@ -14,6 +14,31 @@
   "origin": "Economies of scale come from economics; no single scholar put the idea forward at one stroke. In *The Wealth of Nations* in 1776, Adam Smith used a pin factory to show how dividing up work raises output, and also how the size of the market limits that division: if the market is small, output can't go up, and the work can't be divided finely. In 1890, in *Principles of Economics*, Alfred Marshall went further and separated two kinds of economies of scale: one that comes from a firm itself growing larger, and one that comes from many firms in the same trade gathering in one place.",
   "limits": "Economies of scale work best when the extra output can share equipment, processes and setup work: printing in bulk, distributing software and shipping by the boatload all belong here. Work where each item needs expert time from scratch, such as one-on-one tutoring, doesn't spread thinner: each extra student takes another share of time. Reading \"the company got bigger\" as \"each item got cheaper\" is a misreading: a messier product range, idle factory space and more layers of management all push costs back up."
  },
+ "later": {
+  "born": 1776,
+  "status": "refined",
+  "now": "Spreading fixed costs over more units makes each one cheaper, but that gain runs out at some size, and the bottom of the cost curve is often a long flat stretch. Getting cheaper with experience, and getting cheaper by making several products together, are two separate savings.",
+  "steps": [
+   {
+    "year": 1936,
+    "who": "Wright",
+    "text": "Wright counted costs at a US aircraft company and found that each time the total number of planes built doubled, the labor hours to build one plane fell by about a fifth. So the price drop follows how much has been made in all, not only how much is made at one time. In 2013 Nagy and colleagues checked this against cost data for 62 technologies. Forecasts based on cumulative output did best, and Moore's law, which goes by time, did about as well.",
+    "src": "Wright 1936, Journal of the Aeronautical Sciences 3(4):122–128"
+   },
+   {
+    "year": 1976,
+    "who": "Christensen and Greene",
+    "text": "They estimated economies of scale from the costs of US electric utilities in 1955 and 1970. In 1955, almost every company could still get cheaper by growing. By 1970, most US electricity came from companies already on the flat bottom of the average-cost curve, where growing more saved little. Economies of scale get used up, and after that cost does not necessarily rise right away. It often runs flat for a long stretch, so efficiency does not require leaving only a few giants.",
+    "src": "Christensen & Greene 1976, Journal of Political Economy 84(4):655–676"
+   },
+   {
+    "year": 1981,
+    "who": "Panzar and Willig",
+    "text": "They spelled out another kind of saving and called it economies of scope. One firm making several products together is cheaper than several firms each making one, because equipment, sales channels and know-how can be shared. Costs can fall without any single product being made in large numbers, if the products fit together well. The card says a wider range of products can raise costs. Whether it does depends on whether the products share more than they get in each other's way.",
+    "src": "Panzar & Willig 1981, American Economic Review 71(2):268–272"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

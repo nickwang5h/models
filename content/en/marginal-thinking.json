@@ -14,6 +14,19 @@
   "origin": "In 1871 William Stanley Jevons in Britain and Carl Menger in Austria each published a book. In 1874 Léon Walras, in Switzerland, published *Elements of Pure Economics*. The three of them, almost at the same time, based value on the usefulness of \"one more unit,\" which later came to be called the marginal revolution. This solved the water-and-diamonds puzzle left by Adam Smith: water's total value is far greater than diamonds', yet its price is much lower, because price depends on one more unit, and one more glass of water is worth very little.",
   "limits": "When capacity is sitting idle and most of the costs are already fixed, counting only the extra works well: as long as one more order pays more than the bit of extra fuel, take it. For things whose payoff only appears once the whole set is done, such as traffic lights that can only be coordinated after all three intersections are rebuilt, counting step by step will say every step isn't worth it. Taking every order at a price that only covers the fuel is an even worse misuse: by the end of the year, nobody has paid the van rental and the wages."
  },
+ "later": {
+  "born": 1871,
+  "status": "holds",
+  "now": "Whether one more step is worth it still depends only on the gain and cost that step adds. Other people may not figure it that way. With tiered electricity prices, for example, many people go by the average price, and pricing has to take that into account.",
+  "steps": [
+   {
+    "year": 2014,
+    "who": "Ito",
+    "text": "Ito found households in the same city served by two different electric companies with different tiered prices, and looked at which price their usage followed. Households followed the average price per kWh. They did not follow the price of one more kWh, or the tier they expected to land in. The utility had meant to get people to save energy by charging more per kWh the more they used, so this approach missed its energy-saving goal.",
+    "src": "Ito 2014, American Economic Review 104(2):537–563"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

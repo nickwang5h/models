@@ -14,6 +14,31 @@
   "origin": "Adverse selection was originally an old idea in the insurance business: before taking out insurance, people know their own risk better than the insurer does. In 1970 George Akerlof published \"The Market for 'Lemons',\" using used cars to show how a gap in information crowds out good goods. A \"lemon\" is American slang for a defective car.",
   "limits": "When one side knows the quality or the risk better than the other, and the price or premium can only be set the same for everyone, adverse selection best explains who stays in the deal: used cars, individual insurance and benefits people sign up for voluntarily all work like this. If a car's condition can be checked on the spot and priced car by car, good cars have no reason to hide. A used car that sells cheaply may also just be old; without a gap in information, adverse selection isn't the explanation."
  },
+ "later": {
+  "born": 1970,
+  "status": "refined",
+  "now": "An information gap can let one price for everyone drive the good ones out first, and that mechanism is real. But in some markets it can't be detected, and in others it can be detected but the loss is small. Use data to see who stays before you conclude anything.",
+  "steps": [
+   {
+    "year": 2000,
+    "who": "Chiappori and Salanié",
+    "text": "By the logic of adverse selection, people who buy more coverage should be higher risk. So they compared, among people the insurer sees as the same, whether those who bought more coverage also had more accidents. They tested this with French car insurance contracts and accident data, using several parametric and nonparametric methods, and none found evidence of asymmetric information. Whether a given market really has adverse selection can only be known by testing it with data.",
+    "src": "Chiappori & Salanié 2000, Journal of Political Economy 108(1):56–78"
+   },
+   {
+    "year": 2006,
+    "who": "Finkelstein and McGarry",
+    "text": "In US long-term care insurance, people who knew they were high risk did buy insurance, and afterward they did use more care than the insurer had estimated. Others simply wanted insurance badly, and afterward they used less care than estimated. The two groups cancelled out, so people with more coverage overall did not use care more often. So when coverage and claims are uncorrelated, that cannot be taken as evidence of no information gap.",
+    "src": "Finkelstein & McGarry 2006, American Economic Review 96(4):938–958"
+   },
+   {
+    "year": 2010,
+    "who": "Einav and others",
+    "text": "They gave a way to measure the loss. When the premium changes, see how many people switch or drop out, and that gives the demand. Then see how much the people who stay cost the insurer, and that gives how cost changes with price. The direction in which cost changes with price says directly whether there is adverse selection. In employee health insurance data from one US company they did find adverse selection, but in that case the efficiency loss it caused was small in both absolute and relative terms.",
+    "src": "Einav, Finkelstein & Cullen 2010, Quarterly Journal of Economics 125(3):877–921"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

@@ -14,6 +14,37 @@
   "origin": "Economists often reason with arbitrage: when prices stray from some relation, buying low and selling high pulls them back. In 1923, in *A Tract on Monetary Reform*, John Maynard Keynes used arbitrage to derive the relation between forward exchange rates and the gap between two countries' interest rates. In 1958, Franco Modigliani and Merton Miller used it to argue that a company's value doesn't depend on how much of it is financed by debt. In 1973, Fischer Black and Myron Scholes priced options with the same line of thinking. In 1976, Stephen Ross proposed arbitrage pricing theory.",
   "limits": "A price gap holds up least when the same thing can be traded at any moment in both places and moving it is cheap: foreign exchange rates, gold prices, the shares of one company on two stock exchanges. When two things are only similar and not the same, such as two companies in the same industry, the gap may not close and can keep widening, because one company's shares can't stand in for the other's. Counting it as profit just because something is cheaper elsewhere is another mistake: if your money is tied up in goods for weeks before it comes back, and you leave those weeks' risk out, there's little of the difference left by the time it reaches you."
  },
+ "later": {
+  "born": 1923,
+  "status": "refined",
+  "now": "When a price gap is wide enough to cover the cost of moving goods, someone will step in to close it, and that still holds. But a sure profit needs both sides to trade at the same time, the ability to short sell, and enough money to hold on. Otherwise the gap can widen first and then last for years.",
+  "steps": [
+   {
+    "year": 1997,
+    "who": "Shleifer and Vishny",
+    "text": "They pointed out that the textbook arbitrage with no capital and no risk is almost never found in reality. People who do it are mostly a few professional firms using other people's money. The further a price strays, the more the arbitrageur loses on paper, and the more likely the investors are to pull their money out, which forces a sale just when adding to the position would be best. So when prices are most absurd, arbitrage is least able to help.",
+    "src": "Shleifer & Vishny 1997, Journal of Finance 52(1):35–55"
+   },
+   {
+    "year": 1999,
+    "who": "Froot and Dabora",
+    "text": "Twin companies such as Royal Dutch and Shell Transport split the same profits, yet each stock has its own main market. In theory the ratio of the two prices should not move at all. In practice, when one market rises, the stock traded more heavily there becomes relatively more expensive. They checked explanations one by one, including dividends, exchange rates and voting rights. Only taxes explained part of it. So even for two stocks of the same company, the price gap does not fully close.",
+    "src": "Froot & Dabora 1999, Journal of Financial Economics 53(2):189–216"
+   },
+   {
+    "year": 2003,
+    "who": "Lamont and Thaler",
+    "text": "From 1998 to 2000, several US tech companies spun off subsidiaries and listed them, the best known being 3Com and Palm. One share of 3Com was priced below the Palm stock it held a share of. To exploit that you would have to short Palm, but short selling was restricted and very expensive, and judging from option prices, no profit was left after the costs. When the expensive side can't be shorted, the same thing can sell for two prices.",
+    "src": "Lamont & Thaler 2003, Journal of Political Economy 111(2):227–268"
+   },
+   {
+    "year": 2018,
+    "who": "Du and others",
+    "text": "Keynes derived that the interest rate gap between two countries should equal the gap between the forward and spot exchange rates, and that any deviation could be arbitraged with no risk. They found that for major currencies this relation is off by a lot and for a long time. Credit risk and trading costs do not explain it, and it is off the most for contracts sitting on bank balance sheets at quarter-end. The authors trace the cause to bank regulation. Even the most reliable arbitrage relation in the textbooks depends on whether banks are willing to free up capital to do it.",
+    "src": "Du, Tepper & Verdelhan 2018, Journal of Finance 73(3):915–957"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

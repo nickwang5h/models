@@ -14,6 +14,37 @@
   "origin": "In his 1890 *Principles of Economics*, Alfred Marshall turned the link between supply, demand and price into a systematic theory. In his 1945 essay \"The Use of Knowledge in Society,\" Hayek pointed out that knowledge is scattered among countless people, and prices let them coordinate without having to share what they know. His thought example was tin: when its supply gets tight, everyone who uses tin only sees the price go up, so they all use less of it, and nobody needs to know why.",
   "limits": "Prices are easiest to read in a market where the goods, the place and the delivery time are all clearly defined. Cushing's May contract fell below zero, but the June contract still had a positive price: the same oil, the same place, only a month apart in delivery. When there are only one or two sellers, a price also reflects how high they dare to go, not only how scarce the thing is. The bigger mistake is taking whoever bids highest to be whoever needs it most: a bid also reflects who can afford to pay."
  },
+ "later": {
+  "born": 1890,
+  "status": "refined",
+  "now": "Prices let strangers settle accounts with each other, and that still stands. But prices carry only part of the information, and studies still disagree on whether a modest minimum wage increase cuts jobs.",
+  "steps": [
+   {
+    "year": 1980,
+    "who": "Grossman and Stiglitz",
+    "text": "They asked this. If a price already reflects everything everyone knows, nobody would pay to find things out. But if nobody does, where would the price get its information? Their answer is that a price reflects only part of what the informed people know, and the part it leaves out is just enough to let the people who paid to find out earn their cost back. Hayek said prices pass information along. This adds that they pass it along incompletely, and they must.",
+    "src": "Grossman & Stiglitz 1980, American Economic Review 70(3):393–408"
+   },
+   {
+    "year": 1993,
+    "who": "Gode and Sunder",
+    "text": "They replaced the people in a double auction with programs that placed random bids. In this kind of auction buyers and sellers call prices at the same time, and a deal is made when the prices match. The programs had one rule: never sell below cost and never buy above your own value. The result was allocation efficiency of nearly 100%. Most of the coordinating power of prices comes from the auction rules themselves, not only from traders being smart or learning.",
+    "src": "Gode & Sunder 1993, Journal of Political Economy 101(1):119–137"
+   },
+   {
+    "year": 1994,
+    "who": "Card and Krueger",
+    "text": "In April 1992, New Jersey raised its minimum wage from 4.25 dollars to 5.05 dollars an hour, while neighboring eastern Pennsylvania did not. The two surveyed 410 fast-food restaurants on both sides before and after the raise. They found no drop in New Jersey hiring, although in the simplest supply and demand picture a higher wage floor should make employers hire fewer people. In 2000 Neumark and Wascher published a rebuttal in the same journal, Card and Krueger replied, and studies since then have kept disagreeing.",
+    "src": "Card & Krueger 1994, American Economic Review 84(4):772–793"
+   },
+   {
+    "year": 2019,
+    "who": "Cengiz and others",
+    "text": "They pooled 138 clear minimum wage increases across US states from 1979 to 2016. They counted how many more jobs there were just above the new minimum wage and how many fewer just below it. Five years after the raise, the total number of low-wage jobs was basically unchanged, and wages near the bottom had risen a little. Only in tradable industries did they see some signs of fewer jobs.",
+    "src": "Cengiz, Dube, Lindner & Zipperer 2019, Quarterly Journal of Economics 134(3):1405–1454"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {
