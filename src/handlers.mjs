@@ -63,11 +63,17 @@ export function createFeedHandler({ load, now = () => new Date(), site = SITE })
   };
 }
 
-// questions.json from the deployment's own static files (Pages gives Functions an ASSETS binding).
+// The day's data from the deployment's own static files (Pages gives Functions an ASSETS binding): questions.json, with
+// each card's `plain` and `examples` from days.json merged in. days.json is kept apart so the browser's offline copy of
+// questions.json stays small; if it is missing, the day goes out in its short form.
 export function assetLoader(env, request) {
   return async () => {
-    const response = await env.ASSETS.fetch(new URL('/questions.json', request.url));
-    if (!response.ok) throw new Error(`questions.json: ${response.status}`);
-    return response.json();
+    const [questions, days] = await Promise.all(['/questions.json', '/days.json'].map((path) => env.ASSETS.fetch(new URL(path, request.url))));
+    if (!questions.ok) throw new Error(`questions.json: ${questions.status}`);
+    return mergeDays(await questions.json(), days.ok ? await days.json().catch(() => ({})) : {});
   };
+}
+
+export function mergeDays(questions, days) {
+  return Object.fromEntries(Object.entries(questions).map(([id, card]) => [id, { ...card, ...days?.[id] }]));
 }

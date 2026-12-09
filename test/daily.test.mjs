@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { EPOCH, addDays, cycleOrder, dailyPick, dayNumber, dayText, isDate, recentDates, secondsLeft, texToText, today, todayJson, utcDate } from '../src/daily.mjs';
-import { createFeedHandler, createTodayHandler, createTodayJsonHandler } from '../src/handlers.mjs';
+import { assetLoader, createFeedHandler, createTodayHandler, createTodayJsonHandler } from '../src/handlers.mjs';
 import { DAY_WORDS, atomFeed, caseTitle, entryHtml, subscribePage, todayPage } from '../src/today.mjs';
 
 const question = (n) => ({
@@ -205,4 +205,23 @@ test('/today, the feed and the mail show the reason, the quiz and the example, e
   const plain = entryHtml(today(data, '2026-11-05'));
   assert.doesNotMatch(plain, /道理|举一反三/);
   assert.doesNotMatch(todayPage(today(data, '2026-11-05'), '2026-11-05', ids.length), /<h2>(道理|举一反三)/);
+});
+
+test('the Functions read days.json beside questions.json, and do without it', async () => {
+  const files = { '/questions.json': data, '/days.json': Object.fromEntries(ids.map((id) => [id, { plain: `道理 ${id}`, examples: [example(0)] }])) };
+  const env = (served) => ({ ASSETS: { fetch: async (url) => (url.pathname in served ? Response.json(served[url.pathname]) : new Response('', { status: 404 })) } });
+  const request = new Request('https://models.wuhua.app/today.json');
+  const merged = await assetLoader(env(files), request)();
+  assert.deepEqual(merged[ids[0]], { ...data[ids[0]], plain: `道理 ${ids[0]}`, examples: [example(0)] });
+  const body = todayJson(today(merged, EPOCH), 'https://models.wuhua.app');
+  assert.deepEqual([body.plain, body.example], [`道理 ${body.id}`, example(0)]);
+  assert.deepEqual(await assetLoader(env({ '/questions.json': data }), request)(), data);
+  await assert.rejects(assetLoader(env({}), request)(), /questions.json: 404/);
+});
+
+test('the service worker keeps questions.json offline but not days.json', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const sw = await readFile(new URL('../public/sw.js', import.meta.url), 'utf8');
+  assert.match(sw, /'\/questions\.json'/);
+  assert.doesNotMatch(sw, /days\.json/);
 });

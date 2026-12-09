@@ -54,7 +54,8 @@ export function dailyPick(ids, date) {
   return { date, id: cycleOrder(unique, cycle)[position], cycle };
 }
 
-// The whole day from questions.json ({id: {name, en, one_line, discipline, plain, examples, questions}}): the card, its
+// The whole day from questions.json with days.json merged in (src/handlers.mjs assetLoader; {id: {name, en, one_line,
+// discipline, plain, examples, questions}}): the card, its
 // question and one of its examples. The n-th cycle shows each card's n-th example, as it does its questions; a card
 // without examples (an older questions.json) gives `example: null`.
 export function today(data, date) {

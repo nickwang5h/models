@@ -54,11 +54,11 @@ await writeFile(join(DIST, 'timeline.html'), timelinePage(index, cards));
 await writeFile(join(DIST, '404.html'), notFoundPage(total));
 await writeFile(join(DIST, 'robots.txt'), robotsTxt());
 await writeFile(join(DIST, 'ids.json'), JSON.stringify(order));
-// questions.json carries the day (src/daily.mjs): the card's summary, plain explanation, examples and questions.
-const dayData = (deck) => JSON.stringify(Object.fromEntries(order.map((id) => [id, {
-  name: deck[id].name, en: deck[id].en, discipline: deck[id].discipline, one_line: deck[id].one_line, ...dayText(deck[id]), questions: deck[id].use.questions,
-}])));
-await writeFile(join(DIST, 'questions.json'), dayData(cards));
+await writeFile(join(DIST, 'questions.json'), JSON.stringify(Object.fromEntries(order.map((id) => [id, { name: cards[id].name, en: cards[id].en, discipline: cards[id].discipline, one_line: cards[id].one_line, questions: cards[id].use.questions }]))));
+// The rest of the day (src/daily.mjs): each card's plain explanation and examples. Only the Functions read it, merged
+// into questions.json (assetLoader), so the copy of questions.json the browser keeps offline does not grow.
+const daysJson = (deck) => JSON.stringify(Object.fromEntries(order.map((id) => [id, dayText(deck[id])])));
+await writeFile(join(DIST, 'days.json'), daysJson(cards));
 // The browser needs far less than questions.json (the Functions' copy): how many questions each card has (the review
 // count, the review queue) and, for the questions it shows, one card's questions at a time.
 await writeFile(join(DIST, 'qn.json'), JSON.stringify(questionCounts(cards, order)));
@@ -113,7 +113,8 @@ if (existsSync(join(EN, 'index.json'))) {
   await writeFile(join(OUT, 'timeline.html'), timelinePage(enIndex, en, { lang: 'en' }));
   await writeFile(join(OUT, 'qn.json'), JSON.stringify(questionCounts(en, order)));
   await writeQuestions(OUT, en, order);
-  await writeFile(join(OUT, 'questions.json'), dayData(en));
+  await writeFile(join(OUT, 'questions.json'), JSON.stringify(Object.fromEntries(order.map((id) => [id, { name: en[id].name, en: en[id].en, discipline: en[id].discipline, one_line: en[id].one_line, questions: en[id].use.questions }]))));
+  await writeFile(join(OUT, 'days.json'), daysJson(en));
   // Listed only once the English half exists, since every entry names both.
   if (!partial) await writeFile(join(DIST, 'sitemap.xml'), sitemapXml(order, index.disciplines.map((d) => d.id)));
   console.log(`English: ${total - stand} cards${stand ? ` (${stand} still in Chinese)` : ''} to ${OUT}/`);
