@@ -89,7 +89,7 @@
    },
    {
     "id": "overfitting",
-    "sees": "Every week your team scores its model on the same test set, and bonuses depend on it. In three months accuracy goes from 82% to 91%, yet after launch nothing changes. Overfitting says the model has memorized this set of questions; Goodhart's law says it got memorized because people were watching it to earn their bonuses. A holdout set used only once, at the very end, treats both problems."
+    "sees": "Every week your team scores its model on the same test set, and bonuses depend on it. In three months accuracy goes from 82% to 91%, yet after launch it works no better than before. Overfitting says the model has memorized this set of questions; Goodhart's law says it got memorized because people were watching it to earn their bonuses. A holdout set used only once, at the very end, treats both problems."
    }
   ],
   "questions": [
