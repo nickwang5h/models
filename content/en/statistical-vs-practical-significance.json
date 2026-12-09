@@ -14,6 +14,31 @@
   "origin": "This distinction wasn't put forward by any one person at any one time. In 1925, in *Statistical Methods for Research Workers*, Ronald Fisher popularized significance tests, and also made 0.05 the usual cutoff. In 1969 Jacob Cohen published *Statistical Power Analysis for the Behavioral Sciences*, asking researchers to report both how big a difference is and whether the sample is large enough to detect it.",
   "limits": "Online experiments and large surveys often involve tens of thousands of people, and the p-value is almost always very low, so what you should look at is how much money or how many minutes the difference comes to. On the other hand, when a piece of basic research only asks whether an effect exists, with no plan to spend money on it, then whether it's significant is the very answer it wants. The fault of looking only at significance is common in economics: in a 2008 book, Stephen Ziliak and Deirdre McCloskey criticized economics papers for often saying only whether a result was significant, not how much money the difference came to."
  },
+ "later": {
+  "born": 1925,
+  "status": "holds",
+  "now": "Significant only means a difference can be detected, not that it is worth caring about. Report how big the difference is and how wide the interval is first, then convert it to money or time to compare.",
+  "steps": [
+   {
+    "year": 1996,
+    "who": "McCloskey and Ziliak",
+    "text": "They checked, one paper at a time against 19 criteria, 182 papers using regression in the American Economic Review in the 1980s, and about three quarters were done poorly. The core flaw was confusing statistically significant with economically important, and econometrics textbooks did not separate the two either.",
+    "src": "McCloskey & Ziliak 1996, Journal of Economic Literature 34(1):97–114"
+   },
+   {
+    "year": 2016,
+    "who": "American Statistical Association",
+    "text": "For the first time the association issued a formal statement on p-values, listing six principles. One of them says that neither a p-value nor statistical significance measures the size of an effect or the importance of a result. That significant and important are different things went from a reminder in methods books to the formal position of a professional society.",
+    "src": "Wasserstein & Lazar 2016, The American Statistician 70(2):129–133"
+   },
+   {
+    "year": 2019,
+    "who": "Amrhein and others",
+    "text": "The three published a comment in Nature, signed by more than 800 scientists, calling for an end to using statistical significance to sort results into there is an effect and there is none, and above all to reading not significant as no difference. The same year, an editorial in the American Statistical Association's journal also argued for no longer saying statistically significant. The debate moved from do not look only at significance to whether the phrase itself should be used.",
+    "src": "Amrhein, Greenland & McShane 2019, Nature 567(7748):305–307; Wasserstein, Schirm & Lazar 2019, The American Statistician 73(sup1):1–19"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

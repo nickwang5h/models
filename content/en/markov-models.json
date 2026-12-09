@@ -14,6 +14,25 @@
   "origin": "From 1906, Markov argued with Pavel Nekrasov and others over whether the law of large numbers (count enough cases and the proportion settles down) holds only for independent events. Markov proved that it also holds when each event is tied to the one before. In 1913 he demonstrated it with the letters of Onegin. Theorems by Perron (1907) and Frobenius (1912) on positive and non-negative matrices later became the mathematical grounds for why a long-run distribution exists and why there is only one.",
   "limits": "It fits best a system with only a few places to go and switching rates that stay the same for years, like customers moving among a few brands. When the rates themselves change, say a platform holds on to people better the more people it has, the model can't keep up. Catching an illness once can leave you immune, so the next step depends on earlier history, and that doesn't fit either. If customers switch stores every single month without fail, the whole town moves back and forth between the two stores and the shares never settle. Using the long-run share as next month's forecast is also far off, because the distance to the end point shrinks by only 30% a month."
  },
+ "later": {
+  "born": 1906,
+  "status": "holds",
+  "now": "When the next step depends only on the present and the transition proportions stay fixed over time, it still gives accurate long-run shares. The big advance since then is using it as a tool, to sample and to guess hidden states. The model itself has not changed.",
+  "steps": [
+   {
+    "year": 1953,
+    "who": "Metropolis and others",
+    "text": "They wanted to compute the average properties of a huge number of molecules, but the possible arrangements are too many to list. So they turned it around. They set transition rules so that the share of time a Markov chain spends in each arrangement in the long run matches the share it should have, then let a computer walk the chain and average over how often it stays in each. The Markov chain went from describing a system to being a tool for solving hard problems. Today this is called Markov chain Monte Carlo.",
+    "src": "Metropolis, Rosenbluth, Rosenbluth, Teller & Teller 1953, Journal of Chemical Physics 21(6):1087–1092"
+   },
+   {
+    "year": 1966,
+    "who": "Baum and Petrie",
+    "text": "They studied the case where the state itself cannot be seen and only the signals it gives off can, which later became known as the hidden Markov model. They proved that the method of estimating the underlying transition proportions from a long run of signals is sound. By the 1980s, speech recognition relied on it to infer from sound waves which sound a person was making.",
+    "src": "Baum & Petrie 1966, Annals of Mathematical Statistics 37(6):1554–1563"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

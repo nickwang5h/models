@@ -14,6 +14,37 @@
   "origin": "The word \"ergodic\" comes from Ludwig Boltzmann's statistical mechanics of gases in the late nineteenth century. In 1931 George David Birkhoff proved the ergodic theorem. In 2019 Ole Peters published \"The ergodicity problem in economics\" in *Nature Physics*, arguing that a bet should be judged by the growth rate of one person rolling it on round after round, not by the average over a group. This claim is still debated among economists.",
   "limits": "Ergodicity fits best when one person keeps betting the same pot of money that rolls on in proportion: starting a business, long-term investing, a principal that is reinvested again and again. If each bet is only a very small part of what you have, like trying out something new with a few hundred yuan, wins and losses come close to simply adding and subtracting, the two averages almost coincide, and working with the average is fine.\n\nReading ergodicity as \"averages are useless\" goes too far the other way. You just switch to a different average: multiply each round's factors together and take the root. 1.5 times 0.6 is 0.9, and its square root is about 0.95. That is the factor you are actually multiplied by each round, and only if it's above 1 is the game one you make money on yourself."
  },
+ "later": {
+  "born": 1931,
+  "status": "refined",
+  "now": "For money that rolls over by proportions, look at the growth rate one person gets by multiplying round after round, not at the average across a crowd. There is no dispute about this in mathematics. Whether it overturns expected utility is still argued over in economics.",
+  "steps": [
+   {
+    "year": 1956,
+    "who": "Kelly",
+    "text": "At Bell Labs he worked on the problem of betting again and again, each time staking a fraction of your capital, and asked what fraction makes capital grow fastest in the long run. The answer depends on the growth rate when the per-round multipliers are multiplied together, not on the average gain per round. How one person fares round after round was thereby used outright to set the size of a bet.",
+    "src": "Kelly 1956, Bell System Technical Journal 35(4):917–926"
+   },
+   {
+    "year": 1979,
+    "who": "Samuelson",
+    "text": "He objected to making fastest long-run growth a rule everyone should follow. However many rounds there are, betting the fastest-growth fraction can still lose a great deal in a bad run, and people who fear losses should bet less. Economists objected to setting bets by the time average long before ergodicity economics appeared.",
+    "src": "Samuelson 1979, Journal of Banking & Finance 3(4):305–307"
+   },
+   {
+    "year": 2016,
+    "who": "Peters and Gell-Mann",
+    "text": "They proposed judging a gamble not with a utility function but only by how wealth changes, by computing the average growth rate along one person's timeline. When wealth changes by adding and subtracting, this means comparing the average gain. When it changes by proportions, it means comparing the logarithm. The two utility functions economics has used for many years thus get a reason that does not rest on psychology.",
+    "src": "Peters & Gell-Mann 2016, Chaos 26(2):023103"
+   },
+   {
+    "year": 2020,
+    "who": "Peters, Doctor and others",
+    "text": "In 2019 Peters wrote in Nature Physics that expected utility theory and its successors all assume ergodicity without distinguishing the cases. The next year three economists replied in the same journal that expected utility was meant for one-off choices, so it cannot be said to assume ergodicity. They also pointed out that even when wealth rolls over by proportions, the long-run growth rate is not necessarily the goal to chase, and focusing only on it pushes people's own preferences aside.",
+    "src": "Peters 2019, Nature Physics 15(12):1216–1221; Doctor, Wakker & Wang 2020, Nature Physics 16(12):1168"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

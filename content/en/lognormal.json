@@ -14,6 +14,31 @@
   "origin": "Galton's and McAlister's two papers were published together in 1879. In 1903 the Dutch astronomer Kapteyn applied this distribution to skewed biological data. In 1931 Gibrat in France proposed that if the rate at which a company grows each year has nothing to do with its current size, company sizes tend toward a lognormal distribution.",
   "limits": "For quantities built up by multiplying layer on layer, such as incomes, company sizes and the incubation periods of infectious diseases, the lognormal distribution fits well; for quantities built by adding, like height, it is no use. It also fails to fit the very top: there are more and bigger real fortunes and giant companies than it predicts, and the tail looks more like a power law. When Black and Scholes priced options in 1973, they treated stock prices as lognormal. Under that assumption, a one-day crash almost never happens, yet in real markets it does."
  },
+ "later": {
+  "born": 1879,
+  "status": "refined",
+  "now": "For quantities that grow or shrink by proportions, step after step, the lognormal is still the right baseline. It covers the big middle well, but the few at the very top are often more numerous and larger than it predicts, and that part has to be treated as a power law.",
+  "steps": [
+   {
+    "year": 1999,
+    "who": "Gabaix",
+    "text": "He proved that if cities all grow by a proportion that does not depend on their size, the distribution of city sizes would be lognormal. Add one more rule, a lower bound that stops small cities from shrinking below some size, and the distribution turns into Zipf's law for cities, a power law with an exponent close to 1. The same growth assumption as Gibrat's, with one lower bound added, goes from lognormal to power law.",
+    "src": "Gabaix 1999, Quarterly Journal of Economics 114(3):739–767"
+   },
+   {
+    "year": 2004,
+    "who": "Eeckhout",
+    "text": "He used all the settlements in the 2000 US census, large and small, not just the big cities, and found that the whole distribution is lognormal, not a power law. The power laws measured before came from looking only at the top slice.",
+    "src": "Eeckhout 2004, American Economic Review 94(5):1429–1451"
+   },
+   {
+    "year": 2009,
+    "who": "Levy",
+    "text": "He went back to Eeckhout's data and pointed out that the largest 0.6% of cities clearly depart from the lognormal and line up as a power law, and that this slice holds more than 23% of the population. A lognormal middle with a power-law top cannot be explained by proportional growth alone, and income and wealth distributions may look like this too.",
+    "src": "Levy 2009, American Economic Review 99(4):1672–1675"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

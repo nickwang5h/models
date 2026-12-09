@@ -14,6 +14,25 @@
   "origin": "In 1937 the Polish-born statistician Jerzy Neyman published a paper that set out confidence intervals systematically. The question he wanted to answer was this: without making any guess beforehand about what the true value might be, how do you say clearly how reliable one estimate is? His answer was to say nothing about the probability for the one interval in your hand, and to give a guarantee only about the steps for drawing intervals. Whatever the true value is, if you follow these steps over and over, the intervals cover it in the agreed share of the times.",
   "limits": "It works best when the sampling is random and the observations are independent of each other. It can estimate an average, a proportion, or the difference between two groups. When one user clicks a few hundred times, those clicks are very much alike, so their misses don't cancel out; treat them as a few hundred independent samples and the interval comes out unrealistically narrow. Promising customers that \"every order will arrive within the interval for the average delivery time\" mistakes the range for the average for the range of single orders: a single order is usually 10 minutes faster or slower."
  },
+ "later": {
+  "born": 1937,
+  "status": "refined",
+  "now": "Estimates should still come with an interval, and 95% is the share of times this procedure would cover the truth in the long run. For proportions, use the Wilson interval, because the simplest textbook formula is unreliable.",
+  "steps": [
+   {
+    "year": 2001,
+    "who": "Brown and others",
+    "text": "They worked out that for estimating a proportion, the simplest textbook interval, the proportion plus or minus 1.96 standard errors, does not have a stable coverage rate. It swings up and down with the sample size and the true proportion, sometimes falling well below 95%, and even a very large sample does not escape this. They recommended the Wilson interval for small samples, and for large samples, adding two yeses and two nos before computing.",
+    "src": "Brown, Cai & DasGupta 2001, Statistical Science 16(2):101–133"
+   },
+   {
+    "year": 2014,
+    "who": "Hoekstra and others",
+    "text": "They gave 120 psychology researchers and 442 students six statements about confidence intervals and asked them to judge each as true or false. All six were false. Both groups accepted more than three on average, the researchers' self-reported statistical experience had nothing to do with their scores, and they did not do much better than students who had never studied statistical inference. Even people who do research often misread what an interval means.",
+    "src": "Hoekstra, Morey, Rouder & Wagenmakers 2014, Psychonomic Bulletin & Review 21(5):1157–1164"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

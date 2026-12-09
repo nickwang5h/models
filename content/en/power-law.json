@@ -14,6 +14,31 @@
   "origin": "Vilfredo Pareto analyzed income data in his *Cours d'économie politique* (1896–1897) and found that as the income bar rises, the number of people above it falls off as a power. In 1951 Joseph Juran brought this kind of concentration into quality management, and the name \"Pareto principle\" comes from him. In 1949 George Kingsley Zipf discussed the ranking patterns of word frequencies and city sizes. In 2004 Chris Anderson used \"the long tail\" to describe the combined value of niche products.",
   "limits": "Power laws fit best for quantities that span several orders of magnitude, like city sizes, links between web pages and word frequencies. Height clusters around a typical value, and scores on a test out of 100 have a ceiling, so power laws don't apply to them. A few taking the lion's share doesn't mean a power law either: a lognormal can produce concentration too, and you have to check whether the log-log plot is a straight line. Staring at the big items makes it tempting to cut the small ones, but when the items depend on each other, even small contributors can't be cut. A suburban shuttle bus barely collects any fares, but scrap it and the main line loses the riders who reach its stations on it."
  },
+ "later": {
+  "born": 1896,
+  "status": "refined",
+  "now": "Many things have a few huge cases and a long tail of small ones. But to call that a power law, you have to prove it with a statistical test. A line that looks straight on a log-log plot proves nothing, and for much of the data a lognormal fits just as well.",
+  "steps": [
+   {
+    "year": 1999,
+    "who": "Barabási and Albert",
+    "text": "In 1999 they found that the number of links between web pages follows a power law, and grew one with two rules: the network keeps adding new nodes, and each new node prefers to link to old nodes that already have many links. For more than a decade after that, network science took it for granted that most real networks are scale-free, meaning each node's number of links follows a power law and there is no typical size.",
+    "src": "Barabási & Albert 1999, Science 286(5439):509–512"
+   },
+   {
+    "year": 2009,
+    "who": "Clauset and others",
+    "text": "They pointed out that drawing a straight line on a log-log plot and reading off its slope can give an exponent that is far off, and cannot show whether the data are a power law at all. They used a different test instead. First fit the most likely parameters, then check whether the fit is good enough, then compare against other distributions such as the lognormal. Of 24 data sets said to be power laws, only English word frequencies gave the power law a clean win, and the lognormal was ruled out in only one.",
+    "src": "Clauset, Shalizi & Newman 2009, SIAM Review 51(4):661–703"
+   },
+   {
+    "year": 2019,
+    "who": "Broido and Clauset",
+    "text": "They ran this test on nearly a thousand real networks. Only 4% had the strongest evidence for a power law, and 52% had only the weakest. Social networks were at most weakly scale-free, and strong cases were found only in a few technological and biological networks. In the same year Voitalov and others replied that the test demands too pure a power law, and that under a definition which allows some deviation, scale-free networks are not rare.",
+    "src": "Broido & Clauset 2019, Nature Communications 10:1017"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

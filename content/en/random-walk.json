@@ -14,6 +14,31 @@
   "origin": "In 1905 Karl Pearson posed the random walk problem in the journal *Nature* and gave it its name: a man takes steps of a fixed length, each in any direction, so where will he be after n steps? The same year, Einstein used the heat motion of molecules to work out the rule for how far tiny particles move, and Jean Perrin then confirmed it by experiment. The jiggling Brown had seen now had an explanation with numbers.",
   "limits": "Coin-toss walks fit best for quantities that add up and don't show any lean yet, such as a particle's position, measurement errors, or a rise that has only just started. Once a system has a rule that pulls things back, the coin-toss walk no longer applies. When the room temperature drifts, the air conditioning pulls it back, so it doesn't wander further and further, and you need a model with a pull-back force. The opposite mistake happens too: seeing that a curve could have been drawn at random, you decide there's no mechanism behind it at all and don't even check for a lean. Yet a lean of 0.51 stays hidden in the spread for more than 2,000 steps."
  },
+ "later": {
+  "born": 1905,
+  "status": "holds",
+  "now": "Use it as a benchmark to judge whether a run of gains is just chance, and it still works well today. Prices of things people trade behave roughly like it, but looked at week by week, the departures can be measured.",
+  "steps": [
+   {
+    "year": 1953,
+    "who": "Kendall",
+    "text": "He checked weekly series of prices, such as British share price indexes, and found that one week's move gave almost no sign of where the next week would go. Prices looked like a random walk. The random walk became the benchmark for testing markets.",
+    "src": "Kendall 1953, Journal of the Royal Statistical Society A 116(1):11–34"
+   },
+   {
+    "year": 1965,
+    "who": "Samuelson",
+    "text": "He proved that if prices already include everything anyone can foresee, the next move cannot be guessed. A price that looks like a random walk was no longer just an observation. It was how prices should look once the market has fully absorbed the news.",
+    "src": "Samuelson 1965, Industrial Management Review 6(2):41–49"
+   },
+   {
+    "year": 1988,
+    "who": "Lo and MacKinlay",
+    "text": "In a random walk, multiply the number of steps by four and the distance grows only by two, so the spread of four-week moves should be exactly twice that of one-week moves. They tested this ratio on the US stock market from 1962 to 1985. It failed in every period and for every index, and the departure came mainly from small-cap stocks. The departure was not a pull back after big gains either, so a stock price is not a coin, but it is not a simple turn-back path either.",
+    "src": "Lo & MacKinlay 1988, Review of Financial Studies 1(1):41–66"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

@@ -14,6 +14,31 @@
   "origin": "Legendre published the method of least squares in 1805. In a book published in 1809, Gauss said he had already been using the method as early as 1795, and the two quarreled over who came first.",
   "limits": "Linear regression works best when the factors don't interfere with one another, when a little more of each one adds a little more to the result, and when what you want to know is exactly how much the result changes when one factor alone goes up by one unit. Dose and body weight do pull on each other: the same dose acts differently on a light person and a heavy one, so a single weight for dose can't get it right.\n\nRanking factors by the size of their coefficients goes wrong, because a coefficient follows its unit. Change one factor's unit from meters to millimeters and its coefficient shrinks a thousandfold, while what the factor does hasn't changed at all. The formula has also only been tested within the range the data covers. Fit the heights of children aged three to ten and you get six centimeters of growth a year; carry that on to age thirty, and a person would be 2.5 meters tall."
  },
+ "later": {
+  "born": 1805,
+  "status": "refined",
+  "now": "Linear regression is still the first tool to reach for. When there are many variables tied to one another, shrink the coefficients toward zero. And in a table of coefficients, apart from the one you set out to study, don't read the others as the full effect of that factor.",
+  "steps": [
+   {
+    "year": 1970,
+    "who": "Hoerl and Kennard",
+    "text": "They pointed out that when several variables rise and fall together, the coefficients from least squares can be wildly off. The fix is to shrink the coefficients toward zero on purpose. The estimates become much more stable and the total error is actually smaller. This is called ridge regression. Fit weight with both the left foot and the right foot, and the two coefficients no longer come out one way for one group and another way for the next, but settle at about half each.",
+    "src": "Hoerl & Kennard 1970, Technometrics 12(1):55–67"
+   },
+   {
+    "year": 1996,
+    "who": "Tibshirani",
+    "text": "He proposed the lasso, which requires that the absolute values of all the coefficients add up to no more than a limit. As a result, many unimportant coefficients are pushed to exactly 0, and the model picks out the variables to keep by itself. Regression went from giving each variable a weight to giving weights and choosing variables in one step.",
+    "src": "Tibshirani 1996, Journal of the Royal Statistical Society B 58(1):267–288"
+   },
+   {
+    "year": 2013,
+    "who": "Westreich and Greenland",
+    "text": "Papers often list the coefficients of all the variables in one model in a table, and readers take each one as the effect of that factor. Using causal diagrams, they showed that only the one being studied has been adjusted on purpose. The other coefficients may be mixed with uncontrolled factors, or may hold only the direct part. For example, when studying the effect of exercise on heart disease, if age is in the model, the age coefficient leaves out the part where people get older, exercise less, and so get sick more.",
+    "src": "Westreich & Greenland 2013, American Journal of Epidemiology 177(4):292–298"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

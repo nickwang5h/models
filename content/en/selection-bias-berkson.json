@@ -14,6 +14,25 @@
   "origin": "In 1946 Berkson used a made-up hospital example to show that admitting people according to their illness can create links between diseases in the medical records; this kind of false link is called Berkson's bias. In 1979 Sackett put it in his review that sorted biases into types, and also tested it with a household survey. In the general population, respiratory diseases and diseases of the bones and muscles were almost unrelated, but among people who had been in hospital the odds ratio between them was 4 (1 means no link). More generally, when two things both lead to a third, looking only at people for whom the third thing happened ties the two together; this is called collider bias.",
   "limits": "Berkson's paradox best explains samples picked out by a bar, such as lists, rankings and medical records: if getting in only takes one of several things, those things will seem to trade off within the sample. A survey drawn at random has no bar for getting in, so it doesn't apply. Selection bias is the general term for a sample that has been filtered by some condition; Berkson's paradox is one kind of it, and appears only when the filter depends on two things at once. Asking only the people willing to answer a questionnaire also skews the sample, but when answering or not depends on just one thing, what gets skewed is the average level of that one thing; it doesn't tie two things together.\n\nA financial adviser studies only funds that have made a \"star fund\" list, and the list takes funds that are big or have high returns. Small funds can only get on the list through high returns, so he concludes that big funds all have poor returns and advises clients to buy only small funds. He has mistaken a relationship made by the bar for a rule."
  },
+ "later": {
+  "born": 1946,
+  "status": "refined",
+  "now": "When two things in a sample trade off against each other, first ask whether the sample was picked by a result they both feed into. If so, at least part of the relationship was produced by the picking, and you have to measure it again in the whole population that was not picked.",
+  "steps": [
+   {
+    "year": 1979,
+    "who": "Heckman",
+    "text": "He treated a screened sample as a regression with a variable left out, such as seeing the wages of only those who have jobs. His two-step method first estimates each person's chance of being selected into the sample, then puts a correction term computed from it into the regression, and the bias can be made up. Selection bias went from something you could only guard against to something you can correct, under certain assumptions.",
+    "src": "Heckman 1979, Econometrica 47(1):153–161"
+   },
+   {
+    "year": 2004,
+    "who": "Hernán and others",
+    "text": "A badly chosen control group in a case-control study, and people dropping out partway because of their illness in a cohort study: they pointed out that these two flaws have the same structure, in which people were picked by a result both things share. Selection bias could now be told apart from confounding on a causal diagram, one coming from picking on a shared result and the other from leaving out a shared cause. Berkson's hospital is the earliest of these structures to be clearly understood.",
+    "src": "Hernán, Hernández-Díaz & Robins 2004, Epidemiology 15(5):615–625"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

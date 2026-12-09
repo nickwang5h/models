@@ -14,6 +14,25 @@
   "origin": "In 1951 the British statistician E. H. Simpson published *The Interpretation of Interaction in Contingency Tables*, which worked out when a combined table and its separate tables give opposite conclusions. Yule had already discussed a similar effect in 1903, but the name went to Simpson.",
   "limits": "Simpson's paradox turns up most easily when the two sides have very different shares of people in each group and you compare rates or averages. It can't flip when you compare quantities that can simply be added, such as total items or total money: if one side has more in every group, it must have more in total. If you try every possible way of splitting the data and keep the one that flips the conclusion, all you have is a story you picked out."
  },
+ "later": {
+  "born": 1951,
+  "status": "refined",
+  "now": "When the totals and the groups disagree, the data alone cannot tell you which to trust. If the grouping variable affects both who gets the treatment and how the result turns out, look at the groups. If the treatment causes it, look at the totals.",
+  "steps": [
+   {
+    "year": 1981,
+    "who": "Lindley and Novick",
+    "text": "They told two stories with the same set of numbers. Split by sex, the drug is bad for both men and women but looks good when everyone is combined, and here you should trust the groups. Split instead by plant height, which was set only after the treatment, and the same numbers say you should trust the totals. Same data, opposite answers, and the choice of table rests on knowledge from outside the data.",
+    "src": "Lindley & Novick 1981, Annals of Statistics 9(1):45–58"
+   },
+   {
+    "year": 2014,
+    "who": "Pearl",
+    "text": "He used the back-door criterion he proposed in 1993 to make clear which table to trust. Between the treatment and the result, there can be paths other than the direct one that detour through a common cause. You trust the groups only when the grouping variable blocks all those detours. Simpson's paradox went from a strange case of data fooling us to a question a causal diagram can settle.",
+    "src": "Pearl 2014, The American Statistician 68(1):8–13"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {
