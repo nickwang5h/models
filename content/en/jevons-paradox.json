@@ -14,6 +14,37 @@
   "origin": "In 1865 the English economist William Stanley Jevons argued in *The Coal Question* that as steam engines burned less coal, power became cheaper and found more uses, so the total demand for coal went up instead. His evidence was the history of steam engines after Watt and of Britain's coal consumption.",
   "limits": "Overshooting is most likely in fields like power and computing, where demand is far from satisfied and the resource is the biggest part of the cost. If use is capped by a fixed total allowance, or demand is already saturated, no drop in price can make people use more, and the resource saved really is saved. A common misreading is to put all of a country's growth in electricity use down to energy-saving appliances without first taking out the growth in population and income over the same period."
  },
+ "later": {
+  "born": 1865,
+  "status": "refined",
+  "now": "Some of the energy saved by greater efficiency is always used up again. Across a whole economy it could be more than half. But there is little evidence that total use goes up instead of down.",
+  "steps": [
+   {
+    "year": 1980,
+    "who": "Khazzoom",
+    "text": "He pointed out that when people estimate how much electricity appliance efficiency standards will save, they assume that a 10% gain in efficiency cuts electricity use by 10%. But when efficiency is higher, the appliance is cheaper to run, and people use it more, so the real saving is less than that calculation says. Jevons wrote about a country's coal. Khazzoom took the same reasoning to the appliances in each home.",
+    "src": "Khazzoom 1980, Energy Journal 1(4):21–40"
+   },
+   {
+    "year": 2006,
+    "who": "Fouquet and Pearson",
+    "text": "They looked not at how much fuel was burned but at how much light was obtained, and rebuilt seven hundred years of Britain's lighting accounts. By 2000, the same amount of light cost less than one three-thousandth of its price in 1800, while each person used 6,500 times as much light. Over the same period GDP per person also rose 15 times. These numbers can't separate how much of the extra light came from light getting cheaper and how much from people getting richer.",
+    "src": "Fouquet & Pearson 2006, Energy Journal 27(1):139–178"
+   },
+   {
+    "year": 2016,
+    "who": "Gillingham and others",
+    "text": "They went through the most reliable estimates. After an efficiency gain the energy saved is less than engineers' estimates, but existing studies rarely support the claim that total use actually rises. The rebound at the level of the whole economy is still hard to pin down, especially the part from new inventions and productivity growth that efficiency brings.",
+    "src": "Gillingham, Rapson & Wagner 2016, Review of Environmental Economics and Policy 10(1):68–88"
+   },
+   {
+    "year": 2021,
+    "who": "Brockway and others",
+    "text": "They tested a bigger rebound as one explanation for why countries' energy use has kept rising with their economies, and put together the studies at the whole-economy level. The methods vary widely, yet the conclusions broadly agree: more than half of the energy that efficiency should have saved may be used up elsewhere in the economy. On this basis they argue that mainstream global energy forecasts risk underestimating future growth in demand.",
+    "src": "Brockway, Sorrell, Semieniuk, Heun & Court 2021, Renewable and Sustainable Energy Reviews 141:110781"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

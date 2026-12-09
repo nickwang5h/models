@@ -14,6 +14,37 @@
   "origin": "In 1929 Hotelling published Stability in Competition in The Economic Journal, using two sellers on one street to ask why products of the same kind keep becoming more alike. In 1957, in An Economic Theory of Democracy, Downs swapped the sellers for political parties and the customers for voters. In 1979 d'Aspremont and others redid the math and found that when sellers can also change their prices, Hotelling's original conclusion, \"the two crowd into the very middle,\" doesn't hold.",
   "limits": "The model is closest to reality when prices are fixed, customers care only about distance, and there are only two sellers: two convenience store chains with the same prices nationwide, or a general election under a two-party system. If sellers can change their prices, standing close together leads to a price war, so the two move apart instead. When voters each hold views on several issues, a single left-right line can't capture them. Using it to declare what a party's platform will be next year is also a mistake: it only tells you which way the pull goes."
  },
+ "later": {
+  "born": 1929,
+  "status": "refined",
+  "now": "When prices are fixed and customers only care about distance, two sellers crowd toward the middle. Sellers who can change prices tend to spread apart to avoid a price war, and in US House data, members did not move toward the middle.",
+  "steps": [
+   {
+    "year": 1979,
+    "who": "d'Aspremont and others",
+    "text": "They reworked Hotelling's model. In his setup, a customer's cost of walking grows in proportion to distance. When two sellers can set prices and sit very close, there is no pair of prices that neither wants to change, so the conclusion that they crowd in the center does not hold. If the cost of walking is changed so that each extra step is more tiring, the two sellers end up at opposite ends of the street, using distance to keep a price war away.",
+    "src": "d'Aspremont, Gabszewicz & Thisse 1979, Econometrica 47(5):1145–1150"
+   },
+   {
+    "year": 1987,
+    "who": "Osborne and Pitchik",
+    "text": "They kept Hotelling's original setup, with location chosen first and prices second, and used a computer to approximate the equilibrium. The two sellers stand about 27% of the street's length in from each end, and prices sometimes jump low, like a sale now and then. This gave a specific answer to how far apart they sit: not crowded in the center, and not hiding at the ends.",
+    "src": "Osborne & Pitchik 1987, Econometrica 55(4):911–922"
+   },
+   {
+    "year": 2002,
+    "who": "Netz and Taylor",
+    "text": "They looked at where gas stations are located around Los Angeles. The stronger the competition in a market, the more a station tends to keep its distance from rivals. Sellers who can change prices really are using distance to avoid price wars, which fits the prediction as corrected in 1979.",
+    "src": "Netz & Taylor 2002, Review of Economics and Statistics 84(1):162–175"
+   },
+   {
+    "year": 2004,
+    "who": "Lee and others",
+    "text": "They used US House districts decided by a very narrow margin as a natural experiment. After a party unexpectedly became stronger in a district, the voting records of both parties' members in Congress did not move toward that side. Voters did not pull politicians toward the middle. They only picked one of two ready-made positions. The two parties crowding to the middle, as Downs described, can't be seen in the US House's voting records.",
+    "src": "Lee, Moretti & Butler 2004, Quarterly Journal of Economics 119(3):807–859"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

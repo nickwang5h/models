@@ -14,6 +14,31 @@
   "origin": "The Italian economist Pareto set out this standard in 1906 in his Manual of Political Economy. Edgeworth had already drawn the contract curve in 1881; the diagram later called the Edgeworth box was in fact first drawn by Pareto. In 1951 Arrow and Debreu each gave a rigorous proof of the welfare theorems. Pareto's 80/20 rule comes from the same man but is a different thing; see power laws.",
   "limits": "For swaps, group orders and contracts, where everyone takes part willingly and knows what they gain and lose, Pareto efficiency gives the clearest verdict: if a swap that helps both sides goes unused, that's waste. It only compares the people in front of it; on trade-offs such as climate, where later generations bear the cost, it has nothing to say. Reading no protest as no harm is a mistake: people who are harmed but have nowhere to speak up are still worse off."
  },
+ "later": {
+  "born": 1906,
+  "status": "holds",
+  "now": "A win-win that hasn't been made is waste, and this standard is still used as it was. It only asks whether there is waste, not whether things are fair. Markets also reach this point by themselves only when information is complete.",
+  "steps": [
+   {
+    "year": 1956,
+    "who": "Lipsey and Lancaster",
+    "text": "They proved that if an economy has even one spot where waste can't be removed, say a monopoly industry that can't be broken up, then fixing all the other spots one by one to the ideal does not necessarily make the whole better, and may even make it worse. This is called the theory of the second best. Checking for flaws item by item against Pareto efficiency and fixing each one can no longer be taken for granted.",
+    "src": "Lipsey & Lancaster 1956, Review of Economic Studies 24(1):11–32"
+   },
+   {
+    "year": 1970,
+    "who": "Sen",
+    "text": "He proved that the Pareto principle and the most basic individual freedom clash when put together. Suppose everyone has at least one thing they decide for themselves, such as what color to paint their own wall, and suppose we also require that any change everyone prefers must be made. Then there may be no consistent social choice at all. A change everyone agrees on is not always one that should be made, so Pareto efficiency has to be read together with rights.",
+    "src": "Sen 1970, Journal of Political Economy 78(1):152–157"
+   },
+   {
+    "year": 1986,
+    "who": "Greenwald and Stiglitz",
+    "text": "They proved that when buyers and sellers know different things, or when some risks can't be insured, the result of competition almost always contains waste. Even if the government knows no more than the market, a suitable tax or subsidy can often make some people better off and no one worse off. This shows that the first welfare theorem depends on two conditions: complete information and complete markets.",
+    "src": "Greenwald & Stiglitz 1986, Quarterly Journal of Economics 101(2):229–264"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

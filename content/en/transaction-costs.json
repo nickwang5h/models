@@ -14,6 +14,31 @@
   "origin": "In 1937 Coase wrote up the answer from his Dundee lecture as \"The Nature of the Firm\": using the market costs money, because finding out prices, negotiating and making contracts all have costs; when those costs are higher than the cost of arranging things inside the company, the work is brought into the company. His 1960 paper \"The Problem of Social Cost\" went on to point out that if bargaining cost nothing, the two sides could reach the same result no matter who held the rights; it is precisely because bargaining has costs that who holds the rights affects the result. Oliver Williamson later studied contracts and the boundaries of firms, and won the Nobel Prize in economics in 2009.",
   "limits": "The sums are easiest to do when you can put a number on both sides of \"make it yourself or buy it outside\": finding someone, negotiating, checking the work and coordinating inside. When you can't put a number on them, any outcome can be put down to transaction costs after the fact, and the explanation becomes empty. If, when buying up a supplier, you talk only about the contract costs saved on each order and never check the extra coordination and supervision costs after the merger, transaction costs have become a way of endorsing a decision already made."
  },
+ "later": {
+  "born": 1937,
+  "status": "refined",
+  "now": "Whether to make it yourself or outsource it depends on whether you must invest in the other side. The more of that investment can't be moved elsewhere, the more it makes sense to bring the work in-house or sign a long contract.",
+  "steps": [
+   {
+    "year": 1979,
+    "who": "Williamson",
+    "text": "He pinned transaction costs down to three questions you can ask before a deal: does this deal need a special investment, how often will it happen, and how easy is it to foresee what comes next. A special investment is equipment, a site or a skill that is useful to this one buyer only. Once it is made, the party who made it fears the other side will squeeze the price. The bigger the special investment and the more frequent the deals, the more it makes sense to bring the work in-house or sign a long contract. Transaction costs went from an explanation after the fact to a condition you can check beforehand.",
+    "src": "Williamson 1979, Journal of Law and Economics 22(2):233–261"
+   },
+   {
+    "year": 1982,
+    "who": "Monteverde and Teece",
+    "text": "They tested this on parts data from the American car industry. The more engineering know-how a part needed during development, the more likely the carmaker was to make it itself, because that know-how can't be taken along when it switches suppliers. Williamson's conditions were supported by real choices firms made.",
+    "src": "Monteverde & Teece 1982, Bell Journal of Economics 13(1):206–213"
+   },
+   {
+    "year": 1986,
+    "who": "Grossman and Hart",
+    "text": "They looked at the edge of the firm from another angle. A contract can never cover everything, and whoever owns an asset decides what the contract leaves out. Buying the other side means buying these decisions, but the side that was bought then loses its drive to run things well. Whether a takeover pays depends on whether the buyer's extra drive outweighs what the other side loses. So today, talking about where a firm ends means looking at both transaction costs and ownership.",
+    "src": "Grossman & Hart 1986, Journal of Political Economy 94(4):691–719"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

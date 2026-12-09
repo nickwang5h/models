@@ -14,6 +14,31 @@
   "origin": "In 1960, in \"The Problem of Social Cost,\" Coase used cattle trampling a neighbor's crops, and the case of the confectioner and the doctor, to analyze how rights are assigned and how the parties bargain. In 1966 George Stigler, in a textbook, summed up as a theorem the idea that when bargaining costs nothing, who holds a right doesn't change how things end up being used, and put Coase's name on it. Coase himself did not believe that bargaining is free in the real world. He used this imaginary world as a point of comparison.",
   "limits": "The reasoning fits best in disputes where there are few parties, they can find each other, and the losses can be put at a price: noise between neighbors, say, or two companies fighting over one plot of land. With many people, just getting everyone together costs money, and if they can't all be brought together, the bargaining stops. Concluding from this that it doesn't matter how property rights are assigned is reading it backward: who holds the right still decides who gets paid and who pays."
  },
+ "later": {
+  "born": 1960,
+  "status": "refined",
+  "now": "When bargaining costs nothing, who holds the right does not change the result, and this is only a point of comparison. In real life valuations are hidden and grudges get in the way, so who the right is given to first is often the final outcome.",
+  "steps": [
+   {
+    "year": 1983,
+    "who": "Myerson and Satterthwaite",
+    "text": "They proved that when a buyer and a seller each keep their own valuation secret from the other, no bargaining method that both join willingly and that needs no outside subsidy can guarantee that every deal that should happen does happen, even if the bargaining itself costs nothing. Everyone tries to name a price that favors themselves, and some deals that would help both fall through. Bargaining being easy, as on the card, is not enough. Valuations also have to be in the open for Coase's conclusion to hold.",
+    "src": "Myerson & Satterthwaite 1983, Journal of Economic Theory 29(2):265–281"
+   },
+   {
+    "year": 1990,
+    "who": "Kahneman and others",
+    "text": "They handed coffee mugs to a random half of the students, then opened a market. By the Coase theorem about half the mugs should change hands, but trading was always clearly below that. When the mugs were swapped for tokens that could only be cashed in at a fixed price, trading matched the prediction. So what blocked the mug trades was not transaction costs. They put the reason down to people asking far more for something once they own it than they would pay for it before.",
+    "src": "Kahneman, Knetsch & Thaler 1990, Journal of Political Economy 98(6):1325–1348"
+   },
+   {
+    "year": 1999,
+    "who": "Farnsworth",
+    "text": "He surveyed twenty neighbor nuisance cases. After the ruling, in none of them did the two sides bargain to buy the right back, and the lawyers thought a different ruling would not have led to bargaining either. The lawyers said that what blocked bargaining was not the kind of transaction cost economic models usually talk about, but the grudge between the two sides and their unwillingness to put money on the table for this kind of right. Whether a grudge counts as a transaction cost, he left as an open question. In these cases, whoever the court gave the right to was the final outcome.",
+    "src": "Farnsworth 1999, University of Chicago Law Review 66(2):373–436"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

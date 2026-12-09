@@ -14,6 +14,25 @@
   "origin": "In 1838, Antoine Augustin Cournot analyzed copper and zinc, which are combined to make brass; this is one of the earliest examples of a complementary relationship. In 1890, Alfred Marshall discussed \"joint demand\" in *Principles of Economics*, meaning things that are only useful when used together. In 1934, John Hicks and Roy Allen made the distinction between substitutes and complements more rigorous. The idea was filled in by several scholars one after another; no single year counts as its birth.",
   "limits": "In the first few weeks after a price changes, if buyers can freely switch what they buy, it's easiest to see which things are substitutes and which are complements. When buyers can't switch, this way of judging doesn't help: the subway can replace a taxi on the way to work, but not a van to move a sofa; and while the contract hasn't run out, you can't move your phone plan either. Taking \"often bought together\" as a sign of complements is a common misreading: when year-end bonuses are paid, people have more money, and two completely unrelated things can sell well at the same time."
  },
+ "later": {
+  "born": 1838,
+  "status": "refined",
+  "now": "Whether you buy more or less of one thing after another gets pricier is still how substitutes and complements are told apart. But you have to take out the part where the price rise makes you poorer, and things bought together are not necessarily complements.",
+  "steps": [
+   {
+    "year": 1934,
+    "who": "Hicks and Allen",
+    "text": "They pointed out that a buyer's reaction to a price rise mixes two things: the good became dearer than others, and the buyer also became a little poorer. When a big-ticket item gets pricier, people buy less of everything. Looking only at whether they buy more or less can mistake a substitute for a complement. They switched to the reaction after income is made up, and used the symmetry Slutsky proved in 1915. The relations found this way are consistent: if A is a substitute for B, then B must be a substitute for A.",
+    "src": "Hicks & Allen 1934, Economica 1(1):52–76; 1(2):196–219"
+   },
+   {
+    "year": 2007,
+    "who": "Gentzkow",
+    "text": "He used data on readers in Washington, D.C. to look at how the print and online editions of the Washington Post relate. If differences between people are not taken out, the two look like strong complements, but that is because some people simply love the news and read both. Once those differences are taken out, the two are clear substitutes. If the online edition were removed, the print edition would gain about 27,000 readers a day, about 1.5%.",
+    "src": "Gentzkow 2007, American Economic Review 97(3):713–744"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

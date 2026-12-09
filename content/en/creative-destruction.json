@@ -14,6 +14,37 @@
   "origin": "Joseph Schumpeter set out creative destruction in *Capitalism, Socialism and Democracy* in 1942, arguing that one industry replacing another is at the heart of growth under capitalism. In 1997 Clayton Christensen's *The Innovator's Dilemma* explained why established companies can't turn around. In 2014 Jill Lepore challenged the book in an article in *The New Yorker*. In 2015 King and Baatartogtokh went back through 77 cases from the book and found that fewer than one in ten met all four conditions of the theory.",
   "limits": "The model works best when the new way really takes customers away and cuts into the old way's income, as digital photography did to film. When a new product is just one more choice and the old use still has steady demand, old and new can live side by side for a long time, and incumbents don't always lose. A boss who uses it to justify layoffs has no case: the ones who gain are consumers and new companies, and the ones who lose their jobs are a different group of people."
  },
+ "later": {
+  "born": 1942,
+  "status": "refined",
+  "now": "New replacing old drives growth, and that still holds. But the replacing doesn't happen on its own, and too fast or too slow are both mistakes. In the United States, fewer new firms were being started by the early 2010s, so the replacing has been slowing down.",
+  "steps": [
+   {
+    "year": 1992,
+    "who": "Aghion and Howitt",
+    "text": "They wrote Schumpeter's idea as a growth model in which each new invention takes the profits of the previous inventor, and the economy moves forward through round after round of replacement. In the model, the growth a free market gives can be too slow or too fast, because newcomers don't care that they destroy others' profits. Schumpeter never discussed whether the pace of replacement is the right one. This model shows that the pace itself can be wrong.",
+    "src": "Aghion & Howitt 1992, Econometrica 60(2):323–351"
+   },
+   {
+    "year": 2005,
+    "who": "Aghion and others; Hashmi",
+    "text": "Aghion and others used patent data from British firms and found that competition and innovation follow an upside-down U. Innovation is highest when competition is moderate, not when big firms sit on monopoly profits, as Schumpeter thought. When competition gets tougher, firms that are far behind feel they can't catch up and give up, while firms neck and neck with a rival innovate to pull ahead. In 2013 Hashmi redid the work with listed American manufacturers and saw only slightly less innovation as competition got stronger. The upside-down U is not found everywhere.",
+    "src": "Aghion, Bloom, Blundell, Griffith & Howitt 2005, Quarterly Journal of Economics 120(2):701–728; Hashmi 2013, Review of Economics and Statistics 95(5):1653–1668"
+   },
+   {
+    "year": 2006,
+    "who": "Foster and others",
+    "text": "They looked at individual stores in American retail in the 1990s. Almost all of that decade's growth in retail labor productivity came from new, more efficient stores replacing closed, less efficient ones. The new stores were mostly part of national chains, and the closed ones mostly one-of-a-kind small shops. Here the moving of people and money from one place to another can be measured, and it is almost the growth itself.",
+    "src": "Foster, Haltiwanger & Krizan 2006, Review of Economics and Statistics 88(4):748–758"
+   },
+   {
+    "year": 2014,
+    "who": "Decker and others",
+    "text": "They put together several sets of American data. The rate at which new firms are started has been falling for decades, and it fell faster after 2000. The share of all jobs held at young firms dropped by nearly a third in thirty years. The replacing can slow down, so it can't be treated as a background that is always on.",
+    "src": "Decker, Haltiwanger, Jarmin & Miranda 2014, Journal of Economic Perspectives 28(3):3–24"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

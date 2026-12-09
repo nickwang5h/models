@@ -14,6 +14,31 @@
   "origin": "The economist Arthur Pigou discussed this way of charging systematically in *The Economics of Welfare*, published in 1920, and divided it into three degrees. Railways charging different passengers different fares were the classic case to study. The theory came from studying how markets charge; there is no agreed experiment where it began.",
   "limits": "Charging in tiers works best for a business where selling one more costs almost nothing, buyers differ a lot in what they would pay, and an ID or a time slot can separate them: software, talks, shows, museums. If the goods can easily be resold, people who buy at the low price will resell to buyers who would pay more; if a rival goes after the low-price end, the high-price buyers will go there too. In these two kinds of market, the price gap can't hold. Damning all price discrimination as a rip-off also misses half the picture: half price for students lets people who couldn't otherwise afford a service use it; it is just that people who don't qualify pay full price."
  },
+ "later": {
+  "born": 1920,
+  "status": "holds",
+  "now": "Tiered pricing makes money only when you can tell buyers apart and stop resale. Whether it is good or bad for society depends first on whether it lets more people buy.",
+  "steps": [
+   {
+    "year": 1985,
+    "who": "Varian",
+    "text": "He proved that for pricing by group to make buyers and sellers better off together, the total quantity sold must rise. If the total stays the same, the same goods just move from people willing to pay a high price to people willing to pay a low price, and the whole is worse off. Whether a half-price student ticket is good depends on whether it brings in people who wouldn't have bought otherwise.",
+    "src": "Varian 1985, American Economic Review 75(4):870–875"
+   },
+   {
+    "year": 2015,
+    "who": "Bergemann and others",
+    "text": "They asked who gets the gain when the seller knows more about buyers and can split them into more groups, each with its own price. The answer is that a large range of outcomes is possible. The seller's profit is at least as high as under a single price. The buyers' gain is at least zero and at most the total gain when every deal that should happen does happen, minus the seller's original profit. Whether price discrimination is good depends on how buyers are split into groups, not on whether there is discrimination at all.",
+    "src": "Bergemann, Brooks & Morris 2015, American Economic Review 105(3):921–957"
+   },
+   {
+    "year": 2023,
+    "who": "Dubé and Misra",
+    "text": "They ran a randomized pricing experiment at a large online company, then used machine learning to set a price for each customer. Pricing by person earned 19% more than the best single price. Customers as a whole got less benefit, but compared with the single price, more than 60% of customers actually came out ahead. Pricing by person is not simply charging everyone a bit more.",
+    "src": "Dubé & Misra 2023, Journal of Political Economy 131(1):131–189"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

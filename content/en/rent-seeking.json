@@ -14,6 +14,37 @@
   "origin": "In 1967 Gordon Tullock published \"The Welfare Costs of Tariffs, Monopolies, and Theft,\" pointing out that the cost of monopolies and tariffs also includes the resources people use up trying to get them. In 1974 Anne Krueger, using import licenses in India and Turkey as examples, wrote \"The Political Economy of the Rent-Seeking Society,\" and from then on the word \"rent-seeking\" caught on. \"Rent\" here originally meant the rent paid for land.",
   "limits": "Rent-seeking applies where a single decision on paper can change who gets more, such as licenses, quotas, tariffs and subsidies. Earning high profits by making a better product doesn't count, because that money comes from newly created value. A campaign to get a safety gap fixed is fighting to make things safer; filing that kind of lobbying under rent-seeking too is going too far."
  },
+ "later": {
+  "born": 1967,
+  "status": "refined",
+  "now": "The money spent fighting over an existing prize really is waste, but how much is spent depends on how the fight is run. In experiments people often spend more than theory says, while real political donations are far smaller than the benefits being fought for.",
+  "steps": [
+   {
+    "year": 1975,
+    "who": "Posner",
+    "text": "He assumed that people competing for a monopoly spend the whole expected monopoly profit. On that assumption, the social cost of a monopoly is much larger than just the loss from selling less. He also inferred that this kind of waste from government regulation may be larger than from private monopoly. The amount spent roughly equals the prize, and this became a common assumption in early estimates of the cost of rent seeking.",
+    "src": "Posner 1975, Journal of Political Economy 83(4):807–827"
+   },
+   {
+    "year": 1980,
+    "who": "Tullock",
+    "text": "He worked with a lottery-style contest in which each party's chance of winning is proportional to what it spends. The formula on the card is the result of this model when the parties are equally strong. Change the rules of the contest, and the amount spent can be less than the prize or more than the prize. Spending about the prize is only one case among them.",
+    "src": "Tullock 1980, \"Efficient Rent Seeking\", in Buchanan, Tollison & Tullock (eds.), Toward a Theory of the Rent-Seeking Society, Texas A&M University Press, 97–112"
+   },
+   {
+    "year": 2003,
+    "who": "Ansolabehere and others",
+    "text": "They worked out where American campaign donations come from and how much they total. They asked why the money in politics is so small next to what government holds in its hands. This is the oddity Tullock noticed, which later came to be called the Tullock paradox. They argue that donations are mainly a consumption good, not an investment to buy policy. By the formula on the card, the bigger the benefit being fought for, the closer spending should come to it, but reality is far from that.",
+    "src": "Ansolabehere, de Figueiredo & Snyder 2003, Journal of Economic Perspectives 17(1):105–130"
+   },
+   {
+    "year": 2013,
+    "who": "Sheremeta",
+    "text": "He put together many kinds of contest experiments. Subjects spent more than theory predicted, with a median overspending of 72%, and the theory for lottery-style contests is the formula on the card. In the lab, contests often use up more than the formula says, while in real politics they use up far less. The formula is only a reference point. How much is actually spent depends on who is competing and under what rules.",
+    "src": "Sheremeta 2013, Journal of Economic Surveys 27(3):491–514"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

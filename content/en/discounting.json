@@ -14,6 +14,37 @@
   "origin": "Discounting was in use in trade long ago. Simon Stevin's interest tables, published in 1582, already listed what future amounts were worth today. In 1889 Böhm-Bawerk discussed why goods now are worth more than goods in the future. In 1930 Fisher explained interest by combining time preference with the return on investment. In 1937 Samuelson put forward the discounted utility model, which marks down future satisfaction too.",
   "limits": "Payments whose amounts and dates are written down can be brought back to today precisely: loans, bonds and installments, for example. For things with no price, such as health or how long a river lasts, how much to mark down the future is a value judgment, and an interest rate can't answer it. If a company discounts every project at the same rate, a business that pays back in three months and a power plant that runs for thirty years get the same number, and the long-term projects all come out skewed: a small difference in the rate, divided again and again for thirty years, becomes a big gap."
  },
+ "later": {
+  "born": 1582,
+  "status": "refined",
+  "now": "Money with a fixed amount and a fixed date is still brought back to today at one interest rate. For public projects lasting several decades or more, a lower rate that falls as the years go on, about 2% to 3%, is preferred.",
+  "steps": [
+   {
+    "year": 1981,
+    "who": "Thaler",
+    "text": "He asked people how much money later would make them feel the same as 15 dollars today. The shorter the wait, the higher the yearly rate their answers implied. For a wait of a few months it was several times higher than for a wait of a few years. This shows that people are especially impatient about a short wait, so one fixed rate can't describe a person's choices.",
+    "src": "Thaler 1981, Economics Letters 8(3):201–207"
+   },
+   {
+    "year": 2001,
+    "who": "Weitzman",
+    "text": "He asked 2,160 economists what discount rate a long-term project should use, and their answers differed widely. He proved that even if each person argues for a constant rate, putting their views together makes the effective rate fall clearly as the years go on. The reason is that the further away the year, the larger the present value in the low-rate cases, so they weigh more and more in the average.",
+    "src": "Weitzman 2001, American Economic Review 91(1):260–271"
+   },
+   {
+    "year": 2018,
+    "who": "Drupp and others",
+    "text": "They surveyed more than 200 experts and asked about the parts of the long-term discount rate separately: pure impatience, valuing the future less because people will be richer, and the return on capital. Most experts did not arrive at their numbers by the standard textbook formula, and their methods and values differed a lot. But their recommended rates were quite close together. More than three quarters of the experts found a median of 2% acceptable.",
+    "src": "Drupp, Freeman, Groom & Nesje 2018, American Economic Journal: Economic Policy 10(4):109–134"
+   },
+   {
+    "year": 2026,
+    "who": "HM Treasury",
+    "text": "The British government appraises public projects with a rate that steps down over time: 3% for the first 30 years, 2.5% for years 31 to 75, and 2.25% from year 76. These are rates after inflation is taken out. Before this, the first 30 years used 3.5%. With the lower rates, the gains and losses in the later decades of a century-long project weigh more in the appraisal.",
+    "src": "HM Treasury 2026, The Green Book: Appraisal and Evaluation in Central Government"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {
