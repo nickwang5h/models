@@ -2335,6 +2335,50 @@
    "tier": "adv",
    "year": "2020",
    "story": "2020 年巴黎一家医院的新冠病人里吸烟者很少，法国一度限购尼古丁替代品，后来的大样本数据显示吸烟反而让重症更多"
+  },
+  {
+   "id": "stable-matching",
+   "name": "稳定匹配",
+   "en": "Stable Matching",
+   "discipline": "games",
+   "one_line": "两边互相挑时，要排到没有哪两方想撇下现有搭档另配一对，配对才守得住。",
+   "rank": 208,
+   "tier": "adv",
+   "year": "1952",
+   "story": "1940 年代美国医院抢实习医生抢到医学生三年级开学、录取电报定在凌晨零点零一分，1952 年起改由中心按双方排序统一配对"
+  },
+  {
+   "id": "amdahls-law",
+   "name": "阿姆达尔定律",
+   "en": "Amdahl's Law",
+   "discipline": "computing",
+   "one_line": "一件事能提速多少，被其中改不了的那一段卡住。",
+   "rank": 209,
+   "tier": "adv",
+   "year": "1967",
+   "story": "1967 年 4 月大西洋城计算机会议上，阿姆达尔用三页无公式的短文指出四成指令只能串行做，并行机器最多快五到七倍"
+  },
+  {
+   "id": "common-knowledge",
+   "name": "共同知识",
+   "en": "Common Knowledge",
+   "discipline": "games",
+   "one_line": "光是人人都知道还不够，得人人知道别人也知道，大家才敢一起动。",
+   "rank": 210,
+   "tier": "adv",
+   "year": "1984",
+   "story": "1984 年 1 月 22 日苹果在超级碗第三节只播一次 Macintosh 广告，看到的人也知道全国在同一刻看到了它"
+  },
+  {
+   "id": "baumol-cost-disease",
+   "name": "鲍莫尔成本病",
+   "en": "Baumol's Cost Disease",
+   "discipline": "economics",
+   "one_line": "别的行业越来越省人工，省不了人工的行业就显得越来越贵。",
+   "rank": 211,
+   "tier": "core",
+   "year": "1966",
+   "story": "1966 年鲍莫尔和鲍恩发现美国表演艺术一年亏约 2500 万美元，四个人演一首贝多芬四重奏仍要 40 分钟，和 1826 年一样"
   }
  ]
 }

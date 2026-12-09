@@ -1,0 +1,179 @@
+{
+ "id": "stable-matching",
+ "name": "Stable Matching",
+ "en": "稳定匹配",
+ "discipline": "games",
+ "one_line": "When two sides choose each other, a match holds only if no pair would rather break away together.",
+ "story": "US hospitals race for interns until offers go out in the third year of medical school and by telegram at 12:01 a.m., so a central match starts pairing both sides' ranked lists",
+ "shallow": {
+  "scene": "By 1944, American hospitals competing for interns were hiring medical students at the start of their third year, a full two years before the internship began. The medical schools then agreed to send grades to hospitals later, which pushed signing back, but a new mess appeared: hospitals sent offers and demanded an answer on the spot, while a student holding a third choice was still waiting to hear from a second choice. In 1949 everyone agreed that offer telegrams would all arrive at 12:01 a.m. on November 15, and even a proposal to give students 12 hours to decide was voted down by the hospital association as too long.\n\nStarting with the internships that began in 1952, the system changed: students and hospitals each handed in a ranked list, and a central office worked out who went where. In the first few years, more than 95% of students and hospitals took part voluntarily, and the system stayed in use from then on.",
+  "plain": "A department assigns graduate students to advisers, two students per adviser. Once the list is posted, suppose a student would rather work with another professor, and that professor would rather have him than one of the students she already has. The two will go to the department head privately to change it, and the list falls apart. A list on which not a single pair like that can be found, both wanting each other, is a stable matching. Some people won't get their first choice, but every place they'd rather go would rather have someone else, so they can't change it even if they want to."
+ },
+ "deep": {
+  "mechanism": "### Stable means no pair wants each other more\n\nThree medical students, A, B and C, and three hospitals, East, West and South, each hiring one person. A's choices in order are East, West, South; B's are East, South, West; C's are West, East, South. East wants C, then B, then A; West wants A, then C, then B; South wants A, then B, then C. Suppose the list says A goes to East, B to West, C to South. C would rather go to West, and West would rather have C than B, so the two talk privately and the list falls apart.\n\n### Hospitals hold, they don't commit on the spot\n\nStudents apply in order of preference, and each hospital only holds on to the best applicant it has received so far and sends the rest back. In round one, A and B both apply to East, and East holds B; C applies to West and is held. In round two, A moves on to West; West prefers A and sends C back. In round three, C moves on to East; East prefers C and sends B back. In round four, B applies to South and is held. No one is sent back any more, so the holds become final: A goes to West, B to South, C to East.\n\nNow no pair can overturn the result. B and A both would rather go to East, but East is holding C, whom it ranks above both of them. C would rather go to West, but West is holding A, whom it wants more. Hospitals don't have to worry that saying yes to one person means a better one can't come, and students don't have to decide on the spot the moment an offer arrives.\n\n### Whoever applies first comes out ahead\n\nNow take two students and two hospitals. A most wants East, B most wants West; East most wants B, West most wants A. If students apply, each gets a first choice. If hospitals make the offers instead, each hospital gets the person it wants most, and both students end up with their second choice. Both lists are stable, and the side that moves first gets the list that is best for it among all the stable lists.",
+  "origin": "In 1962 the mathematicians David Gale and Lloyd Shapley published \"College Admissions and the Stability of Marriage\" in the *American Mathematical Monthly*. They proved that a stable list always exists and gave the round-by-round algorithm above, applying and holding. In 1984 the economist Alvin Roth published a study in the *Journal of Political Economy*. He found that the algorithm the American intern match had used since 1952 produced exactly the same list as the version of this algorithm in which hospitals make the offers, ten years before the paper. Shapley and Roth won the 2012 Nobel Prize in Economics for this work.",
+  "limits": "Stable matching needs both sides to have an order of preference, the lists handed in to be honest, and each person to fill only one place. When married couples each need a position in the same place, a stable list may not exist at all, and the American residency match has to search for one with a modified algorithm. It also only cares about stability, not fairness: on the side that receives applications, everyone gets the worst list among all the stable ones, and people on that side can sometimes come out ahead by lying about their list."
+ },
+ "later": {
+  "born": 1962,
+  "status": "holds",
+  "now": "Markets where two sides choose each other mostly use the version where applicants apply, and applicants should simply rank honestly. Markets with couples looking for positions together need a modified algorithm to find a stable list.",
+  "steps": [
+   {
+    "year": 1982,
+    "who": "Roth",
+    "text": "He proved that no rule that produces stable lists can make honest lists the best strategy for both sides. The side that applies does best by ranking honestly; the side that receives applications can sometimes get a better result by lying. Whoever designs the rules has to decide first which side can safely tell the truth.",
+    "src": "Roth 1982, Mathematics of Operations Research 7(4):617–628"
+   },
+   {
+    "year": 1984,
+    "who": "Roth",
+    "text": "Going through the history of the American intern match, he proved that once married couples need to find positions near each other, a stable list may not exist at all. Gale and Shapley's result that a stable list always exists is no longer guaranteed in a real market with couples.",
+    "src": "Roth 1984, Journal of Political Economy 92(6):991–1016"
+   },
+   {
+    "year": 1999,
+    "who": "Roth and Peranson",
+    "text": "They rewrote the algorithm for the American residency match so that applicants apply, with couples handled separately. Comparing on real lists from past years, the change moved only about one applicant in a thousand to a different place, and most of them got somewhere they wanted more. The new algorithm was first used for the match in March 1998.",
+    "src": "Roth & Peranson 1999, American Economic Review 89(4):748–780"
+   },
+   {
+    "year": 2005,
+    "who": "Abdulkadiroğlu, Pathak and Roth",
+    "text": "In New York City, more than 90,000 students a year move on to high school, and under the old system about 30,000 of them were sent to a school they hadn't listed. In the 2003–04 school year the city switched to the version where students apply and raised the number of choices from 5 to 12. In the first year, the number of students sent to a school they hadn't listed fell to about 3,000.",
+    "src": "Abdulkadiroğlu, Pathak & Roth 2005, American Economic Review 95(2):364–367"
+   }
+  ]
+ },
+ "use": {
+  "uses": [
+   {
+    "use": "design",
+    "text": "When you assign a group of people to teams, jobs or advisers, have both sides hand in ranked lists and run a few rounds of applying, holding and sending back, instead of first come, first served."
+   },
+   {
+    "use": "act",
+    "text": "When you fill in choices for a match where applicants apply, rank honestly; there's no need to move the safe option up."
+   },
+   {
+    "use": "predict",
+    "text": "When a market keeps hiring earlier and earlier and squeezing answer deadlines shorter, you can expect the race to continue until there is a central match."
+   }
+  ],
+  "examples": [
+   {
+    "field": "Work",
+    "title": "Placing management trainees",
+    "text": "You are head of HR at a bank, and forty management trainees need to be placed in eight departments. In past years a few popular departments made private promises early, the best people were locked up early, and the less popular departments complained every year. This year you had the trainees and the departments each hand in rankings, and ran five rounds with trainees applying and departments holding. After the list was posted, not one department came to you asking to swap people."
+   },
+   {
+    "field": "Sports",
+    "title": "Marathon volunteer posts",
+    "text": "You run the volunteers for a city marathon, and three hundred people need to be assigned to twelve posts such as water stations, medical points and finish-line guides. You had volunteers list the posts in the order they wanted them, had each post's leader rank applicants by experience, and ran the match with volunteers applying and posts holding. In the week before the race, nobody went to a leader privately to switch posts."
+   },
+   {
+    "field": "Education",
+    "title": "Places in elective classes",
+    "text": "You are the academic dean of a high school with twenty electives, each with a limited number of places, and every year the popular robotics class is snapped up by whoever signs up first. This year you had students rank five classes honestly, had teachers rank students by the reasons they wrote, and assigned places with students applying and classes holding. When the list came out you got only three requests to change classes; in past years there were dozens."
+   }
+  ],
+  "ask": [
+   "Once this list is out, can I find a person and a place that each want the other more?",
+   "Which side applies first? That side will come out ahead. Is that what I want?",
+   "Is anyone unwilling to wait for the match and closing deals early on the side? Once enough people jump the gun, the central match falls apart."
+  ],
+  "with": [
+   {
+    "id": "mechanism-design",
+    "sees": "Mechanism design asks how to set the rules so that people honestly say what they want, and stable matching is its most successful answer. Read the two cards together and you see that the rules can protect only one side first. When students apply, students do best by listing their choices honestly, but schools don't necessarily do best by ranking honestly, and if schools want to gain by lying, the rules need some other way to stop them."
+   },
+   {
+    "id": "pareto-efficiency",
+    "sees": "A stable list can still contain waste. Three students apply to three hospitals, with students applying, and in the end A goes to West and C goes to East, both with only their second choice: A most wants East and C most wants West, so if they swapped, both would get their first choice. But after the swap, B would go to East: B is at South and would rather be at East, and East ranks B above A, so the list is no longer stable. You can have stability or make both A and C happier, but not both."
+   }
+  ],
+  "questions": [
+   {
+    "stem": "A company is assigning three interns to departments, one per department. Intern A wants Marketing, then Engineering, then Finance; B wants Marketing, then Finance, then Engineering; C wants Finance, then Marketing, then Engineering. Marketing wants C, then A, then B; Finance wants B, then C, then A; Engineering wants A, then B, then C. HR's list says: A goes to Marketing, B to Engineering, C to Finance.",
+    "question": "Which pair is most likely to change this list privately?",
+    "explain": "To change the list privately, a person and a department have to each want the other more. B was put in Engineering, his last choice, so he would rather go to Marketing or Finance. Marketing is holding A, whom it ranks above B, so it won't switch. Finance wants B most of all, and it ranks C, whom it has, below B. So B and Finance both want each other, and the list falls apart there.",
+    "options": [
+     {
+      "text": "B and Marketing: Marketing is B's top choice.",
+      "correct": false,
+      "feedback": "B wants Marketing, but Marketing ranks A, whom it has, above B, so it won't switch."
+     },
+     {
+      "text": "C and Marketing: C is Marketing's top choice.",
+      "correct": false,
+      "feedback": "Marketing wants C, but C is already in Finance, her top choice, so she won't leave."
+     },
+     {
+      "text": "A and Engineering: A is Engineering's top choice.",
+      "correct": false,
+      "feedback": "Engineering wants A, but A is already in Marketing, his top choice, so he won't leave."
+     },
+     {
+      "text": "B and Finance: each wants the other more.",
+      "correct": true,
+      "feedback": "B would rather be in Finance, and Finance ranks B above C, whom it has, so the two will make a deal."
+     }
+    ]
+   },
+   {
+    "stem": "In your city, high school admissions work like this: students apply in order of preference, each school only holds on to the best students it has received and sends the rest back, and those sent back apply to their next choice, until no one is sent back. Your child most wants School A, which is very hard to get into; the second choice, School B, is a much safer bet.",
+    "question": "How should you fill in the choices to do best for your child?",
+    "explain": "If School A turns your child down, the child is simply sent back and applies to B next. Nobody B is holding has been finalized yet, and B only compares who ranks higher, so arriving a round later costs nothing. Putting A first has no cost, so ranking honestly is the best way to fill it in.",
+    "options": [
+     {
+      "text": "Put B first, to lock in one school.",
+      "correct": false,
+      "feedback": "Putting B first throws away the chance at A, and putting B second doesn't lose B."
+     },
+     {
+      "text": "Rank honestly: A first, B second.",
+      "correct": true,
+      "feedback": "If A says no, the child is just sent back and applies to B, which keeps people by rank, so being a round late costs nothing."
+     },
+     {
+      "text": "List only A, to show you'll accept nothing else.",
+      "correct": false,
+      "feedback": "Schools only look at rankings, not determination; listing only one means nothing at all if A says no."
+     },
+     {
+      "text": "Put an unpopular school that will surely accept first, then A and B.",
+      "correct": false,
+      "feedback": "The first choice accepts and holds the child right away, so A and B never get a turn."
+     }
+    ]
+   },
+   {
+    "stem": "A region's hospital association and medical student association are arguing over whether the annual match should have students apply to hospitals or hospitals make offers to students. Both methods use the same round-by-round holding rule, and neither list can be changed privately by any pair.",
+    "question": "The student association insists that students apply. What is its strongest reason?",
+    "explain": "Both methods produce stable lists, but there is often more than one stable list. Whichever side applies, the algorithm works down from that side's first choices and stops at the stable list that is best for that side. So when students apply, every student gets a place at least as good as when hospitals make the offers.",
+    "options": [
+     {
+      "text": "When students apply, more students get placed in total.",
+      "correct": false,
+      "feedback": "Both methods place the same number of people; the difference is who goes where."
+     },
+     {
+      "text": "Only when students apply is the resulting list stable.",
+      "correct": false,
+      "feedback": "Both lists are stable; the difference is which of several stable lists you land on."
+     },
+     {
+      "text": "When students apply, no student ends up with a worse place.",
+      "correct": true,
+      "feedback": "The side that applies gets the stable list that is best for it."
+     },
+     {
+      "text": "When students apply, the algorithm runs faster and finishes sooner.",
+      "correct": false,
+      "feedback": "Speed isn't the point; the same list a day earlier doesn't change where students go."
+     }
+    ]
+   }
+  ]
+ }
+}

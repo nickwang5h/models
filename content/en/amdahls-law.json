@@ -1,0 +1,177 @@
+{
+ "id": "amdahls-law",
+ "name": "Amdahl's Law",
+ "en": "阿姆达尔定律",
+ "discipline": "computing",
+ "one_line": "How much faster a job can get is capped by the part you can't speed up.",
+ "story": "At a computer conference in Atlantic City, Amdahl argues in a three-page paper with no formulas that four tenths of the instructions can only run one after another, so parallel machines can be at most five to seven times faster",
+ "shallow": {
+  "scene": "In April 1967, at the Spring Joint Computer Conference in Atlantic City, several computer designers argued about how to build the next generation of machines. For more than a decade some had been predicting that single computers were close to their limit and that many processing units would have to be linked to compute together. Slotnick, who was there, was designing a machine that joined up 256 processing units.\n\nGene Amdahl of IBM submitted a three-page paper. It didn't contain a single formula; it just set out one number: about four tenths of the instructions a computer executes go to chores like tidying up data, and they can only be done one after another. A special-purpose machine could at best cut this part in half, and cutting it to a third of what it was was almost impossible, so however many processors were joined up, the whole machine could only get five to seven times faster. If you want a faster machine, he said, you first have to speed up the part that runs one step after another.",
+  "plain": "Making a New Year's Eve dinner takes four hours: two hours of washing and chopping vegetables, two hours of simmering soup. When helpers arrive, the chopping can be shared out: two people finish it in an hour, four people in half an hour. But the soup has to simmer on the stove for the full two hours, and no one can make that faster. So with four people the dinner takes two and a half hours, and with eight it still takes two and a quarter, never less than two. When one stretch of a job can't be handed to more people, that stretch decides how fast the whole thing can possibly get."
+ },
+ "deep": {
+  "mechanism": "### The part you can't change sets the speed-up limit\n\nA data job takes 100 minutes on one machine: reading the data at the start takes 10 minutes and can only be done by one machine, and the remaining 90 minutes can be split evenly across several machines. With 10 machines, that later part becomes 9 minutes, 19 minutes in total, about 5.3 times faster. With 100 machines it takes 10.9 minutes in total, about 9.2 times faster. However many machines you add, you can't get below the first 10 minutes, so the most it can be is 10 times faster.\n\nCall the share taken up by the part that can't be split $s$ and the number of machines $N$. The speed-up is then $\\frac{1}{s+(1-s)/N}$. The bigger $N$ gets, the closer $(1-s)/N$ comes to zero, so the speed-up gets closer and closer to $1/s$ but never reaches it. Here $s$ is one tenth, so the limit is 10 times.\n\n### After a speed-up, the part you can't change takes a bigger share\n\nWith 10 machines, 10 of the 19 minutes are spent reading data, more than half, when it used to be only a tenth. Adding more machines only saves part of the other 9 minutes. The next place to put effort is making those 10 minutes of reading data shorter.\n\n### If you improve only one part, first check how much time it takes\n\nA web page takes 2 seconds to open: 0.5 seconds querying the database and 1.5 seconds for everything else. Make the database query ten times faster and it takes 1.55 seconds, so the whole page is only about 30% faster. Make the other 1.5 seconds twice as fast and it takes 1.25 seconds, 60% faster overall.",
+  "origin": "Gene Amdahl presented \"Validity of the Single Processor Approach to Achieving Large Scale Computing Capabilities\" at the spring conference of the American Federation of Information Processing Societies in 1967. The paper had no formulas; it used one chart to compare three machines with similar amounts of hardware. Later people wrote his argument as the formula above and called it Amdahl's law. It is an arithmetic identity: as long as the time for the part that can't be split stays the same, the conclusion holds.",
+  "limits": "It assumes the size of the problem stays fixed and only asks how fast the same job can be done. When the problem grows along with the machine, for example a simulation computed in finer detail or more data, the part that can be split keeps getting longer while the part that can't barely changes, so the limit rises too. It is also on the optimistic side: with more machines, coordinating with each other and waiting for the same piece of data both take time, so real speed-ups are often lower than the formula gives, and past a certain number of machines they can even go backward."
+ },
+ "later": {
+  "born": 1967,
+  "status": "refined",
+  "now": "First measure how much time the part that can't be split takes, because it sets the limit on what adding machines can buy. When the problem grows along with the machine, the limit rises too.",
+  "steps": [
+   {
+    "year": 1988,
+    "who": "Gustafson",
+    "text": "On a 1,024-processor machine at Sandia National Laboratories he ran three real programs and, measuring with the problem growing along with the machine, got speed-ups of 1,016 to 1,021 times. He pointed out that people who get a bigger machine make their problems bigger and more detailed, and everything added is in the part that can be split, while the serial part barely changes. The question to ask is how much more can be computed in the same time, and asked that way, massively parallel computing has a future.",
+    "src": "Gustafson 1988, Communications of the ACM 31(5):532–533"
+   },
+   {
+    "year": 1993,
+    "who": "Gunther",
+    "text": "He added a term to Amdahl's formula: processors have to keep their data in sync with each other, and this overhead grows with the square of the number of machines. With that term, the speed-up curve turns downward at some number of machines, and adding more makes the whole system slower. The slowdown from adding machines that load tests often show can be fitted with this curve.",
+    "src": "Gunther 1993, Proceedings of the CMG Conference, pp. 1035–1044"
+   },
+   {
+    "year": 2008,
+    "who": "Hill and Marty",
+    "text": "In the era of multicore chips, they used the formula to work out how to divide up the area on a chip. Assuming a core's performance grows with the square root of its area, with 97.5% of the work splittable and room on the chip for 256 basic cores, making all the cores the same gives at most about 51 times; using part of the area for one big core that runs only the serial part, and making the rest small cores, can reach about 125 times. Speeding up the serial part is still worth a lot in the multicore era.",
+    "src": "Hill & Marty 2008, IEEE Computer 41(7):33–38"
+   }
+  ]
+ },
+ "use": {
+  "uses": [
+   {
+    "use": "predict",
+    "text": "Before adding machines or people, measure how much time the part of the process that can only be done step by step takes, use it to work out the most it can speed up, and then decide whether to spend the money."
+   },
+   {
+    "use": "act",
+    "text": "When you speed up a process, first list how long each part takes and start with the part that takes the biggest share, not the part that's easiest to speed up."
+   },
+   {
+    "use": "explain",
+    "text": "Explain why some software runs almost no faster even though computers now have several times as many cores: it spends most of its time on things only one core can do."
+   }
+  ],
+  "examples": [
+   {
+    "field": "Health care",
+    "title": "Faster lab tests, same discharge time",
+    "text": "You run a hospital's discharge process. On average, patients take 5 hours from getting a discharge order to leaving: 1 hour waiting for lab tests and 4 hours settling insurance, with only one billing window in the whole hospital. New lab equipment cuts the wait for tests to 20 minutes, but the time to leave only drops to 4 hours 20 minutes. You move billing to the wards, settling takes 1 hour 40 minutes, and leaving takes only 2 hours."
+   },
+   {
+    "field": "Software",
+    "title": "Up to twelve build machines",
+    "text": "Your automated build takes 20 minutes: compiling takes 12 minutes and can be spread across several machines, and packaging and signing take 8 minutes and can only be done on one. Going from 1 compile machine to 4 brings the build down to 11 minutes; going to 12 only brings it to 9 minutes. You stop adding machines and change the signing step to sign only the files that changed."
+   },
+   {
+    "field": "Personal life",
+    "title": "Friends for the move",
+    "text": "You're moving house. Packing on your own takes 6 hours, and loading, unloading and the drive take 3 hours, with only one truck. With two friends helping, packing drops to 2 hours and the whole move from 9 hours to 5. Three more people would only cut another hour off the whole move. You don't call anyone else, and instead book a truck with two movers a day ahead."
+   }
+  ],
+  "ask": [
+   "In this whole job, which part can't be sped up however many people or machines I add? How much time does it take?",
+   "What share of the total time does the part I plan to improve take? If it gets twice as fast, how much faster is the whole thing?",
+   "After the last speed-up, which part takes the most time now?"
+  ],
+  "with": [
+   {
+    "id": "bottlenecks",
+    "sees": "Bottlenecks are about goods passing step by step down a line, where the slowest step sets how much the whole line puts out per hour. Amdahl's law is about how long one job takes from start to finish, where the part you can't change sets how much faster it can get. A print shop that wants more orders out each day watches its slowest machine, the binder; to get one urgent order out sooner, look at which stage of that order can't be split across several machines or people."
+   },
+   {
+    "id": "diminishing-returns",
+    "sees": "Diminishing returns say each machine you add buys less speed-up than the one before; Amdahl's law says where that shrinking stops. If the part that can't be split takes one tenth, 10 machines make it about 5.3 times faster, 100 machines about 9.2 times, and after that each machine buys almost nothing, so the total never reaches 10 times."
+   },
+   {
+    "id": "brooks-law",
+    "sees": "Brooks's law says adding people to a late software project only makes it later. Amdahl's law gives half the reason: some work can only be done by one person in order, and adding people can't take it off their hands. The other half is that new people need training and more people spend more time talking to each other, and that half is why adding people doesn't just fail to help but makes things worse."
+   }
+  ],
+  "questions": [
+   {
+    "stem": "A company's monthly financial report takes 50 hours: 40 hours of pulling the data together, which can be split evenly across several servers, then 10 hours in which the finance director reviews every item alone. Right now it uses 1 server.",
+    "question": "The boss wants to get the report under 10 hours. Which judgment is right?",
+    "explain": "The 40 hours of pulling data together are split across servers and get shorter the more servers there are; the review can only be done by the director, so it's 10 hours however many servers there are. So the total is 10 hours plus whatever is left of the data work, always more than 10 hours. The only way to get under 10 hours is to shorten the review.",
+    "options": [
+     {
+      "text": "No number of servers will do it; the review has to get shorter.",
+      "correct": true,
+      "feedback": "The total is the 10-hour review plus what's left of the data work, so adding servers alone can never get it under 10 hours."
+     },
+     {
+      "text": "Buying 4 servers will do it; the data work takes only 10 hours.",
+      "correct": false,
+      "feedback": "With the data work down to 10 hours, plus the 10-hour review, it still takes 20 hours in total."
+     },
+     {
+      "text": "Buying 40 servers will do it; the data work drops to 1 hour.",
+      "correct": false,
+      "feedback": "With 1 hour of data work plus the 10-hour review, the total is 11 hours, still over 10."
+     },
+     {
+      "text": "With enough servers, the total time can get as close to zero as you like.",
+      "correct": false,
+      "feedback": "Only one person can do the review, so however many servers there are, the total can't go below those 10 hours."
+     }
+    ]
+   },
+   {
+    "stem": "A loan takes 100 hours on average from application to payout: 10 hours checking documents, 60 hours of risk review, and 30 hours for everything else. The tech team has proposed two plans that cost the same: Plan A makes document checking ten times faster; Plan B cuts the time for risk review by 20%.",
+    "question": "If you can pick only one, which saves more time?",
+    "explain": "Document checking ten times faster goes from 10 hours to 1 hour, saving 9 hours. Risk review 20% shorter goes from 60 hours to 48 hours, saving 12 hours. So how much the whole thing saves depends on how much time the improved part takes: risk review takes six tenths, so even a small improvement saves more.",
+    "options": [
+     {
+      "text": "Plan A: ten times faster is a much bigger improvement.",
+      "correct": false,
+      "feedback": "The part that gets ten times faster takes only 10 hours, so it saves at most 9; cutting risk review by 20% saves 12 hours."
+     },
+     {
+      "text": "Plan B: the part it improves takes more time.",
+      "correct": true,
+      "feedback": "Risk review takes 60 hours, so cutting it by 20% saves 12 hours, more than Plan A's 9."
+     },
+     {
+      "text": "They're the same: both make one part faster.",
+      "correct": false,
+      "feedback": "Which part gets faster matters a lot. The time saved is that part's length times the share cut, which is 9 hours for one plan and 12 for the other."
+     },
+     {
+      "text": "Plan A: document checking is where mistakes happen most, so fix it first.",
+      "correct": false,
+      "feedback": "Mistakes are a separate question; the question is about saving time, and by time Plan A saves only 9 hours."
+     }
+    ]
+   },
+   {
+    "stem": "Your video transcoding job used to take 80 minutes on one machine: splitting and merging files takes 8 minutes and can only be done on one machine; transcoding takes 72 minutes and can be split evenly across several. Last month you spread the transcoding across 24 machines, and the job dropped to 11 minutes.",
+    "question": "The boss wants it a bit faster still. Each of the options below takes about the same effort. Which one should you do?",
+    "explain": "With 24 machines, transcoding takes only 3 minutes, while splitting and merging still take 8 minutes, more than seven tenths of the 11. Doubling the transcoding machines, or making the transcoding program twice as fast, only turns 3 minutes into 1.5; making splitting and merging twice as fast turns 8 minutes into 4, saving 4 minutes. So with the same doubling, what should change is the work that only one machine can do.",
+    "options": [
+     {
+      "text": "Add another 24 transcoding machines, for 48 in all.",
+      "correct": false,
+      "feedback": "Transcoding takes only 3 minutes, so doubling the machines saves just 1.5 minutes; the big part is the 8 minutes of splitting and merging."
+     },
+     {
+      "text": "Leave it alone; 11 minutes is already the limit.",
+      "correct": false,
+      "feedback": "Adding machines alone is capped at the 8 minutes of splitting and merging, still 3 minutes below 11, and those 8 minutes can be shortened too."
+     },
+     {
+      "text": "Optimize the transcoding program to make transcoding twice as fast.",
+      "correct": false,
+      "feedback": "Transcoding takes only 3 minutes, so twice as fast saves just 1.5 minutes, the same as adding machines."
+     },
+     {
+      "text": "Cut the 8 minutes of splitting and merging files in half.",
+      "correct": true,
+      "feedback": "Those 8 minutes are more than seven tenths of the 11; cutting them in half saves 4 minutes, while the other two options save only 1.5."
+     }
+    ]
+   }
+  ]
+ }
+}

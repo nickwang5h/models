@@ -1,0 +1,177 @@
+{
+ "id": "baumol-cost-disease",
+ "name": "Baumol's Cost Disease",
+ "en": "鲍莫尔成本病",
+ "discipline": "economics",
+ "one_line": "As other industries need less labor, the ones that can't save labor look more and more expensive.",
+ "story": "Baumol and Bowen find that American performing arts lose about 25 million dollars a year, and a Beethoven quartet still takes four players 40 minutes, just as in 1826",
+ "shallow": {
+  "scene": "In November 1966, two Princeton economists, Baumol and Bowen, delivered a study they had spent three years on. America's theater, opera, symphony orchestras and dance, apart from Broadway, which roughly paid its own way, together lost about 25 million dollars a year, and the deficit was still growing by 6% to 8% a year. In their view the trouble was not bad management; well-paid performers, protective unions and skimming at the box office were all side issues.\n\nThe example they gave was Beethoven's String Quartet No. 14: four musicians take 40 minutes to play it, as they did when it was written in 1826, and as they still did a hundred and forty years later. Over the same period, output per hour of work in most American industries doubled about every thirty years.",
+  "plain": "A barber takes about twenty minutes to cut one person's hair, much the same as thirty years ago. In a TV factory, though, one worker now assembles many times more TVs per hour. The barber's pay can't stay where it was thirty years ago, or young people would all go to the factories and no one would learn to cut hair. So the price of a haircut rises along with factory wages, while TVs take less and less labor to make. As a result TVs get cheaper and cheaper and haircuts get more and more expensive. The trouble isn't in the barbershop; it's that other industries got faster."
+ },
+ "deep": {
+  "mechanism": "### Wages follow the fast industries, so the slow ones' costs rise\n\nSuppose a town has only two kinds of work: a fan factory and piano lessons. At first a worker assembles one fan an hour and a teacher gives one lesson an hour; both earn 50 yuan an hour, so the labor in one fan and in one lesson is 50 yuan each. Twenty-four years later the factory has new machines, a worker assembles two fans an hour, and the hourly wage rises to 100 yuan, so the labor in each fan is still 50 yuan. The teacher still gives one lesson an hour, but her hourly wage has to rise to 100 yuan too, or all the teachers would go to the factory. So one lesson goes from being worth one fan to being worth two.\n\n### More expensive, but still affordable\n\nTwenty-four years later, an hour of a worker's work buys two fans, where it used to buy only one; it still buys one piano lesson, the same as before. The lessons haven't become harder to afford; they've just doubled in price compared with fans.\n\n### The slow industry's share keeps growing\n\nSuppose the town needs a hundred fans and a hundred lessons a year. At first that takes 200 hours of work in all, half of it for lessons. Twenty-four years later the fans take only 50 hours and the lessons still take 100, so lessons take two thirds of the hours, and two thirds of the money spent goes to lessons too. The slow industry takes a larger and larger share of the people and the money, so the town's average output per hour of work grows more and more slowly.",
+  "origin": "In 1965 Baumol and Bowen published \"On the Performing Arts: The Anatomy of Their Economic Problems\" in the *American Economic Review*, and in 1966 they published the book *Performing Arts: The Economic Dilemma*, a study funded by the Twentieth Century Fund. In 1967 Baumol published \"Macroeconomics of Unbalanced Growth: The Anatomy of Urban Crisis\" in the *American Economic Review*, carrying the argument over to city public services, education and health care. In sectors where productivity can't rise, costs keep rising relative to everything else, their share of the economy keeps growing, and overall growth slows as a result.",
+  "limits": "It's about relative prices: the slow industry gets more and more expensive compared with the fast ones, but measured in your own hours of work, it hasn't become harder to afford. It assumes the industry really can't save labor, and that can change: bank tellers got ATMs and mobile banking, and retail got scan-to-pay and online shopping. Health care and education are getting more expensive for other reasons too, such as people being willing to spend more as incomes rise and new treatments and equipment costing more, so cost disease explains only part of it."
+ },
+ "later": {
+  "born": 1965,
+  "status": "refined",
+  "now": "To predict where an industry's prices are heading, first check whether it can save labor; the ones that can't will get more expensive than everything else. Used to explain rising prices in health care and education, it explains only part of the rise.",
+  "steps": [
+   {
+    "year": 2003,
+    "who": "Triplett and Bosworth",
+    "text": "They found that after 1995, the growth of output per hour in American services caught up with the average for the whole economy, and 15 of 22 service industries sped up, mainly by getting more out of the same people and equipment. On that basis they said cost disease had been cured. A large swath of services can save labor; only part of them are stagnant.",
+    "src": "Triplett & Bosworth 2003, FRBNY Economic Policy Review 9(3):23–33"
+   },
+   {
+    "year": 2008,
+    "who": "Nordhaus",
+    "text": "He tested it on data for each American industry from 1948 to 2001. Industries where productivity grew slowly did see their relative prices rise, and for each percentage point less productivity growth, prices rose almost one percentage point more. These industries' share of the economy grew, dragging down the growth of national productivity. Cost disease went from an argument to a pattern backed by nationwide data.",
+    "src": "Nordhaus 2008, B.E. Journal of Macroeconomics 8(1), Article 9"
+   },
+   {
+    "year": 2016,
+    "who": "Hartwig; Rossen and Faroque",
+    "text": "Studies disagree on why health care spending rises. In 2008 Hartwig, using data from 19 OECD countries, found robust evidence for cost disease. Rossen and Faroque broke down per-person health spending in Canada's provinces from 1982 to 2011 and found that cost disease accounted for only a small part, with advances in medical technology and rising incomes as the main drivers.",
+    "src": "Hartwig 2008, Journal of Health Economics 27(3):603–623; Rossen & Faroque 2016, American Journal of Health Economics 2(2):184–212"
+   }
+  ]
+ },
+ "use": {
+  "uses": [
+   {
+    "use": "predict",
+    "text": "To estimate a service's price over the next ten years, first ask whether machines or better processes can cut the people it needs; the ones that can't, such as care work, tutoring and home repairs, will rise faster than prices in general."
+   },
+   {
+    "use": "explain",
+    "text": "Explain why a nursing home raises its prices every year without making more profit: caregivers' wages rise along with everyone else's, but the number of residents one caregiver can look after hasn't grown."
+   },
+   {
+    "use": "reason",
+    "text": "When you hear \"this industry keeps getting more expensive, someone must be making more money,\" first check whether the hours of work per unit of service have changed, then look at profits, and only then decide."
+   }
+  ],
+  "examples": [
+   {
+    "field": "Education",
+    "title": "The price of one-on-one tutoring",
+    "text": "You're the parent of a middle schooler. Over the past ten years, your child's tablets and learning devices have kept getting cheaper, but a one-on-one math tutor's rate has gone from 150 yuan an hour to 300, and the tutor can still only work with one child an hour. You arrange with two classmates to form a small group, each family pays 120 yuan an hour, the tutor earns 360 yuan an hour, and all three families are happy."
+   },
+   {
+    "field": "Elder care",
+    "title": "The night-shift caregiver",
+    "text": "You run a nursing home where one caregiver on the night shift looks after 8 residents, a ratio that hasn't changed in years. Pay for couriers and factory workers in town goes up every year, and if caregivers' wages don't keep up you can't hire anyone, so the monthly fee has to go up every year. You fit the beds with sensors that alert staff when someone gets up, one night-shift caregiver can now look after 12 residents, and this year the monthly fee didn't go up again."
+   },
+   {
+    "field": "Food",
+    "title": "The price of hand-pulled noodles",
+    "text": "You run a hand-pulled noodle shop. A noodle maker pulls 40 bowls an hour, the same number for ten years. Pay for delivery riders and factory workers in town has gone up, the noodle maker's wages have to keep up, and you raise a bowl from 12 yuan to 20. The shop next door selling ready-made noodles still charges 15 yuan a bowl, so you change your sign to \"Pulled fresh by hand\" and keep the regulars who come for the craft."
+   }
+  ],
+  "ask": [
+   "Has the number of people and the time it takes to do each job in this industry gone down over the years?",
+   "Is its price rising fast because wages are following other industries, or because each job takes more hours of work?",
+   "Is there a way for one person to serve more people per hour without losing the part customers are willing to pay for?"
+  ],
+  "with": [
+   {
+    "id": "experience-curve",
+    "sees": "The experience curve says the more you make, the cheaper each one gets; cost disease is about industries that can't ride that curve. Each time a TV factory's total output doubles, the cost per set drops a notch; a string quartet on its ten-thousandth performance is still four people and forty minutes. Put the two cards together and you can see where an industry's prices are going: those that can ride the experience curve get cheaper and cheaper, and those that can't look more and more expensive by comparison."
+   },
+   {
+    "id": "opportunity-cost",
+    "sees": "Why must the piano teacher's hourly wage go up? When she teaches an hour of lessons, she gives up an hour's pay at the factory. The more the factory pays per hour, the higher the opportunity cost of teaching, and if the music school doesn't raise her pay, she leaves. The push behind cost disease travels along this opportunity cost."
+   },
+   {
+    "id": "price-elasticity",
+    "sees": "Cost disease pushes up the slow industries' costs, and price elasticity decides how much business is left after prices rise. When theater ticket prices follow wages up, audiences switch to shows online and performances get cut; when it's a child's doctor visit or schooling, families can hardly go without, so as prices rise, the share of income spent on them rises too."
+   }
+  ],
+  "questions": [
+   {
+    "stem": "Over ten years in one city, factories brought in automated equipment, each manufacturing worker's output per hour doubled, and their hourly wage doubled too. Over the same period, the way nursing home aides in the city care for residents didn't change: one aide still looks after 8 residents per shift.",
+    "question": "Over these ten years, how is the labor cost of caring for one resident for a day most likely to change?",
+    "explain": "Aides could also go work in a factory, and factory wages have doubled, so if the nursing home doesn't keep up, it can't hire anyone. So the aides' hourly wage will also rise to about double. But one aide still looks after only 8 residents per shift, so with wages doubled, the labor cost per resident doubles too.",
+    "options": [
+     {
+      "text": "Basically unchanged: the aides' output hasn't changed, so there's no reason for wages to rise.",
+      "correct": false,
+      "feedback": "Aides could go to the factories too; factory pay has doubled, and if the nursing home doesn't keep up it can't hire anyone."
+     },
+     {
+      "text": "Roughly double: aides' wages have to follow factory wages.",
+      "correct": true,
+      "feedback": "Wages double along with the factories', and the number of residents per aide hasn't changed, so the labor cost per resident doubles."
+     },
+     {
+      "text": "Lower: automation has cut costs across the whole economy.",
+      "correct": false,
+      "feedback": "Automation cuts the cost of each factory product; care is still one aide for 8 residents, with no labor saved."
+     },
+     {
+      "text": "Up only 20% or 30%, in line with prices in general.",
+      "correct": false,
+      "feedback": "Labor cost follows wages, not prices; aides' wages are compared with factory wages, and if those double, aides' pay has to rise too."
+     }
+    ]
+   },
+   {
+    "stem": "Someone worries: tutoring rates have gone from 100 yuan an hour to 300 over twenty years, and at this rate ordinary families won't be able to afford tutors in the future. Over the same period, local ordinary workers' hourly pay went from 20 yuan to 60.",
+    "question": "What has this worry left out?",
+    "explain": "Twenty years ago, an hour of tutoring cost what an ordinary worker earned in 5 hours: 100 divided by 20. Now it's 300 divided by 60, still 5 hours. Because wages and tutoring rates rose equally fast, tutoring has become much more expensive compared with TVs and phones, but measured in your own hours of work, it hasn't become any harder to afford.",
+    "options": [
+     {
+      "text": "Online classes will completely replace tutors, so there's nothing to worry about.",
+      "correct": false,
+      "feedback": "Even with online classes, that says nothing about whether one-on-one tutoring has become harder to afford; what you need to work out is how many hours of work an hour of tutoring takes."
+     },
+     {
+      "text": "The rate tripled, which shows tutors are charging more than they should.",
+      "correct": false,
+      "feedback": "Tutors' hourly pay tripled, just like ordinary workers', so the extra they charge only keeps pace with everyone's wages."
+     },
+     {
+      "text": "Measured in hours of work, an hour of tutoring has always cost a worker 5 hours' pay.",
+      "correct": true,
+      "feedback": "100 divided by 20 is 5, and 300 divided by 60 is still 5; measured in hours of work, tutoring hasn't become harder to afford."
+     },
+     {
+      "text": "Prices rose too, so tutoring rates didn't really go up.",
+      "correct": false,
+      "feedback": "Tutoring rates tripled, much faster than prices in general; it hasn't become harder to afford because wages also tripled."
+     }
+    ]
+   },
+   {
+    "stem": "You're drawing up a household budget for the next ten years and need to estimate which of four expenses will rise fastest. Wages across the economy are expected to rise 5% a year.",
+    "question": "Which one is most likely to rise fastest?",
+    "explain": "The nanny's wages have to rise with everyone else's, 5% a year, but the work she does in a day can't be doubled by a machine, so this expense also has to rise by about 5% a year. Behind each of the other three, labor is being saved on a large scale, and the hours saved offset the rise in wages, so their prices rise slowly or even fall.",
+    "options": [
+     {
+      "text": "Mobile data: carriers keep building more cell towers.",
+      "correct": false,
+      "feedback": "As towers and networks keep expanding, each gigabyte of data takes less and less labor, and the price per gigabyte has been falling for years."
+     },
+     {
+      "text": "Household goods bought online: warehouses and delivery are rapidly automating.",
+      "correct": false,
+      "feedback": "Warehouses and delivery need less and less labor, the hours saved offset rising wages, and prices rise slowly."
+     },
+     {
+      "text": "Bank transfer fees: most transactions have moved to phones.",
+      "correct": false,
+      "feedback": "Once transfers moved from the counter to the phone, each one takes almost no labor, so fees will only fall."
+     },
+     {
+      "text": "The family's nanny: the work is the same as ten years ago.",
+      "correct": true,
+      "feedback": "The nanny's wages rise with everyone else's, but a day's work can't be done with less labor, so this expense rises fastest."
+     }
+    ]
+   }
+  ]
+ }
+}

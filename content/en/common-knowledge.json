@@ -1,0 +1,176 @@
+{
+ "id": "common-knowledge",
+ "name": "Common Knowledge",
+ "en": "共同知识",
+ "discipline": "games",
+ "one_line": "Everyone knowing isn't enough; people act together only when everyone knows that everyone knows.",
+ "story": "Apple runs its Macintosh ad just once in the third quarter of the Super Bowl, and everyone who sees it knows the whole country saw it at the same moment",
+ "shallow": {
+  "scene": "On January 22, 1984, during a commercial break in the third quarter of the Super Bowl, Apple ran a 60-second ad announcing that it would launch the Macintosh computer two days later. The ad was shown only this once on national television in the US.\n\nThe Macintosh couldn't work with the personal computers most people used at the time, so its users could only swap files with other people who also used one; and if few people bought it, no one would write software for it. So people thinking of buying one weighed not only whether the machine was good but also whether others would buy it too. The Super Bowl is the regular program the most Americans watch all year, and a scholar later explained Apple's choice this way: the people in front of the TV who saw the ad also knew that people all over the country had seen it at the same moment.",
+  "plain": "A company dinner has dragged on until ten. Everyone at the table wants to go home, but nobody wants to be the first to say so and look like a spoilsport. In fact everyone knows they all have to be at work early tomorrow. Then the manager says, \"We all have an early start tomorrow, let's call it a night,\" and the whole table gets up at once. That sentence told no one anything new. What changed is that everyone now knew the others had heard it too, and knew the others knew they had heard it. When everyone knows something, everyone knows that everyone knows it, and so on up every level, it's called common knowledge."
+ },
+ "deep": {
+  "mechanism": "### Each knowing it privately, no one dares move first\n\nAll ten people in a department are fed up with weekend overtime. Someone sends an email inviting everyone to meet outside the conference room at 3 p.m. on Friday: if six people show up, they'll go to the manager together. The email goes out by blind copy, so each person gets the same sentence but can't see who else got it. If you go and you're the only one there, you're the one who led the trouble, so everyone waits. Send it with the recipients visible instead, and each person sees nine names and knows those nine people saw the same list of names. Not a word of the message has changed, but each person can now expect the others to go, and so feels safe going too.\n\n### Saying something everyone already knows changes the outcome\n\nTwo children both have mud on their foreheads. Each can see the other's but not their own. An adult says, \"At least one of you has mud on your face.\" Both children already knew this. The adult then asks, \"If you know you have mud on your face, raise your hand.\" The first time no one raises a hand; the second time both raise their hands together.\n\nA reasons like this: if my face were clean, B would see a clean face, and having heard that at least one of us is muddy, he would have raised his hand the first time; he didn't, so the mud is on my face. Without the adult's sentence, this line of reasoning doesn't work. If A's face were clean, B would see only a clean A and would not himself know that at least one of them was muddy, so his not raising his hand would prove nothing. The sentence turned \"at least one of us is muddy\" into something each child knew the other knew too.",
+  "origin": "The philosopher David Lewis first spelled out the idea in his 1969 book *Convention*, using it to explain why conventions hold. In 1976 Robert Aumann published \"Agreeing to Disagree\" in the *Annals of Statistics*, giving a mathematical definition and proving that two people who start from the same place must have the same judgment once their judgments are common knowledge. Aumann won the Nobel Prize in Economics in 2005. In 2001 the political scientist Michael Chwe published *Rational Ritual*, in which he analyzed American TV advertising from 1988 to 1989. For goods like computers and beer, where it matters whether other people buy them, advertisers paid about 20% more per thousand viewers once differences in who was watching were taken into account.",
+  "limits": "Common knowledge matters when each person has to wait for others to act together; for something that pays off even if you do it alone, knowing it privately is enough. It settles whether people dare to move together, but whether they move still depends on each person's own calculation: when everyone in a square can see everyone else, those who think it isn't worth going still don't go. Strict common knowledge requires infinitely many levels of \"knowing\" and is almost never reached in real life; what people rely on is a signal that everyone sees together on the spot, such as a broadcast, a rally, or a notice posted on the wall."
+ },
+ "later": {
+  "born": 1969,
+  "status": "holds",
+  "now": "To get a group to act together, put the message where everyone can see it together at the same time. Passing word along privately layer by layer, or confirming again and again, can't take the place of that moment.",
+  "steps": [
+   {
+    "year": 1989,
+    "who": "Rubinstein",
+    "text": "He imagined two people who can agree to act together only by email that sometimes gets lost, each replying with a confirmation every time one arrives. However many confirmations go back and forth, in theory neither dares to act, the same outcome as if no message had arrived at all. However many levels of confirmation there are, as long as they stop somewhere, the outcome can be very far from that of true common knowledge.",
+    "src": "Rubinstein 1989, American Economic Review 79(3):385–391"
+   },
+   {
+    "year": 1989,
+    "who": "Monderer and Samet",
+    "text": "They relaxed \"everyone knows\" to \"everyone believes with at least a certain confidence,\" say 90%, with everyone believing with that confidence that the others believe it too, at every level. This looser version doesn't require the message to be foolproof, and it became the version mostly used later to analyze whether a coordination situation holds up when messages are imperfect.",
+    "src": "Monderer & Samet 1989, Games and Economic Behavior 1(2):170–190"
+   },
+   {
+    "year": 2014,
+    "who": "Thomas, Pinker and others",
+    "text": "They had online participants play a butcher and a baker in pairs: working together to make hot dogs earned more, but earned nothing at all if the other didn't show up; working alone earned less but was safe. According to the lead author, Thomas, when only they knew business was good, about 15% risked working together; when they knew the other knew too, about half did; when the news was announced publicly over a loudspeaker, about 85% did. People really do treat \"everyone knows\" as a separate level of its own.",
+    "src": "Thomas, DeScioli, Haque & Pinker 2014, Journal of Personality and Social Psychology 107(4):657–676; percentages as stated by Thomas, Harvard Gazette, March 2015"
+   }
+  ]
+ },
+ "use": {
+  "uses": [
+   {
+    "use": "design",
+    "text": "When a group needs to change how it does things together, such as a meeting time, retiring an old system, or swapping days off, post the notice in a group chat everyone is in, or say it in person at a meeting, instead of messaging people one by one."
+   },
+   {
+    "use": "explain",
+    "text": "Explain why what gets read out at a launch event is often news everyone had already guessed: once it's read out in public, everyone knows the others have had it confirmed too, and only then do they dare to follow."
+   },
+   {
+    "use": "predict",
+    "text": "When judging whether a joint letter, a strike or a group purchase will work, count how many people are unhappy, and also check whether those people can see each other."
+   }
+  ],
+  "examples": [
+   {
+    "field": "Work",
+    "title": "One sentence at the weekly meeting",
+    "text": "You take over an eight-person team. Everyone privately complains that no one reads the weekly reports, yet everyone keeps writing them, afraid that whoever alone stops will be called out. Instead of telling each person privately, you say it to the whole team at the weekly meeting: \"Starting next week, no more weekly reports.\" The next week, none of the eight turn one in, and no one asks about it."
+   },
+   {
+    "field": "Neighborhood",
+    "title": "The notice in the elevator",
+    "text": "You manage a residential complex and want residents to stop leaving takeout bags in the hallways after 10 p.m. First you text every household, and a week later the hallways look the same. Then you put the same notice in every elevator, where residents waiting for the elevator see it and also see their neighbors reading it. Over the next two weeks, the takeout bags you find on your rounds get fewer day by day."
+   },
+   {
+    "field": "Family",
+    "title": "An agreement at the New Year's dinner",
+    "text": "Every year at Chinese New Year, several branches of your family exchange gift boxes. Privately they all find it a hassle, but no one dares stop first for fear of looking stingy. At the New Year's Eve dinner, with the whole family there, you mention in front of everyone that starting this year no family needs to give gifts. Everyone at the table nods. The next New Year, no family brings a gift box."
+   }
+  ],
+  "ask": [
+   "Does this only work if others act too? If so, is the message somewhere everyone can see it at the same time?",
+   "Besides knowing this, does each person know that the others know it too? How can I let them see that everyone knows?"
+  ],
+  "with": [
+   {
+    "id": "schelling-point",
+    "sees": "A Schelling point is about which obvious answer two people land on when they can't talk it over; common knowledge explains why that answer has to be one both recognize and know the other recognizes. You arrange to meet someone at \"the usual place,\" and an old friend goes straight to the spot under the bridge, because you've been there together many times and each knows the other remembers. A new colleague has heard you mention that bridge only once, so you're not sure he remembers, and he's not sure that's the place you mean, so the same bridge can't serve as a Schelling point."
+   },
+   {
+    "id": "preference-falsification",
+    "sees": "Preference falsification is about people agreeing out loud while disagreeing inside; common knowledge is how that situation breaks. If a private survey finds that 80% oppose a new rule and the results go only to the boss, nothing changes. If the results are announced publicly, everyone knows the others are against it too, and knows the others know that, and only then does the public agreement start to give way all at once."
+   },
+   {
+    "id": "network-effects",
+    "sees": "Network effects say something is worth more the more people use it, so whether a new app takes off depends on whether each person expects others to use it. Common knowledge tells you where to buy the ads: with the same budget, a live broadcast that everyone knows others are watching beats ads pushed one by one to individual phones."
+   }
+  ],
+  "questions": [
+   {
+    "stem": "You are the union representative at a logistics company. From a private survey of all two hundred drivers, you learned that 80% want rotating weekends off. Company rules say a request for rotating time off is approved only if a whole fleet hands it in together, and anyone who hands it in alone gets moved to the night shift.",
+    "question": "With the survey results in hand, what is most likely to get the drivers to hand in the request together?",
+    "explain": "Every driver wants the time off, but it's only safe if everyone hands in the request together, so each one is trying to guess whether the others will. If you send the results to each driver one by one, each knows 80% want time off but doesn't know the others got the results too, so they still wait for someone else to move first. If you read them out at the all-drivers meeting, everyone sees that everyone heard, and knows the others saw that too, so they can all expect the others to hand it in and feel safe handing it in themselves.",
+    "options": [
+     {
+      "text": "Send the survey results to each driver one by one, with a request form attached.",
+      "correct": false,
+      "feedback": "Sent one by one, each driver knows 80% want time off but doesn't know the others got it too, so no one can be sure others will hand it in."
+     },
+     {
+      "text": "First persuade the five most respected drivers to hand it in privately, then let word spread.",
+      "correct": false,
+      "feedback": "When those five hand it in privately, the other drivers can't see it, so no one knows whether to follow; the five who go first are the most likely to be moved to nights."
+     },
+     {
+      "text": "Read the survey results at the all-drivers meeting and hand out the forms right there.",
+      "correct": true,
+      "feedback": "Read out in public, every driver knows the others heard it too, and knows the others know they heard it, so they can expect everyone to hand it in together."
+     },
+     {
+      "text": "Do nothing yet and wait until the next survey shows 90% support.",
+      "correct": false,
+      "feedback": "However high the support, as long as each person only knows it privately, no one dares to hand it in first."
+     }
+    ]
+   },
+   {
+    "stem": "You're promoting a new team collaboration app. It's only useful if your coworkers are all using it; installing it alone is pointless. The budget allows only one of two choices: an ad during a big gala broadcast live nationwide, with about 100 million viewers; or targeted pushes on a social media platform, where the same money reaches about 120 million people, each seeing it on their own phone.",
+    "question": "Which is the better buy?",
+    "explain": "This app is only useful once coworkers have installed it too, so after seeing the ad, what each person wonders is whether coworkers will install it as well. The targeted pushes reach 20 million more people, but each sees it alone on a phone and doesn't know whether coworkers saw it. At the live gala, viewers know that a lot of people saw it at the same moment, and know the others know that, so they're more willing to believe coworkers will install it.",
+    "options": [
+     {
+      "text": "The live gala: viewers know others saw it at the same moment.",
+      "correct": true,
+      "feedback": "An app like this needs everyone using it together, and the live broadcast lets viewers know others saw it too, so they can expect coworkers to install it."
+     },
+     {
+      "text": "Targeted pushes: they reach 20 million more people.",
+      "correct": false,
+      "feedback": "The extra people each see it alone, and each doesn't know whether coworkers saw it, so they still won't dare install it first."
+     },
+     {
+      "text": "Targeted pushes: they can pick out the people most likely to need it.",
+      "correct": false,
+      "feedback": "However well they're picked, the people who see it still don't know whether coworkers will install it; install it alone and there's no one to use it with."
+     },
+     {
+      "text": "They're the same; what matters is whether the ad itself is well made.",
+      "correct": false,
+      "feedback": "However good the ad, viewers still have to guess whether coworkers will install it, and that depends on whether they know coworkers saw it too."
+     }
+    ]
+   },
+   {
+    "stem": "You and a partner in another city have agreed: if Friday's test data meets the target, both sides launch the new feature together on Saturday; if only one side launches there'll be a major outage, and if neither launches it's just a week's delay. On Friday evening the data meets the target. You message the other side, they reply \"Got it,\" and you reply \"Got your got it.\" This connection sometimes loses messages.",
+    "question": "To make both sides confident about launching on Saturday, which step works best?",
+    "explain": "Messages can get lost, so whoever sends the last confirmation never knows whether the other side got it. Another round only moves that uncertainty onto the next message. On a video call, both hear what the other says at the same moment and know the other heard it, so the confirmation is complete in one go.",
+    "options": [
+     {
+      "text": "Confirm back and forth a few more rounds; ten rounds will make it safe.",
+      "correct": false,
+      "feedback": "Each extra round adds only one more level of \"I know you know,\" and the last message sent can always get lost, so its sender is never sure the other side got it."
+     },
+     {
+      "text": "Make one video call and settle it on that call.",
+      "correct": true,
+      "feedback": "On the call, both hear each other at the same moment and know the other heard, so there's no need to keep adding rounds of confirmation."
+     },
+     {
+      "text": "Send a longer, more careful email instead, with all the data attached.",
+      "correct": false,
+      "feedback": "However clear the email, there's still no telling whether it gets lost, so you still don't know whether the other side received it."
+     },
+     {
+      "text": "Launch on your side first; once the other side sees it, they'll follow.",
+      "correct": false,
+      "feedback": "Without confirmation the other side may not follow, and only one side launching is exactly the worst outcome."
+     }
+    ]
+   }
+  ]
+ }
+}
