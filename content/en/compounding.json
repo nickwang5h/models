@@ -14,6 +14,12 @@
   "origin": "Compounding grew out of charging interest on loans; nobody is credited with inventing it. In 1683 Jacob Bernoulli worked on a question about interest. At 100% a year, if the year's interest is added to the principal in more and more installments, how many times the principal do you have at the end of the year? The finer the split, the bigger the multiple, but he found that it does not grow without limit. It approaches a fixed value, later written as the constant $e$. Working out interest, an everyday chore, was now tied to exponential functions and calculus.",
   "limits": "For an account whose interest goes back into the principal and which nobody touches for decades, the compounding formula is exact to the cent. Applied to knowledge or relationships it goes wrong, because the gains may not stay. Copy out ten pages of a book every day and never use them, and the page count grows while what you can do does not; five years of trust can lose a large piece to one broken promise. The formula also needs the same $r$ every period. Suppose someone sees that a fund rose 30% last year and works out thirty years at 30% a year: it comes to more than 2,600 times the money, but nobody promised that 30% every year."
  },
+ "later": {
+  "born": 1683,
+  "status": "holds",
+  "now": "The way compounding is calculated is much older than Bernoulli and has never changed. Savings, mortgages and inflation are still worked out this way today. Elsewhere, first ask whether the gains stay put and whether the growth rate can be had every year.",
+  "steps": []
+ },
  "use": {
   "uses": [
    {

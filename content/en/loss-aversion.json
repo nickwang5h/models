@@ -14,6 +14,37 @@
   "origin": "In 1979 Kahneman and Tversky put forward prospect theory: people look at whether an outcome is more or less than their starting point, and a bit less weighs more than a bit more. In 1992 the two estimated from data that this multiple is about 2.25. In 1980 Thaler named the extra price that owning brings the endowment effect, and the 1990 mug experiment by Kahneman, Knetsch and Thaler is its most famous evidence. In 1995 Charlie Munger called people's strong reaction to losing things *deprival superreaction*.",
   "limits": "It explains small gains and losses and everyday buying and selling well: for the same thing, your selling price is higher than your buying price. And 2 times isn't a fixed rate of exchange: people who trade often show a much smaller gap, and when the amount or the thing changes, the multiple changes too. Some markups aren't a bias at all: a watch handed down in the family carries memories that belong only to you, and it's perfectly reasonable for your selling price to be above the market price. Treat every reluctance to sell as a bias, and you'll also throw out the cases where keeping something has good grounds."
  },
+ "later": {
+  "born": 1979,
+  "status": "refined",
+  "now": "For the same amount of money, losing weighs more than gaining, about twice as much on average, and this shows up again and again in gambling choices. The ratio varies with the person and the setting, and the gap between buying and selling prices is not all caused by it.",
+  "steps": [
+   {
+    "year": 2005,
+    "who": "Plott and Zeiler",
+    "text": "They redid the coffee mug experiment: first they explained the pricing rules thoroughly, let people practice again and again, and only then took real bids. The gap between selling and buying prices disappeared. They argued that the earlier gap came from people not understanding the rules, so it can't be counted directly as evidence of loss aversion. In 2011 Isoni and others reran it with the same procedure: the gap for mugs really was gone, but with lottery tickets the gap stayed.",
+    "src": "Plott & Zeiler 2005, American Economic Review 95(3):530–545"
+   },
+   {
+    "year": 2018,
+    "who": "Gal and Rucker",
+    "text": "They looked at decades of evidence together and concluded that losses do not outweigh gains overall, and that many findings filed under loss aversion can be explained another way. From then on, whether loss aversion is a universal law became an open debate.",
+    "src": "Gal & Rucker 2018, Journal of Consumer Psychology 28(3):497–516"
+   },
+   {
+    "year": 2020,
+    "who": "Mrkva and others",
+    "text": "Responding to the 2018 challenge, they tested five samples with 17,720 people in all. Whether people were experts or not, and whether they had experience or not, everyone showed loss aversion. It was lighter in experts and experienced people and heavier in older people. A car buyer who knows a feature better is less afraid of losing it. So loss aversion has not gone away, and its size follows how familiar the person is with the matter.",
+    "src": "Mrkva, Johnson, Gächter & Herrmann 2020, Journal of Consumer Psychology 30(3):407–428"
+   },
+   {
+    "year": 2024,
+    "who": "Brown and others",
+    "text": "They pooled 607 estimates from 150 articles. On average, losing weighs about 1.96 times as much as gaining, with 95% confidence that the true value lies between 1.82 and 2.10. The often-cited 2.25 is too high, and the typical ratio is about 2. Differences in how the studies were done explain little of the disagreement between estimates.",
+    "src": "Brown, Imai, Vieider & Camerer 2024, Journal of Economic Literature 62(2):485–516"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

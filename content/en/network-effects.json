@@ -14,6 +14,31 @@
   "origin": "In 1985, Michael Katz and Carl Shapiro published \"Network Externalities, Competition, and Compatibility,\" which analyzed how this effect shapes competition between companies. Around 1980, Robert Metcalfe used the number of connections to explain the value of Ethernet, and in 1993 George Gilder named this way of counting Metcalfe's law. It makes a network's value grow with the square of the number of people, but it is only an estimate, and it assumes every connection is worth the same.",
   "limits": "Network effects make sense whenever a newcomer gives existing users a little more: messaging, matching buyers with sellers, software ecosystems. But past a certain size, queues, spam and harassment grow along with the crowd, and existing users' experience gets worse instead. Networks also split up by place and by interest, and people mostly contact only one small part, so a small, close-knit circle can beat a large, loose one. Plugging the number of sign-ups into the squared formula to put a value on a company gets the sums wrong: dead accounts and people with nothing to do with each other get counted as value too."
  },
+ "later": {
+  "born": 1985,
+  "status": "refined",
+  "now": "The idea that more people makes it worth more holds up, but how fast the value grows is not settled. Fitting Facebook and Tencent revenue gives a power of two to three, and that power changes with the year, so it can't be treated as a constant.",
+  "steps": [
+   {
+    "year": 2006,
+    "who": "Briscoe, Odlyzko and Tilly",
+    "text": "They pointed out that connections online are not equal: the few people you contact most account for most of the value, and the tenth person is worth only about a tenth of the first. Added up this way, a network's value grows only a little faster than its headcount, far slower than the square. For a network going from 100,000 to 200,000 people, the square law says the value becomes 4 times as large, but by their calculation it is only about 2.1 times.",
+    "src": "Briscoe, Odlyzko & Tilly 2006, IEEE Spectrum 43(7):34–39"
+   },
+   {
+    "year": 2015,
+    "who": "Zhang and others",
+    "text": "In 2013 Metcalfe tested the square law on Facebook's accounts, using monthly active users as the number of people and yearly revenue as the value. Zhang and others used the same method and added Tencent, and compared four ways of growing: in step with headcount, a bit faster than headcount, the square, and doubling with every added person. For both companies the square fit best, so the square law had data from outside Facebook for the first time.",
+    "src": "Zhang, Liu & Xu 2015, Journal of Computer Science and Technology 30(2):246–251"
+   },
+   {
+    "year": 2023,
+    "who": "Zhang and Xu",
+    "text": "The same authors extended the data to Facebook's 2020 and Tencent's 2019, and the best fit changed to the cube. Facebook's error was more than half smaller than under the square law. But the best power moves with the year: when Facebook's data stopped at 2013, the square was still the best. From 2014 to 2020, Facebook's revenue per user and its cost per user both rose to about three times. Revenue grew faster than headcount, and not all of that was from more connections.",
+    "src": "Zhang & Xu 2023, Journal of Computer Science and Technology 38(2):219–227"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

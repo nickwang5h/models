@@ -14,6 +14,31 @@
   "origin": "In 1988 Marvin Lieberman and David Montgomery published \"First-Mover Advantages\" in the *Strategic Management Journal*, listing the benefits and burdens of arriving first one by one. The benefits include building up experience, taking hold of scarce resources, and making it a hassle for customers to switch. The burdens include the cost of trial and error, and shifts in demand and technology. Earlier studies counted only the pioneers that survived. In 1993 Peter Golder and Gerard Tellis added the ones that failed and dropped out to the sample, and found that lasting leadership was not as common as earlier work had claimed.",
   "limits": "The order of entry matters most in businesses where experience can only be built by doing, and where customers who are used to something can't be bothered to switch, such as accounting software for companies. On the other hand, where things are decided by admission scores or by lottery, the rules don't care who came first, and applying early or late makes no difference. Using \"first-mover advantage\" as a reason to spend heavily and roll out wide while demand is still unclear is a different mistake: the earlier and bigger you roll out, the more of the lessons you pay for on the latecomers' behalf."
  },
+ "later": {
+  "born": 1988,
+  "status": "refined",
+  "now": "Being early only counts if it turns into something rivals can't copy, and nearly half of pioneers fail and drop out. A head start holds best when markets and technology change slowly, and winning should be judged by profit, not just share.",
+  "steps": [
+   {
+    "year": 1993,
+    "who": "Golder and Tellis",
+    "text": "They went through the historical records of 50 consumer product categories and about 500 brands. Nearly half of the pioneers failed and left, and the pioneers' average market share was much lower than earlier studies said. The long-term leaders were mostly early leaders, who entered on average 13 years after the pioneers and became number one just as the market was starting to grow.",
+    "src": "Golder & Tellis 1993, Journal of Marketing Research 30(2):158–170"
+   },
+   {
+    "year": 2003,
+    "who": "Boulding and Christen",
+    "text": "They switched to measuring profit and concluded that pioneers on average earn less in the long run: pioneers do sell more, but they lose more on costs. The early profit advantage lasts only about 12 to 14 years and then turns into a disadvantage. Pioneers can keep earning more only when customers need to learn little, when they hold a strong market position, and when they have patents.",
+    "src": "Boulding & Christen 2003, Marketing Science 22(3):371–392"
+   },
+   {
+    "year": 2007,
+    "who": "Suarez and Lanzolla",
+    "text": "Lieberman and Montgomery listed changes in demand and technology as a burden on pioneers. Suarez and Lanzolla took out how fast those two change and made it the condition for whether a first mover can win. In their model, pioneers have the easiest time holding on when the market grows slowly and there are no big technology leaps.",
+    "src": "Suarez & Lanzolla 2007, Academy of Management Review 32(2):377–392"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

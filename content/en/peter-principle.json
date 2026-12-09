@@ -14,6 +14,25 @@
   "origin": "Laurence J. Peter was a Canadian educator. In 1969 he and the writer Raymond Hull wrote *The Peter Principle*, a book with a satirical tone. Serious tests against evidence came much later: in 2019, Benson, Li and Shue used data on salespeople's promotions and their performance as managers to give evidence supporting it in the *Quarterly Journal of Economics*.",
   "limits": "The principle fits best in organizations where promotion looks only at results in the current job, the new and old jobs differ a lot, and a wrong promotion can't be undone. If an organization lets people try the job first, checks their skill in the new role, and allows moves to other jobs, people won't get stuck in jobs they aren't up to. Someone new in a job who is scrambling to keep up doesn't count as incompetent yet. And saying a boss has hit their ceiling after seeing one mistake counts bad luck and a lack of resources against them too."
  },
+ "later": {
+  "born": 1969,
+  "status": "refined",
+  "now": "Promoting people only on how they do in their current job really does put the wrong people in roles, and the cost can now be measured. Part of the drop after promotion is good luck wearing off, so promote on the skills the new job needs.",
+  "steps": [
+   {
+    "year": 2004,
+    "who": "Lazear",
+    "text": "Lazear pointed out that a drop in performance after promotion is not necessarily the company's mistake. Some of a promoted person's past success was luck, luck does not move up with them, and their results fall back to normal. A company can raise the bar for promotion to offset this, and the more luck is in the results, the higher the bar goes, but this fall-back can't be removed.",
+    "src": "Lazear 2004, Journal of Political Economy 112(S1):S141–S163"
+   },
+   {
+    "year": 2019,
+    "who": "Benson, Li and Shue",
+    "text": "They tested it with data on 38,843 salespeople at 131 US companies from 2005 to 2011. Each doubling of sales before promotion went with about 6% lower sales for the team under the new manager. Choosing by management potential instead could raise the managers' average quality by about 30%. But the authors also noted that rewarding performance with promotion motivates the whole team, so paying this cost is not necessarily foolish for the company.",
+    "src": "Benson, Li & Shue 2019, Quarterly Journal of Economics 134(4):2085–2134"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

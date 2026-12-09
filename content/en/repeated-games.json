@@ -14,6 +14,37 @@
   "origin": "In 1971, Robert Trivers published \"The Evolution of Reciprocal Altruism,\" showing that between animals that aren't close relatives, helping at a cost to yourself can keep going as long as it gets paid back later. Axelrod's tournament was published in 1980, and his 1984 book *The Evolution of Cooperation* explained the results. Tit for tat winning only holds for that set of entries and that scoring system: later simulations added mistakes, and versions that forgive once in a while beat tit for tat.",
   "limits": "This approach works best when the dealings will continue, you can recognize each other, and defecting can be seen. If you meet only once, or one side will never be able to pay back, helping and keeping your word can't earn back their cost; and if nobody notices defecting, the defector has no reason to fear being hit back. Treat every kind act as an investment, asking what you'll get back even for helping a stranger, and human warmth gets thinned out by the counting."
  },
+ "later": {
+  "born": 1980,
+  "status": "refined",
+  "now": "If you'll meet again, cooperate first, then do what the other side did, but leave room for slips. Forgiving now and then is steadier than hitting back every time, and trying to get ahead by pushing others down loses over the long run.",
+  "steps": [
+   {
+    "year": 1992,
+    "who": "Nowak and Sigmund",
+    "text": "They let a population of programs with different strategies, each making occasional mistakes, reproduce over generations to see which strategy spread. A few Tit for Tat players had to be there first for cooperation to get started. Once cooperation was solid, the winner became Generous Tit for Tat, which still cooperates some of the time after the other side betrays it. Tit for Tat went from the end point to the first step on the way.",
+    "src": "Nowak & Sigmund 1992, Nature 355:250–253"
+   },
+   {
+    "year": 1993,
+    "who": "Nowak and Sigmund",
+    "text": "In evolution simulations they brought back a simple rule others had already proposed, called Win-Stay, Lose-Shift: if your last score was high, do the same again, and if it was low, change. When one of two players using it slips, they betray each other for only one round and then return to cooperation. Against an opponent who always cooperates, it keeps taking advantage once a betrayal pays off. In their long simulations it was steadier than Tit for Tat, but it did worse when many players around it always betrayed.",
+    "src": "Nowak & Sigmund 1993, Nature 364:56–58"
+   },
+   {
+    "year": 2012,
+    "who": "Fudenberg and others",
+    "text": "They had real people play the cooperate-or-betray game over and over, and had the system now and then swap a player's chosen move for the opposite. Where cooperation paid, the people who earned the most did not hit back at the other side's first betrayal, and after hitting back they went back to cooperating on their own. Real people's results matched the computer simulations: it pays to be slow to anger and quick to forgive.",
+    "src": "Fudenberg, Rand & Dreber 2012, American Economic Review 102(2):720–749"
+   },
+   {
+    "year": 2013,
+    "who": "Stewart and Plotkin",
+    "text": "In 2012 Press and Dyson found a kind of extortion strategy: each extra point the opponent gets, it gets several more, and one-on-one the opponent's best reply is just to give in. Stewart and Plotkin let many strategies evolve in a population over generations. As long as the population was not very small, extortion could not hold up. What won was its opposite: generous strategies that let the other side get a bit more and forgive betrayal.",
+    "src": "Stewart & Plotkin 2013, PNAS 110(38):15348–15353"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {
