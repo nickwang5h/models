@@ -22,7 +22,7 @@
    {
     "year": 1932,
     "who": "Kleiber",
-    "text": "By the square-cube reasoning, heat can only leave through the surface, so an animal's energy use should rise with the 2/3 power of its weight. Kleiber gathered measurements from many animals and found the power was closer to 3/4. For a 10,000-fold difference in weight, the 2/3 power gives about a 460-fold difference in energy use, while the 3/4 power gives 1,000-fold. Big animals do not save as much as the geometry says.",
+    "text": "An animal loses heat through its skin. If it were scaled up as an exact copy and each patch of skin shed heat at the same rate, the square-cube reasoning says its energy use should rise with the 2/3 power of its weight. Kleiber gathered measurements from many animals and found the power was closer to 3/4. For a 10,000-fold difference in weight, the 2/3 power gives about a 460-fold difference in energy use, while the 3/4 power gives 1,000-fold. Big animals do not save as much as the geometry says.",
     "src": "Kleiber 1932, Hilgardia 6(11):315–353"
    },
    {
@@ -34,7 +34,7 @@
    {
     "year": 1989,
     "who": "Biewener",
-    "text": "The bones were not unusually thick, and by the geometry the stress inside a big animal's bones should rise with size. Biewener measured bone stress during running and found it about the same in big and small animals, with a safety margin of 2 to 4 times. The difference is in posture. Small animals run crouched, while big animals keep their legs straight, so the ground force travels along the bone and the muscles need far less effort. The cost is that big animals turn and speed up less nimbly.",
+    "text": "The bones were not unusually thick, and by the geometry the stress inside a big animal's bones should rise with size. Biewener measured bone stress during running and found it about the same in big and small animals, with a safety margin of 2 to 4 times. The difference is in posture. Small animals run crouched, while big animals keep their legs straight, so the ground force travels along the bone and the muscles need far less effort for their body weight. The likely cost is that big animals turn and speed up less nimbly.",
     "src": "Biewener 1989, Science 245(4913):45–48"
    },
    {

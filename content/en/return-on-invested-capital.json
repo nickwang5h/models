@@ -22,7 +22,7 @@
    {
     "year": 2000,
     "who": "Fama and French",
-    "text": "They tested this on data for US listed companies. Each year about 38% of the gap between a company's profitability and the average closes. The further from the average, the faster the fall back, and companies below average recover faster than companies above average fall. A return that is unusually high this year mostly will not last into the next few years.",
+    "text": "They tested this on data for US listed companies. In a simple model with one uniform speed, about 38% of the gap between a company's profitability and the average closes each year. But the speed is not uniform. The further from the average, the faster the fall back, and companies below average recover faster than companies above average fall. A return that is unusually high this year mostly will not last into the next few years.",
     "src": "Fama & French 2000, Journal of Business 73(2):161–175"
    }
   ]

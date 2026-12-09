@@ -17,7 +17,7 @@
  "later": {
   "born": 1833,
   "status": "refined",
-  "now": "A resource that anyone can take from, and that can't keep outsiders out, still gets overused. The people who use it can often manage it by drawing their own boundaries, setting rules and watching each other. Resources that cross national borders can't be managed by communities alone.",
+  "now": "A limited resource that anyone can take from, where each taker keeps the extra gain, tends to get overused. The people who use it can often manage it by drawing their own boundaries, setting rules and watching each other. Resources that cross national borders are much harder.",
   "steps": [
    {
     "year": 1968,
@@ -40,7 +40,7 @@
    {
     "year": 2010,
     "who": "Cox and others",
-    "text": "They examined 91 studies since 1990 that assessed the eight principles. Among the 77 cases they coded, each principle had at least twice as many supporting cases as opposing ones. They split three of the principles into finer parts, for example dividing monitoring into users watching each other and watching the resource itself. All of these cases were resources managed by communities themselves, and they did not formally test large resources such as international or global ones.",
+    "text": "They examined 91 studies since 1990 that assessed the eight principles. Among the 77 cases they coded, each principle had at least twice as many supporting cases as opposing ones. They split three of the principles into finer parts, for example dividing monitoring into users watching each other and watching the resource itself. The cases included successes, failures and cases where outside authorities stepped in, and they did not formally test large resources such as international or global ones.",
     "src": "Cox, Arnold & Villamayor-Tomás 2010, Ecology and Society 15(4):38"
    }
   ]

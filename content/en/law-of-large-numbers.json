@@ -17,18 +17,18 @@
  "later": {
   "born": 1713,
   "status": "holds",
-  "now": "The more times you repeat something, the steadier the ratio becomes, and that has not changed in three hundred years. It needs each trial to be unrelated to the others and the average to exist. The most common human mistake is to treat a small sample as a rule.",
+  "now": "The more times you repeat something, the steadier the ratio becomes, and that has not changed in three hundred years. It holds when the trials are independent and the average exists. A common mistake is to treat a small sample as a rule.",
   "steps": [
    {
     "year": 1929,
     "who": "Khinchin",
-    "text": "Khinchin proved that when trials are independent and follow the same rule, the sample average gets close to the mean as long as the mean exists. There is no need to also require a limit on how much the values swing. With the conditions loosened as far as they go, the boundary becomes clear. Where extreme values are so large that not even a mean exists, as with the Cauchy distribution, the average of ten thousand draws jumps around just like a single one, and more trials never steady it.",
+    "text": "Khinchin proved that when trials are independent and follow the same rule, the sample average gets close to the mean as long as the mean exists. There is no need to also require a limit on how much the values swing. With the conditions loosened this way, the boundary becomes clearer. Where extreme values are so large that not even a mean exists, as with the Cauchy distribution, the average of ten thousand draws jumps around just like a single one, and more trials never steady it.",
     "src": "Khintchine 1929, Comptes Rendus de l'Académie des Sciences 188:477–479"
    },
    {
     "year": 1971,
     "who": "Tversky and Kahneman",
-    "text": "They asked colleagues at two psychology conferences the following. A 20-person experiment gives a result that does not look like chance. If you rerun it with 10 more people, what is the probability that the result again does not look like chance? The median answer was 0.85, while a sensible estimate is about 0.48, and only 9 of 84 respondents answered between 0.4 and 0.6. Even psychologists who do research treat a small sample as a miniature of the whole.",
+    "text": "They asked colleagues at two psychology conferences the following. A 20-person experiment gives a result that does not look like chance. If you rerun it with 10 more people, what is the probability that the result again does not look like chance? The median answer was 0.85, while, given the first result stated in the question, a sensible estimate is about 0.48, and only 9 of 84 respondents answered between 0.4 and 0.6. Even psychologists who do research treat a small sample as a miniature of the whole.",
     "src": "Tversky & Kahneman 1971, Psychological Bulletin 76(2):105–110"
    }
   ]

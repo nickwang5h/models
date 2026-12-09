@@ -15,14 +15,14 @@
   "limits": "Waiting makes sense when the action has already gone out and the process is still under way: the goods are already shipped, the person already hired, the medicine already taken. A system with a lot of momentum and little friction overshoots its target even with no delay at all, so a curve that swings back and forth isn't always caused by delay. Just waiting before you've even acted goes wrong as well: if the house is already on fire, waiting won't make anything better."
  },
  "later": {
-  "born": 1961,
+  "born": 1958,
   "status": "holds",
-  "now": "When effects arrive slowly, people keep topping up again and again, and that still holds. The most useful remedy is also unchanged: before ordering, count what has already been sent but has not yet arrived.",
+  "now": "When effects arrive slowly, people keep topping up again and again, and that still holds. The most basic remedy is also unchanged. Before ordering, count what has already been sent but has not yet arrived.",
   "steps": [
    {
     "year": 1989,
     "who": "Sterman",
-    "text": "He analyzed how subjects placed orders in this kind of multi-stage inventory game. One simple rule fit very well: they topped up whatever gap was in front of them, and were slow to notice the effects of their own earlier orders. The system's performance therefore kept straying from the best. Overshoot is not only a matter of structure. It is also a standing flaw in how people behave in such systems.",
+    "text": "He analyzed how subjects placed orders in this kind of multi-stage inventory game. One simple rule fit very well: they topped up whatever gap was in front of them, and were slow to notice the effects of their own earlier orders. The system's performance therefore kept straying from the best. Overshoot is not only a matter of structure. It is also a mistake most subjects made in such systems.",
     "src": "Sterman 1989, Management Science 35(3):321–339"
    },
    {

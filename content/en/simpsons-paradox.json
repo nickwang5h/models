@@ -15,9 +15,9 @@
   "limits": "Simpson's paradox turns up most easily when the two sides have very different shares of people in each group and you compare rates or averages. It can't flip when you compare quantities that can simply be added, such as total items or total money: if one side has more in every group, it must have more in total. If you try every possible way of splitting the data and keep the one that flips the conclusion, all you have is a story you picked out."
  },
  "later": {
-  "born": 1951,
+  "born": 1903,
   "status": "refined",
-  "now": "When the totals and the groups disagree, the data alone cannot tell you which to trust. If the grouping variable affects both who gets the treatment and how the result turns out, look at the groups. If the treatment causes it, look at the totals.",
+  "now": "When the totals and the groups disagree, the data alone cannot tell you which to trust. First draw what affects what. Trust the groups only if grouping blocks every detour between treatment and result. Sometimes neither table is right.",
   "steps": [
    {
     "year": 1981,
@@ -28,7 +28,7 @@
    {
     "year": 2014,
     "who": "Pearl",
-    "text": "He used the back-door criterion he proposed in 1993 to make clear which table to trust. Between the treatment and the result, there can be paths other than the direct one that detour through a common cause. You trust the groups only when the grouping variable blocks all those detours. Simpson's paradox went from a strange case of data fooling us to a question a causal diagram can settle.",
+    "text": "He used the back-door criterion he proposed in 1993 to make clear which table to trust. Between the treatment and the result, there can be paths other than the direct one that detour through a common cause. You trust the groups only when the grouping variable blocks all those detours and is not itself caused by the treatment. Simpson's paradox went from a strange case of data fooling us to a question a causal diagram can settle.",
     "src": "Pearl 2014, The American Statistician 68(1):8–13"
    }
   ]

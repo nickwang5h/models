@@ -17,12 +17,12 @@
  "later": {
   "born": 1868,
   "status": "holds",
-  "now": "Reinforcing loops snowball and balancing loops pull back, and this view is used as it stands. When a loop is close to failing, the system recovers more slowly. That can serve as a warning sign, but it gives false alarms and misses some.",
+  "now": "Reinforcing loops snowball and balancing loops pull back, and this view is used as it stands. Near some kinds of tipping point, a system recovers more slowly. That can serve as a warning sign, but it gives false alarms and misses some.",
   "steps": [
    {
     "year": 2009,
     "who": "Scheffer and others",
-    "text": "They reviewed work in ecology, climate, finance and other fields. They argued that predicting when a system will flip into another state is extremely hard, but that warning signals shared by many kinds of systems may exist. The signal is called critical slowing down: after a small disturbance the system recovers more and more slowly, and in the data, readings at neighboring moments look more and more alike and swing more widely. A 2015 review by the same group added that not every flip is preceded by this signal, because some flips do not pass through a tipping point.",
+    "text": "They reviewed work in ecology, climate, finance and other fields. They argued that predicting when a system will flip into another state is extremely hard, but that warning signals shared by many kinds of systems may exist. The signal is called critical slowing down: after a small disturbance the system recovers more and more slowly, and the usual signs in the data are that readings at neighboring moments look more and more alike and swing more widely. A 2015 review by the same group added that not every flip is preceded by this signal, because some flips do not pass through a tipping point.",
     "src": "Scheffer et al. 2009, Nature 461(7260):53–59; Dakos, Carpenter, van Nes & Scheffer 2015, Philosophical Transactions of the Royal Society B 370(1659):20130263"
    },
    {

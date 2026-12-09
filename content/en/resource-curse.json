@@ -17,18 +17,18 @@
  "later": {
   "born": 1993,
   "status": "disputed",
-  "now": "Whether resource wealth helps or hurts is disputed. It depends on how good a country's institutions are, and on how you measure reliance on resources. Trouble is most likely when resource money lands in a government that nobody audits.",
+  "now": "Whether resource wealth helps or hurts is disputed. It depends on how good a country's institutions are, and on how you measure reliance on resources. The risk is higher when resource money lands in a government nobody holds to account.",
   "steps": [
    {
     "year": 2008,
     "who": "Brunnschweiler and Bulte",
-    "text": "They pointed out that the usual measure, resource exports as a share of the economy, shows how much a country relies on resources, not how much lies underground. When they estimated reliance and abundance separately, reliance had no effect on growth, and more resources in the ground actually meant faster growth and better institutions. The share itself is shaped by institutions, constitutions and the size of the reserves, so blaming it for slow growth may get the cause backward.",
+    "text": "They pointed out that the usual measure, resource exports as a share of the economy, shows how much a country relies on resources, not how much lies underground. When they estimated reliance and resource wealth (valued per person) separately, they found no sign that reliance slowed growth, and more resource wealth actually went with faster growth and better institutions. The share itself is shaped by institutions, constitutions and resource wealth, so blaming it for slow growth may get the cause backward.",
     "src": "Brunnschweiler & Bulte 2008, Journal of Environmental Economics and Management 55(3):248–264"
    },
    {
     "year": 2011,
     "who": "van der Ploeg",
-    "text": "He surveyed the theories and the evidence and concluded that resources can be a blessing or a curse, and both outcomes occur. The curse mostly falls on countries with weak institutions, a lot of corruption and wild swings in their economies. There, a resource boom pushes up the local currency and crushes manufacturing, and fighting over resource income, civil war and corruption become more common. Mehlum and others had also calculated in 2006 that the same amount of resources lowers income under institutions that make it easy to grab money, and raises income under institutions that protect producers.",
+    "text": "He surveyed the theories and the evidence and concluded that resources can be a blessing or a curse, and both outcomes occur. The curse mostly falls on countries with weak institutions, a lot of corruption and wild swings in their economies. There, a resource boom can push up the local currency and shrink manufacturing, and fighting over resource income can lead to civil war and corruption. Mehlum and others had also calculated in 2006 that the same amount of resources lowers income under institutions that make it easy to grab money, and raises income under institutions that protect producers.",
     "src": "van der Ploeg 2011, Journal of Economic Literature 49(2):366–420; Mehlum, Moene & Torvik 2006, Economic Journal 116(508):1–20"
    },
    {
@@ -40,7 +40,7 @@
    {
     "year": 2016,
     "who": "Havranek and others",
-    "text": "Among empirical papers, about 40 percent say resources hurt growth, 40 percent say they have no effect, and 20 percent say they help. Havranek and others pooled 605 estimates from 43 studies. They corrected for the bias that arises because only significant results tend to get published, and allowed for differences in method. Overall, the evidence for a curse is weak. The conclusions flip mainly depending on whether a study controls for institutions and investment, whether it separates types of resources, and whether it separates reliance from abundance.",
+    "text": "Among empirical papers, about 40 percent say resources hurt growth, 40 percent say they have no effect, and 20 percent say they help. Havranek and others pooled 605 estimates from 43 studies. They took into account the possible bias that arises because significant results are more likely to get published, and allowed for differences in method. Overall, the evidence for a curse is weak. The conclusions flip mainly depending on whether a study controls for institutions and investment, whether it separates types of resources, and whether it separates reliance from resource wealth.",
     "src": "Havranek, Horvath & Zeynalov 2016, World Development 88:134–151"
    }
   ]

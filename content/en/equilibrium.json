@@ -17,18 +17,18 @@
  "later": {
   "born": -250,
   "status": "refined",
-  "now": "Finding where the forces cancel is only the first step. What matters more is how far you are from the tipping point. If a push takes longer and longer to die away, the tipping point is often close.",
+  "now": "Finding where the forces cancel is only the first step. What matters more is how far you are from the tipping point. If a push takes longer and longer to die away, the tipping point may be close, though not every collapse gives this sign first.",
   "steps": [
    {
     "year": 1892,
     "who": "Lyapunov",
-    "text": "To judge stability, people used to approximate the system near its equilibrium as a straight-line relationship and then calculate. That only works for very small disturbances. In his doctoral thesis, Lyapunov gave another way. Find a quantity that, like height, only goes down and never up. If it keeps falling, the system must come back. You no longer have to solve the whole motion, and you can prove directly whether a system returns, even when it is pushed far off or its relationships are curved.",
+    "text": "Apart from special cases such as checking whether potential energy is at its lowest, judging stability usually meant approximating the system near its equilibrium as a straight-line relationship and then calculating. That only works for very small disturbances. In his doctoral thesis, Lyapunov gave another way. Find a quantity like height. If it keeps falling everywhere away from the equilibrium, the system must come back. You no longer have to solve the whole motion, and you can prove directly whether a system with curved relationships returns. How far it can be pushed and still return depends on how large the region is where the quantity keeps falling.",
     "src": "Lyapunov 1892, The General Problem of the Stability of Motion (doctoral thesis, Kharkov); English trans. Taylor & Francis 1992"
    },
    {
     "year": 1950,
     "who": "Nash",
-    "text": "Nash moved equilibrium into games with many players. When nobody wants to change their own strategy as long as the others keep theirs, the situation stops moving. He proved that such a point always exists in a finite game. There is often more than one, and none is necessarily best for everyone. The prisoner's dilemma, where both players betray, is a stable bad outcome. The equilibrium used in talk of markets and competition now had a strict definition.",
+    "text": "Nash moved equilibrium into games with many players. When nobody wants to change their own strategy as long as the others keep theirs, the situation stops moving. He proved that such a point always exists in a finite game, as long as players may choose their moves by chance. There is often more than one, and none is necessarily best for everyone. The prisoner's dilemma, where both players betray, is a stable bad outcome. Equilibrium in games with many players now had a general, strict definition.",
     "src": "Nash 1950, PNAS 36(1):48–49"
    },
    {
@@ -40,7 +40,7 @@
    {
     "year": 2012,
     "who": "Veraart and others",
-    "text": "Theory predicts that the closer a system is to the tipping point, the more slowly it recovers from a push. Veraart and others grew cyanobacteria in bottles. Above a certain light level the population collapses. They gave the population small pushes at different light levels, and the closer to the threshold, the slower the recovery. So how far a system is from the tipping point can be roughly measured before it tips. Exactly when it will tip is still hard to say.",
+    "text": "Theory predicts that the closer a system is to the tipping point, the more slowly it recovers from a push. Veraart and others grew cyanobacteria in bottles. Above a certain light level the population collapses. They gave the population small pushes at different light levels, and the closer to the threshold, the slower the recovery. This showed in a living system that slower recovery can reveal an approaching tipping point before the system tips. Exactly when it will tip is still hard to say.",
     "src": "Veraart et al. 2012, Nature 481:357–359"
    }
   ]

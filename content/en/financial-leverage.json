@@ -17,24 +17,24 @@
  "later": {
   "born": 1958,
   "status": "refined",
-  "now": "Debt magnifies gains and losses, and whether a firm is worth more comes down to weighing the tax saving on interest against the cost of going bust. The thing to guard against most is borrowing that is valued at market price and can be called in at any time.",
+  "now": "Debt magnifies gains and losses, and how much to borrow comes down to weighing the tax saving on interest against the cost of going bust. Borrowing that is valued at market price and can be called in at any time is the most likely to force a fire sale when prices fall.",
   "steps": [
    {
     "year": 1963,
     "who": "Modigliani and Miller",
-    "text": "They added corporate income tax to their 1958 result. Interest can be deducted before tax, so a firm that borrows is worth more by the tax rate times its debt. By this result, firms should borrow as much as they can, yet real firms do not, so later research put the cost of bankruptcy on the scale too.",
+    "text": "They added corporate income tax to their 1958 result. Interest can be deducted before tax, so in their model a firm that takes on permanent debt is worth more by the tax rate times its debt. By this result, firms should borrow as much as they can, yet most real firms keep spare borrowing room, so later research put the cost of bankruptcy on the scale too.",
     "src": "Modigliani & Miller 1963, American Economic Review 53(3):433–443"
    },
    {
     "year": 1997,
     "who": "Shleifer and Vishny",
-    "text": "In textbooks, arbitrage needs no capital and carries no risk. They pointed out that in real life arbitrage needs capital and carries risk, and is mostly done by a few professional firms using other people's money. Like buying assets with borrowed money, the capital is not in their own hands. The further a price drifts from its true value, the harder it is for these firms to hold on, so arbitrage fails just when it is needed most.",
+    "text": "In textbooks, arbitrage needs no capital and carries no risk. They pointed out that in real life arbitrage needs capital and carries risk, and is mostly done by a few professional firms using other people's money. The investors may pull their money after losses. If a price first drifts even further from its true value, the firms show losses and their money is withdrawn, so when prices are far off, arbitrage fails just when it is needed most.",
     "src": "Shleifer & Vishny 1997, Journal of Finance 52(1):35–55"
    },
    {
     "year": 2009,
     "who": "Brunnermeier and Pedersen",
-    "text": "In their model, how much traders can borrow and how easy assets are to sell pull on each other. When an asset gets harder to sell, the margin required on the loan goes up, so traders have to sell. That makes the asset harder to sell still, and the margin goes up again. This is called a liquidity spiral. It explains why something easy to sell can suddenly become unsellable, and why many securities become unsellable at the same time.",
+    "text": "In their model, how much traders can borrow and how easy assets are to sell pull on each other. Under certain conditions, when an asset gets harder to sell, the margin required on the loan goes up, so traders have to sell. That makes the asset harder to sell still, and the margin goes up again. Losses eating into traders' capital also force selling, and together the two make a liquidity spiral. It explains why something easy to sell can suddenly become unsellable, and why many securities become unsellable at the same time.",
     "src": "Brunnermeier & Pedersen 2009, Review of Financial Studies 22(6):2201–2238"
    }
   ]

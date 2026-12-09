@@ -17,7 +17,7 @@
  "later": {
   "born": 1993,
   "status": "refined",
-  "now": "How good or bad an experience feels afterward depends mainly on its most intense moment and its ending, and hardly at all on its length. But for something made of many parts, like a whole day, the average over the whole day predicts better.",
+  "now": "How good or bad an experience feels afterward is closely tied to its most intense moment and its ending, and hardly at all to its length. But the average over the whole experience predicts just as well.",
   "steps": [
    {
     "year": 2003,
@@ -28,13 +28,13 @@
    {
     "year": 2009,
     "who": "Miron-Shatz",
-    "text": "She asked 2,435 people in the US, France and Denmark to recall their mood for each episode of the previous day, and then to rate the whole day. The best predictor of that overall rating was the average mood weighted by duration. The ending hardly mattered, and the worst moment had some weight. When an experience is made of many parts, the peak-end rule gives way to the average.",
+    "text": "She asked 2,435 women in three cities in the US, France and Denmark to recall their mood for each episode of the previous day, and then to rate the whole day. The best predictor of that overall rating was the average mood weighted by duration. The ending hardly mattered, and the worst moment had some weight. When people look back on a whole day made of many parts, the peak-end rule gives way to the average.",
     "src": "Miron-Shatz 2009, Emotion 9(2):206–213"
    },
    {
     "year": 2022,
     "who": "Alaybek and others",
-    "text": "They pooled 174 sets of results. The peak and the end were closely tied to the overall rating afterward, with a correlation of about 0.58, and this held under many conditions. The length of the experience had almost no effect. But the average score over the whole experience predicted just as well as the peak and the end. The peak-end rule is a quick summary that is good enough, not more accurate than the average. The most solid finding is that length is ignored.",
+    "text": "They pooled 174 sets of results. The peak and the end were closely tied to the overall rating afterward, with a correlation of about 0.58, and this held under many conditions. The length of the experience had almost no effect. But the average score over the whole experience predicted just as well as the peak and the end. The peak-end rule is a quick summary that is good enough, but it is not more accurate than the average over the whole experience.",
     "src": "Alaybek et al. 2022, Organizational Behavior and Human Decision Processes 170:104149"
    }
   ]
