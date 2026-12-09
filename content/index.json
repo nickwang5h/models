@@ -616,7 +616,7 @@
    "name": "多样性预测定理",
    "en": "Diversity Prediction Theorem",
    "discipline": "math",
-   "one_line": "一群人猜得越分散、越各想各的，平均起来就越准。",
+   "one_line": "各人平均错得一样多时，猜得越分散，平均起来就越准。",
    "rank": 51,
    "tier": "core",
    "year": "1906",

@@ -3,7 +3,7 @@
  "name": "Diversity Prediction Theorem",
  "en": "多样性预测定理",
  "discipline": "math",
- "one_line": "The more a crowd's guesses differ from each other, the closer their average gets.",
+ "one_line": "If each guess is as far off on average, the more the guesses differ, the closer their average gets.",
  "story": "Galton collects 787 guesses of an ox's weight at a Plymouth livestock show; the middle guess is 1,207 pounds against a true 1,198 (Nature, 1907, \"Vox Populi\")",
  "shallow": {
   "scene": "At a livestock fair in Plymouth, England, there was a guessing stall. For sixpence you could guess what an ox would weigh once it was slaughtered and dressed, and the closest guess won a prize. Butchers, farmers and onlookers all put in their tickets. It was 1906, and the statistician Francis Galton happened to be there.\n\nAfterwards he got hold of the more than seven hundred valid tickets, lined the guesses up from smallest to largest, and took the one in the middle: 1,207 pounds. The ox actually weighed 1,198 pounds, less than one percent off. Single tickets that were off by dozens of pounds were common. But some people guessed too heavy and some too light, and put together, most of the errors canceled out.",

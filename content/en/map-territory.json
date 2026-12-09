@@ -71,7 +71,7 @@
    },
    {
     "id": "overfitting",
-    "sees": "Last year's sales forecast was far off, and someone wants to add twenty more variables for weather, holidays and promotions. This model says a map missing details should have them filled in; overfitting says that filling it in until it fits last year's data exactly only draws last year's flukes into the map too, and it will be less accurate this year. First test on data from the second half of last year that wasn't used to build the model, and keep the new variables only if the forecast gets more accurate."
+    "sees": "Last year's sales forecast was far off, and someone wants to add twenty more variables for weather, holidays and promotions. Map and territory asks which important details the map left out; overfitting says that filling them in until it fits last year's data exactly only draws last year's flukes into the map too, and it will be less accurate this year. First test on data from the second half of last year that wasn't used to build the model, and keep the new variables only if the forecast gets more accurate."
    },
    {
     "id": "goodharts-law",

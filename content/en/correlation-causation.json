@@ -65,7 +65,7 @@
    {
     "field": "Work",
     "title": "The project teams with more meetings",
-    "text": "You go through last year's records for each project team: teams that held more meetings also had more bugs. Someone proposes fewer meetings, to free up time for fixing code. You split the teams into three tiers by headcount and compare only within the same tier: teams with more meetings and teams with fewer have about the same number of bugs."
+    "text": "You go through last year's records for each project team: teams that held more meetings also had more bugs. Someone proposes fewer meetings, to free up time for fixing code. You suspect that bigger teams hold more meetings and also have more bugs, so you split the teams into three tiers by headcount and compare only within the same tier: teams with more meetings and teams with fewer have about the same number of bugs."
    },
    {
     "field": "Investing",
