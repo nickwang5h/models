@@ -176,6 +176,11 @@ test('network effects: the card\'s pairs, n log n, and one pair in ten', () => {
   const more = new Set(network.activePairs(21).map((p) => p.join('-')));
   assert.ok(twenty.every((p) => more.has(p.join('-'))));
   assert.equal(network.activePairs(network.MAX).length, network.active(network.MAX));
+  // every step up keeps every pair that was active (6 → 7 used to drop [1, 5])
+  for (let n = 3; n <= network.MAX; n++) {
+    const after = new Set(network.activePairs(n).map((p) => p.join('-')));
+    for (const p of network.activePairs(n - 1)) assert.ok(after.has(p.join('-')), `${n - 1} → ${n} keeps ${p}`);
+  }
 });
 
 test('feedback loops: below ×1 the sound settles at 1/(1−g); above it, it howls; the cistern returns to its line', () => {

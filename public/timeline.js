@@ -72,6 +72,7 @@ if (root && data) {
     drawRows();
     // the pressed button was redrawn: keep the focus on its new copy
     if (again) root.querySelector(`button${again}`)?.focus();
+    else root.querySelector('button[data-s]')?.focus();   // 「清除筛选」 is gone after clearing
   });
 
   // Up and down move between the bars, Home and End to the first and last; Escape closes the open detail.

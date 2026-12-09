@@ -24,12 +24,18 @@ export function catchUp(share = SHARE, small = BASE) {
   while (active(n, share) < pairs(small)) n += 1;
   return n;
 }
-// Which pairs of n people are the active ones: each pair keeps one fixed random draw, and the lowest draws win, so adding
-// a person keeps the pairs that were already active (the count grows from round(share × pairs)).
+// Which pairs of n people are the active ones. People join one at a time; each newcomer's pairs get a fixed random draw,
+// and the lowest draws fill only the places that newcomer adds (round(share × pairs) grows), so a pair that was active
+// stays active when the count goes up.
 export function activePairs(n, share = SHARE) {
-  const all = [];
-  for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) all.push([i, j, rng(j * 1009 + i + 1)()]);
-  return all.sort((a, b) => a[2] - b[2]).slice(0, active(n, share)).map(([i, j]) => [i, j]);
+  const kept = [];
+  for (let k = 1; k < n; k++) {
+    const fresh = [];
+    for (let i = 0; i < k; i++) fresh.push([i, k, rng(k * 1009 + i + 1)()]);
+    fresh.sort((a, b) => a[2] - b[2]);
+    kept.push(...fresh.slice(0, active(k + 1, share) - kept.length).map(([i, j]) => [i, j]));
+  }
+  return kept;
 }
 
 const one = (v) => (v >= 10 ? Math.round(v) : v >= 1 ? +v.toFixed(1) : +v.toFixed(2));

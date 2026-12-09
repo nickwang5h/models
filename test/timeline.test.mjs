@@ -125,3 +125,9 @@ test('the page reads without scripts: every card ordered by year with its link, 
   assert.ok(!none.includes('class="tlb"'));
   assert.ok(!none.includes('/timeline.js'));
 });
+
+test('a card whose `later.steps` is null (valid on the card page) is a dot on the timeline, not a crash', () => {
+  const nulled = { ...cards, 'first-principles': { ...cards['first-principles'], later: { ...LATER['first-principles'], steps: null } } };
+  const first = timelineItems(index, nulled).find((i) => i.id === 'first-principles');
+  assert.deepEqual(first.steps, []);
+});

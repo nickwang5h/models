@@ -13,7 +13,8 @@ const THIS_YEAR = new Date().getUTCFullYear();
 export function timelineItems(index, cards) {
   return [...index.cards].sort((a, b) => a.rank - b.rank).filter((e) => cards[e.id]?.later).map((e) => {
     const card = cards[e.id];
-    const { born, status, now, steps = [] } = card.later;
+    const { born, status, now } = card.later;
+    const steps = card.later.steps ?? [];
     return { id: e.id, name: card.name, discipline: card.discipline, rank: e.rank, status, born, now: markdown(now, { inline: true }), steps: steps.map((s) => ({ year: s.year, who: s.who })) };
   });
 }
@@ -45,5 +46,6 @@ ${rows}
 ${chart}
 </section>`;
   return shell({ title: t.timelineTitle, description: t.timelineDescription, body, total, tab: 'timeline', lang, path: '/timeline',
+    math: items.some((item) => /\$/.test(cards[item.id].later.now)),
     script: items.length ? '<script type="module" src="/timeline.js"></script>' : '' });
 }

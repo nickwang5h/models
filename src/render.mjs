@@ -267,7 +267,7 @@ ${lang === 'zh' ? `${subAfter('card')}\n` : ''}${tipAfter(lang, { last: !next })
 <button class="here" type="button" aria-label="${t.outlineButton}" aria-haspopup="dialog" aria-expanded="false" data-here><span class="hl"></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 14l5-5 5 5"/></svg></button>
 <a class="sq" href="#s-quiz" aria-label="${t.toQuestions}"><span class="tq" aria-hidden="true">${use.questions.map(() => '<i></i>').join('')}</span></a></div>
 <div class="scrim" data-scrim hidden></div>`;
-  const math = /\$/.test([shallow.scene, shallow.plain, deep.mechanism, deep.origin, deep.limits, ...use.examples.map((e) => e.text), ...use.uses.map((u) => u.text), ...use.with.map((w) => w.sees)].join(''));
+  const math = /\$/.test([shallow.scene, shallow.plain, deep.mechanism, deep.origin, deep.limits, ...use.examples.map((e) => e.text), ...use.uses.map((u) => u.text), ...use.with.map((w) => w.sees), card.later?.now ?? '', ...(card.later?.steps ?? []).map((s) => s.text)].join(''));
   const script = (card.figure?.kind === 'demo' ? '<script type="module" src="/figs.js"></script>' : '')
     + (sim ? '<script type="module" src="/sims.js"></script>' : '');
   // Where the card sits, for search results: site › discipline › card.
