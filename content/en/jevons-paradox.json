@@ -93,7 +93,7 @@
    },
    {
     "id": "correlation-causation",
-    "sees": "A country's energy use per unit of output has fallen for thirty years, while its total energy use has risen for thirty years, and some people take this to mean that energy saving drove the rise. Efficiency and total changing together is only a correlation, and correlation isn't causation, so you can't simply say one caused the other. You'd have to compare two groups over the same period, one with efficiency improvements and one without, to separate the effect of energy saving from the effects of population and income."
+    "sees": "A country's energy use per unit of output has fallen for thirty years, while its total energy use has risen for thirty years, and some people take this to mean that energy saving drove the rise. Efficiency and total changing together is only a correlation, so you can't simply say one caused the other. You'd have to compare two groups over the same period, one with efficiency improvements and one without, to separate the effect of energy saving from the effects of population and income."
    }
   ],
   "questions": [
