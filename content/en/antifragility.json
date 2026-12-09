@@ -14,6 +14,19 @@
   "origin": "Resilience was originally an engineering term for the ability to return to the original state after a disturbance. In 1973 the ecologist C. S. Holling applied it to ecosystems, to mean a system's ability to absorb disturbance without changing its nature. In 2012 Taleb published *Antifragile*, which put forward the property of gaining from volatility, and he worked with the mathematician Raphael Douady on a mathematical definition of it.",
   "limits": "Antifragility works best where losses are capped and you can try again and again, as with small trial and error, regular drills, and newcomers starting on small projects. When a shock is big enough to crush the whole thing at once, or shocks come so often there's no time to recover, there's no getting stronger; and anything involving human lives should never be tested this way. A drill instructor training new recruits who takes \"has been through hardship\" to mean \"has got stronger\" sees only the ones who made it through, not the ones injured in training and discharged partway."
  },
+ "later": {
+  "born": 2012,
+  "status": "refined",
+  "now": "Surviving a shock and returning to the same state is resilience, and coming out of it stronger is antifragility. Check whether losses are capped and whether improvements are kept. If both hold, small shocks are worth seeking out.",
+  "steps": [
+   {
+    "year": 2013,
+    "who": "Taleb and Douady",
+    "text": "They defined fragility as a property you can measure. If harm grows faster as the shock gets bigger, the thing is fragile, and the reverse is antifragile, and you can measure this without knowing the probabilities. A bank's stress test covers only a 15% stock market drop. They asked it to also run a 10% drop and a 20% drop. If the extra loss at 20% is bigger than the loss saved at 10%, the bank is fragile. Dexia passed Europe's stress test with a high score in July 2011, and about three months later governments had to step in to break it up and rescue it. What the test missed was exactly this.",
+    "src": "Taleb & Douady 2013, Quantitative Finance 13(11):1677–1689"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

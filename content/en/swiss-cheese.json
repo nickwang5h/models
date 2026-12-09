@@ -14,6 +14,31 @@
   "origin": "The British psychologist James Reason published *Human Error* in 1990. He treated an accident as several layers of defense being breached one after another, and he told on-the-spot slips apart from latent conditions hidden in management decisions. In 1997 he published *Managing the Risks of Organizational Accidents*, and in 2000 he published \"Human Error: Models and Management\" in the *BMJ*, the British Medical Journal. Through these, the idea spread into engineering and medicine. Accounts differ on who first drew the picture of cheese slices.",
   "limits": "It is best for reviewing systems with several checks by people and equipment, where an accident is costly: aviation, medicine and chemical plants, for example. The multiplication has a condition: the lines of defense have nothing to do with each other. But with more lines, the people at each checkpoint easily start counting on others. During sign-off, everyone thinks someone further along will look closely, so several holes grow together. Then the lines are no longer independent, and the multiplication comes out too low; adding one more line may even make the whole thing looser.\n\nThe picture of cheese slices is still, but the holes move over time: open at night, open in the busy season, closed again in the daytime. After the fact, you can find holes in every slice. Patching all of them without telling which matter more is the same as missing the ones that count."
  },
+ "later": {
+  "born": 1990,
+  "status": "refined",
+  "now": "It is still one of the most common diagrams for reviewing accidents, and its strength is that it pushes people to trace back to upstream decisions. For complex systems where no part broke yet an accident happened, use models that look at interactions and control.",
+  "steps": [
+   {
+    "year": 2004,
+    "who": "Leveson",
+    "text": "Leveson was criticizing event-chain models, which see an accident as a series of events following one another. The paper does not name the Swiss cheese model. She pointed out that in systems where software and people are intertwined, every component often runs as designed, and what goes wrong is the interaction between components. In the 1999 Mars Polar Lander crash, software mistook sensor noise for a signal that the craft had landed. From cases like this she proposed the STAMP model, which sees an accident as a failure of control over interactions.",
+    "src": "Leveson 2004, Safety Science 42(4):237–270"
+   },
+   {
+    "year": 2005,
+    "who": "Perneger",
+    "text": "He found 85 health care quality and safety staff who volunteered to answer and said they knew the model well. He asked what the cheese slices, holes, arrow, and the error at the sharp end each stand for, and how to make a system safer. Out of 23 questions, answers matching the authors' reading averaged 15.3, about two thirds, well above the 11.5 expected from guessing. The same diagram was read very differently by different people. Before a team uses it to review an accident, it should first agree on what the slices, holes, and arrow mean.",
+    "src": "Perneger 2005, BMC Health Services Research 5:71"
+   },
+   {
+    "year": 2020,
+    "who": "Larouzée and Le Coze",
+    "text": "The two authors traced how the model took shape over its first decade and the criticism that followed. Some said it makes accidents too simple and too vague. They answered each point and concluded that the model rests on systems thinking, has been in constant use in high-risk industries, and still stands. They also said other models are still needed to cover what it cannot see.",
+    "src": "Larouzée & Le Coze 2020, Safety Science 126:104660"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

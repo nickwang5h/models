@@ -14,6 +14,37 @@
   "origin": "In 1985 Paul David used QWERTY to discuss how choices made in history carry on. In 1989 Brian Arthur showed with a mathematical model that when the payoff grows as more people adopt something, an early lucky lead can lock a technology in. Whether QWERTY is really worse than other layouts is still argued about.",
   "limits": "Things like standards, interfaces and skills only change when many people change together, so early choices are the most likely to lock in those who come later. But \"it has been used for decades, so it will be used for decades more\" does not follow. As soon as a new way doesn't depend on the old things that go with it, the lock comes undone, and the old road can be overgrown within a few years. That is how mobile phones skipped over landline networks in places where they had never been fully built."
  },
+ "later": {
+  "born": 1985,
+  "status": "refined",
+  "now": "A chance start growing bigger over time is well established. To say someone is locked onto a worse path, you must show a better option that was visible and affordable at the time, and the evidence for QWERTY is shaky.",
+  "steps": [
+   {
+    "year": 1990,
+    "who": "Liebowitz and Margolis",
+    "text": "People often cite a 1944 US Navy test as showing that the Dvorak keyboard is faster. They dug up the report and found that the person who ran it was Dvorak himself, who held the patent on that keyboard. A 1956 General Services Administration comparison was more rigorous. Ten typists retrained on the new keyboard for four hours a day, and it took them more than twenty-five days to get back to their old speed. After that, they improved more slowly than people who kept practicing on QWERTY. The claim that a bad keyboard got locked in lost its strongest evidence.",
+    "src": "Liebowitz & Margolis 1990, Journal of Law and Economics 33(1):1–25"
+   },
+   {
+    "year": 1995,
+    "who": "Liebowitz and Margolis",
+    "text": "They split path dependence into three degrees. In the first, an early choice affects the long run, and the people involved know it. In the second, no better path could be seen at the time, and people regret the choice only afterward. In the third, a better path was visible and within reach at the time, yet nobody switched. Only the third degree shows that the market truly chose wrong. The first two, however common, do not mean anyone made a mistake.",
+    "src": "Liebowitz & Margolis 1995, Journal of Law, Economics, & Organization 11(1):205–226"
+   },
+   {
+    "year": 2000,
+    "who": "Pierson",
+    "text": "Pierson defined path dependence as a process of increasing returns, meaning the more people take a path, the bigger the benefit of following it, and he carried this reasoning into political science. In his account, timing and order matter, a small accident can leave large consequences, and some policies are almost impossible to take back once launched. Political science has since often used it to explain why institutions are hard to change.",
+    "src": "Pierson 2000, American Political Science Review 94(2):251–267"
+   },
+   {
+    "year": 2006,
+    "who": "Page",
+    "text": "Page used mathematical models to show that increasing returns are neither necessary nor sufficient for path dependence. Often what locks a path in is a constraint: money, space, or time allows only one choice, and picking this one rules out that one. To call something path dependent, you must say whether it is locked in because it gets better with use or because choosing one thing prevents choosing anything else.",
+    "src": "Page 2006, Quarterly Journal of Political Science 1(1):87–115"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

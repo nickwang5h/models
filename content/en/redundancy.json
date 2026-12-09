@@ -14,6 +14,25 @@
   "origin": "Redundancy has no single inventor; mechanical, civil and electrical engineering were using it long ago. In 1956 John von Neumann published \"Probabilistic Logics and the Synthesis of Reliable Organisms from Unreliable Components,\" which studied how adding components and arranging the way they connect can make reliable systems out of unreliable parts. Safety factors, for their part, wrote load margins into design codes.",
   "limits": "Backups pay off most where a failure costs a great deal and can't be fixed on the spot, as in flying and surgery. Where a failure costs little and recovery is quick, an extra set of equipment brings upkeep, switch-over steps and new points of failure, which can be more trouble than the failure itself. More backups also don't mean independent ones: two servers in the same machine room lose power together, and a synchronized backup copies an accidental deletion right along with everything else."
  },
+ "later": {
+  "born": 1956,
+  "status": "refined",
+  "now": "Backups can multiply down the chance of a shutdown, as long as the copies are truly independent. In real calculations, first set aside the part that fails together, because no number of extra backups can push the risk below the floor it sets.",
+  "steps": [
+   {
+    "year": 1986,
+    "who": "Knight and Leveson",
+    "text": "Software engineers once hoped that several teams could each write a version from the same requirements, and the versions could vote, with the majority winning. Knight and Leveson had people write 27 versions independently and ran a million tests on each. Every version rarely failed, but the versions failed together on the same tests far more often than independent failures would predict. Different people stumble on the same hard parts, so software backups cannot be combined by multiplying each copy's failure rate.",
+    "src": "Knight & Leveson 1986, IEEE Transactions on Software Engineering SE-12(1):96–109"
+   },
+   {
+    "year": 2010,
+    "who": "The International Electrotechnical Commission",
+    "text": "When the functional safety standard IEC 61508 calculates redundant equipment, it first counts a share of each unit's failures as failures that hit several units at once. This share is called the beta factor, and it is set by scoring about 40 questions on things like isolation and how maintenance is divided up. For logic controllers it ranges from 0.5% to 5%, and for sensors and actuators such as pumps and valves, from 1% to 10%. Take the pump on the card that fails 10% of the time. With beta at 10%, two pumps fail together about 1.8% of the time, not the 1% you get by multiplying.",
+    "src": "IEC 61508-6:2010, Annex D"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

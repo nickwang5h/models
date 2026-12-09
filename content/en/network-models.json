@@ -14,6 +14,31 @@
   "origin": "In 1959 Erdős and Rényi published papers on graphs whose links are entirely random. In 1998 Watts and Strogatz showed in *Nature* that tight circles and short distances can exist together, and in 1999 Barabási and Albert proposed preferential attachment in *Science*. Milgram's conclusion is not very solid: most of his chains never arrived, and in 2002 Judith Kleinfeld found that the results of another round had never been published. In 2011 researchers at Facebook and the University of Milan worked through the friendships of all of Facebook's roughly 720 million active users at the time: any two people were only 4.74 steps apart on average. The world really is small.",
   "limits": "Network models are most useful for questions that depend only on who is linked to whom, such as spreading, searching and staying connected. Real links are strong or weak, run in one direction or both, and come and go over time; treat them all as the same thickness and your conclusions can be far off. Seeing a long tail, where a few dots have far more lines than average, and declaring that it grew by preferential attachment is also a misreading: other ways of growing produce long tails too."
  },
+ "later": {
+  "born": 1959,
+  "status": "refined",
+  "now": "A few tight clusters plus a few long links make the world small, and that holds up. How big the hubs are, and how many there are, must be measured from data, not assumed from a long-tailed network. You should also check which other networks this one depends on.",
+  "steps": [
+   {
+    "year": 2003,
+    "who": "Dodds and others",
+    "text": "They redid Milgram's experiment by email. More than 60,000 people in 13 countries tried to reach 18 targets. Counting the chains that broke along the way, the median number of steps needed to arrive was five to seven. Most chains that arrived went through ordinary acquaintances and coworkers, and did not need the hub people who know the most others. The world really is small, but whether a message gets through depends on whether each person along the way is willing to pass it on.",
+    "src": "Dodds, Muhamad & Watts 2003, Science 301(5634):827–829"
+   },
+   {
+    "year": 2010,
+    "who": "Buldyrev and others",
+    "text": "They studied two networks that depend on each other. Power stations are dispatched through a communications network, and the communications network's equipment rooms run on power from those stations. When a very small share of nodes in one network fail, the failures pass back and forth along the dependencies, until both networks break apart. The paper uses the September 2003 blackout in Italy as an example. A single network with very uneven link counts resists random failures better. With two interdependent networks, it is the other way around: the more uneven, the more fragile.",
+    "src": "Buldyrev, Parshani, Paul, Stanley & Havlin 2010, Nature 464:1025–1028"
+   },
+   {
+    "year": 2019,
+    "who": "Broido and Clauset",
+    "text": "Scale-free means the number of links follows a power law, so a few hubs have an unusually large number of links. Preferential attachment grows this kind of network. They ran statistical tests on 928 real networks. Only 4% showed the strongest evidence of being scale-free. In 88% of the networks, another distribution called the lognormal fit at least as well. Voitalov and others replied that real data are never a pure power law, and that if you estimate from the tail alone, scale-free networks are not rare. \"Most real networks are scale-free\" went from settled fact to open debate.",
+    "src": "Broido & Clauset 2019, Nature Communications 10:1017"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

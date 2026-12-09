@@ -14,6 +14,25 @@
   "origin": "In 1875 the English philosopher George Henry Lewes used the word \"emergent\" for results in a whole that don't come from simply adding up its parts. In 1992 the German physicists Nagel and Schreckenberg proposed a car-following model with only a few rules, which is the one this card's computer simulation uses. The 2008 ring-track experiment in Nagoya then saw the same stop-and-go with real human drivers.",
   "limits": "Emergence is the right lens for traffic, ant colonies and crowds in a transfer corridor, where the overall pattern is held up by neighbors acting back and forth on each other. When the result is just the parts added up, emergence doesn't help: for the total of ten bank deposits, adding them up is enough. Some people use \"emergence\" in a report as the answer for \"the causes are complicated and hard to explain,\" yet can't say who is interacting with whom or what rules they follow. Used like this, it explains nothing."
  },
+ "later": {
+  "born": 1875,
+  "status": "refined",
+  "now": "In most of science, emergence means the whole can be worked out from the individuals' rules one step at a time, just with no shortcut. To use it well, say who interacts under which rules, and show that changing a few rules changes the whole.",
+  "steps": [
+   {
+    "year": 1972,
+    "who": "Anderson",
+    "text": "The physicist Anderson published \"More Is Different\" in Science. He held that everything can be broken down into elementary particles, but you cannot work upward from the laws of particles to the phenomena of chemistry and biology. Each level of complexity brings new properties and needs its own laws. The idea that a whole has properties its parts lack was no longer just a philosopher's claim. It became a physicist's argument too.",
+    "src": "Anderson 1972, Science 177(4047):393–396"
+   },
+   {
+    "year": 1997,
+    "who": "Bedau",
+    "text": "British emergentists such as Broad held that a whole's properties could not be derived even in principle, and advances like quantum chemistry made that view fade in the first half of the 20th century. The philosopher Bedau proposed \"weak emergence\": the whole can in principle be derived from the individuals' rules, but there is no shortcut, and you must work through every individual step by step. Stop-and-go traffic is exactly like this. You get it by running the car-following rules on a computer.",
+    "src": "Bedau 1997, Philosophical Perspectives 11:375–399"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

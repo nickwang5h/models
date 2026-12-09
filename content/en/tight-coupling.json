@@ -14,6 +14,31 @@
   "origin": "Charles Perrow was a sociologist, and in 1984 he published *Normal Accidents*. The book uses the accident at the Three Mile Island nuclear power plant in the United States in March 1979 as an example: a pressure relief valve was stuck open, but its indicator light only showed that it had been sent the signal to close, so the operators thought it was shut. From this, Perrow judged systems on two counts. One is interactive complexity, meaning so many connections that no one can see them all clearly; the other is tight coupling. A system that has both will sooner or later have this kind of accident.",
   "limits": "This model is most useful for power grids, payment and settlement, and logistics that relies on on-time handoffs, where each link can only wait minutes to hours. It only answers how a failure spreads, not why it happens: when the root cause is a defect in some part itself, no dependency map, however clear, will find it. It is also wrong to read \"has dependencies\" straight as \"will collapse completely\": in a system whose dependencies are clear and whose failures can be cut off in time, tight connections actually save inventory and waiting."
  },
+ "later": {
+  "born": 1984,
+  "status": "refined",
+  "now": "Without buffers and with complicated links, a failure spreads all the way, and that holds up. Whether an organization's practices can keep this kind of accident down over the long run is something the high reliability school and the normal accident school still disagree on.",
+  "steps": [
+   {
+    "year": 1991,
+    "who": "La Porte and Consolini",
+    "text": "A group at the University of California, Berkeley, starting in 1984, did field studies on aircraft carriers, in air traffic control, and in nuclear power plants. These are places where everything is tightly linked and one error means disaster, yet they have almost no accidents year after year. La Porte and Consolini summed it up by saying they \"work in practice but not in theory,\" and that existing organization theory could not explain them. The school that studies these \"high reliability organizations\" concluded that tight coupling plus complexity does not necessarily lead to accidents, and that an organization's practices can keep accidents very low.",
+    "src": "La Porte & Consolini 1991, Journal of Public Administration Research and Theory 1(1):19–48"
+   },
+   {
+    "year": 1993,
+    "who": "Sagan",
+    "text": "Sagan set the two schools' claims side by side in the case of US nuclear weapons management. He went through declassified files and found that behind a safety record that looked free of accidents lay a string of moments that nearly became disasters. If you count only the few accidents that happened, you overestimate how safe such a system is. The near misses must be counted too.",
+    "src": "Sagan 1993, The Limits of Safety: Organizations, Accidents, and Nuclear Weapons, Princeton University Press"
+   },
+   {
+    "year": 2002,
+    "who": "Motter and Lai",
+    "text": "They modeled an overload cascade on the wiring diagram of the western US power grid. When a node goes down, its load shifts to other nodes, and those become overloaded in turn. With every node's capacity set at twice its normal load, taking out the node with the biggest load still shrinks the largest connected part to less than half its original size, while a random node failing causes almost no trouble. How far a failure spreads depends on which nodes the load is concentrated on.",
+    "src": "Motter & Lai 2002, Physical Review E 66:065102"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

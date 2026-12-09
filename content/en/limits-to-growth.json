@@ -14,6 +14,31 @@
   "origin": "In 1971, Forrester at MIT built a model of the world using system dynamics. In 1972, commissioned by the Club of Rome, Donella and Dennis Meadows and their colleagues built World3 on top of that model, simulating population, industry, food, resources and pollution, and published *The Limits to Growth*. The book gave several scenarios, not predictions. In 1990, Senge included \"limits to growth\" in *The Fifth Discipline* as one of his system archetypes, structures that show up again and again in all kinds of systems.",
   "limits": "This model is most useful for things where, as the scale grows, resources get tight, people get crowded and quality can't be kept up. If whatever holds up growth can be bought in along with the scale, for example one more server means one more server's worth of computing power, then the spare room grows with the scale and the model has nothing to say. The limit itself can also be pushed back. In 1798, Malthus predicted that population would be held back by food, but he didn't foresee that farming technology would raise food output, and the limit turned out to be much further away than he thought."
  },
+ "later": {
+  "born": 1972,
+  "status": "refined",
+  "now": "The structure still works: what supports growth is limited, and overshooting makes you lose more than you gained. World3's curves are scenarios, not predictions. Compared roughly with actual data, the closest matches are mostly the scenarios in which growth stops.",
+  "steps": [
+   {
+    "year": 1973,
+    "who": "Cole and others",
+    "text": "A group of scholars at the Science Policy Research Unit at the University of Sussex in Britain checked World3 item by item. They concluded that its results were very sensitive to a few key assumptions, that the assumptions the MIT team chose were too pessimistic, and that the data and methods had flaws. The Meadows team wrote a reply that same year and listed five points of disagreement. From then on, reading a World3 curve starts with asking what it assumed.",
+    "src": "Cole, Freeman, Jahoda & Pavitt (eds.) 1973, Models of Doom: A Critique of The Limits to Growth"
+   },
+   {
+    "year": 2008,
+    "who": "Turner",
+    "text": "Turner, at Australia's national science agency CSIRO, compared actual data from 1970 to 2000 with several scenarios in the 1972 book. For population, food, industrial output, pollution, and resource use, the closest match was the standard \"business as usual\" scenario, which collapses around the middle of this century. The scenarios built on a broad technological breakthrough or on deliberate stabilization did not match the data.",
+    "src": "Turner 2008, Global Environmental Change 18(3):397–411"
+   },
+   {
+    "year": 2021,
+    "who": "Herrington",
+    "text": "She compared four scenarios with a more complete set of data. The two closest matches both show welfare, food, and industrial output ceasing to grow within about a decade or so and then declining, and only the one declining because of pollution is a collapse. The standard scenario that Turner found closest did not make the top two this time. The scenario with the smallest decline is the farthest from the data. Still, the absolute gaps between scenarios are mostly small, and they will not clearly separate until after 2020, so the window for taking that path is closing.",
+    "src": "Herrington 2021, Journal of Industrial Ecology 25(3):614–626"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

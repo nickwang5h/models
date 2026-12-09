@@ -14,6 +14,31 @@
   "origin": "The idea of stocks and flows comes from bookkeeping and from conservation laws in physics; nobody invented it alone. In 1961 Jay Forrester of MIT published *Industrial Dynamics*. He treated a company's inventory, orders and staff as stocks and what goes in and out as flows, and used them to study why companies swing up and down.",
   "limits": "The model is most reliable when you're counting inventory, checking accounts or counting the people on a roster, where everything in and out is fully recorded. Trust and reputation have no scale and can't be put into numbers; you can only borrow the idea that they \"build up bit by bit.\" If you count only the people who join and leave out the ones who go, you'll count the stock too high."
  },
+ "later": {
+  "born": 1961,
+  "status": "holds",
+  "now": "What comes in minus what goes out decides whether a stock rises or falls, and that arithmetic has never changed. The hard part is that people often read the trend in a flow as the trend in the stock, so add up the stocks that matter period by period instead of judging by eye.",
+  "steps": [
+   {
+    "year": 2000,
+    "who": "Booth Sweeney and Sterman",
+    "text": "They showed graduate students at a top university a bathtub with an inflow curve and an outflow curve, and asked them to draw how the water level moves. The curves were simple, yet fewer than half drew it right, and many drew the water level in the shape of the inflow curve. Stock accounting is elementary school arithmetic in a textbook, but put on a graph, even highly educated people often get it wrong.",
+    "src": "Booth Sweeney & Sterman 2000, System Dynamics Review 16(4):249–286; Cronin, Gonzalez & Sterman 2009, Organizational Behavior and Human Decision Processes 108(1):116–130"
+   },
+   {
+    "year": 2007,
+    "who": "Sterman and Booth Sweeney",
+    "text": "At the time, humans were putting about twice as much greenhouse gas into the atmosphere each year as nature absorbs. Yet most MIT graduate students thought that once emissions stopped rising, the concentration in the atmosphere would level off. That is the same as saying a bathtub filling faster than it drains will never overflow. People who get this stock accounting wrong tend to prefer waiting and seeing before cutting emissions.",
+    "src": "Sterman & Booth Sweeney 2007, Climatic Change 80(3–4):213–238"
+   },
+   {
+    "year": 2009,
+    "who": "Cronin and others",
+    "text": "They showed 173 MIT graduate students the number of people entering and leaving a store each minute. Asked which minute had the most people arriving, 96% answered correctly. Asked when the store held the most people, only 44% did, and nearly 30% picked the minute with the biggest gap between arrivals and departures. Bar charts, tables, and bathtub or driving versions of the problem did not significantly increase the number of right answers. Misreading a stock is a mistake people make by intuition.",
+    "src": "Cronin, Gonzalez & Sterman 2009, Organizational Behavior and Human Decision Processes 108(1):116–130"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

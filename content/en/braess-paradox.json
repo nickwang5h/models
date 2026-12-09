@@ -14,6 +14,31 @@
   "origin": "Braess's paradox comes from the study of traffic networks and operations research. In 1968 the German mathematician Dietrich Braess published \"On a Paradox of Traffic Planning,\" which used a mathematical road network to prove that when drivers each choose their own routes, a new road can make everyone slower. The 1990 closing of 42nd Street in New York is often given as an example, but the reports at the time didn't measure traffic, so they can't confirm that the paradox really happened. In 2009, a route-choice experiment by Rapoport and colleagues tested the effect under controlled conditions.",
   "limits": "Braess's paradox is most common in city road networks at morning rush hour, where stretches of road get slower as they fill up and each driver picks a route by their own navigation app. When a stretch always takes the same time, an extra road won't add congestion. When a dispatcher assigns all the trips, the way a company hands out jobs, a new road that doesn't pay off just sits idle, and total travel time won't get worse. When a new ring road jams up again half a year after it opens, commentators often call it Braess's paradox. But there the new road drew in more new cars, so demand grew; in Braess's paradox the number of cars stays the same, and only the way traffic is split changes."
  },
+ "later": {
+  "born": 1968,
+  "status": "holds",
+  "now": "When every driver picks the fastest road, adding a road can make everyone slower, and this is a theorem. When each road's travel time grows in a straight line with the number of cars, the slowdown is at most one third. Measured evidence is still mostly individual cases.",
+  "steps": [
+   {
+    "year": 1991,
+    "who": "Cohen and Horowitz",
+    "text": "They built a device with springs and strings that holds up a weight. Cutting one taut string made the weight rise. In a circuit built from resistors and Zener diodes, adding one more path for current made the voltage drop across the circuit larger. The same equations apply not just to cars on roads, but also to physical networks whose parts settle into balance by themselves.",
+    "src": "Cohen & Horowitz 1991, Nature 352:699–701"
+   },
+   {
+    "year": 2002,
+    "who": "Roughgarden and Tardos",
+    "text": "They proved that when each road's travel time grows in a straight line with the number of cars and everyone picks their own route, the total travel time is at most 4/3 times that of the best centrally planned arrangement. It follows that adding a road to such a network makes total travel time worse by at most one third. On the card, the time rises from 65 minutes to 80 minutes, an increase of less than a quarter, which is within the bound.",
+    "src": "Roughgarden & Tardos 2002, Journal of the ACM 49(2):236–259"
+   },
+   {
+    "year": 2008,
+    "who": "Youn and others",
+    "text": "They put the main road networks of Boston, London, and New York into a computer. When 10,000 cars an hour drive from Harvard Square to Boston Common in Boston, drivers each picking the fastest route spend about 30% more time than under central planning. They tried closing each of the 246 road segments in turn. In Boston, 6 closures made travel faster, in London 7, and in New York 12. The paradox can be computed on real road networks, though this is still a simulation, not a measurement.",
+    "src": "Youn, Gastner & Jeong 2008, Physical Review Letters 101:128701"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {
