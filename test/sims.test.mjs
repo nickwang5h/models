@@ -17,12 +17,13 @@ import * as simpson from '../public/sims/simpsons-paradox.mjs';
 import * as winners from '../public/sims/winners-curse.mjs';
 import * as lindy from '../public/sims/lindy-effect.mjs';
 import * as braess from '../public/sims/braess-paradox.mjs';
+import * as network from '../public/sims/network-effects.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('twelve cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 12);
+test('thirteen cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 13);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -94,8 +95,87 @@ test('the round robin reproduces the card: Tit for Tat 90, Always nice 84, Sneak
   assert.equal(m.b[10], 13);
   // the totals add up to the sum of every game's points
   const all = games.tournament(games.ORDER, 50, 3);
-  assert.equal(all.length, 7);
+  assert.equal(all.length, games.ORDER.length);
   assert.ok(all.every((t) => t.curve.length === 51 && t.curve[0] === 0));
+});
+
+test('repeated games, later: Generous Tit for Tat forgives 2/3 of the time with the card\'s payoffs (1/3 with Axelrod\'s)', () => {
+  near(games.generosity(), 2 / 3, 1e-12);
+  near(games.GENEROUS, 2 / 3, 1e-12);
+  near(games.generosity({ CC: [3, 3], CD: [0, 5], DC: [5, 0], DD: [1, 1] }), 1 / 3, 1e-12);
+  // after a defection it cooperates about two times in three; after cooperation always
+  const r = rng(5);
+  let kind = 0;
+  for (let k = 0; k < 30000; k++) if (games.STRATEGIES.gtft(['C'], ['D'], r) === 'C') kind += 1;
+  near(kind / 30000, 2 / 3, 0.01);
+  assert.equal(games.STRATEGIES.gtft([], [], r), 'C');
+  assert.equal(games.STRATEGIES.gtft(['D'], ['C'], r), 'C');
+  // win-stay, lose-shift: after 3 or 4 it repeats, after 0 or 1 it switches
+  assert.equal(games.STRATEGIES.wsls([], []), 'C');
+  assert.equal(games.STRATEGIES.wsls(['C'], ['C']), 'C');   // got 3: stay with C
+  assert.equal(games.STRATEGIES.wsls(['D'], ['C']), 'D');   // got 4: stay with D
+  assert.equal(games.STRATEGIES.wsls(['C'], ['D']), 'D');   // got 0: switch
+  assert.equal(games.STRATEGIES.wsls(['D'], ['D']), 'C');   // got 1: switch
+});
+
+test('repeated games, later: errors flip moves at their rate, and leave the card\'s game untouched at 0%', () => {
+  // without errors the new arguments change nothing
+  assert.deepEqual(games.match('tft', 'sneak', 10, rng(1), 0), games.match('tft', 'sneak', 10, rng(1)));
+  assert.deepEqual(Object.fromEntries(games.tournament(['tft', 'allc', 'sneak', 'alld'], 10, 1, 0).map((t) => [t.id, t.total])), { tft: 90, allc: 84, sneak: 82, alld: 76 });
+  // two Always cooperate players, 10% errors: each move is a defection one time in ten
+  const m = games.match('allc', 'allc', 20000, rng(2), 0.1);
+  // per round a scores 3 (both C), 0 (a C, b D), 4 (a D, b C), 1 (both D): expected 0.81·3 + 0.09·0 + 0.09·4 + 0.01·1 = 2.8
+  near(m.a[20000] / 20000, 2.8, 0.03);
+  // averaged totals: the noisy tournament plays REPEATS games per pair and its totals are not whole numbers
+  const t = games.tournament(['tft', 'wsls'], 10, 1, 0.05);
+  assert.ok(t.every((r) => r.curve.length === 11 && r.curve[0] === 0 && !Number.isInteger(r.total)));
+  assert.equal(games.REPEATS, 200);
+});
+
+test('repeated games, later: at 5% errors over 100 rounds Tit for Tat falls behind the generous version and Pavlov', () => {
+  const six = ['tft', 'allc', 'sneak', 'alld', 'gtft', 'wsls'];
+  // without errors Tit for Tat still wins the six-strategy field
+  const clean = Object.fromEntries(games.tournament(six, 100, 1, 0).map((t) => [t.id, t.total]));
+  assert.equal(clean.tft, 1500);
+  assert.ok(Object.values(clean).every((v) => v <= clean.tft));
+  for (const seed of [1, 2, 3]) {
+    const noisy = Object.fromEntries(games.tournament(six, 100, seed, 0.05).map((t) => [t.id, t.total]));
+    assert.ok(noisy.gtft > noisy.tft + 30, `seed ${seed}: generous ${noisy.gtft} vs tft ${noisy.tft}`);
+    assert.ok(noisy.wsls > noisy.tft + 30, `seed ${seed}: pavlov ${noisy.wsls} vs tft ${noisy.tft}`);
+    // just the three: Tit for Tat is last, far behind
+    const three = Object.fromEntries(games.tournament(['tft', 'gtft', 'wsls'], 100, seed, 0.05).map((t) => [t.id, t.total]));
+    assert.ok(three.tft + 50 < Math.min(three.gtft, three.wsls), JSON.stringify(three));
+  }
+  // in games of 10 rounds a slip has little time to echo: Tit for Tat is not behind the generous version yet
+  const short = Object.fromEntries(games.tournament(six, 10, 1, 0.05).map((t) => [t.id, t.total]));
+  assert.ok(short.tft > short.gtft);
+});
+
+test('network effects: the card\'s pairs, n log n, and one pair in ten', () => {
+  assert.deepEqual([10, 20, 30].map(network.pairs), [45, 190, 435]);
+  const g = network.growth(20);
+  near(g.pairs, 190 / 45, 1e-12);              // doubling the people: pairs more than quadruple
+  assert.ok(g.pairs > 4);
+  near(g.nlogn, (2 * Math.log(20)) / Math.log(10), 1e-12);   // only a bit more than doubles: about 2.6
+  near(g.nlogn, 2.6, 0.01);
+  assert.equal(g.people, 2);
+  assert.deepEqual(network.growth(10), { pairs: 1, nlogn: 1, people: 1 });
+  // doubling again from larger groups, n log n creeps toward ×2 while pairs stay above ×4
+  near(network.nlogn(100) / network.nlogn(50), 2.35, 0.01);
+  assert.ok(network.pairs(100) / network.pairs(50) > 4);
+  // one pair in ten: twenty people have 19 useful pairs, fewer than 45 in a ten-person group where all talk
+  assert.equal(network.active(20), 19);
+  assert.ok(network.active(20) < network.pairs(10));
+  assert.equal(network.catchUp(), 31);
+  assert.ok(network.active(30) < 45 && network.active(31) >= 45);
+  // the drawn active pairs: the right count, distinct, inside the group, and the ones already active stay active
+  const twenty = network.activePairs(20);
+  assert.equal(twenty.length, 19);
+  assert.equal(new Set(twenty.map((p) => p.join('-'))).size, 19);
+  assert.ok(twenty.every(([i, j]) => i >= 0 && i < j && j < 20));
+  const more = new Set(network.activePairs(21).map((p) => p.join('-')));
+  assert.ok(twenty.every((p) => more.has(p.join('-'))));
+  assert.equal(network.activePairs(network.MAX).length, network.active(network.MAX));
 });
 
 test('feedback loops: below ×1 the sound settles at 1/(1−g); above it, it howls; the cistern returns to its line', () => {

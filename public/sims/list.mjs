@@ -1,10 +1,10 @@
 // The cards that carry a hands-on simulation, and the one line above each: what to do with your hands. The card's own
 // content stays as it is; render.mjs adds the block after the opening story, and /sims.js loads public/sims/<id>.mjs.
-// Why these twelve: docs/sims.md.
+// Why these: docs/sims.md.
 export const SIMS = {
   compounding: { zh: '拖动年份，看绿色那一层怎么长', en: 'Drag through the years and watch the green layer' },
   'survivorship-bias': { zh: '让一百只基金过几年，再看看倒闭的', en: 'Let 100 funds run a few years, then look at the closed ones' },
-  'repeated-games': { zh: '挑几种打法，让它们两两对打', en: 'Pick some strategies and let every pair play' },
+  'repeated-games': { zh: '挑几种打法两两对打，再让它们偶尔失手', en: 'Pick some strategies and let every pair play, then let them slip now and then' },
   'feedback-loops': { zh: '把话筒拖近、拖远；再换水箱试试', en: 'Drag the mic closer or farther, then try the tank' },
   'regression-to-mean': { zh: '拖竖线挑出高分的人，看他们下一晚', en: 'Drag the line to pick the top scorers, then see their next night' },
   'base-rate': { zh: '改漏液的台数，再只看报警的', en: 'Change how many leak, then look only at the alarms' },
@@ -14,6 +14,7 @@ export const SIMS = {
   'winners-curse': { zh: '多拍几次，看赢家平均多付多少', en: 'Run a few auctions and watch what the winner overpays' },
   'lindy-effect': { zh: '让书架过几年，再看书的底色', en: 'Let the years pass, then show what each book is made of' },
   'braess-paradox': { zh: '打开捷径，看大家怎么改道', en: 'Open the shortcut and watch the drivers switch' },
+  'network-effects': { zh: '拖人数，看对子涨得多快；再只留一成有来往的', en: 'Drag the head count and watch the pairs pile up, then keep only the pairs that talk' },
 };
 
 export const TRY = { zh: '动手试试', en: 'Try it' };
