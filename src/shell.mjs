@@ -96,10 +96,10 @@ export function shell({ title, description, body, total, math = false, script = 
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 ${lang === 'zh' ? '<link rel="alternate" type="application/atom+xml" title="思维模型 · 今日一卡" href="/feed.xml">\n' : ''}${own ? '' : `<link rel="alternate" hreflang="zh" href="${alt('zh')}"><link rel="alternate" hreflang="en" href="${alt('en')}"><link rel="alternate" hreflang="x-default" href="${alt('en')}">`}
-<script>try { var d = JSON.parse(localStorage.getItem('models-display') || '{}'); if (d.theme === 'light' || d.theme === 'dark') document.documentElement.dataset.theme = d.theme; } catch (e) {}
-if (/Windows/.test(navigator.userAgent)) { document.documentElement.classList.add('win'); var f = document.createElement('link'); f.rel = 'stylesheet'; f.href = '/fonts/noto-sc/noto-sc.css'; document.head.appendChild(f); }</script>
+<script>try { var d = JSON.parse(localStorage.getItem('models-display') || '{}'); if (d.theme === 'light' || d.theme === 'dark') document.documentElement.dataset.theme = d.theme; } catch (e) {}</script>
 <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/fonts/noto-sc/noto-sc.css">
 ${MODULES}
 ${math ? `<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/${KATEX_VERSION}/katex.min.css">` : ''}
 ${head}</head>

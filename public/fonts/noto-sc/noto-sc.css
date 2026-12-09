@@ -1,7 +1,7 @@
-/* Noto Sans SC (variable, 100–900), SIL Open Font License 1.1, from @fontsource-variable/noto-sans-sc 5.3.2. Loaded on Windows only (see src/shell.mjs), where the system Chinese font has no medium or semibold. */
+/* Noto Sans SC (variable, 100–900), SIL Open Font License 1.1, from @fontsource-variable/noto-sans-sc 5.3.2. Named "Noto Sans SC Web" so it never shadows an installed Noto Sans SC; style.css lists it after the system fonts. */
 /* noto-sans-sc-[4]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -11,7 +11,7 @@
 
 /* noto-sans-sc-[5]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -21,7 +21,7 @@
 
 /* noto-sans-sc-[6]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -31,7 +31,7 @@
 
 /* noto-sans-sc-[21]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -41,7 +41,7 @@
 
 /* noto-sans-sc-[22]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -51,7 +51,7 @@
 
 /* noto-sans-sc-[23]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -61,7 +61,7 @@
 
 /* noto-sans-sc-[24]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -71,7 +71,7 @@
 
 /* noto-sans-sc-[25]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -81,7 +81,7 @@
 
 /* noto-sans-sc-[26]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -91,7 +91,7 @@
 
 /* noto-sans-sc-[27]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -101,7 +101,7 @@
 
 /* noto-sans-sc-[28]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -111,7 +111,7 @@
 
 /* noto-sans-sc-[29]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -121,7 +121,7 @@
 
 /* noto-sans-sc-[30]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -131,7 +131,7 @@
 
 /* noto-sans-sc-[31]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -141,7 +141,7 @@
 
 /* noto-sans-sc-[32]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -151,7 +151,7 @@
 
 /* noto-sans-sc-[33]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -161,7 +161,7 @@
 
 /* noto-sans-sc-[34]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -171,7 +171,7 @@
 
 /* noto-sans-sc-[35]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -181,7 +181,7 @@
 
 /* noto-sans-sc-[36]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -191,7 +191,7 @@
 
 /* noto-sans-sc-[37]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -201,7 +201,7 @@
 
 /* noto-sans-sc-[38]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -211,7 +211,7 @@
 
 /* noto-sans-sc-[39]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -221,7 +221,7 @@
 
 /* noto-sans-sc-[40]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -231,7 +231,7 @@
 
 /* noto-sans-sc-[41]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -241,7 +241,7 @@
 
 /* noto-sans-sc-[42]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -251,7 +251,7 @@
 
 /* noto-sans-sc-[43]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -261,7 +261,7 @@
 
 /* noto-sans-sc-[44]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -271,7 +271,7 @@
 
 /* noto-sans-sc-[45]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -281,7 +281,7 @@
 
 /* noto-sans-sc-[46]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -291,7 +291,7 @@
 
 /* noto-sans-sc-[47]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -301,7 +301,7 @@
 
 /* noto-sans-sc-[48]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -311,7 +311,7 @@
 
 /* noto-sans-sc-[49]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -321,7 +321,7 @@
 
 /* noto-sans-sc-[50]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -331,7 +331,7 @@
 
 /* noto-sans-sc-[51]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -341,7 +341,7 @@
 
 /* noto-sans-sc-[52]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -351,7 +351,7 @@
 
 /* noto-sans-sc-[53]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -361,7 +361,7 @@
 
 /* noto-sans-sc-[54]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -371,7 +371,7 @@
 
 /* noto-sans-sc-[55]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -381,7 +381,7 @@
 
 /* noto-sans-sc-[56]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -391,7 +391,7 @@
 
 /* noto-sans-sc-[57]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -401,7 +401,7 @@
 
 /* noto-sans-sc-[58]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -411,7 +411,7 @@
 
 /* noto-sans-sc-[59]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -421,7 +421,7 @@
 
 /* noto-sans-sc-[60]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -431,7 +431,7 @@
 
 /* noto-sans-sc-[61]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -441,7 +441,7 @@
 
 /* noto-sans-sc-[62]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -451,7 +451,7 @@
 
 /* noto-sans-sc-[63]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -461,7 +461,7 @@
 
 /* noto-sans-sc-[64]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -471,7 +471,7 @@
 
 /* noto-sans-sc-[65]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -481,7 +481,7 @@
 
 /* noto-sans-sc-[66]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -491,7 +491,7 @@
 
 /* noto-sans-sc-[67]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -501,7 +501,7 @@
 
 /* noto-sans-sc-[68]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -511,7 +511,7 @@
 
 /* noto-sans-sc-[69]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -521,7 +521,7 @@
 
 /* noto-sans-sc-[70]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -531,7 +531,7 @@
 
 /* noto-sans-sc-[71]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -541,7 +541,7 @@
 
 /* noto-sans-sc-[72]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -551,7 +551,7 @@
 
 /* noto-sans-sc-[73]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -561,7 +561,7 @@
 
 /* noto-sans-sc-[74]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -571,7 +571,7 @@
 
 /* noto-sans-sc-[75]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -581,7 +581,7 @@
 
 /* noto-sans-sc-[76]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -591,7 +591,7 @@
 
 /* noto-sans-sc-[77]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -601,7 +601,7 @@
 
 /* noto-sans-sc-[78]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -611,7 +611,7 @@
 
 /* noto-sans-sc-[79]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -621,7 +621,7 @@
 
 /* noto-sans-sc-[80]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -631,7 +631,7 @@
 
 /* noto-sans-sc-[81]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -641,7 +641,7 @@
 
 /* noto-sans-sc-[82]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -651,7 +651,7 @@
 
 /* noto-sans-sc-[83]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -661,7 +661,7 @@
 
 /* noto-sans-sc-[84]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -671,7 +671,7 @@
 
 /* noto-sans-sc-[85]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -681,7 +681,7 @@
 
 /* noto-sans-sc-[86]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -691,7 +691,7 @@
 
 /* noto-sans-sc-[87]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -701,7 +701,7 @@
 
 /* noto-sans-sc-[88]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -711,7 +711,7 @@
 
 /* noto-sans-sc-[89]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -721,7 +721,7 @@
 
 /* noto-sans-sc-[90]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -731,7 +731,7 @@
 
 /* noto-sans-sc-[91]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -741,7 +741,7 @@
 
 /* noto-sans-sc-[97]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -751,7 +751,7 @@
 
 /* noto-sans-sc-[98]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -761,7 +761,7 @@
 
 /* noto-sans-sc-[99]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -771,7 +771,7 @@
 
 /* noto-sans-sc-[100]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -781,7 +781,7 @@
 
 /* noto-sans-sc-[101]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -791,7 +791,7 @@
 
 /* noto-sans-sc-[102]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -801,7 +801,7 @@
 
 /* noto-sans-sc-[103]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -811,7 +811,7 @@
 
 /* noto-sans-sc-[104]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -821,7 +821,7 @@
 
 /* noto-sans-sc-[105]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -831,7 +831,7 @@
 
 /* noto-sans-sc-[106]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -841,7 +841,7 @@
 
 /* noto-sans-sc-[107]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -851,7 +851,7 @@
 
 /* noto-sans-sc-[108]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -861,7 +861,7 @@
 
 /* noto-sans-sc-[109]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -871,7 +871,7 @@
 
 /* noto-sans-sc-[110]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -881,7 +881,7 @@
 
 /* noto-sans-sc-[111]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -891,7 +891,7 @@
 
 /* noto-sans-sc-[112]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -901,7 +901,7 @@
 
 /* noto-sans-sc-[113]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -911,7 +911,7 @@
 
 /* noto-sans-sc-[114]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -921,7 +921,7 @@
 
 /* noto-sans-sc-[115]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -931,7 +931,7 @@
 
 /* noto-sans-sc-[116]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -941,7 +941,7 @@
 
 /* noto-sans-sc-[117]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -951,7 +951,7 @@
 
 /* noto-sans-sc-[118]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -961,7 +961,7 @@
 
 /* noto-sans-sc-[119]-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -971,7 +971,7 @@
 
 /* noto-sans-sc-cyrillic-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -981,7 +981,7 @@
 
 /* noto-sans-sc-vietnamese-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -991,7 +991,7 @@
 
 /* noto-sans-sc-latin-ext-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;
@@ -1001,7 +1001,7 @@
 
 /* noto-sans-sc-latin-wght-normal */
 @font-face {
-  font-family: 'Noto Sans SC Variable';
+  font-family: 'Noto Sans SC Web';
   font-style: normal;
   font-display: swap;
   font-weight: 100 900;

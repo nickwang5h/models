@@ -26,7 +26,10 @@
   --paper:#ffffff; --ink:#16181b; --ink2:#4a4f55; --ink3:#70767d;
   --rule:#e4e6e9; --block:#f4f5f7; --hover:#f0f2f4;
   --accent:#0e6b56; --accent-soft:#e6f2ee; --wrong:#b23b2b; --wrong-soft:#fbeeeb;
-  --font:"Inter","PingFang SC","Hiragino Sans GB","Noto Sans SC","Source Han Sans SC","Microsoft YaHei",sans-serif;
+  /* Chinese: the system's own font where it has one with medium and semibold (PingFang on Apple, Noto/Source Han on
+     Android and Linux); otherwise, as on Windows, whose YaHei has only regular and bold, the self-hosted Noto Sans SC.
+     A browser fetches a web font only when the fonts before it lack a character, so Apple and Android download none. */
+  --font:"Inter","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Noto Sans SC","Source Han Sans SC","Noto Sans SC Web","Microsoft YaHei",sans-serif;
   --w:1228px;
   color-scheme:light;
 }
@@ -53,9 +56,6 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);
   -webkit-font-smoothing:antialiased;overflow-x:hidden}
 /* English pages: the tracking suits Chinese; Latin text reads better closer */
 html[lang="en"] body{letter-spacing:.005em}
-/* Windows has no PingFang, and Microsoft YaHei has only regular and bold, so 500 and 600 came out as a heavy bold:
-   there the page loads Noto Sans SC (the class and stylesheet are added in the page head) */
-html.win{--font:"Inter","Noto Sans SC Variable","Microsoft YaHei",sans-serif}
 /* On wide screens the row wraps to a second line when the names don't fit (English names are longer, and wider
    fonts on Windows push Chinese over too): a mouse can't scroll a row sideways. On phones the grid takes English a size smaller */
 @media (min-width:721px){
