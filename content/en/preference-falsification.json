@@ -14,6 +14,31 @@
   "origin": "The economist Timur Kuran introduced the idea in 1987 in \"Chameleon Voters and Public Choice,\" and set it out in full in his 1995 book *Private Truths, Public Lies*. Mark Granovetter's 1978 threshold model supplied the arithmetic of the chain. In 1991 Kuran used that model to explain why the 1989 collapse of communism in Eastern Europe took everyone by surprise.",
   "limits": "Preference falsification explains the most where pressure is high, where people state their views in public, and where there is no private channel for speaking: totalitarian regimes, companies with rigid hierarchies, meetings where people are called on by name. If someone has honestly changed their mind after seeing new evidence, or never had an opinion in the first place, there is no gap between what they say and what they think, and it isn't preference falsification. Reading every silence as \"they're secretly against it,\" or treating long stability as a countdown to collapse, is mind reading. As long as nobody crosses their threshold first, people can keep going along for decades."
  },
+ "later": {
+  "born": 1987,
+  "status": "refined",
+  "now": "People who say they agree while privately opposing may suddenly change the situation once they learn that others feel the same. But support under heavy pressure is not necessarily faked, and how much is faked has to be measured.",
+  "steps": [
+   {
+    "year": 2005,
+    "who": "Centola and others",
+    "text": "They simulated on computers a small group of zealots pushing a rule that most people oppose. When everyone could see everyone else, the chain of false support did not start. When each person could see only a few neighbors, the rule first took hold in one small patch and then spread outward. Surprisingly, the more true believers there were, and the more links between distant groups, the harder this chain was to set off.",
+    "src": "Centola, Willer & Macy 2005, American Journal of Sociology 110(4):1009–1040"
+   },
+   {
+    "year": 2020,
+    "who": "Bursztyn and others",
+    "text": "Most young married men in Saudi Arabia privately favor women working outside the home, but they badly underestimate other men's support. Researchers told some of them the true picture. These men became more willing to pay a cost to help their wives find jobs, and a few months later their wives sent out more applications and went to more interviews. When everyone underestimates others' support, stating the truth can loosen things up, and behavior changes too.",
+    "src": "Bursztyn, González & Yanagizawa-Drott 2020, American Economic Review 110(10):2997–3029"
+   },
+   {
+    "year": 2023,
+    "who": "Frye and others",
+    "text": "They used a list experiment twice to measure Russians' support for Putin. Respondents report only how many statements they agree with, not which ones. In 2015 it gave about 80 percent, within 10 percentage points of asking directly. From 2020 to 2022, at first glance it came out 10 to 20 points below the polls, but a control experiment showed that this way of asking pushes the number down. The authors think that on the whole Putin is about as popular as the polls show, though they cannot be sure.",
+    "src": "Frye, Gehlbach, Marquardt & Reuter 2017, Post-Soviet Affairs 33(1):1–15; Frye, Gehlbach, Marquardt & Reuter 2023, Post-Soviet Affairs 39(3):213–222"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

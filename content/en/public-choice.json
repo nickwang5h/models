@@ -14,6 +14,31 @@
   "origin": "In 1957 Anthony Downs, in *An Economic Theory of Democracy*, treated voters and parties as actors weighing gains and losses. In 1962 Buchanan and Gordon Tullock wrote *The Calculus of Consent*, which studied the rules for group decisions starting from individual choice. Buchanan won the Nobel Prize in economics in 1986. Later studies of real voting, budgets and lobbying made public choice a school of thought.",
   "limits": "Public choice is best for analyzing decisions like budget spending, votes on laws and regulatory approvals: there, rewards and punishments are visible, and who voted for what can be looked up. Rescuers who take risks at a disaster scene are driven by professional belief and a sense of mission, and votes and promotions don't explain much. If you find a hidden self-interest behind every failed policy, so that any evidence that turns up can be talked round, then the explanation can no longer be proved wrong by facts."
  },
+ "later": {
+  "born": 1957,
+  "status": "refined",
+  "now": "Ask who gains from a policy and who pays. That still works today. Also allow for voters' biases: in the United States, votes reward relief that people can see and ignore preparation done in advance.",
+  "steps": [
+   {
+    "year": 1971,
+    "who": "Stigler",
+    "text": "He applied the same cost-and-benefit reasoning to regulation. An industry with few firms and big gains is the most willing to pay for lobbying, so regulation is often won by the industry itself, and is designed and enforced to serve its interests. Since then, when you look at a rule on entry, pricing or licenses, you first ask whose competitors it keeps out.",
+    "src": "Stigler 1971, Bell Journal of Economics and Management Science 2(1):3–21"
+   },
+   {
+    "year": 2007,
+    "who": "Caplan",
+    "text": "The common view had been that voters are simply too lazy to check, that their mistakes have no particular direction, and that with enough people the mistakes cancel out. Caplan compared how ordinary Americans and PhD economists answered the same economic questions. He argued that voters' mistakes have a fixed direction: they underrate markets, distrust foreigners, treat creating more jobs as growth, and see the economy as worse than it is. His explanation is that one vote almost never changes the result, so holding a comfortable wrong belief costs nothing, and the mistakes do not cancel out.",
+    "src": "Caplan 2007, The Myth of the Rational Voter, Princeton University Press"
+   },
+   {
+    "year": 2009,
+    "who": "Healy and Malhotra",
+    "text": "They compared natural disasters, government spending and presidential election results in the United States. Voters reward the governing party for disaster relief handed out afterward, but not for spending on preparation beforehand. They estimated that each dollar spent on preparation saves about 15 dollars in later losses, but votes do not count that saving, so government spends too little on it. Officials favor spending that people can see, and this study gave evidence for that from the ballot box.",
+    "src": "Healy & Malhotra 2009, American Political Science Review 103(3):387–406"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

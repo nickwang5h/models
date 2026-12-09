@@ -14,6 +14,37 @@
   "origin": "In 1968 Robert Merton published \"The Matthew Effect in Science\" in *Science*. The name comes from the Gospel of Matthew: \"For unto every one that hath shall be given.\" The evidence came from Harriet Zuckerman's interviews with Nobel Prize winners: for similar contributions, people who were already famous got more credit. In 1986 Keith Stanovich used the name for reading: children who read easily early on read more and more.",
   "limits": "When chances are few and the people handing them out can't find out who is better, they have to go by track records, so it shows most clearly in reviews, hiring and rankings. When the game changes and past results no longer say anything, the leaders' advantages are wiped out along with them. That is how the old phone makers fell behind when phones switched from buttons to touchscreens. Taking whatever is at the top of a ranking to be the best is a misreading: it may just have been the first to be noticed."
  },
+ "later": {
+  "born": 1968,
+  "status": "refined",
+  "now": "An early advantage really does bring the next opportunity. But this bonus saturates and does not snowball without limit, and in reading scores it is not seen everywhere.",
+  "steps": [
+   {
+    "year": 2006,
+    "who": "Salganik and others",
+    "text": "In their online music market, 14,341 people took part. Among people who could see how many times others had downloaded a song, the gap between hits and flops was larger, and which song would become a hit was harder to predict. Quality did not stop mattering: the best songs rarely ended up at the bottom, and the worst rarely reached the top. What luck swayed was mainly the big middle.",
+    "src": "Salganik, Dodds & Watts 2006, Science 311(5762):854–856"
+   },
+   {
+    "year": 2014,
+    "who": "van de Rijt and others",
+    "text": "In four real settings (online fundraising, status, endorsements and reputation) they picked people at random and gave them an early success. Those who got it later succeeded clearly more often than those who did not. But giving more of it hardly widened the gap further, so the bonus of being ahead saturates.",
+    "src": "van de Rijt, Kang, Restivo & Patil 2014, PNAS 111(19):6934–6939"
+   },
+   {
+    "year": 2014,
+    "who": "Pfost and others",
+    "text": "They reviewed 25 years of reading research. The gap between strong and weak readers neither widened nor narrowed in general. The gap widened mainly in decoding fluency, vocabulary and overall scores, and could only be seen when the test itself measured accurately.",
+    "src": "Pfost, Hattie, Dörfler & Artelt 2014, Review of Educational Research 84(2):203–244"
+   },
+   {
+    "year": 2018,
+    "who": "Bol and others",
+    "text": "In a Dutch program for young researchers with 2 billion euros in total funding, applicants whose scores just passed the cutoff and those who just missed it were originally about the same. Over the next eight years, those who just passed collected more than twice the funding of those who just missed. It could not be shown that the first grant produced better work. The money itself helped people win another grant. Part of the gap came from those who missed the cutoff, who applied less afterward.",
+    "src": "Bol, de Vaan & van de Rijt 2018, PNAS 115(19):4887–4890"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

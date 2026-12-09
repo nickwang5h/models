@@ -14,6 +14,31 @@
   "origin": "In 1868, James Clerk Maxwell, in \"On Governors,\" analyzed when a steam engine's governor would be stable. In 1932, Walter Cannon, in *The Wisdom of the Body*, described how the body holds steady states such as its temperature. In 1948, Norbert Wiener, in *Cybernetics*, treated feedback as a framework shared by machines and animals. In 1987, George Soros, in *The Alchemy of Finance*, described reflexivity: beliefs drive prices, and prices in turn change beliefs. In 2001, Jim Collins used the image of a \"flywheel\" for momentum that builds up.",
   "limits": "The model only helps when the result really does come back to the starting point. When it gets colder outside, people use more electricity for heating, but the electricity doesn't change the outdoor temperature; that is influence in one direction only. Drawing two curves that rise together as a circle does not prove that they push each other.\n\nA reinforcing loop always runs into a limit: cash, customers and staff are all finite. When a balancing loop's results come back slowly, it overshoots. In the shower you turn up the hot water, but it takes a few seconds to reach the showerhead; you can't wait and turn it up again, get scalded, then turn it back, and the water swings between hot and cold. And the target a balancing loop holds may not be worth holding: an organization that keeps pushing complaints down gets only calm on the surface."
  },
+ "later": {
+  "born": 1868,
+  "status": "holds",
+  "now": "Reinforcing loops snowball and balancing loops pull back, and this view is used as it stands. When a loop is close to failing, the system recovers more slowly. That can serve as a warning sign, but it gives false alarms and misses some.",
+  "steps": [
+   {
+    "year": 2009,
+    "who": "Scheffer and others",
+    "text": "They reviewed work in ecology, climate, finance and other fields. They argued that predicting when a system will flip into another state is extremely hard, but that warning signals shared by many kinds of systems may exist. The signal is called critical slowing down: after a small disturbance the system recovers more and more slowly, and in the data, readings at neighboring moments look more and more alike and swing more widely. A 2015 review by the same group added that not every flip is preceded by this signal, because some flips do not pass through a tipping point.",
+    "src": "Scheffer et al. 2009, Nature 461(7260):53–59; Dakos, Carpenter, van Nes & Scheffer 2015, Philosophical Transactions of the Royal Society B 370(1659):20130263"
+   },
+   {
+    "year": 2011,
+    "who": "Carpenter and others",
+    "text": "Over three years they added top predator fish to one lake, deliberately upsetting its food web, and left a neighboring lake alone as a control. More than a year before the food web changed completely, these warning signals could already be measured in the disturbed lake. Tests like this had rarely been done on a whole ecosystem before.",
+    "src": "Carpenter et al. 2011, Science 332(6033):1079–1082"
+   },
+   {
+    "year": 2012,
+    "who": "Boettiger and Hastings",
+    "text": "They pointed out that looking back for warning signals only in systems that have already flipped overestimates the signals. When they simulated systems that flipped purely by chance, the commonly used statistics gave clearly more false alarms. Seeing a signal after the fact in a system that had a collapse does not prove it can warn in advance. It has to be tested with repeated experiments or model-based methods.",
+    "src": "Boettiger & Hastings 2012, Proceedings of the Royal Society B 279(1748):4734–4739"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

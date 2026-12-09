@@ -14,6 +14,31 @@
   "origin": "A \"bottleneck\" is originally the narrow neck of a bottle, and production management long ago took the word for the narrowest link in a process. In 1984 Eliyahu Goldratt and Jeff Cox published the novel *The Goal*, which uses the story of a factory to explain the theory of constraints: improvements should center on the link that limits total output, that is, the bottleneck. The factory in the book is made up; it is not a record of an experiment.",
   "limits": "Bottlenecks show most clearly on a production line where goods go through the steps one by one and orders are booked up. When there aren't enough orders, what holds output back is demand, and adding capacity doesn't help; when several products share the same equipment, which step is the tight one can shift with this week's product mix. Looking for the bottleneck by who complains most about being tired or who works the most overtime easily goes wrong: the department complaining may just be redoing work for the one upstream."
  },
+ "later": {
+  "born": 1984,
+  "status": "holds",
+  "now": "A whole line can only run as fast as its slowest step, and that still holds. The hard part is finding the true bottleneck, since it moves with the product mix and over time.",
+  "steps": [
+   {
+    "year": 1986,
+    "who": "Goldratt and Fox",
+    "text": "In The Race they turned focusing on the bottleneck into a scheduling method called drum, buffer, rope. The bottleneck is the drum and sets the beat of the whole plant. A time buffer in front of the bottleneck keeps it from running out of material. The rope ties the release of material to the drum, so only as much goes onto the line as the bottleneck can finish. Steps that are not the bottleneck should sit idle when they have to, because running them flat out only piles up stock.",
+    "src": "Goldratt & Fox 1986, The Race, North River Press"
+   },
+   {
+    "year": 2002,
+    "who": "Roser and others",
+    "text": "They gave a method for finding the bottleneck: at each moment, the machine that has stayed busy without a break for the longest is the bottleneck at that moment. Following this over time shows the bottleneck moving among several machines. It can also calculate how likely each machine is to be the bottleneck, which helps decide where to put people and money.",
+    "src": "Roser, Nakano & Tanaka 2002, Proceedings of the Winter Simulation Conference 2:1079–1086"
+   },
+   {
+    "year": 2009,
+    "who": "Gupta and Snyder",
+    "text": "They reviewed journal papers that compare the theory of constraints with two other scheduling methods. The theory of constraints looks no worse than its rivals, but most of the studies use examples that are not realistic, methods that are not rigorous and statistics that are too shallow, so no conclusion can be drawn yet. The arithmetic of bottlenecks is not in doubt. What still lacks rigorous evidence is how well the whole management system built around it works.",
+    "src": "Gupta & Snyder 2009, International Journal of Production Research 47(13):3705–3739"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

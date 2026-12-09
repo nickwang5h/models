@@ -14,6 +14,37 @@
   "origin": "No single person came up with this idea; history and historical sociology had long been using it. In 1989 the paleontologist Stephen Jay Gould, in *Wonderful Life*, proposed \"replaying the tape of life\": rewind the history of life and play it again, and would it end the same way? The idea of contingency spread from there. In 2008 Blount, Borland and Lenski really did replay it once, in E. coli, using frozen strains.",
   "limits": "Contingency best explains why things turned out as they did when records show another path was open at the time: alternative plans, meeting minutes and delayed approvals all count as evidence. When a path has already been blocked by law, resources or technology, a different person or a different day wouldn't change the result. Reviewing a lost match and blaming only the rain that day, without any record that the opponent might otherwise have slipped up, is using chance as an excuse."
  },
+ "later": {
+  "born": 1989,
+  "status": "refined",
+  "now": "In replay experiments, how well populations adapt is often the same every time, while new abilities and exact forms diverge with history. To judge what was chance, ask which outcomes would appear again from a different starting point.",
+  "steps": [
+   {
+    "year": 1995,
+    "who": "Travisano and others",
+    "text": "They let E. coli populations with different histories reproduce in the same environment, to measure how much was due to history and how much to luck. Whatever their past, the populations ended up reproducing at about the same speed in that environment. Traits only loosely tied to reproduction speed, such as cell size, drifted apart clearly with history and luck.",
+    "src": "Travisano, Mongold, Bennett & Lenski 1995, Science 267(5194):87–90"
+   },
+   {
+    "year": 1998,
+    "who": "Losos and others",
+    "text": "On each of the four large islands of the Greater Antilles in the Caribbean, anole lizards split into the same set of types, specialized for the crown, trunk, grass and other spots, with matching body shapes. Family-tree analysis showed that on every island this set of types arose on its own and was not passed from one island to another. When the environment is the same, evolution can overcome the chance of history and reach almost the same result.",
+    "src": "Losos, Jackman, Larson, de Queiroz & Rodríguez-Schettino 1998, Science 279(5359):2115–2118"
+   },
+   {
+    "year": 2012,
+    "who": "Blount and others",
+    "text": "They sequenced the population that learned to eat citrate. Before the new ability appeared, at least three branches had lived side by side in the population for more than 10,000 generations, and genotypes in all three could take this step. In the end, a stretch of DNA was copied and put an on-switch that works in the presence of oxygen in front of a citrate transporter gene that had been silent. The chance was not one stroke of luck. Several earlier steps built up one after another.",
+    "src": "Blount, Barrick, Davidson & Lenski 2012, Nature 489(7417):513–518"
+   },
+   {
+    "year": 2018,
+    "who": "Blount and others",
+    "text": "They reviewed the experiments and field comparisons made since Gould proposed the replay idea. Populations in replay experiments often change in parallel, especially in overall performance, and closely related lineages evolve in surprisingly repeatable ways. The longer ago they separated, the deeper the mark of history, and the more likely the outcomes differ. Contingency turns from a question of whether history can be rerun into a question of how far apart the starting points are.",
+    "src": "Blount, Lenski & Losos 2018, Science 362(6415):eaam5979"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

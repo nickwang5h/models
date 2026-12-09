@@ -14,6 +14,37 @@
   "origin": "Schelling published \"Models of Segregation\" in 1969 and \"Dynamic Models of Segregation\" in 1971. He wanted to understand how residential segregation in American cities came about. In 1978 he gathered this kind of reasoning in *Micromotives and Macrobehavior*. In 2005 he shared the Nobel Prize in economics with Robert Aumann. What the model proves is that a low threshold is enough to split residents into blocks; it does not prove that any real city split up this way.",
   "limits": "The model works best when people choose neighbors mainly by \"what share of the people around me are my kind,\" and moving is easy, as with seats, market stalls and online communities. Where housing is locked in place by prices, mortgages and policy, and people can't move even when they want to, it explains only part of the story. Taking the result on the grid to mean that \"real segregation comes from residents' own free choice\" ignores the redlining of mid-20th-century America: banks and federal housing agencies drew lines around neighborhoods based on their racial and ethnic makeup, and restricted loans inside the lines."
  },
+ "later": {
+  "born": 1969,
+  "status": "refined",
+  "now": "Mild preferences can split a neighborhood into blocks, and that holds up. How deep the split goes depends on how much people care about the mix of their neighbors and how much they differ from one another. Numbers from the grid cannot be carried over to real cities.",
+  "steps": [
+   {
+    "year": 2006,
+    "who": "Bruch and Mare",
+    "text": "Bruch and Mare replaced the hard threshold (move if there are too few people like you) with a satisfaction that changes smoothly with the share of similar neighbors. Most of the splitting disappeared, so they said that only threshold-style preferences produce deep segregation. In 2009 van de Rijt and others reran the model and found the result was a computing error: if people care enough about the mix of their neighbors and are not too casual about choosing a home, smooth preferences still split a city into blocks. Bruch and Mare then admitted the program had an error. After the fix, using real preferences measured in a Detroit survey, they also got high segregation, but they still held that the shape of preferences affects how segregation forms and how fast it comes.",
+    "src": "Bruch & Mare 2006, American Journal of Sociology 112(3):667–709; van de Rijt, Siegel & Macy 2009, American Journal of Sociology 114(4):1166–1180; Bruch & Mare 2009, American Journal of Sociology 114(4):1181–1198"
+   },
+   {
+    "year": 2007,
+    "who": "Pancs and Vriend",
+    "text": "They gave every household a favorite neighborhood that is half one group and half the other, so nobody wanted to be clustered with people like themselves. Round after round, each household moved to the best spot for itself, and the city still split into blocks. Segregation does not have to mean that people reject those unlike them. The chain of moves is enough.",
+    "src": "Pancs & Vriend 2007, Journal of Public Economics 91(1–2):1–24"
+   },
+   {
+    "year": 2008,
+    "who": "Card and others",
+    "text": "They used US census data from 1970 to 2000 to check whether real neighborhoods have the tipping point Schelling described. Most cities do. Once the minority share reaches some level between 5 and 20 percent, growth of the white population suddenly drops by a step, while rents and house prices do not jump around that point. The more tolerant the white residents of a city, the higher its tipping point.",
+    "src": "Card, Mas & Rothstein 2008, Quarterly Journal of Economics 123(1):177–218"
+   },
+   {
+    "year": 2012,
+    "who": "Xie Yu and Zhou Xiang",
+    "text": "They reread surveys of white Americans' attitudes toward Black neighbors and found that the share of Black neighbors people accept varies widely, so there is no single threshold for everyone. When this variation is put into the model, long-run segregation is milder than when everyone has the same threshold.",
+    "src": "Xie & Zhou 2012, PNAS 109(29):11646–11651"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

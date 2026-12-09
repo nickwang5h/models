@@ -14,6 +14,31 @@
   "origin": "Robert Michels was a German-born sociologist. In 1911 he published *Political Parties*. The book studied European socialist parties and trade unions, such as the Social Democratic Party of Germany, and asked why an organization that preaches equality still grows a stable leadership. His material was observation of organizations and historical records, not controlled experiments. Later studies of unions showed that the rule doesn't hold everywhere.",
   "limits": "This drift is most likely in parties and unions with many thousands of members, whose day-to-day business rests entirely on full-time staff. In 1956 Seymour Martin Lipset, Martin Trow and James Coleman studied the International Typographical Union in the United States. For a long time this union had two parties competing within it, and its leaders really were voted out, which shows that with arrangements like these the \"iron law\" can fail too. Taking it as proof that reform is useless reads too much into it. What it points out is where an organization has to put in extra effort if it doesn't want to end up in the grip of a few."
  },
+ "later": {
+  "born": 1911,
+  "status": "refined",
+  "now": "Power in big organizations tends to slide to the few who run things, and open collaboration online is no exception. It is a strong tendency, not an iron law, and new leaders or outside pressure can turn it back.",
+  "steps": [
+   {
+    "year": 2000,
+    "who": "Voss and Sherman",
+    "text": "They interviewed organizers in American labor unions and compared local chapters whose goals and methods changed greatly with those that hardly changed. The chapters that changed greatly had three things in common: an internal political crisis, new leaders who had worked in social movements outside the union and saw the decline of unions as a reason to change, and support for innovation from the national union. Whether the conservatism of a mature organization can be broken depends on whether these conditions come together.",
+    "src": "Voss & Sherman 2000, American Journal of Sociology 106(2):303–349"
+   },
+   {
+    "year": 2005,
+    "who": "Leach",
+    "text": "She pointed out that after almost a hundred years of argument over the iron law, it was never clear what oligarchy means. Looking only at bylaws misses small circles that hold power outside the formal structure. Equating oligarchy with becoming conservative cannot explain organizations with radical goals that are run by a small clique. She defined oligarchy as illegitimate concentration of power in a small group of entrenched people, and said that any test of the iron law must measure it by that standard.",
+    "src": "Leach 2005, Sociological Theory 23(3):312–337"
+   },
+   {
+    "year": 2014,
+    "who": "Shaw and Hill",
+    "text": "They used the full internal records of 683 wiki sites to see whether, as contributors grew in number, the power to run things became more concentrated in a few hands. The results supported Michels: in these sites, the bigger the site, the more oligarchic. Online collaboration that claims anyone can edit did not escape this tendency.",
+    "src": "Shaw & Hill 2014, Journal of Communication 64(2):215–238"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

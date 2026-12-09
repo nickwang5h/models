@@ -14,6 +14,31 @@
   "origin": "Delay is a basic idea in control theory and system dynamics, with no single person who came up with it. In his 1961 *Industrial Dynamics*, Jay Forrester discussed how delays make a company's production and stock swing up and down; the Beer Game came out of system dynamics research at MIT.",
   "limits": "Waiting makes sense when the action has already gone out and the process is still under way: the goods are already shipped, the person already hired, the medicine already taken. A system with a lot of momentum and little friction overshoots its target even with no delay at all, so a curve that swings back and forth isn't always caused by delay. Just waiting before you've even acted goes wrong as well: if the house is already on fire, waiting won't make anything better."
  },
+ "later": {
+  "born": 1961,
+  "status": "holds",
+  "now": "When effects arrive slowly, people keep topping up again and again, and that still holds. The most useful remedy is also unchanged: before ordering, count what has already been sent but has not yet arrived.",
+  "steps": [
+   {
+    "year": 1989,
+    "who": "Sterman",
+    "text": "He analyzed how subjects placed orders in this kind of multi-stage inventory game. One simple rule fit very well: they topped up whatever gap was in front of them, and were slow to notice the effects of their own earlier orders. The system's performance therefore kept straying from the best. Overshoot is not only a matter of structure. It is also a standing flaw in how people behave in such systems.",
+    "src": "Sterman 1989, Management Science 35(3):321–339"
+   },
+   {
+    "year": 1997,
+    "who": "Lee and others",
+    "text": "They named the bullwhip effect: orders swing more than sales, and more the further upstream you go. Besides delays and ordering mistakes, four business causes amplify orders: forecasting demand from orders, inflating orders to grab a quota when stock is short, bundling orders into big batches, and stocking up when prices drop. Counting goods in transit alone cannot cure all of the amplification.",
+    "src": "Lee, Padmanabhan & Whang 1997, Management Science 43(4):546–558"
+   },
+   {
+    "year": 2006,
+    "who": "Croson and Donohue",
+    "text": "In experiments they removed batch sizes, prices and forecasting as causes, and the bullwhip effect still appeared. One reason is that the people ordering consistently underweight goods already ordered but not yet received. Letting upstream see downstream inventory eased it somewhat, but the habit of underweighting goods in transit remained.",
+    "src": "Croson & Donohue 2006, Management Science 52(3):323–336"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {
