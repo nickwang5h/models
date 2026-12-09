@@ -28,7 +28,7 @@
    {
     "year": 2002,
     "who": "Carpenter and Brim",
-    "text": "They sorted the middleboxes on the path, meaning machines such as address translators and firewalls that rewrite or block packets, and admitted that they add hidden points of failure. The conclusion was that end-to-end is still worth designing by, but new application protocols should assume these devices are on the path.",
+    "text": "They sorted the middleboxes on the path, meaning machines such as address translators and firewalls that rewrite or block packets. They also admitted that these machines add hidden points of failure. The conclusion was that end-to-end is still worth designing by, but new application protocols should assume these devices are on the path.",
     "src": "Carpenter & Brim 2002, RFC 3234, IETF"
    },
    {

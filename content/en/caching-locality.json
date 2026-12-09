@@ -28,7 +28,7 @@
    {
     "year": 1985,
     "who": "Sleator and Tarjan",
-    "text": "They compared the most common replacement rule, which throws out whatever went unused longest when the cache is full, with the best possible policy, one that knows every future request in advance. In the worst case, its misses can be several times the best policy's, and the multiple grows with the size of the cache. No deterministic rule that can't see the future can guarantee better. So the rule works well in practice because programs cluster their accesses.",
+    "text": "The most common replacement rule throws out whatever went unused longest when the cache is full. They compared it with the best possible policy, one that knows every future request in advance. In the worst case, its misses can be several times the best policy's, and the multiple grows with the size of the cache. No deterministic rule that can't see the future can guarantee better. So the rule works well in practice because programs cluster their accesses.",
     "src": "Sleator & Tarjan 1985, Communications of the ACM 28(2):202–208"
    },
    {
