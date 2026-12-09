@@ -14,6 +14,37 @@
   "origin": "Incentives are an idea that took shape slowly in economics, with no single person who proposed it. In 1776, Adam Smith discussed in *The Wealth of Nations* how self-interest drives exchange. Later, labor economics put it to the test: when the way people are paid changes, does the way they work change too? Edward Lazear's study of piece-rate pay at the auto glass company Safelite, published in 2000, is one of the classic pieces of evidence.",
   "limits": "Piece rates, commissions and pay per order work best when the workers decide for themselves how the job gets done and the results can be counted. When the tools or the decisions aren't in the workers' hands, more money doesn't help: on an assembly line, the machine speed is fixed, so however much the workers want to do more, they can't go faster. Some things people do out of goodwill, and turning the motive into money can drive them away instead. In an experiment from Sweden published in 2008, people who came in for a blood donor health check were paid 50 kronor, and the share of women willing to give blood fell by almost half."
  },
+ "later": {
+  "born": 1776,
+  "status": "refined",
+  "now": "Change how people are paid and their work changes with it, which is very reliable. But work that isn't priced gets crowded out, a fine can turn into a price, and paying too little can be worse than paying nothing.",
+  "steps": [
+   {
+    "year": 1991,
+    "who": "Holmström and Milgrom",
+    "text": "They studied the case where one person does several tasks and only some of them can be counted. If you reward the countable ones, people shift effort away from the ones that can't be counted. So when the important work is hard to measure, the rewards for all the tasks should be weakened, or even replaced by a fixed wage. U.S. pay data fits this: jobs with a single task mostly pay by the piece, and jobs with mixed duties mostly pay a fixed salary.",
+    "src": "Holmström & Milgrom 1991, Journal of Law, Economics, and Organization 7(special issue):24–52"
+   },
+   {
+    "year": 2000,
+    "who": "Lazear",
+    "text": "After the U.S. auto glass company Safelite switched to piece-rate pay, output per worker rose 44%. About half came from the existing workers working harder, and the other half from the change in workforce, as faster workers were more willing to join and to stay. Incentives change not only how people work but also who does the work.",
+    "src": "Lazear 2000, American Economic Review 90(5):1346–1361"
+   },
+   {
+    "year": 2000,
+    "who": "Gneezy and Rustichini",
+    "text": "Several day-care centers in Haifa, Israel began fining parents who picked up their children late. Late pickups rose clearly, and didn't go back down after the fine was removed. Their explanation is that the fine made parents see lateness as a service they could buy, and the small sense of obligation they had before was gone.",
+    "src": "Gneezy & Rustichini 2000, Journal of Legal Studies 29(1):1–17"
+   },
+   {
+    "year": 2000,
+    "who": "Gneezy and Rustichini",
+    "text": "They ran several experiments in which one group worked for nothing and other groups were paid different amounts for their results. Among the paid groups, those paid more did better, but the group paid very little did worse than the group that worked for nothing. The effect of money isn't a line that only goes up. A small payment can be worse than none.",
+    "src": "Gneezy & Rustichini 2000, Quarterly Journal of Economics 115(3):791–810"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

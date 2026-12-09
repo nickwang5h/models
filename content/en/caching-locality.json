@@ -14,6 +14,31 @@
   "origin": "Caching has no single inventor. In 1965 Maurice Wilkes proposed putting a small, fast \"slave memory\" in front of slow memory; IBM's System/360 Model 85, announced in 1968, built a cache into a commercial machine. Trading space for computation is older still: in 1614 John Napier published his tables of logarithms, and astronomers turned pages to look things up, swapping multiplication and division for addition and subtraction.",
   "limits": "Things that are read often and changed rarely suit caching best: the instructions in a loop, popular movies. For numbers that change all the time, like an account balance or the number of seats left, once the original changes, the copy gives the wrong answer, so you have to ask the original before reading. If you keep a copy of everything, the copies pile up so high that finding one is slower than working it out again."
  },
+ "later": {
+  "born": 1965,
+  "status": "holds",
+  "now": "Today's cache math still works the same way: the hit rate decides the average wait. Memory is much slower than the processor, so the small share of misses costs the most time.",
+  "steps": [
+   {
+    "year": 1968,
+    "who": "Denning",
+    "text": "Denning turned clustered access into something you can measure, called the working set: the pages a program actually uses over a short recent stretch. The operating system keeps a program in memory only if its working set fits. That way the machine doesn't spend its time swapping pages back and forth and get almost no real work done. Locality went from an observation to a rule for managing memory.",
+    "src": "Denning 1968, Communications of the ACM 11(5):323–333"
+   },
+   {
+    "year": 1985,
+    "who": "Sleator and Tarjan",
+    "text": "They compared the most common replacement rule, which throws out whatever went unused longest when the cache is full, with the best possible policy, one that knows every future request in advance. In the worst case, its misses can be several times the best policy's, and the multiple grows with the size of the cache. No deterministic rule that can't see the future can guarantee better. So the rule works well in practice because programs cluster their accesses.",
+    "src": "Sleator & Tarjan 1985, Communications of the ACM 28(2):202–208"
+   },
+   {
+    "year": 1995,
+    "who": "Wulf and McKee",
+    "text": "They assumed processors get 80% faster each year, memory only 7% faster, and a cache hit rate of 99%. At that pace, the average wait per access would grow from 1.52 cycles in 2000 to 98.8 in 2010. They called this the memory wall. The extrapolation did not come true, because processor speedups slowed in the mid-2000s. But memory failing to keep up with processors is still the main constraint in designing caches.",
+    "src": "Wulf & McKee 1995, ACM SIGARCH Computer Architecture News 23(1):20–24"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

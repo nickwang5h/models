@@ -14,6 +14,37 @@
   "origin": "In 1817, David Ricardo set out this idea fully in *On the Principles of Political Economy and Taxation*, using English cloth and Portuguese wine. The labor figures in the book were ones he made up to illustrate the idea, not measurements of how efficiently the two countries actually produced at the time.",
   "limits": "Dividing up work only saves something when the work can be split apart, the results are easy to check, and the people can actually switch over. If handoffs and redoing work eat up the savings, or a skill has to be practiced every day to keep it, doing it yourself pays better. And more total output doesn't mean everyone is better off: a garment-factory worker who loses her job won't automatically find a new one just because cloth has become cheaper overall."
  },
+ "later": {
+  "born": 1817,
+  "status": "holds",
+  "now": "If each does what it is relatively best at, total output is higher. This is still used as it is, and the data supports it. But the losers aren't automatically compensated, and workers in hard-hit places lose out for a long time.",
+  "steps": [
+   {
+    "year": 1930,
+    "who": "Haberler",
+    "text": "Ricardo counted cost in hours of labor, which rested on a labor theory of value that counts only human hands. Haberler switched to opportunity cost: the wine you give up making to weave one more batch of cloth is the cost of that cloth. He then drew it with a production possibilities curve. From then on, comparative advantage no longer depended on the labor theory of value, and became the version taught in textbooks today.",
+    "src": "Haberler 1930, Weltwirtschaftliches Archiv 32:349–370"
+   },
+   {
+    "year": 1951,
+    "who": "MacDougall",
+    "text": "He compared U.S. and British output per worker across industries with the two countries' exports. The more a U.S. industry's workers led in efficiency, the more the U.S. exported compared with Britain. This was one of the first tests of Ricardo with real data. Later, Stern and Balassa used new data and found the same direction.",
+    "src": "MacDougall 1951, Economic Journal 61(244):697–724"
+   },
+   {
+    "year": 2004,
+    "who": "Bernhofen and Brown",
+    "text": "Japan was forced to open its ports in the late 1850s, going from almost no trade with foreign countries to open trade, which made a good test of the theory. They used Japan's domestic prices from before the opening to work out imports and exports from 1868 to 1875. In every year Japan sold what was cheap at home and bought what was expensive at home, as comparative advantage predicts.",
+    "src": "Bernhofen & Brown 2004, Journal of Political Economy 112(1):48–67"
+   },
+   {
+    "year": 2013,
+    "who": "Autor and others",
+    "text": "From 1990 to 2007, U.S. imports from China jumped. Wherever manufacturing industries that competed with Chinese goods were concentrated, unemployment rose, fewer people were working, wages fell, and benefits such as unemployment and disability payments rose sharply. By their main estimates, one quarter of the decline in U.S. manufacturing jobs over the period came from this import competition.",
+    "src": "Autor, Dorn & Hanson 2013, American Economic Review 103(6):2121–2168"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

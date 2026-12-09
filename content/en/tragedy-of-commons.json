@@ -14,6 +14,37 @@
   "origin": "In 1833 the British economist William Forster Lloyd used a shared pasture to describe this dilemma. In 1968 the ecologist Garrett Hardin published \"The Tragedy of the Commons\" in *Science*, and it became widely known. In 1990 Elinor Ostrom's *Governing the Commons* gathered field cases of pastures, irrigation and more, showing that users who make their own rules can often avoid the tragedy; she won the Nobel Prize in economics in 2009.",
   "limits": "The tragedy of the commons fits best with resources where one person using more crowds out someone else's share and newcomers can't be kept out: coastal fishing grounds, groundwater, crowded network bandwidth. If a resource is shrinking because of pollution or climate, with nobody taking more, then it's not the thing to explain it. Hardin's essay is often read to mean that shared things can only be divided up among private owners or taken over by the state. But many of the irrigation communities, mountain forests and fisheries Ostrom visited had managed themselves with their own rules for decades or even centuries."
  },
+ "later": {
+  "born": 1833,
+  "status": "refined",
+  "now": "A resource that anyone can take from, and that can't keep outsiders out, still gets overused. The people who use it can often manage it by drawing their own boundaries, setting rules and watching each other. Resources that cross national borders can't be managed by communities alone.",
+  "steps": [
+   {
+    "year": 1968,
+    "who": "Hardin",
+    "text": "Hardin used Lloyd's pasture to talk about population growth, and said that this kind of problem has no technical solution. His prescription was mutual coercion mutually agreed upon, such as selling the commons to private owners or having the government allocate who may enter. Since then, many people have read the commons problem as having only two answers, private ownership or the state.",
+    "src": "Hardin 1968, Science 162(3859):1243–1248"
+   },
+   {
+    "year": 1990,
+    "who": "Ostrom",
+    "text": "She compared cases such as high mountain pastures in Swiss villages, irrigation channels in Spain and village forests in Japan. Quite a few communities lived by rules they made themselves for hundreds of years. She distilled the communities that managed well over the long term into eight design principles, such as clear boundaries, users taking part in making the rules, someone patrolling, and penalties that grow step by step. The tragedy went from a certainty to something that depends on conditions.",
+    "src": "Ostrom 1990, Governing the Commons, Cambridge University Press"
+   },
+   {
+    "year": 1998,
+    "who": "Hardin",
+    "text": "Thirty years later Hardin looked back on that article and admitted that he and Lloyd had analyzed only one kind of commons, the kind where everyone feels free to take whatever they like. The premise of the tragedy narrowed from shared ownership to no one in charge.",
+    "src": "Hardin 1998, Science 280(5364):682–683"
+   },
+   {
+    "year": 2010,
+    "who": "Cox and others",
+    "text": "They examined 91 studies since 1990 that assessed the eight principles. Among the 77 cases they coded, each principle had at least twice as many supporting cases as opposing ones. They split three of the principles into finer parts, for example dividing monitoring into users watching each other and watching the resource itself. All of these cases were resources managed by communities themselves, and they did not formally test large resources such as international or global ones.",
+    "src": "Cox, Arnold & Villamayor-Tomás 2010, Ecology and Society 15(4):38"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

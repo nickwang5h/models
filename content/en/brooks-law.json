@@ -14,6 +14,31 @@
   "origin": "Frederick Brooks led the development of OS/360 at IBM. In 1975 he published *The Mythical Man-Month*, using that experience to show that in software work, people and months can't be traded for each other: double the people and the schedule doesn't halve. The limits set by training, coordination and the order things must happen in don't go away when you add people.",
   "limits": "Adding people helps when the work holding up delivery can be split into pieces that don't affect each other, the newcomers know this kind of work, and there's enough time left to earn back the cost: tickets with clear rules, for instance, or drafts proofread separately. An expert who needs no training and can fix a critical fault directly can also bring delivery forward. So it isn't a rule against ever adding people. What to guard against is putting people who need a lot of training into tightly linked work close to a deadline."
  },
+ "later": {
+  "born": 1975,
+  "status": "refined",
+  "now": "Adding novices to tightly linked work close to the deadline usually makes it later. Adding people always costs more, but if you add them early, add experienced people, and the work can be split up, you can still make the date.",
+  "steps": [
+   {
+    "year": 1999,
+    "who": "Hsia and others",
+    "text": "They wrote out onboarding, communication and rework as equations and simulated how a project moves day by day. Adding people late always raises the cost, but it doesn't always delay the finish. It only runs later when the tasks depend tightly on each other's order. Every project has a point in time. Before it, adding enough people can still deliver on schedule. After it, adding more always makes it later.",
+    "src": "Hsia, Hsu & Kung 1999, Proceedings of COMPSAC 1999, pp. 370–375"
+   },
+   {
+    "year": 1999,
+    "who": "McConnell",
+    "text": "He pointed out that the law only covers the last stage of a project, and the hard part is telling whether you are in that stage. He cited the Standish Group's figures that business-system projects overrun by 120% on average. So most late projects are farther from the finish than managers think. One that is said to be three weeks from done is often really six months from done, and then added people still have time to help.",
+    "src": "McConnell 1999, IEEE Software 16(6):6–8"
+   },
+   {
+    "year": 2022,
+    "who": "Gote and others",
+    "text": "Several studies using large open-source datasets reached opposite conclusions on whether output per person falls or rises as a team grows. They assembled the largest set of GitHub projects so far and found that how output is measured and how the data is cleaned can swing the result. More data does not make it reliable on its own. Whether more people slow each person down is still unsettled.",
+    "src": "Gote, Mavrodiev, Schweitzer & Scholtes 2022, ICSE-Companion 2022, pp. 262–273"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

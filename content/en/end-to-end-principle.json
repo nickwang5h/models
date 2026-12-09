@@ -14,6 +14,37 @@
   "origin": "In 1981 Saltzer, Reed and Clark put forward this argument, and in 1984 they published a revised version, \"End-to-End Arguments in System Design.\" The paper uses reliable file transfer as its example: every stretch of the transfer can be correct and the file the receiver saves can still be wrong.",
   "limits": "The end-to-end principle helps most with results that only the two ends can see, such as a file saved to the disk, an order going through, or a chat that only the other person can read. The two ends can also only check the goal they agreed on. If a phone is hacked, the plain text of the chat still leaks out of the phone; if the original contract has a mistake in it, what arrives complete is still wrong.\n\nIf the result you need to protect sits entirely within one stretch, say you only worry about someone listening in on the office's wireless signal, then the two ends of that stretch are the ends, and encrypting that stretch is enough. And even with a check between the two ends, don't remove the checks along the way; otherwise every packet damaged on the wireless link means resending the whole file."
  },
+ "later": {
+  "born": 1981,
+  "status": "refined",
+  "now": "The result is still judged correct by the two ends. The path is already crowded with devices that alter packets. Today we design assuming they exist, and use encryption to stop them from tampering.",
+  "steps": [
+   {
+    "year": 2001,
+    "who": "Blumenthal and Clark",
+    "text": "Clark was one of the authors of the original paper. He and Blumenthal pointed out that once the internet became commercial, carriers, governments and users who distrust each other all wanted to put functions inside the network, and the end-to-end design would be eroded bit by bit. The network would also lose its ability to take in new applications at any time. End-to-end went from a technical conclusion to a design position that has to be defended against these interests.",
+    "src": "Blumenthal & Clark 2001, ACM Transactions on Internet Technology 1(1):70–109"
+   },
+   {
+    "year": 2002,
+    "who": "Carpenter and Brim",
+    "text": "They sorted the middleboxes on the path, meaning machines such as address translators and firewalls that rewrite or block packets, and admitted that they add hidden points of failure. The conclusion was that end-to-end is still worth designing by, but new application protocols should assume these devices are on the path.",
+    "src": "Carpenter & Brim 2002, RFC 3234, IETF"
+   },
+   {
+    "year": 2004,
+    "who": "Kempf and Austein",
+    "text": "Writing for the Internet Architecture Board, they said that treating end-to-end as a dogma that allows no compromise doesn't work. They broke the principle into the benefits it brings, such as new applications not having to wait for network upgrades, and being sturdier when something fails. Before adding a service inside the network, you weigh it against each benefit to see whether it would hurt.",
+    "src": "Kempf & Austein 2004, RFC 3724, IETF"
+   },
+   {
+    "year": 2021,
+    "who": "Fairhurst and Perkins",
+    "text": "Once a middlebox depends on a field in the transport header, that field can never be changed again, and the designs of TLS 1.3 and multipath TCP had to work around such boxes. So new transport protocols encrypt the header too. Devices on the path can't see or change it, and the two ends keep their freedom to upgrade the protocol.",
+    "src": "Fairhurst & Perkins 2021, RFC 9065, IETF"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

@@ -14,6 +14,31 @@
   "origin": "In 1767 the French economist Turgot, writing about investment in farming, already described how the return on extra investment first rises and then falls. In the 19th century, David Ricardo and others used this rule to explain land rent. Rothamsted's long-running fertilizer experiment became the classic example of how input and output are related.",
   "limits": "Farmland, a stove, a server: places where one thing is fixed and you keep adding only another kind of input are exactly where it explains things clearly. When people are first being added, the first few units can actually make each gain bigger, because only with more people can the work be split up. Learning and research often take a while to show results, so no results from the first few tries doesn't count as diminishing. Stopping as soon as you see the gains shrink is also a misreading: as long as the extra unit still brings back more than it costs, keep adding."
  },
+ "later": {
+  "born": 1767,
+  "status": "holds",
+  "now": "Hold one input fixed and keep adding another, and the gain gets smaller sooner or later. You can measure it on farms, in factories and in research. Where to stop depends on whether the extra unit still pays.",
+  "steps": [
+   {
+    "year": 1990,
+    "who": "Romer",
+    "text": "Romer pointed out that ideas are unlike machines or land: when one person uses an idea, it doesn't stop anyone else from using it at the same time. Piling up more machines gives diminishing returns, but piling up more ideas can keep the whole economy growing. Diminishing returns describes cases where something is held fixed, and it doesn't govern long-run growth of the whole economy.",
+    "src": "Romer 1990, Journal of Political Economy 98(5, Part 2):S71–S102"
+   },
+   {
+    "year": 1990,
+    "who": "Cerrato and Blackmer",
+    "text": "They fitted five commonly used curves to data from 12 corn nitrogen trials, and all five fit equally well. But at the same fertilizer and grain prices, the average most profitable nitrogen rate from the different curves ranged from 128 to 379 kilograms per hectare, nearly a threefold gap. The most common quadratic curve gave a rate that was too high, and the best fit to the data was the kind that rises and then levels off. So where the curve flattens directly decides how much fertilizer to apply.",
+    "src": "Cerrato & Blackmer 1990, Agronomy Journal 82(1):138–143"
+   },
+   {
+    "year": 2020,
+    "who": "Bloom and others",
+    "text": "They compared research inputs and outputs across many industries, products and firms. More and more people are doing research, but each one brings less and less progress. Keeping chip density doubling on schedule now takes more than 18 times the researchers it did in the early 1970s. Using ideas doesn't show diminishing returns, but finding new ideas does.",
+    "src": "Bloom, Jones, Van Reenen & Webb 2020, American Economic Review 110(4):1104–1144"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

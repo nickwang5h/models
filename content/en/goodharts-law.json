@@ -14,6 +14,37 @@
   "origin": "The British economist Charles Goodhart put it forward in 1975, talking about how Britain managed its money supply: you can try to steer the economy using a statistical relationship seen in the past, but once that relationship is used as a lever of control, it falls apart. In 1997 the anthropologist Marilyn Strathern rewrote it into the form common today: when a measure becomes a target, it ceases to be a good measure.",
   "limits": "When a measure sticks closely to the real result and someone checks it item by item, using it as a target still works. If a warehouse rechecks every order, wrong shipments can't be hidden, so when the number of wrong shipments goes down, shipping really has got better. When a number is only watched and nobody is paid by it, a strange swing usually has some other cause, and there is no need to suspect gaming. Dropping all measured targets because of this law is a mistake too: without numbers, managers can only reward and punish on impressions, which makes favoritism easier."
  },
+ "later": {
+  "born": 1975,
+  "status": "refined",
+  "now": "Once a number is tied to rewards or penalties, it gets pushed up in whatever way is easiest. Tying it to rewards or penalties still works, as long as you pair it with a few numbers that check each other, and have people outside the group being measured do the checking.",
+  "steps": [
+   {
+    "year": 1997,
+    "who": "Strathern",
+    "text": "She studied the assessment of British universities and pointed out that assessment doesn't just watch from the side. It grows a logic of its own, which in turn harms the teaching and research being assessed. Goodhart was originally talking about statistical relationships in managing money. Through her article, the rule was carried over to all kinds of performance measurement.",
+    "src": "Strathern 1997, European Review 5(3):305–321"
+   },
+   {
+    "year": 2009,
+    "who": "Bevan and Hamblin",
+    "text": "After power was devolved within Britain, ambulance services still followed the same target: 75% of life-threatening calls reached within 8 minutes. Only England wrote it into a public star rating, where missing the target meant public shame, and only England met the target, while the other places fell far short. A measure used as a target can still drive the work, if those who miss it pay a price in reputation.",
+    "src": "Bevan & Hamblin 2009, Journal of the Royal Statistical Society Series A 172(1):161–190"
+   },
+   {
+    "year": 2010,
+    "who": "Glewwe and others",
+    "text": "A randomized trial in Kenya rewarded primary school teachers based on student test scores. In the participating schools, scores rose on the exams tied to the bonus but not on exams that weren't. Teacher attendance and the homework they assigned didn't change. What was added was pre-exam coaching, so the gains in scores came from teaching to the test.",
+    "src": "Glewwe, Ilias & Kremer 2010, American Economic Journal: Applied Economics 2(3):205–227"
+   },
+   {
+    "year": 2023,
+    "who": "Gao and others",
+    "text": "Researchers had a large model act as the judge, standing in for what is truly wanted, then trained smaller models to imitate its scores, and optimized against the imitators' scores all the way. When the optimization went too far, the scores from the true judge went down. This rise-then-fall curve can be fitted with a formula. The formula changes with the optimization method, and its coefficients change smoothly with the size of the imitator. The cost of over-optimizing can now be measured.",
+    "src": "Gao, Schulman & Hilton 2023, Proceedings of ICML 2023, PMLR 202:10835–10866"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

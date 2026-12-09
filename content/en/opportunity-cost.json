@@ -14,6 +14,31 @@
   "origin": "In 1889 the Austrian economist Friedrich von Wieser argued in *Natural Value* that a cost is the other uses the same resources gave up. In 1932 the British economist Lionel Robbins, in *An Essay on the Nature and Significance of Economic Science*, defined economics as the study of the relationship between ends and scarce means that have alternative uses.",
   "limits": "Opportunity cost works best when a resource has several places it could go and can only go to one: an afternoon, a plot of land, a sum of cash. Things like time with family and health can't be given the same kind of price as money, and forcing them into an hourly wage gives you crooked sums. First protect the few things you won't trade away, then compare the rest. If a fund rises 30% afterward, you can't look back and count that as the price of having put the money in a fixed deposit: on the day you decided, nobody knew it would rise."
  },
+ "later": {
+  "born": 1889,
+  "status": "holds",
+  "now": "The cost is the best option you gave up, and that definition is still used as it is. The hard part is that people rarely think about what they gave up. Writing it down and comparing before you decide often changes the choice.",
+  "steps": [
+   {
+    "year": 1969,
+    "who": "Buchanan",
+    "text": "Buchanan said that opportunity cost exists only in the mind of the person deciding. It is what he expects to lose at the moment of choosing. Others can't see or measure it, and it can't be collected afterward, because the option given up never happened. Using the later outcome to work out the original cost no longer computes opportunity cost.",
+    "src": "Buchanan 1969, Cost and Choice: An Inquiry in Economic Theory, Markham"
+   },
+   {
+    "year": 2005,
+    "who": "Ferraro and Taylor",
+    "text": "They put an opportunity-cost question from an introductory textbook to 199 professional economists, and only 21.6% got it right. In 2012, Potter and Sanders replied that under a different way of keeping the books, every option makes sense. Everyone can recite the definition, but on a specific account even experts come up with different numbers.",
+    "src": "Ferraro & Taylor 2005, Contributions in Economic Analysis & Policy 4(1):1–12; Potter & Sanders 2012, Southern Economic Journal 79(2):248–256"
+   },
+   {
+    "year": 2009,
+    "who": "Frederick and others",
+    "text": "They found that consumers don't usually think about what else the money could buy when they pay. If a note nearby merely mentions keeping the money for other uses, fewer people buy, and the cheaper option gets chosen more. Opportunity cost doesn't enter a decision by itself. Someone has to put the thing given up in front of the person.",
+    "src": "Frederick, Novemsky, Wang, Dhar & Nowlis 2009, Journal of Consumer Research 36(4):553–561"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

@@ -14,6 +14,37 @@
   "origin": "The principal-agent idea comes from economists' study of ownership, control and contracts. In 1973 Stephen Ross wrote the agency relationship down as a formal model; in 1976 Michael Jensen and William Meckling published \"Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure,\" which analyzed agency costs systematically. The clash of interests between company managers and shareholders is the theory's most classic subject.",
   "limits": "The model works best for looking at people who make decisions for others while their interests don't fully match those of the people they act for, such as brokers, managers, doctors and lawyers. For an owner who runs their own shop and minds it themselves, the principal and the agent are the same person, so nobody drifts away from anybody. When a project fails, it may also be because the agent wasn't capable enough or ran into bad luck; you can't work backward from that to say he was serving himself. Giving managers shares doesn't settle things once and for all either: however many shares he holds, he cares about more than the share price, including his own job and his personal risk."
  },
+ "later": {
+  "born": 1973,
+  "status": "refined",
+  "now": "Having the agent share in the outcome is still the first step, but pay should depend only on how well the agent actually did, with luck filtered out. When no one is watching over pay, managers often take the share that came from luck too.",
+  "steps": [
+   {
+    "year": 1979,
+    "who": "Holmström",
+    "text": "He proved that any signal that reveals a bit more about whether the agent put in effort should go into the contract, however indirect it is. Using other firms in the same industry as a benchmark filters out luck that the manager doesn't control, such as whether the market is good or bad. This is called the informativeness principle, and it answers what a contract should pay on.",
+    "src": "Holmström 1979, Bell Journal of Economics 10(1):74–91"
+   },
+   {
+    "year": 1990,
+    "who": "Jensen and Murphy",
+    "text": "They counted wages, options, stock holdings and the risk of being fired. For every 1,000 dollars change in shareholder wealth, the CEO's own wealth changed by only 3.25 dollars. Most CEOs held a negligible amount of their own company's stock. Pay that in theory should be tightly tied to performance was tied only loosely in reality.",
+    "src": "Jensen & Murphy 1990, Journal of Political Economy 98(2):225–264"
+   },
+   {
+    "year": 1998,
+    "who": "Hall and Liebman",
+    "text": "They recalculated using 15 years of data on large U.S. companies and found that CEO wealth is tied very closely to company performance, almost entirely through the stock and options they hold. After 1980 more and more options were granted, and both pay levels and the strength of the link rose sharply. The loose link that Jensen and Murphy saw had tightened considerably by the 1990s.",
+    "src": "Hall & Liebman 1998, Quarterly Journal of Economics 113(3):653–691"
+   },
+   {
+    "year": 2001,
+    "who": "Bertrand and Mullainathan",
+    "text": "They identified swings in performance that a CEO can't control, such as an oil company facing a rise in oil prices. They found that pay rises as much for a dollar of luck as for any other dollar. Well-governed firms paid less for luck, and firms with no large shareholder watching paid more. Theory has long said luck should be filtered out. Whether it is depends on whether a real principal is present.",
+    "src": "Bertrand & Mullainathan 2001, Quarterly Journal of Economics 116(3):901–932"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {
