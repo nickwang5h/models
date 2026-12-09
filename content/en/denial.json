@@ -17,7 +17,7 @@
  "later": {
   "born": 1936,
   "status": "refined",
-  "now": "Denial is fairly common among seriously ill patients. Sometimes it helps a person get through a hard stretch. Sometimes it makes them put off treatment. To tell the two apart, first check whether the person has really understood the facts.",
+  "now": "Denial is fairly common among seriously ill patients. Sometimes it helps a person get through a hard stretch. Sometimes it makes them put off treatment. Before calling a patient's reaction denial, first check whether the person has really understood the facts.",
   "steps": [
    {
     "year": 1987,
@@ -28,13 +28,13 @@
    {
     "year": 2007,
     "who": "Maciejewski and others",
-    "text": "They analyzed interviews with 233 bereaved people within two years of the loss and measured five reactions: disbelief, yearning, anger, depression and acceptance. Disbelief is the one that matches denial in the stage theory. Disbelief was highest in the first month and then fell steadily, but it was never the main reaction. People admitted acceptance the most throughout, and the strongest negative feeling was yearning. The five reactions did peak one after another in the order the stage theory gives, and the authors take this as support for the theory. But disbelief is at most an early reaction. It is not a gate the bereaved must pass through first.",
+    "text": "They analyzed interviews with 233 bereaved people within two years of the loss and measured five reactions: disbelief, yearning, anger, depression and acceptance. Disbelief is the one that matches denial in Kübler-Ross's stage theory. Disbelief was highest in the first month and then fell steadily, but it was never the main reaction. People admitted acceptance the most throughout, and the strongest negative feeling was yearning. The five reactions did peak one after another in the order the stage theory gives, and the authors take this as support for the theory. But disbelief is at most an early reaction. It is not a gate the bereaved must pass through first.",
     "src": "Maciejewski, Zhang, Block & Prigerson 2007, JAMA 297(7):716–723"
    },
    {
     "year": 2023,
     "who": "Patierno and others",
-    "text": "From 14,098 papers they selected 176 studies and pooled how patients deny their illness across many diseases. Denial is fairly common. Sometimes it helps a person get through one stage of treatment. Sometimes it makes people put off seeing a doctor or skip their medicine, and outcomes are worse. To tell which one it is, first ask whether the doctor ever explained the illness clearly. If not, it cannot be called denial.",
+    "text": "From 14,098 papers they selected 176 studies and pooled how patients deny their illness across many diseases. Denial is fairly common. Sometimes it helps a person get through one stage of treatment. Sometimes it makes people put off seeing a doctor or skip their medicine, and outcomes are worse. But before calling it denial, first ask whether the doctor ever explained the illness clearly. If not, it cannot be called denial.",
     "src": "Patierno, Fava & Carrozzino 2023, Psychotherapy and Psychosomatics 92(4):211–226"
    }
   ]

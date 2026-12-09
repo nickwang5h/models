@@ -47,7 +47,7 @@
    },
    {
     "use": "act",
-    "text": "When fighting a rival for the same customers, first work out how long your cash will last, then price at the cost you'll reach once total output has doubled, and win the market share: whoever leads in total output keeps its costs below its rival's."
+    "text": "When fighting a rival for the same customers, first work out how long your cash will last, then price at the cost you'll reach once total output has doubled, and win the market share: as long as the savings are kept, whoever leads in total output keeps its costs below its rival's."
    },
    {
     "use": "communicate",
@@ -58,7 +58,7 @@
    {
     "field": "Technology",
     "title": "Solar panels get cheaper as more go up",
-    "text": "Over more than forty years, each time the world's total installed solar capacity doubled, panel prices fell by about 20%. In 2018 Jessika Trancik's team at MIT broke down why panel costs had fallen since 1980, and higher yield was one reason: the same inputs turned out more good cells. The more was installed, the more scrap-producing steps manufacturers fixed, and the price kept going down."
+    "text": "Over more than forty years, each time the world's total installed solar capacity doubled, panel prices fell by about 20%. But experience didn't draw this line by itself. In 2018 Jessika Trancik's team at MIT broke down why panel costs fell from 1980 to 2012. The biggest single reason was that cells got better at turning light into electricity. Behind that, the biggest driver was research paid for by governments and companies; after 2001, bigger factories mattered more and more, and savings learned from making more played only a smaller part."
    },
    {
     "field": "Medicine",
