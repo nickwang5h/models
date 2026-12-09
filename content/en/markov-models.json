@@ -52,7 +52,7 @@
    {
     "field": "Games",
     "title": "The jail in Monopoly",
-    "text": "In Monopoly, the square you land on next depends only on the square you are on now and what you roll this turn. Landing on the Go to Jail square and drawing a Go to Jail card both send you to jail, and after a few hundred turns jail is the square landed on most. Whether you start from Go or from any other square, the share of landings on each square comes out the same."
+    "text": "In Monopoly, the square you land on next depends only on the square you are on now, what you roll this turn, and how many doubles in a row you have just rolled. Landing on the Go to Jail square and drawing a Go to Jail card both send you to jail, and after a few hundred turns jail is the square landed on most. Whether you start from Go or from any other square, the share of landings on each square comes out the same."
    },
    {
     "field": "Language",
