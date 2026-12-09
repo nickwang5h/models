@@ -34,7 +34,7 @@
    {
     "year": 2021,
     "who": "Herrington",
-    "text": "She compared four scenarios with a more complete set of data. The two closest matches both show welfare, food, and industrial output ceasing to grow within about a decade or so and then declining, and only the one declining because of pollution is a collapse. The standard scenario that Turner found closest did not make the top two this time. The scenario with the smallest decline is the farthest from the data. Still, the absolute gaps between scenarios are mostly small, and they will not clearly separate until after 2020, so the window for taking that path is closing.",
+    "text": "She compared four scenarios with a more complete set of data. The two closest matches both show welfare, food, and industrial output ceasing to grow within about a decade or so and then declining, and only the one declining because of pollution is a collapse. The standard scenario that Turner found closest did not make the top two this time. The scenario with the smallest decline is the farthest from the data. Still, the absolute gaps between scenarios are mostly small, and they will not clearly separate until after 2020, so the window for following that scenario is closing.",
     "src": "Herrington 2021, Journal of Industrial Ecology 25(3):614–626"
    }
   ]
@@ -83,7 +83,7 @@
    },
    {
     "id": "bottlenecks",
-    "sees": "A new factory turns out only 800 pieces a day. Bottleneck analysis points to the slowest step on the assembly line; widen it, and output goes up at once. When output doubles again, the next step to get tight is the one limits to growth asks you to find first: before the line doubles, order the backup machines for that step."
+    "sees": "A new factory turns out only 800 pieces a day. Bottleneck analysis points to the slowest step on the assembly line; widen it, and output goes up at once. When output doubles again, the next step to get tight is the one limits to growth asks you to find in advance: before the line doubles, order the backup machines for that step."
    },
    {
     "id": "time-delays",
