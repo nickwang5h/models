@@ -14,6 +14,25 @@
   "origin": "Switching costs are an old question in industrial organization, the part of economics that studies how markets and firms compete. In 1987 Paul Klemperer published a paper that set up the classic model of consumer switching costs. The model showed that even when products work the same, customers who bought from one firm first don't easily switch away, so earlier purchases change later competition. Computer compatibility, bank accounts and keeping your phone number when changing carriers are settings often used to study it.",
   "limits": "Things that have to be redone every time you move, like software, data and dedicated accessories, hold on to people best. With things paid for and used on the spot that need no migration, customers who stay mostly just like them more. When a contract expires, equipment wears out or a business is rebuilt, you'd have to buy again and redo things even without switching, so the switching cost falls by itself. Also, some companies deliberately block the exits; customers push back sooner or later, and regulators step in to tear the barriers down. In 2003 the US required that phone numbers be portable, and carriers lost one of their locks."
  },
+ "later": {
+  "born": 1987,
+  "status": "refined",
+  "now": "Switching costs can still keep old customers, but they don't always raise prices. When the lock is shallow, firms fight for new customers and prices can end up lower, and only large customers who are locked in deeply get overcharged.",
+  "steps": [
+   {
+    "year": 2007,
+    "who": "Viard",
+    "text": "From May 1993, when a US business changed its toll-free carrier, it could keep its old 800 number. Viard checked the price quotes of AT&T and MCI. Once numbers could be taken along, both cut prices, and large contracts fell the most, even though large customers were the ones locked in most deeply. With the switching cost removed, this market really did become more competitive.",
+    "src": "Viard 2007, RAND Journal of Economics 38(1):146–163"
+   },
+   {
+    "year": 2009,
+    "who": "Dubé and others",
+    "text": "They used data on packaged foods that shoppers buy often, estimated how strong the habit of sticking to one brand is, which is also a kind of switching cost, and then simulated how firms would set prices. In the simulation, prices with switching costs were up to 18% lower than without them, and prices did not rise even when the switching cost was about as large as the price of the product. The common sense that \"switching costs make a market less competitive\" does not hold for everyday goods where people stick to a brand.",
+    "src": "Dubé, Hitsch & Rossi 2009, Journal of Marketing Research 46(4):435–445"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

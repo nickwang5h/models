@@ -14,6 +14,25 @@
   "origin": "The word \"cannibalization\" comes from product line management in marketing, and no one person is credited with it. In 1976, William Copulsky published \"Cannibalism in the Marketplace\" in the *Journal of Marketing*, one of the earlier articles devoted to the subject.",
   "limits": "This calculation is clearest when the old and new products belong to the same owner and their buyers overlap. It doesn't apply when they are run by different owners: a rival's new product taking your customers is competition. Calling a halt as soon as you see old customers switching to the new product is also wrong: the people who switch may buy more, or pay more, and sometimes the sums still come out ahead."
  },
+ "later": {
+  "born": 1976,
+  "status": "holds",
+  "now": "A new product's accounts should still subtract what it takes from your own older products. The comparison is with the world after rivals make their move, and firms willing to cannibalize themselves more often make an all-new generation of product.",
+  "steps": [
+   {
+    "year": 1998,
+    "who": "Chandy and Tellis",
+    "text": "They surveyed firms in three high-tech industries and asked why some firms more often bring out an all-new generation of product. The results leaned toward showing that willingness to make your own existing investments obsolete tells you more than firm size about who can make a new generation. Cannibalizing yourself is not only a loss to guard against. Firms willing to do it find it easier to make breakthroughs.",
+    "src": "Chandy & Tellis 1998, Journal of Marketing Research 35(4):474–487"
+   },
+   {
+    "year": 2010,
+    "who": "van Heerde and others",
+    "text": "The Lexus RX300 was the first crossover SUV. Some buyers came from luxury SUVs and some from luxury sedans, and Lexus sold both. Using car sales data, they split its sales into those moved over from its own models, those taken from rivals, and those newly drawn in, and the shares of each changed over time. A new product's net added sales can be much smaller than its total sales, and this method lets you work out how much smaller as time goes on.",
+    "src": "van Heerde, Srinivasan & Dekimpe 2010, Marketing Science 29(6):1024–1039"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

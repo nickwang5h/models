@@ -14,6 +14,25 @@
   "origin": "Buffett made the word popular. In his 1995 letter to shareholders he used a castle and its moat to describe GEICO's cost advantage, and in his 2007 letter he used See's as an example; by then it made 82 million dollars a year before tax. In May 2010 he told the US Financial Crisis Inquiry Commission that pricing power is the most important thing in judging a business.",
   "limits": "The model works best for businesses whose customers buy again and again and that rivals need years to catch up with. High profits don't always mean a moat. Imagine that for six months after a bridge collapses, ferry fares double. That profit comes from a gap: once new boats arrive and the bridge is repaired, it goes away. Mistaking size or fame for a moat is another misreading; the question is whether a rival trying to catch up can make the sums work. The price-rise test can fool you too. When a whole industry raises prices along with the cost of raw materials and customers keep buying, the costs have only been passed on, and the moat is no deeper."
  },
+ "later": {
+  "born": 1986,
+  "status": "refined",
+  "now": "Asking whether rivals can catch up and still leave a profit is a good way to judge how long a business will earn. Measured over many years, few firms really have a moat, and lasting leads come more and more from digging new ones one after another.",
+  "steps": [
+   {
+    "year": 2002,
+    "who": "Wiggins and Ruefli",
+    "text": "They sorted 25 years of results for 6,772 firms in 40 industries into tiers, to see who stayed ahead of their peers for long. Only a small share of firms did clearly better than their peers, and fewer still kept it up for years. Measured over many years, firms that deserve the word moat are very rare.",
+    "src": "Wiggins & Ruefli 2002, Organization Science 13(1):81–105"
+   },
+   {
+    "year": 2005,
+    "who": "Wiggins and Ruefli",
+    "text": "They tested two more large samples and found that leads are getting harder to hold, and not just in tech and manufacturing but in every kind of industry. Firms that stay ahead for long do it less by defending one advantage and more by swapping in a new one, again and again. A moat went from something you hold to something you keep digging.",
+    "src": "Wiggins & Ruefli 2005, Strategic Management Journal 26(10):887–911"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

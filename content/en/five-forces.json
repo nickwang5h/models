@@ -14,6 +14,37 @@
   "origin": "Michael Porter, a professor at Harvard Business School, set out the five competitive forces in the *Harvard Business Review* in 1979 and developed them in *Competitive Strategy* in 1980. The analysis builds on industrial organization economics, which studies how the structure of a market relates to profit. It rests on industry cases, with no single experiment behind it; the long squeeze on airline profits is an often-cited example.",
   "limits": "Five forces analysis works best for industries with clear boundaries that change little over a few years, such as cement, testing and inspection, and airlines. When a platform serves several kinds of customers, you have to find the buyers, suppliers and substitutes for each kind of deal separately; crammed into one chart, they get mixed up. When technology and rules are rewriting an industry, the chart soon goes out of date. An industry being profitable doesn't mean a particular company is well run, still less that its stock is a good buy right now. Buying an industry's stocks because the industry looks good is not a safe bet."
  },
+ "later": {
+  "born": 1979,
+  "status": "refined",
+  "now": "The five forces are still the standard starting point for judging how much an industry earns on average. Which firm earns more within the same industry depends mostly on the firm itself, and complements and government should be read through how they push the five forces.",
+  "steps": [
+   {
+    "year": 1991,
+    "who": "Rumelt",
+    "text": "He used profit data that the US Federal Trade Commission collected by business unit, and split the differences in profit rates into parts: how much came from the industry, how much from the parent company, and how much from the business itself. The business unit's own stable differences were largest, the industry's stable effect was small, and the parent company hardly mattered. The five forces can explain how much a whole industry earns on average, but not who earns more within it.",
+    "src": "Rumelt 1991, Strategic Management Journal 12(3):167–185"
+   },
+   {
+    "year": 1996,
+    "who": "Brandenburger and Nalebuff",
+    "text": "In their book Co-opetition, they added one more party to rivals, buyers and suppliers, called the complementor. With its product, customers value yours more, as with computers and software. The five forces only look at who takes how much of the profit, but a complementor can make the whole profit bigger. For platform and ecosystem businesses, the picture is incomplete without this party.",
+    "src": "Brandenburger & Nalebuff 1996, Co-opetition"
+   },
+   {
+    "year": 1997,
+    "who": "McGahan and Porter",
+    "text": "They redid the calculation with data on US listed companies. Of the differences in profit, about 19% came from the industry, about 32% from the business itself, about 4% from the parent company and about 2% from the year. The industry's share was smaller in manufacturing and larger in lodging and entertainment, services, wholesale and retail, and transportation. From then on, there were numbers for where the five forces matter more.",
+    "src": "McGahan & Porter 1997, Strategic Management Journal 18(S1):15–30"
+   },
+   {
+    "year": 2008,
+    "who": "Porter",
+    "text": "In the Harvard Business Review, Porter rewrote the five forces and still kept only five. Industry growth, technology and innovation, government and complements he described as factors that work through the five forces, not as a sixth force, because they can be good or bad for industry profit. When using the model, first ask which force these factors push up or press down.",
+    "src": "Porter 2008, Harvard Business Review 86(1):78–93"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

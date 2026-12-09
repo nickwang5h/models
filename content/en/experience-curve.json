@@ -14,6 +14,31 @@
   "origin": "In 1936 Wright was studying the direct labor hours on airframes, and the pattern he found was later called the \"learning curve.\" In the 1960s the Boston Consulting Group, founded by Bruce Henderson, extended it from labor hours to total cost, including materials and management, and named it the \"experience curve.\" They used it to help companies set prices and judge their competitive position.",
   "limits": "The line fits most closely on a production line that makes the same product again and again, with the same crew on it, seeing results every day. On custom projects designed from scratch for each order, most of the tricks from the last order don't carry over; when the process changes, old experience is thrown out. Bigger equipment investment, looser quality standards and research breakthroughs also bring costs down, and if you look only at total output, you'll count all of them as experience.\n\nThe most dangerous mistake is treating it as a promise. Cost falling as total sales grow is only a record of the past. If you push volume with subsidies, or raw material prices swing, costs won't follow the curve, but the cash spent pushing volume won't come back."
  },
+ "later": {
+  "born": 1936,
+  "status": "refined",
+  "now": "Cost falling by a fixed share each time cumulative output doubles is still one of the most useful rules for predicting cost. It gives a trend with error, not a promise that pushing volume will deliver.",
+  "steps": [
+   {
+    "year": 1990,
+    "who": "Argote and others",
+    "text": "They tested it with production records from several firms and found that what people learn by doing loses value quickly. Using cumulative output alone as experience clearly overstates how long what was learned lasts. The experience curve went from a line that looks only at the total to a ledger where old experience has to be discounted.",
+    "src": "Argote, Beckman & Epple 1990, Management Science 36(2):140–154"
+   },
+   {
+    "year": 2013,
+    "who": "Nagy and others",
+    "text": "They collected cost and output for 62 technologies, used early data to predict later costs, and compared six rules to see which was most accurate. Wright's experience curve was the most accurate. Moore's law, in which cost falls by a fixed share each year over time, was almost as accurate, because output of these technologies was itself growing by a steady share each year. The rule holds up, but the data cannot tell whether costs fell because more was made or because time passed.",
+    "src": "Nagy, Farmer, Bui & Trancik 2013, PLOS ONE 8(2):e52669"
+   },
+   {
+    "year": 2018,
+    "who": "Lafond and others",
+    "text": "They attached an error range to the experience curve's forecasts and tested it on 51 products and technologies. The ranges they reported were broadly reliable, and they showed it with the price of photovoltaic modules. Forecasting with the experience curve today means handing over a range with a stated level of confidence, not a single line.",
+    "src": "Lafond, Bailey, Bakker et al. 2018, Technological Forecasting and Social Change 128:104–117"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

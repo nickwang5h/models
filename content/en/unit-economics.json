@@ -14,6 +14,25 @@
   "origin": "Unit economics comes from management accounting's contribution margin (the revenue from each item minus its variable costs) and break-even analysis; no single person is credited with it. In the 20th century companies were already using it to decide how much to make and how much to sell. In the 2010s the investor David Skok wrote about software subscription businesses and spread this set of measures: customer acquisition cost, customer lifetime value (the money one customer leaves you from arriving to leaving) and payback period. It rests on customer accounts and records of how long customers stay, not on any classic experiment.",
   "limits": "Unit economics suits subscriptions, food delivery and online shops best, because both revenue and costs can be assigned to each order and each customer. Basic research and caring for your family can't have their returns turned into income per time, and forcing the sums will bend the goal out of shape. Customer lifetime value has to have the costs of delivering and of winning customers taken off; use raw revenue in its place, and the sums are all wrong."
  },
+ "later": {
+  "born": 1988,
+  "status": "refined",
+  "now": "How much is left of each order after variable costs is still the first sum to do before expanding. For the lifetime-value side, the thing to watch today is how long customers stay, and retention should be read cohort by cohort.",
+  "steps": [
+   {
+    "year": 2004,
+    "who": "Gupta and others",
+    "text": "Using public customer data from five companies, they took what each customer would pay in the future, discounted it to today's money, and added it up. This could value even fast-growing companies that were still losing money. In these five companies, a 1% rise in retention raised firm value by about 5%. A 1% rise in margin raised it only about 1%, and a 1% cut in acquisition cost only about 0.1%. Retention weighed most.",
+    "src": "Gupta, Lehmann & Stuart 2004, Journal of Marketing Research 41(1):7–18"
+   },
+   {
+    "year": 2010,
+    "who": "Fader and Hardie",
+    "text": "Textbooks work out customer lifetime value by multiplying one fixed retention rate forward. They pointed out that within one cohort the people who leave easily go first, so those who remain are more and more stable, and retention rises over time. Using a single average retention rate underestimates what current customers will still pay, and it underestimates the return from improving retention.",
+    "src": "Fader & Hardie 2010, Marketing Science 29(1):85–93"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

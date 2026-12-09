@@ -14,6 +14,25 @@
   "origin": "This practice comes from business, with no recognized originator, and the name comes from Gillette's handles and blades. In 2011 Randal Picker of the University of Chicago published \"The Razors-and-Blades Myth(s),\" using old ads and price records to show that Gillette priced its early razors high, and only began selling old-model sets cheaply around 1921.",
   "limits": "The sums work best for things where the main item lasts several years and the refill is replaced every month or two, like razor blades and water filters. If the refill is only replaced every few years, the money from restocking can't catch up with the money given up. The refills also have to be ones only you can sell: patents, chips or special fittings keep other makers from producing refills that work. If anyone can make them, users buy the cheap compatible ones, and the money you gave up never comes back. Nor are subscriptions and memberships all this kind of deal: renewing buys a service, and no matching item gets used up."
  },
+ "later": {
+  "born": 1921,
+  "status": "refined",
+  "now": "Selling the main item cheaply and earning it back on refills is a sum that is still done today. First ask why users buy only your refills, because patents and after-sale terms lock them in less and less.",
+  "steps": [
+   {
+    "year": 2011,
+    "who": "Picker",
+    "text": "Picker went through Gillette's price records. The list price of a dozen blades was 1 dollar from 1909 until 1924. After the patent expired in 1921, other firms could make blades that fit Gillette's razor, but Gillette sold razors to the US government in World War I and cheap old-model razors, which made the number of razors in use jump, and profit followed. Whether refills stay locked in may depend not only on patents but also on quality and users' habits.",
+    "src": "Picker 2011, University of Chicago Law Review 78(1):225"
+   },
+   {
+    "year": 2017,
+    "who": "The US Supreme Court",
+    "text": "Lexmark sold ink cartridges at a discount on the condition that users use them once and return them only to Lexmark. Remanufacturers collected the empty cartridges, refilled them and resold them, and Lexmark sued them for patent infringement. The Supreme Court held that once a patented product is sold, the patent rights in that item are exhausted. Restrictions after sale can at most be enforced against the buyer under contract, and the patent cannot be used to sue the remanufacturer. In the US, the route of using patents to lock in refills got narrower.",
+    "src": "Impression Products, Inc. v. Lexmark International, Inc., 581 U.S. 360 (2017)"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

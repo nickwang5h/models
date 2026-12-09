@@ -14,6 +14,25 @@
   "origin": "The idea of two-sided platforms comes from industrial organization economics. In 2003, Rochet and Tirole published \"Platform Competition in Two-Sided Markets,\" which set out in a systematic way how a platform splits its charges between the sides. Payment cards, video games and media were the classic cases studied. Later came another line of thinking about platforms, called Aggregation Theory. Ben Thompson put it forward on Stratechery in July 2015, and its evidence came mainly from business observations of companies such as Google Search and Airbnb.",
   "limits": "If the subsidy brings in people who come only for the reward, or fake orders, then the numbers the other side sees are hollow, and the platform ends up worth less in the other side's eyes. If you treat the subsidy itself as the platform strategy, people scatter as soon as the subsidy stops, and all you bought was a burst of activity.\n\nSome platforms control the point where users come in; Ben Thompson calls them aggregators. An aggregator can also squeeze the suppliers on the same side, that is, the merchants. If users simply pick from the platform's ranking, then when one merchant leaves, users choose another one, so the platform dares to raise its commission. If users come for one particular merchant, the platform can't squeeze that merchant."
  },
+ "later": {
+  "born": 2003,
+  "status": "refined",
+  "now": "Subsidizing the side that is price-sensitive and valued by the other side, and charging the other side, is still where platform pricing starts. The side that uses several platforms at once often pays the most.",
+  "steps": [
+   {
+    "year": 2006,
+    "who": "Armstrong",
+    "text": "He compared the case where each side uses only one platform with the case where one side uses several at once. Readers mostly read one newspaper, but advertisers place ads in every paper. Then each paper holds the only door to its own readers, charges advertisers a high price, and spends the money competing for readers. Who is subsidized and who pays depends not only on who cares more about the other side but also on who uses only one platform.",
+    "src": "Armstrong 2006, RAND Journal of Economics 37(3):668–691"
+   },
+   {
+    "year": 2018,
+    "who": "The US Supreme Court",
+    "text": "The US Department of Justice and some states sued American Express, saying it barred merchants from steering customers to cards with lower fees, which raised merchant fees. In 2018 the Supreme Court ruled 5 to 4 for American Express. It held that a platform that matches card transactions has to be viewed with both sides together, and the plaintiffs had to show the whole transaction became more expensive or less frequent, so a price rise on the merchant side alone was not enough evidence. Two-sided platforms went from an economics model into US antitrust law.",
+    "src": "Ohio v. American Express Co., 585 U.S. 529 (2018)"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

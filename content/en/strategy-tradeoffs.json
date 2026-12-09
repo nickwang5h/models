@@ -14,6 +14,25 @@
   "origin": "In 1996 Michael Porter published \"What Is Strategy?\" in the *Harvard Business Review*, and put trade-offs at the heart of strategy. Different positions need different sets of practices, so a company that tries to hold both often does both badly. The comparison he used was Southwest Airlines against Continental Airlines, which tried to copy it with a low-cost service.",
   "limits": "Trade-offs are most useful in a business where what customers want is already clear and every practice is out in the open. Fast, cheap or fine each needs its own set of practices, and the conflicts between them are plain to see. When technology changes, an old conflict may disappear, so practices given up years ago should be worked out again at that point. Treating refusal as the goal also goes wrong: a stall that turns everything down can't build a reputation either."
  },
+ "later": {
+  "born": 1996,
+  "status": "refined",
+  "now": "Choosing one position and giving up the practices that clash with it is still the core of strategy. Only practices that truly conflict should be given up, and the sum has to be redone when technology changes.",
+  "steps": [
+   {
+    "year": 2000,
+    "who": "Campbell-Hunt",
+    "text": "He pooled the empirical studies that test Porter's generic strategies into a meta-analysis, which means putting many studies' results together and recalculating. Low cost and differentiation do split firms' approaches into two broad groups. But the framework's predictions about which group performs better were not supported once pooled. \"Firms that try to be both do worse\" is exactly this kind of prediction, so for now it can only be treated as a hypothesis.",
+    "src": "Campbell-Hunt 2000, Strategic Management Journal 21(2):127–154"
+   },
+   {
+    "year": 2000,
+    "who": "Rivkin",
+    "text": "He used a model to show that the more practices a strategy has, and the more tightly they depend on each other, the harder it is for a rival copying from outside to work out the best combination. A firm that copies the whole set of practices loses a lot of performance for one small mistake. This gave a mathematical reason for \"when practices depend on each other, rivals find them hard to copy\", which matches the part of Porter's argument about practices fitting together.",
+    "src": "Rivkin 2000, Management Science 46(6):824–844"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

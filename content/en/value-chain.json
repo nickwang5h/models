@@ -14,6 +14,31 @@
   "origin": "Michael Porter set out this framework in 1985 in *Competitive Advantage*, to find where a company's competitive advantage comes from. He split a company's activities into primary activities and support activities, and stressed the links between them. The value chain came from case studies and competitive analysis; there is no landmark experiment behind it.",
   "limits": "The value chain is easiest to use in businesses where what gets delivered is clear and each step's cost can be counted, such as factories, warehousing and logistics, or subscription services. In drug discovery, or a product whose makers haven't worked out what to sell yet, even what is to be delivered keeps changing. Force a process chart onto it, and the trial-and-error steps show no clear gain for the customer, so they get recorded as waste. Cutting the chart up by the org chart and asking each piece to cut its own costs also goes wrong: purchasing beats down the price and buys poor materials, and the money saved soon turns into the cost of rework on the production line."
  },
+ "later": {
+  "born": 1985,
+  "status": "refined",
+  "now": "Splitting the accounts by activity and looking at what each stage costs and adds is still a practical first step in finding an advantage. The way you split should change with the type of business, and the sum has to go outside the firm to see who ends up with the money.",
+  "steps": [
+   {
+    "year": 1998,
+    "who": "Stabell and Fjeldstad",
+    "text": "They pointed out that the value chain fits best a business that turns raw materials into a product step by step. A business like a consulting firm, which solves one problem after another for clients, is a value shop. A business like an insurer, which links many clients into a pool and spreads risk among them, is a value network. Each has its own primary activities and sources of cost. With the wrong template, you can't find which stage the advantage is in.",
+    "src": "Stabell & Fjeldstad 1998, Strategic Management Journal 19(5):413–437"
+   },
+   {
+    "year": 2005,
+    "who": "Gereffi and others",
+    "text": "Building on earlier work on global value chains, they asked who is in charge between upstream and downstream in a multinational supply network. Based on how complex the transactions are, whether they can be written as clear specifications, and how capable suppliers are, they set out five ways of governing, from a market where goods are swapped for cash, to suppliers who answer to one buyer, to doing everything in-house. For deciding what to outsource and how to manage it, there was now a classification to follow.",
+    "src": "Gereffi, Humphrey & Sturgeon 2005, Review of International Political Economy 12(1):78–104"
+   },
+   {
+    "year": 2010,
+    "who": "Dedrick and others",
+    "text": "They took apart the global supply chains of the iPod and the laptop. They found that Apple took a large share of the value the iPod created, while laptop makers got only a small share. The difference came from who held the skill and the supporting assets to put the parts together into a whole, whether the gains from innovation could be protected, and how strong the bargaining power was. The value chain doesn't only ask how much each stage adds. It also asks whose pocket the added money lands in.",
+    "src": "Dedrick, Kraemer & Linden 2010, Industrial and Corporate Change 19(1):81–116"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {
