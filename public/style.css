@@ -86,7 +86,7 @@ main:focus{outline:none}
 .mark{font-weight:600;font-size:var(--fs-17);letter-spacing:.02em;display:flex;align-items:baseline;gap:14px}
 .mark small{font-size:var(--fs-13);font-weight:400;color:var(--ink3);letter-spacing:0}
 .bar nav{margin-left:auto;display:flex;align-items:center;gap:22px;font-size:var(--fs-15);color:var(--ink2)}
-.bar nav a:hover{color:var(--ink)}
+.bar nav a:hover,.bar nav a[aria-current="page"]{color:var(--ink)}
 .bar nav .count{font-variant-numeric:tabular-nums}
 .bar nav .count b{font-weight:600;color:var(--accent)}
 .theme{width:32px;height:32px;border:0;background:none;border-radius:50%;cursor:pointer;display:grid;place-items:center;color:var(--ink2)}
@@ -612,6 +612,101 @@ h3{scroll-margin-top:24px}
 .later .steps .who{font-weight:600;color:var(--ink)}
 .later .steps .src{font-size:var(--fs-13);color:var(--ink3);line-height:1.6}
 .toc .tl{color:var(--ink3);margin-right:2px}
+
+/* ---- 模型年谱 /timeline (src/timeline.mjs, timeline.js): every card with 「后来」 as one bar on a shared year axis ---- */
+.tlp{padding-top:48px}
+.tlp h1{font-size:var(--fs-40);line-height:1.2;font-weight:600;margin:0 0 8px}
+.tlp .one{font-size:var(--fs-19);line-height:1.6;color:var(--ink2);margin:8px 0 4px;max-width:40em;text-wrap:pretty}
+.tlp .tln{font-size:var(--fs-14);line-height:1.7;color:var(--ink3);margin:0 0 24px;max-width:52em}
+.tlp .vh{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* the four colours are the tag's on a card's 「后来」: holds green, refined grey, disputed red outline, superseded solid red */
+.tlp [data-s=holds]{--s:var(--accent)}
+.tlp [data-s=refined]{--s:var(--ink2)}
+.tlp [data-s=disputed],.tlp [data-s=superseded]{--s:var(--wrong)}
+.tlp .sw{flex:none;width:18px;height:8px;border-radius:4px;background:var(--s)}
+.tlp [data-s=disputed] .sw{background:transparent;box-shadow:inset 0 0 0 1.5px var(--s)}
+.tlp .tag{font-size:var(--fs-12);font-weight:500;letter-spacing:.04em;padding:1px 8px;border-radius:999px;border:1px solid currentColor;color:var(--s);white-space:nowrap}
+.tlp [data-s=superseded] .tag{background:var(--wrong-soft);border-color:transparent}
+/* legend, and with scripts the status filter */
+.tll{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.tll li,.tll button{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 14px;border:1px solid var(--rule);border-radius:999px;background:var(--paper);font-size:var(--fs-14);line-height:1;color:var(--ink2)}
+.tll b{font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+.tll button{cursor:pointer;transition:border-color var(--dur-1),background var(--dur-1)}
+.tll button:hover{background:var(--hover)}
+.tll button[aria-pressed="true"]{border-color:var(--s);box-shadow:inset 0 0 0 1px var(--s);color:var(--ink);font-weight:600}
+.tll button:disabled{opacity:.45;cursor:default}
+.tlc{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:14px}
+.tlo{display:inline-flex;padding:2px;border:1px solid var(--rule);border-radius:999px}
+.tlo button,.tld button{min-height:32px;border:0;background:none;font-size:var(--fs-14);color:var(--ink2);cursor:pointer;white-space:nowrap}
+.tlo button{padding:0 14px;border-radius:999px}
+.tlo button:hover,.tld button:hover{color:var(--ink);background:var(--hover)}
+.tlo button[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent);font-weight:600}
+.tld{display:flex;flex-wrap:wrap;gap:2px}
+.tld button{padding:0 8px;border-radius:4px}
+.tld b{margin-left:4px;font-size:var(--fs-12);font-weight:400;color:var(--ink3);font-variant-numeric:tabular-nums}
+.tld button[aria-pressed="true"],.tld button[aria-pressed="true"]:hover{background:var(--accent);color:var(--paper);font-weight:500}
+.tld button[aria-pressed="true"] b{color:inherit}
+.tls{margin:12px 0 0;font-size:var(--fs-13);color:var(--ink3);font-variant-numeric:tabular-nums}
+.tls:empty{display:none}
+/* the chart: name, years, then the track; the axis stays on top while the rows scroll under it */
+.tlb{margin-top:20px}
+.tla,.rb{display:grid;grid-template-columns:minmax(0,200px) 96px minmax(0,1fr);column-gap:16px;align-items:center}
+.tla{position:sticky;top:0;z-index:2;height:36px;background:var(--paper);border-bottom:1px solid var(--rule)}
+.tla .nm{grid-column:1 / 3}
+.tla .trk{align-self:stretch}
+.tk{position:absolute;bottom:7px;transform:translateX(-50%);font-size:var(--fs-12);line-height:1;color:var(--ink3);white-space:nowrap;font-variant-numeric:tabular-nums}
+.tk.mj{color:var(--ink2);font-weight:500}
+.tk::after{content:"";position:absolute;left:50%;bottom:-8px;width:1px;height:5px;background:var(--ink3)}
+.tk.ed{transform:none}
+.tk.ed::after{left:0}
+.tk.en{transform:translateX(-100%)}
+.tk.en::after{left:100%}
+.tlr{list-style:none;margin:0;padding:0}
+.trk{position:relative;display:block;height:28px;
+  background:linear-gradient(var(--rule),var(--rule)) 0 50% / 100% 1px no-repeat,linear-gradient(90deg,var(--block) var(--c,0%),transparent var(--c,0%))}
+.tla .trk{background:linear-gradient(90deg,var(--block) var(--c,0%),transparent var(--c,0%))}
+.trk .bar{position:absolute;top:50%;height:8px;min-width:8px;margin-top:-4px;border-radius:4px;background:var(--s)}
+.trk .bar.dot{width:10px;min-width:0;height:10px;margin-top:-5px;border-radius:50%}
+.tr[data-s=disputed] .bar{background:var(--paper);box-shadow:inset 0 0 0 1.5px var(--s)}
+.trk i{position:absolute;top:50%;width:2px;height:16px;margin:-8px 0 0 -1px;border-radius:1px;background:var(--s);box-shadow:0 0 0 1px var(--paper)}
+.rb{width:100%;min-height:40px;margin:0;padding:4px 0;border:0;border-bottom:1px solid var(--rule);background:none;font:inherit;color:inherit;text-align:left;cursor:pointer;transition:background var(--dur-1)}
+.rb .nm{font-size:var(--fs-15);font-weight:500;line-height:1.35;color:var(--ink)}
+.rb .yr{font-size:var(--fs-13);line-height:1.35;color:var(--ink3);font-variant-numeric:tabular-nums;white-space:nowrap}
+.rb:hover,.tr.on .rb{background:var(--hover)}
+.rb:hover .nm,.tr.on .nm{color:var(--accent)}
+.rb:focus-visible{outline-offset:-2px}
+/* without scripts every row says its status and line for today; with them that waits in the detail */
+.tr p.dt{margin:6px 0 12px calc(312px + 16px);font-size:var(--fs-14);line-height:1.7;color:var(--ink2);text-wrap:pretty}
+.tr p.dt .tag{margin-right:6px}
+.tr div.dt{margin:0 0 0 calc(312px + 16px);padding:14px 18px 16px;border-left:3px solid var(--s);background:var(--block);font-size:var(--fs-15);line-height:1.7}
+.dt .dh{display:flex;align-items:baseline;gap:10px;margin:0}
+.dt .dd{font-size:var(--fs-13);color:var(--ink3)}
+.dt .nw{margin:8px 0 10px;font-size:var(--fs-16);line-height:1.75;color:var(--ink);text-wrap:pretty}
+.dt .ys{display:flex;flex-wrap:wrap;gap:4px 18px;margin:0 0 10px;padding:0;list-style:none;font-size:var(--fs-13);color:var(--ink2)}
+.dt .ys b{margin-right:6px;font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+.dt .go{display:inline-block;color:var(--accent);font-weight:600;font-size:var(--fs-14)}
+.tgh{display:flex;align-items:center;gap:10px;margin:28px 0 0;padding:0 0 8px;border-bottom:2px solid var(--ink);font-size:var(--fs-15);font-weight:600}
+.tgh[data-s]::before{content:"";width:18px;height:8px;border-radius:4px;background:var(--s)}
+.tgh[data-s=disputed]::before{background:transparent;box-shadow:inset 0 0 0 1.5px var(--s)}
+.tgh span{font-size:var(--fs-13);font-weight:400;color:var(--ink3);font-variant-numeric:tabular-nums}
+.tlp .empty .clr{border:0;background:none;padding:0;color:var(--accent);font-weight:600;cursor:pointer}
+@media (max-width:720px){
+  .tlp{padding-top:28px}
+  .tlp h1{font-size:var(--fs-32)}
+  .tlp .one{font-size:var(--fs-17)}
+  /* phones: name and years on one line, the bar under them across the whole width */
+  .tla,.rb{grid-template-columns:minmax(0,1fr) auto;column-gap:12px}
+  .tla{height:30px}
+  .tla .nm{display:none}
+  .tla .trk{grid-column:1 / -1}
+  .tk:not(.mj){display:none}
+  .rb{min-height:44px;padding:8px 0 2px}
+  .rb .trk{grid-column:1 / -1;height:20px}
+  .tr p.dt{margin:2px 0 12px}
+  .tr div.dt{margin:0 -16px;padding:14px 16px 16px}
+  .dt .go{padding:12px 0;margin:-8px 0 -12px}
+  .tll li,.tll button,.tlo button,.tld button{min-height:44px}
+}
 
 /* ---- using it ---- */
 .tools{padding-top:72px;max-width:984px}

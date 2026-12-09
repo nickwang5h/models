@@ -362,7 +362,7 @@ export function robotsTxt() {
 }
 
 export function sitemapXml(ids, disciplines) {
-  const paths = ['/', ...disciplines.map((d) => `/d/${d}`), ...ids.map((id) => `/m/${id}`)];
+  const paths = ['/', '/timeline', ...disciplines.map((d) => `/d/${d}`), ...ids.map((id) => `/m/${id}`)];
   const entry = (path, lang) => `<url><loc>${SITE}${href(lang, path)}</loc>`
     + `<xhtml:link rel="alternate" hreflang="zh" href="${SITE}${href('zh', path)}"/><xhtml:link rel="alternate" hreflang="en" href="${SITE}${href('en', path)}"/>`
     + `<xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${href('en', path)}"/></url>`;

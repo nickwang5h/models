@@ -4,6 +4,7 @@ import { cp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { cardPage, homePage, listData, notFoundPage, reviewPage, robotsTxt, sitemapXml, validate } from './src/render.mjs';
 import { subscribePage } from './src/today.mjs';
+import { timelinePage } from './src/timeline.mjs';
 import { dailyPick, utcDate } from './src/daily.mjs';
 import { checkTranslation } from './src/translation.mjs';
 import { existsSync } from 'node:fs';
@@ -49,6 +50,7 @@ await writeFile(join(DIST, 'index.html'), homePage(index, list, { today, figure 
 await writeFile(join(DIST, 'random.html'), homePage(index, list, { today, figure, random: true }));
 await writeFile(join(DIST, 'review.html'), reviewPage(total, index.disciplines, 'zh', questionCounts(cards, order)));
 await writeFile(join(DIST, 'subscribe.html'), subscribePage(total));
+await writeFile(join(DIST, 'timeline.html'), timelinePage(index, cards));
 await writeFile(join(DIST, '404.html'), notFoundPage(total));
 await writeFile(join(DIST, 'robots.txt'), robotsTxt());
 await writeFile(join(DIST, 'ids.json'), JSON.stringify(order));
@@ -104,6 +106,7 @@ if (existsSync(join(EN, 'index.json'))) {
   await writeFile(join(OUT, 'index.html'), homePage(enIndex, enList, { today, figure: enFigure, lang: 'en' }));
   await writeFile(join(OUT, 'random.html'), homePage(enIndex, enList, { today, figure: enFigure, random: true, lang: 'en' }));
   await writeFile(join(OUT, 'review.html'), reviewPage(total, enIndex.disciplines, 'en', questionCounts(en, order)));
+  await writeFile(join(OUT, 'timeline.html'), timelinePage(enIndex, en, { lang: 'en' }));
   await writeFile(join(OUT, 'qn.json'), JSON.stringify(questionCounts(en, order)));
   await writeQuestions(OUT, en, order);
   await writeFile(join(OUT, 'questions.json'), JSON.stringify(Object.fromEntries(order.map((id) => [id, { name: en[id].name, en: en[id].en, discipline: en[id].discipline, one_line: en[id].one_line, questions: en[id].use.questions }]))));
