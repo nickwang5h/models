@@ -22,7 +22,7 @@
    {
     "year": 1993,
     "who": "Berrou and others",
-    "text": "Shannon proved only that at every signal-to-noise ratio there is an upper limit on transmission speed. He did not say how to come close to it. Berrou and others proposed Turbo codes, in which two decoders pass their judgments back and forth, and for the first time a practical code came close to that limit. It was later built into 3G and 4G phone standards, and the limit went from a line on paper to a target engineers could reach.",
+    "text": "Shannon proved only that at every signal-to-noise ratio there is an upper limit on the rate at which data can be sent reliably. He did not say how to come close to it. Berrou and others proposed Turbo codes, in which two decoders pass their judgments back and forth, and for the first time a practical code came close to that limit. It was later built into 3G and 4G phone standards, and the limit went from a line on paper to a target engineers could reach.",
     "src": "Berrou, Glavieux & Thitimajshima 1993, Proceedings of ICC '93 2:1064–1070"
    },
    {
