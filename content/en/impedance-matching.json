@@ -22,7 +22,7 @@
    {
     "year": 1950,
     "who": "Bode and Fano",
-    "text": "Bode worked out a result in 1945, and Fano extended it in 1950. When the load itself stores energy, no match can avoid reflection over a wide range of frequencies. A wide band and little bounce-back can only be traded off. If you want the reflected energy cut from one tenth to one hundredth, the band you can cover shrinks to at most half. The crystal in an ultrasound probe and the tiny antenna in a phone both store energy, and no number of layers, however fine, gets past this limit. The idea that more layers always get closer to passing everything through holds only for loads that do not store energy.",
+    "text": "Bode worked out a result in 1945, and Fano extended it in 1950. When the load itself stores energy, no match can avoid reflection over a wide range of frequencies. A wide band and little bounce-back can only be traded off. If you want the reflected energy cut from one tenth to one hundredth, the band you can cover shrinks to at most half. No number of layers, however fine, gets past this limit. The idea that more layers always get closer to passing everything through holds only for loads that do not store energy.",
     "src": "Bode 1945, Network Analysis and Feedback Amplifier Design (Van Nostrand); Fano 1950, Journal of the Franklin Institute 249(1):57–83; 249(2):139–154"
    }
   ]

@@ -40,7 +40,7 @@
    {
     "year": 2020,
     "who": "Britton and others",
-    "text": "They added differences in age and in how socially active people are into the model. With R0 at 2.5, the method on the card says immunity must reach 60%, but immunity gained by infection of about 43% may be enough, because people with many contacts are infected first and so become immune first. The authors made clear that 43% only shows how big the difference can be and is not an estimate. Vaccinating people evenly still takes 60%.",
+    "text": "They added differences in age and in how socially active people are into the model. With R0 at 2.5, assuming everyone mixes evenly, immunity must reach 60%, but immunity gained by infection of about 43% may be enough, because people with many contacts are infected first and so become immune first. The authors made clear that 43% only shows how big the difference can be and is not an estimate. Vaccinating people evenly still takes 60%.",
     "src": "Britton, Ball & Trapman 2020, Science 369(6505):846–849"
    }
   ]

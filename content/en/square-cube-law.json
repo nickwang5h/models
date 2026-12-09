@@ -89,7 +89,7 @@
    },
    {
     "id": "bottlenecks",
-    "sees": "A cold store is made five times as long on each side: its storage space is a hundred and twenty-five times as big, but its walls and doors only twenty-five times. Goods have to go in and out through the doors. Should you hire more porters, or first see which path is narrowest? Bottlenecks look at which link is narrowest right now, and if you only add forklifts, the goods pile up at the doors. The square-cube law reminds you that the paths for goods in and out grow with area while the goods to be stored grow with volume, so you can work out before you start which will run out of room first, and leave space for it ahead of time."
+    "sees": "A cold store is made five times as long on each side: its storage space is a hundred and twenty-five times as big, but its walls and doors only twenty-five times. Goods have to go in and out through the doors. Should you hire more porters, or first see which path is narrowest? Bottlenecks look at which link is narrowest right now: if you only hire more porters, the goods pile up at the doors. The square-cube law reminds you that the paths for goods in and out grow with area while the goods to be stored grow with volume, so you can work out before you start which will run out of room first, and leave space for it ahead of time."
    }
   ],
   "questions": [
