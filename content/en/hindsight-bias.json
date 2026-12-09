@@ -14,6 +14,37 @@
   "origin": "In 1975 Fischhoff published a classic study. He had several groups read the same historical account of the war between Britain and the Gurkhas, then told each of some groups a different outcome. Whichever outcome people were told, they rated it as more foreseeable, yet they believed knowing the outcome had hardly affected their judgment.",
   "limits": "Hindsight bias leads you astray most easily in two situations: judging whether something could have been foreseen at the time, and recalling how sure you yourself were. Warnings that someone clearly raised at the time don't count. Those were evidence already on the table, and if they were ignored, you should ask why. If you count everything that \"looks obvious in hindsight\" as bias, the people who really did fail in their duty can get off with \"who could have known?\""
  },
+ "later": {
+  "born": 1975,
+  "status": "refined",
+  "now": "Once you know how it ended, you feel you knew it all along, from toddlers to the elderly. Warnings alone don't suppress it. Giving one or two reasons the other outcome could have happened eases it, and forcing many reasons makes it worse.",
+  "steps": [
+   {
+    "year": 1977,
+    "who": "Slovic and Fischhoff",
+    "text": "Fischhoff first found that telling people about this bias and asking them to be careful left the feeling of having known it all along unchanged. The same year, he and Slovic showed people the results of scientific experiments and then asked them to write down why a different result might also have happened, and the feeling weakened clearly. What corrects it is giving reasons for the outcome that did not happen, and a reminder does not.",
+    "src": "Fischhoff 1977, Journal of Experimental Psychology: Human Perception and Performance 3(2):349–358; Slovic & Fischhoff 1977, Journal of Experimental Psychology: Human Perception and Performance 3(4):544–551"
+   },
+   {
+    "year": 2002,
+    "who": "Sanna and others",
+    "text": "They had people list reasons for the outcome that did not happen. People who listed 2 reasons showed no measurable hindsight bias, while people who listed 10 showed more of it. Listing 10 was hard work, and people judged from that difficulty that the outcome had not had many other possibilities. Giving reasons for the other outcomes has to feel easy, and forcing it backfires.",
+    "src": "Sanna, Schwarz & Stocker 2002, Journal of Experimental Psychology: Learning, Memory, and Cognition 28(3):497–502"
+   },
+   {
+    "year": 2008,
+    "who": "Blank and others",
+    "text": "They split hindsight bias into three parts, misremembering how sure you were at first, feeling you should have known, and feeling the outcome was bound to happen. In three election studies, the first two differed in size, sometimes went in opposite directions, were almost unrelated to each other, and were affected differently by other factors. Even after the memory is corrected, the feeling that the outcome was obvious can remain, so the three have to be checked separately.",
+    "src": "Blank, Nestler, von Collani & Fischer 2008, Cognition 106(3):1408–1440"
+   },
+   {
+    "year": 2011,
+    "who": "Bernstein and others",
+    "text": "They tested 194 people aged 3 to 95. Every age group showed hindsight bias, and it was strongest in preschool children and the elderly. The problem comes from different places. Children simply take the correct answer as the answer they gave at first. The elderly forget their first answer and remember it as a number close to the correct one.",
+    "src": "Bernstein, Erdfelder, Meltzoff, Peria & Loftus 2011, Journal of Experimental Psychology: Learning, Memory, and Cognition 37(2):378–391"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

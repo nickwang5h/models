@@ -14,6 +14,31 @@
   "origin": "Resonance was worked out bit by bit in mechanics and acoustics; there's no single inventor. Lord Rayleigh's The Theory of Sound, published in 1877–1878, set out free vibration and forced vibration systematically; resonance is the case where the beat of the outside force matches the object's own beat. In 1938, Rabi and his colleagues used molecular beams to measure the magnetic resonance of atomic nuclei, and the MRI scans in hospitals grew out of this line of work.",
   "limits": "Resonance only makes sense for systems with a fixed beat of their own, like bridges, strings, buildings and circuits. If a big swing shakes bolts loose or bends the structure out of shape, the beat itself changes, and the pushing that used to line up falls out of step. Calling it resonance when a stock price rises and everyone is optimistic is a mistake: it can't say what beat the price has of its own, or who is pushing it on that beat."
  },
+ "later": {
+  "born": 1877,
+  "status": "refined",
+  "now": "When the beat of an outside force matches an object's own beat, the swings grow bigger with each push, and that still holds. A bridge is more at risk when its sway in turn draws a bigger push. That has to be held down with damping, and getting out of step is not enough.",
+  "steps": [
+   {
+    "year": 1991,
+    "who": "Billah and Scanlan",
+    "text": "In 1940 the Tacoma Narrows Bridge in the United States twisted apart in a high wind. For years physics textbooks used it as an example of resonance, saying the beat of the wind matched the beat of the bridge. The two authors pointed out that the deck twisted 12 times a minute, which matched neither the beat of the vortices shed by the wind nor the bridge's own natural beat. Each twist of the deck changes how the wind pushes on it. Above a wind speed of about 56 kilometers per hour, every twist draws a little more energy out of a steady wind. This is called flutter.",
+    "src": "Billah & Scanlan 1991, American Journal of Physics 59(2):118–124"
+   },
+   {
+    "year": 2001,
+    "who": "Dallard and others",
+    "text": "The Millennium Bridge in London swayed from side to side on the day it opened in 2000. Engineers at its designer, Arup, then tested it with up to 275 people walking on it. The sideways push from people's feet grows as the bridge sways. Once the crowd passes a critical number, the energy pushed in is greater than the bridge's own damping can burn off, and the sway keeps growing. The fix did not change the bridge's beat. They fitted dampers and raised the damping from under 1% to over 20%, so even a crowd of two people per square meter could not set it swaying.",
+    "src": "Dallard et al. 2001, The Structural Engineer 79(22):17–33"
+   },
+   {
+    "year": 2009,
+    "who": "Macdonald",
+    "text": "In 2005 Strogatz and others explained the Millennium Bridge's sway as the crowd gradually falling into the same step. Macdonald used a model of how people keep their balance and found that walkers do not change how often they step. They only adjust where they place their feet, as they usually do. On average this acts like negative damping that feeds energy into the bridge, and the more people there are, the more it feeds. Field measurements on some bridges also showed no sign of the crowd stepping in time when the sway began. What has to be worked out is how much energy the crowd puts into the bridge in total.",
+    "src": "Macdonald 2009, Proceedings of the Royal Society A 465(2104):1055–1073"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

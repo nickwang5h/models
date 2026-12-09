@@ -13,6 +13,37 @@
   "origin": "菲施霍夫 1975 年发表了经典研究：让几组人读同一段英国与廓尔喀战争的史料，再告诉其中几组各一个不同的结局。被告知哪个结局，人就把它评得更容易预见，却以为知道结局没怎么影响自己的判断。",
   "limits": "判断「这事当初能不能料到」，回忆自己当初有几成把握，这两种时候最容易被后见之明带偏。当时就有人明确提出过的预警不在其内：那是当时已经摆在桌上的证据，被忽略了就该追问。把一切「事后看明显」都算成偏差，真正失责的人也能拿一句「谁料得到」开脱。"
  },
+ "later": {
+  "born": 1975,
+  "status": "refined",
+  "now": "知道结局就觉得早料到，从幼儿到老人都有。光提醒压不住，替没发生的结局想一两条理由能减轻，硬凑很多条反而更重。",
+  "steps": [
+   {
+    "year": 1977,
+    "who": "斯洛维克、菲施霍夫",
+    "text": "菲施霍夫先发现，告诉人有这种偏差、叫他们用心，早知道的感觉照旧。同年他和斯洛维克让人看科学实验的结果，再要人写出另一种结果为什么也可能出现，这种感觉明显减弱。纠正它靠的是替没发生的结局讲出道理，不是提醒。",
+    "src": "Fischhoff 1977, Journal of Experimental Psychology: Human Perception and Performance 3(2):349–358; Slovic & Fischhoff 1977, Journal of Experimental Psychology: Human Perception and Performance 3(4):544–551"
+   },
+   {
+    "year": 2002,
+    "who": "桑纳等",
+    "text": "他们让人替没发生的结局列理由，只列 2 条的人测不出后见之明，列 10 条的人反而更重。列 10 条很费劲，人就从这份费劲推断，结局本来没有多少别的可能。替别的结局讲道理要列得轻松，硬凑会适得其反。",
+    "src": "Sanna, Schwarz & Stocker 2002, Journal of Experimental Psychology: Learning, Memory, and Cognition 28(3):497–502"
+   },
+   {
+    "year": 2008,
+    "who": "布兰克等",
+    "text": "他们把后见之明拆成三样，记错当初的把握、觉得自己本该料到、觉得结局本来注定。在三项选举研究里，前两样的大小不同，有时方向相反，彼此几乎不相关，受别的因素影响也不一样。纠正了记忆，结局明摆着的感觉照样可能留着，三样要分开查。",
+    "src": "Blank, Nestler, von Collani & Fischer 2008, Cognition 106(3):1408–1440"
+   },
+   {
+    "year": 2011,
+    "who": "伯恩斯坦等",
+    "text": "他们测了 194 个 3 到 95 岁的人，各年龄组都有后见之明，学龄前儿童和老人最重。毛病出在不同地方，孩子是直接把正确答案当成自己当初的答案，老人是忘了当初的答案，记成一个靠近正确答案的数。",
+    "src": "Bernstein, Erdfelder, Meltzoff, Peria & Loftus 2011, Journal of Experimental Psychology: Learning, Memory, and Cognition 37(2):378–391"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

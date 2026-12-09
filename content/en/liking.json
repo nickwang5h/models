@@ -14,6 +14,31 @@
   "origin": "In 1920 Edward Thorndike published \"A Constant Error in Psychological Ratings.\" He found that when army officers rated their subordinates on different qualities, the scores tended to be all high or all low together, carried along by the officer's overall impression of the person. He called this the halo. In 1977, Nisbett and Wilson's experiment with the teacher videotapes showed that liking can change specific judgments without the people making them noticing.",
   "limits": "When you're making friends, choosing a partner, or finding someone to keep your parents company and chat with them, liking is itself the thing you want, so liking someone counts as evidence. If a supplier has delivered on time for three straight years, calling them reliable isn't a halo either; that is the evidence talking. The trouble comes when liking vouches for someone where there is no evidence. Overcorrecting is just as wrong: marking people down for being likable still lets liking stand in for evidence."
  },
+ "later": {
+  "born": 1920,
+  "status": "refined",
+  "now": "A good impression lifts all of a person's ratings together, and the halo from looks shows up across cultures. High scores that move together are not always a bias, so judge each trait by its own evidence.",
+  "steps": [
+   {
+    "year": 1993,
+    "who": "Murphy and others",
+    "text": "After reviewing earlier research, they concluded that the old view, which treats high scores across the board as always the rater's mistake, mostly does not hold. The people being rated may well be good on many qualities at once. The commonly used halo measures cannot separate a real correlation from a false one created by liking, so scores that are too uniform are not evidence of bias.",
+    "src": "Murphy, Jako & Anhalt 1993, Journal of Applied Psychology 78(2):218–225"
+   },
+   {
+    "year": 2000,
+    "who": "Langlois and others",
+    "text": "They ran 11 meta-analyses. Good-looking children and adults were rated better and treated better, and this was also true when the raters knew them. Good-looking people also did show more positive behavior and traits, so there is a bit of truth in the halo of looks.",
+    "src": "Langlois, Kalakanis, Rubenstein, Larson, Hallam & Smoot 2000, Psychological Bulletin 126(3):390–423"
+   },
+   {
+    "year": 2023,
+    "who": "Batres and Shiramizu",
+    "text": "They used face ratings collected through the Psychological Science Accelerator in 45 countries and 11 regions, to see whether good-looking people are also rated higher on other qualities. In all 11 regions, the better looking a man's or woman's face, the higher it was rated on confidence, emotional stability, intelligence, responsibility, sociability and trustworthiness. The halo of looks is not the habit of one culture.",
+    "src": "Batres & Shiramizu 2023, Current Psychology 42(29):25515–25519"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

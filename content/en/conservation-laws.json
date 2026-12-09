@@ -14,6 +14,31 @@
   "origin": "Lavoisier set out the conservation of mass systematically in his 1789 *Elementary Treatise on Chemistry*. In the 1840s Mayer, Joule and Helmholtz each arrived at the conservation of energy on their own, and Joule's paddle-wheel experiment was published in 1850. In 1918 Noether proved that every continuous symmetry corresponds to a conserved quantity.",
   "limits": "For energy, mass, charge and momentum, as long as you bring everything coming in and going out inside the line, the books match entry by entry, which makes them the most reliable things to check your sums with. Conservation laws deal only with totals, not with speed: knowing that the heat from hot tea went into the air still doesn't tell you how many minutes it takes to go cold. Applying them to things that have no fixed amount is a mistake, for example deciding that a company's profits or a class's knowledge are also fixed totals, so that if you get more I must get less. In nuclear reactions mass can turn into energy, so the two have to be counted together."
  },
+ "later": {
+  "born": 1789,
+  "status": "holds",
+  "now": "Energy, momentum and charge still get checked as books that must balance, as long as you count everything that crosses the boundary. Mass has to be counted together with energy, and a conservation law with no symmetry behind it can't be treated as ironclad.",
+  "steps": [
+   {
+    "year": 1905,
+    "who": "Einstein",
+    "text": "He showed that when an object gives off energy, its mass drops, and the lost mass times the speed of light squared is exactly the energy released. Burning one kilogram of coal gives off heat that matches only about 0.3 micrograms of mass, far too little for Lavoisier's balance to detect. In uranium fission, about one part in a thousand of the mass turns into energy. From then on, conservation of mass no longer stood alone. It was folded into conservation of energy.",
+    "src": "Einstein 1905, Annalen der Physik 18:639–641"
+   },
+   {
+    "year": 1918,
+    "who": "Noether",
+    "text": "Her theorem ties each conservation law to a symmetry in the laws of physics. If the laws are the same today as tomorrow, energy is conserved. If they are the same here as there, momentum is conserved. Conservation stopped being a rule piled up from experiments and became a result that follows from symmetry, and the theorem also marks where it applies. Where the symmetry is missing, conservation has no basis. That is why it is unclear whether an expanding universe as a whole keeps a single energy ledger.",
+    "src": "Noether 1918, Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Math.-Phys. Klasse 1918:235–257"
+   },
+   {
+    "year": 1957,
+    "who": "Wu and others",
+    "text": "Wu and her team cooled cobalt-60 to near absolute zero and lined up the spins of its nuclei. They were testing a question Tsung-Dao Lee and Chen-Ning Yang raised in 1956, whether the world looks the same in a mirror. More of the electrons from the decay flew opposite to the spin, so the mirror image of the process was not the same as the real one. Parity is not conserved in the weak interaction. The result warned physicists not to assume a conservation law holds. The ones to trust are those backed by a definite symmetry, and energy, momentum and charge are among them.",
+    "src": "Wu, Ambler, Hayward, Hoppes & Hudson 1957, Physical Review 105(4):1413–1415"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

@@ -14,6 +14,31 @@
   "origin": "Peter Wason published his number-rule experiment in 1960. He gave participants \"2, 4, 6,\" asked them to guess the rule, and let them choose their own numbers for the experimenter to say whether they fit. Many people tried only numbers that fit their own guess and found out very late that the real rule was any three numbers going up.",
   "limits": "Confirmation bias shows up most easily when your judgment has already taken shape and you choose the evidence yourself, as when you research something, interview someone or track down a fault. When your judgment only leans a little, or someone else gathers the full set of evidence, it does less. Looking for evidence in favor is not wrong in itself; the mistake is looking only on that side. The other way around, using \"let's look for more evidence against it\" as a reason never to reach a conclusion is also a misuse."
  },
+ "later": {
+  "born": 1960,
+  "status": "refined",
+  "now": "People do prefer evidence that fits what they want to believe, but testing only the cases that should pass is often a good default. To guard against bias, make a point of thinking how the conclusion could be wrong, since reminding yourself to be fair does not help.",
+  "steps": [
+   {
+    "year": 1984,
+    "who": "Lord and others",
+    "text": "They had people judge new studies on social issues, or find out what a stranger was like. Asking people to imagine how they would see things if the results were the opposite cut down biased readings more than urging them to be fair and objective. It also cut down questions that only fit their first impression. Correcting bias went from a reminder about attitude to giving people a specific action.",
+    "src": "Lord, Lepper & Preston 1984, Journal of Personality and Social Psychology 47(6):1231–1243"
+   },
+   {
+    "year": 1987,
+    "who": "Klayman and Ha",
+    "text": "They pointed out that in Wason's experiment, people testing only cases that should pass were using a default called positive testing, and were not necessarily trying to prove themselves right. When what you are looking for is rare, such as a rare disease in a crowd, checking where you think it is makes it easier to run into a counterexample. This approach fails only when your guess is narrower than the true rule, as 2, 4, 6 was.",
+    "src": "Klayman & Ha 1987, Psychological Review 94(2):211–228"
+   },
+   {
+    "year": 2009,
+    "who": "Hart and others",
+    "text": "They pooled experiments in which people chose between material that supported their view and material that went against it. People did choose the supporting material more often, to a moderate degree. The preference was weaker when their view had just been affirmed, when they did not care much about the matter, or when they felt very sure. When the opposing material was useful for the task at hand, people were more willing to read it. How strong the preference is follows how much people need to protect their view.",
+    "src": "Hart, Albarracín, Eagly, Brechan, Lindberg & Merrill 2009, Psychological Bulletin 135(4):555–588"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

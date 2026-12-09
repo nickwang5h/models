@@ -14,6 +14,31 @@
   "origin": "In the mid-19th century, the German railway engineer August Wöhler ran systematic tests with repeated loading to find out why railway axles broke. His test data were set out in tables, and later people drew them as a stress–life curve: for the same material, the bigger the swing in stress each cycle, the fewer cycles it can go through before breaking. This became the basis of later fatigue design.",
   "limits": "It covers metal parts that are loaded over and over, like axles, wings and the welds in bridges. In the first half of its life a crack grows slowly and can't be seen, so inspection records are more reliable than how long something has been in use without trouble. Some steels have a fatigue limit under specified conditions: if the swing in stress stays below it, they can go through cycles for a very long time; with corrosion or a notch, that line no longer holds. Treating human tiredness as a crack is also a mistake: what a night's sleep restores doesn't build up."
  },
+ "later": {
+  "born": 1870,
+  "status": "refined",
+  "now": "Repeated loading builds up damage, and the longer a crack gets, the faster it grows, and that has not changed. Today inspection intervals are set by how fast a crack grows, and the fatigue limit is no longer treated as a guarantee that a part never breaks.",
+  "steps": [
+   {
+    "year": 1945,
+    "who": "Miner",
+    "text": "The forces a part actually sees are sometimes big and sometimes small, while Wohler's curve only says how many cycles a part can take at one constant force. Miner turned Palmgren's 1924 idea into a design method. If a part spends some fraction of its life at one load level, count that fraction as damage, and when the damage from all the levels adds up to 100%, the part breaks. It is simple and easy to use, and it became the usual way to handle loads that vary. But it ignores the order of big and small loads, and small loads followed by big ones sometimes do more harm than the sum predicts.",
+    "src": "Miner 1945, Journal of Applied Mechanics 12(3):A159–A164"
+   },
+   {
+    "year": 1963,
+    "who": "Paris and Erdogan",
+    "text": "In 1961 Paris proposed that how much a crack grows in each cycle depends on how much the stress at its tip swings. In 1963 he and Erdogan fitted a power law to a large amount of test data. The power in that law has to be measured for each material. For metals it is usually between 2 and 4, and for high-strength steel it can be as high as 10. If you know how many cycles it takes a crack to grow from the smallest length inspection can find to a dangerous length, you can work backward to how often to inspect. From then on, structures could be managed by inspection intervals.",
+    "src": "Paris & Erdogan 1963, Journal of Basic Engineering 85(4):528–533"
+   },
+   {
+    "year": 1999,
+    "who": "Bathias",
+    "text": "The traditional fatigue limit was set in tests of about ten million cycles, and few people tested beyond that. Bathias used a piezoelectric fatigue machine that vibrates 20,000 times a second, so it can reach ten billion cycles in under a week, and he tested several aerospace alloys. The title of his paper is his conclusion. Metals have no infinite fatigue life, and a fatigue limit set at ten million cycles does not stop fractures later on.",
+    "src": "Bathias 1999, Fatigue & Fracture of Engineering Materials & Structures 22(7):559–565"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

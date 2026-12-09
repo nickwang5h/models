@@ -14,6 +14,19 @@
   "origin": "Impedance matching came out of circuits, transmission lines and acoustic engineering, and has no single inventor. Oliver Heaviside introduced the word \"impedance\" in 1886. Transmission-line theory in the late nineteenth century explained why a signal is reflected back when the impedance at the end of a line doesn't match.",
   "limits": "The model holds when you need to get a wave or signal across a boundary: sound into the body, a signal into a cable, light into a lens. If the goal is to pass on a voltage instead, you shouldn't match. The receiving end's impedance needs to be much higher than the source's, so that most of the voltage falls across the receiving end; if the two are equal, the voltage gets split in half. The layer in between is designed for one particular frequency, and when the frequency changes, so does how well it works. Carried over to a handoff between two teams, the model only covers whether format and pace fit together. If the other side doesn't want to take the work, no amount of smoothing the interface will help."
  },
+ "later": {
+  "born": 1886,
+  "status": "refined",
+  "now": "The further apart two impedances are, the more bounces back, and adding transition layers gets the energy across. Ultrasound and radio-frequency designs still do this. When the load stores energy, a wider band is harder to match, and no number of layers gets past a limit.",
+  "steps": [
+   {
+    "year": 1950,
+    "who": "Bode and Fano",
+    "text": "Bode worked out a result in 1945, and Fano extended it in 1950. When the load itself stores energy, no match can avoid reflection over a wide range of frequencies. A wide band and little bounce-back can only be traded off. If you want the reflected energy cut from one tenth to one hundredth, the band you can cover shrinks to at most half. The crystal in an ultrasound probe and the tiny antenna in a phone both store energy, and no number of layers, however fine, gets past this limit. The idea that more layers always get closer to passing everything through holds only for loads that do not store energy.",
+    "src": "Bode 1945, Network Analysis and Feedback Amplifier Design (Van Nostrand); Fano 1950, Journal of the Franklin Institute 249(1):57–83; 249(2):139–154"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

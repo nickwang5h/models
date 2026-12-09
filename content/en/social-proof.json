@@ -14,6 +14,37 @@
   "origin": "In 1935 Muzafer Sherif had people in a dark room estimate how far a point of light moved. When several people estimated together, their numbers gradually drew closer. In 1984 Robert Cialdini's book *Influence* listed social proof as one of the principles that shape our choices.",
   "limits": "When you have no information of your own and the people ahead have each tried it for themselves, following them saves effort and is reliable. If you already have direct evidence, or the consequences fall on you alone and not on the people following the crowd, trust the evidence, not the numbers. The numbers can also be faked: paid reviews and coordinated sharing blow up one voice into many. And the reverse: when a group goes wrong together, you can't work backward to conclude that someone must have silenced dissent. Too little information can just as easily lead a whole room astray together."
  },
+ "later": {
+  "born": 1935,
+  "status": "refined",
+  "now": "What others choose is a useful clue, and what to count is how many of them actually know it firsthand. It goes wrong most easily when everyone is watching everyone and the numbers can be faked. Nudges built on it have had smaller effects in practice than in the papers.",
+  "steps": [
+   {
+    "year": 1992,
+    "who": "Bikhchandani and others",
+    "text": "They used a model to show that when each person has a little private information and can see what earlier people chose, once the first two people choose the same thing, it is rational for everyone after them to follow. So a long line may rest on the judgment of just two people, and it is fragile. One piece of new public information can tip the whole line the other way. Following the crowd need not be explained by a herd instinct. It can arise even when everyone is calculating carefully.",
+    "src": "Bikhchandani, Hirshleifer & Welch 1992, Journal of Political Economy 100(5):992–1026"
+   },
+   {
+    "year": 2006,
+    "who": "Salganik and others",
+    "text": "They built an online music market in which 14,341 people downloaded songs they had not heard. Some groups could see how many times each song had been downloaded, and some could not. In the groups that could see, hits got hotter and flops got colder, and the same song's rank differed more from group to group. The best songs rarely finished last, and the worst rarely finished first. Download counts reflect quality, and also the luck of which song got clicked first.",
+    "src": "Salganik, Dodds & Watts 2006, Science 311(5762):854–856"
+   },
+   {
+    "year": 2011,
+    "who": "Fischer and others",
+    "text": "They pooled bystander studies from the 1960s to 2010, covering over 7,700 people. Having others around does make people less likely to help, but the effect is not large. The drag is weaker when the situation is clearly dangerous, and also when the others are people as uninformed as you, not companions placed by the researchers to act as if nothing were wrong. In Latane and Darley's smoke-filled room, the group in which only 10% went out to report it had exactly that kind of companion sitting beside them.",
+    "src": "Fischer et al. 2011, Psychological Bulletin 137(4):517–537"
+   },
+   {
+    "year": 2022,
+    "who": "Maier and others",
+    "text": "In 2022 Mertens and others pooled nudge studies. Social reference, which tells people what others do, had 49 effects, and the average was medium. After Maier and others corrected for the bias toward publishing studies that found an effect, the average effect of the whole category that social reference belongs to, giving information, dropped to zero. Effects in the field are small but real. Allcott analyzed randomized trials by the company Opower, covering about 600,000 households including controls. Households sent a report comparing their electricity use with their neighbors' cut their use by 2% on average.",
+    "src": "Mertens, Herberz, Hahnel & Brosch 2022, PNAS 119(1):e2107346118; Maier, Bartoš, Stanley, Shanks, Harris & Wagenmakers 2022, PNAS 119(31):e2200300119; Allcott 2011, Journal of Public Economics 95(9–10):1082–1095"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

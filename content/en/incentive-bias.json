@@ -14,6 +14,31 @@
   "origin": "In his 1995 talk at Harvard, \"The Psychology of Human Misjudgment,\" Charlie Munger listed bias caused by incentives as an item of its own, and the name \"incentive-caused bias\" caught on because of him. Research in psychology on \"motivated reasoning\" goes back further; in 1990 Ziva Kunda wrote a review of it. The opening experiment is a classic piece of evidence in this line of research, not where it was first discovered.",
   "limits": "The pull of self-interest is strongest when a commissioned adviser, or a manager scoring their own project, reads through a pile of estimates and descriptions. On the other hand, throwing out everything someone says as soon as you hear they earn a commission is a different mistake, because the recommendations they get right go out with the rest. What to do is find someone else with no stake and have them check the specs and estimates again."
  },
+ "later": {
+  "born": 1995,
+  "status": "refined",
+  "now": "A stake in the outcome makes people sincerely lean toward conclusions that favor them, and neither warning them about bias nor disclosing the interest fixes it. Hand the judgment to someone with no stake. Writing down your own side's weaknesses first has been tried in only one experiment.",
+  "steps": [
+   {
+    "year": 1997,
+    "who": "Babcock and others",
+    "text": "They used the plaintiff and defendant negotiation experiment about estimating damages, and had half of the pairs write down the weaknesses of their own side before negotiating. The gap between the two sides' estimates of the judge's award shrank from about 22,000 dollars to about 4,700 dollars, and pairs that could not settle within 30 minutes fell from 35% to 4%. In an earlier experiment reported the same year by Babcock and Loewenstein, when the participants were told about this bias, they only thought the other side would be biased, and neither the bias nor the share of settlements changed.",
+    "src": "Babcock, Loewenstein & Issacharoff 1997, Law & Social Inquiry 22(4):913–925; Babcock & Loewenstein 1997, Journal of Economic Perspectives 11(1):109–126"
+   },
+   {
+    "year": 2005,
+    "who": "Cain and others",
+    "text": "In their experiment, the party who received a benefit gave advice to the other party. Once the conflict of interest was disclosed, the advisers felt they had done their duty by speaking up, and their advice became even more biased. The listeners knew about it but did not discount the advice enough. Disclosure was meant to warn the listener, yet it sometimes leaves them worse off.",
+    "src": "Cain, Loewenstein & Moore 2005, Journal of Legal Studies 34(1):1–25"
+   },
+   {
+    "year": 2013,
+    "who": "Sah and others",
+    "text": "In 6 experiments they found that once a conflict of interest was disclosed, listeners trusted the advice less but found it harder to turn down, because turning it down felt like blocking the adviser's income. The pressure was smaller when a third party made the disclosure, when the two sides did not state it face to face, when the listener was given a chance to change their mind, or when they could make the decision in private.",
+    "src": "Sah, Loewenstein & Cain 2013, Journal of Personality and Social Psychology 104(2):289–304"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {
