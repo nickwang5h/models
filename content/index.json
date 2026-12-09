@@ -496,7 +496,7 @@
    "en": "Central Limit Theorem",
    "discipline": "math",
    "one_line": "很多独立的小因素加在一起，结果往往接近一条钟形曲线。",
-   "rank": 40,
+   "rank": 41,
    "tier": "core",
    "year": "1877",
    "story": "1877 年 2 月 9 日高尔顿在伦敦皇家研究院讲《遗传的典型规律》，演示钉板（quincunx）：小弹丸穿过钉阵，在底部格子里堆成钟形"
@@ -507,7 +507,7 @@
    "en": "Decision Trees",
    "discipline": "thinking",
    "one_line": "把每个选择和可能的结果画成树，从结局往回算，就知道现在该走哪条。",
-   "rank": 41,
+   "rank": 42,
    "tier": "core",
    "year": "1987",
    "story": "1987 年 4 月德士古提出以 20 亿美元了结 105.3 亿美元判决，潘佐尔董事长利德基拒绝；年底以 30 亿美元和解（Clemen 教材第 4 章例题）"
@@ -518,7 +518,7 @@
    "en": "Explore vs Exploit",
    "discipline": "computing",
    "one_line": "去熟悉的老店，还是试试新开的？往后机会越多，越值得多试新的。",
-   "rank": 42,
+   "rank": 43,
    "tier": "core",
    "year": "2007",
    "story": "2007 年 1 月 Netflix 在经营 DVD 邮寄的同时推出不另收费的“即时观看”"
@@ -529,7 +529,7 @@
    "en": "Liking and the Halo Effect",
    "discipline": "psychology",
    "one_line": "喜欢一个人，就会觉得他别的方面也不错。",
-   "rank": 43,
+   "rank": 44,
    "tier": "core",
    "year": "1977",
    "story": "1977 年尼斯贝特与威尔逊的晕轮效应实验：热情版教师的口音外貌也被评得更好"
@@ -540,7 +540,7 @@
    "en": "Falsifiability",
    "discipline": "thinking",
    "one_line": "说不出什么情况算你错，这个说法就没法检验。",
-   "rank": 44,
+   "rank": 46,
    "tier": "adv",
    "year": "1919",
    "story": "1919 年 5 月 29 日爱丁顿在普林西比岛观测日食，11 月公布星光偏折更接近爱因斯坦预言的约两倍于牛顿值"
@@ -551,7 +551,7 @@
    "en": "The Map Is Not the Territory",
    "discipline": "thinking",
    "one_line": "地图、指标和报表都省掉了细节，出事的偏偏常是被省掉的那一处。",
-   "rank": 45,
+   "rank": 47,
    "tier": "adv",
    "year": "1933",
    "story": "1933 年哈里·贝克的伦敦地铁示意图，牺牲地理比例换取易读"
@@ -562,7 +562,7 @@
    "en": "Margin of Safety",
    "discipline": "investing",
    "one_line": "留出一段余地，就算算错了，也不至于翻船。",
-   "rank": 46,
+   "rank": 48,
    "tier": "core",
    "year": "1973",
    "story": "1973 年巴菲特以约四分之一的估值买入华盛顿邮报公司股票，1974 年仍续跌"
@@ -573,7 +573,7 @@
    "en": "Hindsight Bias",
    "discipline": "psychology",
    "one_line": "知道结果以后，人总觉得自己早就料到了。",
-   "rank": 47,
+   "rank": 49,
    "tier": "core",
    "year": "1972",
    "story": "1972 年尼克松访华访苏前后，菲施霍夫与拜斯请受试者预测再回忆概率（1975 年发表）"
@@ -584,7 +584,7 @@
    "en": "Matthew Effect",
    "discipline": "systems",
    "one_line": "已经领先的人更容易拿到下一个机会，差距越拉越大。",
-   "rank": 48,
+   "rank": 50,
    "tier": "core",
    "year": "1998",
    "story": "《哈利·波特》美国首印从 1998 年第一部 5 万册增至 2000 年第四部 380 万册"
@@ -595,7 +595,7 @@
    "en": "Stocks and Flows",
    "discipline": "systems",
    "one_line": "只要进的比出的多，存量就在涨，它是一天天攒出来的。",
-   "rank": 49,
+   "rank": 51,
    "tier": "core",
    "year": "1912",
    "story": "1912 年泰坦尼克号撞冰山后进水速度超过水泵排水，船沉没"
@@ -606,7 +606,7 @@
    "en": "Redundancy",
    "discipline": "systems",
    "one_line": "关键的地方多备一份，一处坏了，整体照样转。",
-   "rank": 50,
+   "rank": 52,
    "tier": "adv",
    "year": "1970",
    "story": "1970 年阿波罗 13 号服务舱失效，登月舱的备用电力与生命保障救回三人"
@@ -617,7 +617,7 @@
    "en": "Diversity Prediction Theorem",
    "discipline": "math",
    "one_line": "各人平均错得一样多时，猜得越分散，平均起来就越准。",
-   "rank": 51,
+   "rank": 53,
    "tier": "core",
    "year": "1906",
    "story": "1906 年高尔顿在普利茅斯家畜展收集 787 张猜牛重的票，中位数 1207 磅对实重 1198 磅（1907 年《自然》，Vox Populi）"
@@ -628,7 +628,7 @@
    "en": "Normal vs Fat-Tailed Distributions",
    "discipline": "math",
    "one_line": "极端的事比钟形曲线说的常见得多，平时的平均数会让你把风险看小。",
-   "rank": 52,
+   "rank": 54,
    "tier": "adv",
    "year": "1987",
    "story": "1987 年 10 月 19 日“黑色星期一”，道指单日跌 22.6%"
@@ -639,7 +639,7 @@
    "en": "Signal-to-Noise Ratio",
    "discipline": "computing",
    "one_line": "一个变化是不是真的，要看它比平时的波动大多少。",
-   "rank": 53,
+   "rank": 55,
    "tier": "core",
    "story": "1964–65 年彭齐亚斯与威尔逊排除鸽粪等干扰后发现宇宙微波背景辐射"
   },
@@ -649,7 +649,7 @@
    "en": "Adaptation and Local Optima",
    "discipline": "biology",
    "one_line": "只肯往高处走，就会困在附近的小山头上。",
-   "rank": 54,
+   "rank": 56,
    "tier": "core",
    "year": "2006",
    "story": "2006 年温赖希等人在《科学》报告抗药酶 TEM 的五个突变：120 种积累顺序里只有 18 种每一步都让抗药性变强"
@@ -660,7 +660,7 @@
    "en": "Median vs Mean",
    "discipline": "math",
    "one_line": "平均数会被少数极端值拉走，中位数告诉你排在中间的那个是什么样。",
-   "rank": 55,
+   "rank": 57,
    "tier": "core",
    "year": "1982",
    "story": "1982 年古尔德确诊间皮瘤，查到中位生存期八个月后写《中位数不是讯息》"
@@ -671,7 +671,7 @@
    "en": "Activation Energy",
    "discipline": "physics",
    "one_line": "再划算的事，开头也要先推过一道坎。",
-   "rank": 56,
+   "rank": 58,
    "tier": "core",
    "year": "1860",
    "story": "1860 年法拉第在皇家研究院讲《蜡烛的化学史》，用细烛火沿白烟引燃刚熄的蜡烛"
@@ -682,7 +682,7 @@
    "en": "Arbitrage",
    "discipline": "economics",
    "one_line": "同样的东西两处价格不一样，就有人低买高卖，直到差价被抹平。",
-   "rank": 57,
+   "rank": 59,
    "tier": "core",
    "year": "1997",
    "story": "1997 年起喀拉拉邦海岸铺开手机信号，渔民在海上先打电话问价再选海滩靠岸（詹森 2007 年《经济学季刊》）"
@@ -693,7 +693,7 @@
    "en": "Risk vs Uncertainty",
    "discipline": "investing",
    "one_line": "风险是知道有几成机会的未知，不确定性是连几成都说不出的未知。",
-   "rank": 58,
+   "rank": 61,
    "tier": "adv",
    "year": "1961",
    "story": "1961 年埃尔斯伯格摆出 90 球罐子（30 红，黑黄共 60 比例不明），多数人押红不押黑"
@@ -704,7 +704,7 @@
    "en": "Nash Equilibrium",
    "discipline": "games",
    "one_line": "谁也没法单独换个做法让自己更好，局面就停在那里。",
-   "rank": 59,
+   "rank": 62,
    "tier": "core",
    "year": "1967",
    "story": "1967 年 9 月 3 日瑞典“H 日”全国车辆同时由靠左改为靠右，前一天谁也不敢先换"
@@ -715,7 +715,7 @@
    "en": "Incentive-Caused Bias",
    "discipline": "psychology",
    "one_line": "利益不只改变人怎么做，还会改变他真心相信什么。",
-   "rank": 60,
+   "rank": 63,
    "tier": "adv",
    "year": "1995",
    "story": "1995 年巴布科克与勒文斯坦的谈判实验：原告组和被告组对判决的估计向己方倾斜"
@@ -726,7 +726,7 @@
    "en": "Power Laws (including the 80/20 Rule and the Long Tail)",
    "discipline": "math",
    "one_line": "少数几个占了大头，大多数都很小，找不到一个典型的大小。",
-   "rank": 61,
+   "rank": 64,
    "tier": "core",
    "year": "2014",
    "story": "2014 年 2 月 Facebook 宣布收购 WhatsApp，红杉 2011 年起累计约 6000 万美元的投资估值约 30 亿美元（约 50 倍）"
@@ -737,7 +737,7 @@
    "en": "Random Walk",
    "discipline": "math",
    "one_line": "每一步都是碰运气，连起来却像有方向，而且越走越散。",
-   "rank": 62,
+   "rank": 65,
    "tier": "core",
    "year": "1827",
    "story": "1827 年夏植物学家罗伯特·布朗在伦敦用显微镜看水中花粉散出的微粒不停抖动，换成无机物颗粒照样动"
@@ -748,7 +748,7 @@
    "en": "Envy",
    "discipline": "psychology",
    "one_line": "别人过得好，自己什么也没少，心里却还是难受。",
-   "rank": 63,
+   "rank": 66,
    "tier": "adv",
    "year": "1995",
    "story": "1995 年哈佛公卫学院问卷：约半数人宁可赚 5 万而别人 2.5 万，也不要赚 10 万而别人 20 万"
@@ -759,7 +759,7 @@
    "en": "Premortem",
    "discipline": "thinking",
    "one_line": "动工之前先假设已经失败了，让每个人说说是怎么败的。",
-   "rank": 64,
+   "rank": 67,
    "tier": "core",
    "year": "2020",
    "story": "2020 年 4 月 Quibi 上线（筹资 17.5 亿美元、每集 5–10 分钟、起初只能手机看），10 月 21 日卡岑伯格与惠特曼发信宣布关停，信里列了两种可能原因"
@@ -770,7 +770,7 @@
    "en": "Arms Race",
    "discipline": "games",
    "one_line": "你加我也加，谁都没领先，成本却一起涨了上去。",
-   "rank": 65,
+   "rank": 68,
    "tier": "adv",
    "year": "1972",
    "story": "1972 年尼克松与勃列日涅夫在莫斯科签署限制战略武器协议与反导条约"
@@ -781,7 +781,7 @@
    "en": "Path Dependence",
    "discipline": "systems",
    "one_line": "一开始碰巧走上哪条路，后面就越来越难换。",
-   "rank": 66,
+   "rank": 69,
    "tier": "core",
    "year": "1873",
    "story": "1873 年雷明顿生产肖尔斯打字机，QWERTY 键盘布局沿用至今"
@@ -792,7 +792,7 @@
    "en": "Commitment and Consistency",
    "discipline": "psychology",
    "one_line": "说过的话、做过的事，会把人往后的选择拉向同一个方向。",
-   "rank": 67,
+   "rank": 71,
    "tier": "adv",
    "year": "1966",
    "story": "1966 年发表的弗里德曼与弗雷泽登门槛实验：先挂小牌子的居民更愿意竖大广告牌"
@@ -803,7 +803,7 @@
    "en": "Equilibrium",
    "discipline": "physics",
    "one_line": "各方力量抵消，事情就停住；被推一下还回不回得来，才看出稳不稳。",
-   "rank": 68,
+   "rank": 72,
    "tier": "core",
    "year": "1990",
    "story": "1990 年比萨斜塔关闭，伯兰团队从北侧掏土纠偏，2001 年重新开放"
@@ -814,7 +814,7 @@
    "en": "Emergence",
    "discipline": "systems",
    "one_line": "每个人只顾眼前的小规则，整体却长出谁也没设计过的样子。",
-   "rank": 69,
+   "rank": 73,
    "tier": "adv",
    "year": "2008",
    "story": "2008 年名古屋大学杉山雄规环形跑道实验，22 辆车无故自发形成堵车波"
@@ -825,7 +825,7 @@
    "en": "Reciprocity",
    "discipline": "psychology",
    "one_line": "别人先给了你一点好处，你就觉得欠着，总想还。",
-   "rank": 70,
+   "rank": 74,
    "tier": "core",
    "year": "1971",
    "story": "1971 年里根实验：助手送一瓶可乐的受试者买彩票约为没收到者的两倍，与是否喜欢助手无关"
@@ -836,7 +836,7 @@
    "en": "Lognormal Distribution (Multiplicative Shocks)",
    "discipline": "math",
    "one_line": "结果按比例层层涨跌时，少数会大得出奇，把平均数拉高。",
-   "rank": 71,
+   "rank": 75,
    "tier": "core",
    "year": "1879",
    "story": "1879 年高尔顿请麦卡利斯特推出几何平均律：数据取对数后偏斜分布变成钟形（两文同期刊于皇家学会会刊）"
@@ -847,7 +847,7 @@
    "en": "Friction",
    "discipline": "physics",
    "one_line": "多一个步骤、多一点麻烦，就有一批人半路放弃。",
-   "rank": 72,
+   "rank": 76,
    "tier": "core",
    "year": "1997",
    "story": "1997 年亚马逊推出一键购买，老顾客用存好的地址和信用卡一点即下单"
@@ -858,7 +858,7 @@
    "en": "Signaling and Screening",
    "discipline": "games",
    "one_line": "想让别人信你，就做一件冒牌货负担不起的事。",
-   "rank": 73,
+   "rank": 77,
    "tier": "core",
    "year": "1998",
    "story": "1998 年现代汽车在美国推出十年十万英里动力总成保修"
@@ -869,7 +869,7 @@
    "en": "Linear Models / Multiple Linear Regression",
    "discipline": "math",
    "one_line": "用一条线说清几样因素各让结果变了多少。",
-   "rank": 74,
+   "rank": 78,
    "tier": "core",
    "year": "1990",
    "story": "1990 年阿申费尔特用冬季降雨、生长季气温、采收季降雨三个天气数预测波尔多红酒价格"
@@ -880,7 +880,7 @@
    "en": "Entropy",
    "discipline": "physics",
    "one_line": "东西放着不管只会越来越乱，要整齐就得一直花力气。",
-   "rank": 75,
+   "rank": 79,
    "tier": "adv",
    "year": "1867",
    "story": "麦克斯韦设想一个分拣分子的小妖，一百多年后才算清它要付的代价"
@@ -891,7 +891,7 @@
    "en": "Spacing Effect and Retrieval Practice",
    "discipline": "psychology",
    "one_line": "隔几天合上书回想一遍，比一口气重读五遍记得牢。",
-   "rank": 76,
+   "rank": 80,
    "tier": "core",
    "year": "1879",
    "story": "1879 年起艾宾浩斯以自己为唯一被试背无意义音节、用节省法量遗忘，1885 年出版《论记忆》"
@@ -902,7 +902,7 @@
    "en": "Diversification and Correlation",
    "discipline": "investing",
    "one_line": "不一起涨跌的东西放在一起才稳，可大跌来时，它们常常一起跌。",
-   "rank": 77,
+   "rank": 81,
    "tier": "core",
    "year": "2007",
    "story": "2007 年 8 月第一周美国量化股票基金同步亏损，卡恩达尼与罗推测是平仓拖累持仓相似的同行"
@@ -913,7 +913,7 @@
    "en": "Availability Heuristic",
    "discipline": "psychology",
    "one_line": "越容易想起来的事，人越觉得它常发生。",
-   "rank": 78,
+   "rank": 82,
    "tier": "adv",
    "year": "2001",
    "story": "2001 年 9·11 撞楼画面反复重播后，不少美国人弃机改开车，吉仁泽对照交通数据估算由此多出的公路死亡"
@@ -924,7 +924,7 @@
    "en": "Framing Effect",
    "discipline": "psychology",
    "one_line": "同一件事换个说法，人的选择就变了。",
-   "rank": 79,
+   "rank": 83,
    "tier": "core",
    "year": "1981",
    "story": "1981 年特沃斯基与卡尼曼“亚洲疾病”问题：救活 200 人与死 400 人框架下选择翻转"
@@ -935,7 +935,7 @@
    "en": "Checklists",
    "discipline": "thinking",
    "one_line": "再熟练的人也会漏，关键步骤写成清单，一项项对过去。",
-   "rank": 80,
+   "rank": 84,
    "tier": "core",
    "year": "1935",
    "story": "1935 年 10 月 30 日波音 299 型在莱特机场试飞坠毁（未解除操纵锁），此后改用书面核对项目"
@@ -946,7 +946,7 @@
    "en": "Moral Hazard",
    "discipline": "economics",
    "one_line": "出了事有人兜底，人就没那么小心了。",
-   "rank": 81,
+   "rank": 85,
    "tier": "core",
    "year": "1984",
    "story": "1984 年基廷买下林肯储贷协会，借存款保险押注高风险地产，1989 年被接管"
@@ -957,7 +957,7 @@
    "en": "Economic Moat",
    "discipline": "business",
    "one_line": "别人看着你赚钱也抢不走，生意才赚得长久。",
-   "rank": 82,
+   "rank": 86,
    "tier": "adv",
    "year": "1972",
    "story": "1972 年巴菲特与芒格以 2500 万美元买下喜诗糖果，品牌偏好带来数十年高利润"
@@ -968,7 +968,7 @@
    "en": "Markov Models",
    "discipline": "math",
    "one_line": "下一步去哪只看现在在哪，走久了，从哪出发已经不重要。",
-   "rank": 83,
+   "rank": 87,
    "tier": "core",
    "year": "1913",
    "story": "1913 年马尔可夫数普希金《叶甫盖尼·奥涅金》开头两万个字母的元音/辅音及其转移比例（元音约 43%，元音后接元音 13%，辅音后接元音 66%）"
@@ -979,7 +979,7 @@
    "en": "Planning Fallacy",
    "discipline": "psychology",
    "one_line": "估时间时，人爱按一切顺利来算，所以常常延期。",
-   "rank": 84,
+   "rank": 88,
    "tier": "adv",
    "year": "1976",
    "story": "1976 年卡尼曼的教材小组估计两年写完，同类团队至少要七年，他们用了八年"
@@ -990,7 +990,7 @@
    "en": "Network Effects",
    "discipline": "business",
    "one_line": "用的人越多，每个人用起来越有价值。",
-   "rank": 85,
+   "rank": 89,
    "tier": "adv",
    "year": "2004",
    "story": "2004 年 2 月 4 日扎克伯格在哈佛上线 TheFacebook，到 2 月 8 日下午超过 650 人注册"
@@ -1001,7 +1001,7 @@
    "en": "Anchoring",
    "discipline": "psychology",
    "one_line": "先拿来比的数字会拽住你的估计，哪怕它明显离谱。",
-   "rank": 86,
+   "rank": 91,
    "tier": "core",
    "year": "1974",
    "story": "1974 年特沃斯基与卡尼曼的幸运转盘实验：转盘停在 10 或 65，影响对非洲国家联合国席位比例的估计"
@@ -1012,7 +1012,7 @@
    "en": "Half-Life",
    "discipline": "physics",
    "one_line": "每过同样一段时间，剩下的就少一半。",
-   "rank": 87,
+   "rank": 92,
    "tier": "core",
    "year": "1991",
    "story": "1991 年 9 月 19 日西蒙夫妇在阿尔卑斯山发现冰人奥茨，碳十四测年确定为五千多年前"
@@ -1023,7 +1023,7 @@
    "en": "Bounded Rationality / Satisficing",
    "discipline": "economics",
    "one_line": "人没法把所有选项都算一遍，碰到一个够好的就停了。",
-   "rank": 88,
+   "rank": 93,
    "tier": "adv",
    "year": "1956",
    "story": "1956 年夏达特茅斯会议上，纽厄尔、肖、西蒙的“逻辑理论家”程序靠经验规则证出《数学原理》第二章前 52 条定理中的 38 条"
@@ -1034,7 +1034,7 @@
    "en": "Mechanism Design",
    "discipline": "games",
    "one_line": "先想好要什么结果再定规则，让人为自己打算时也顺手促成它。",
-   "rank": 89,
+   "rank": 94,
    "tier": "core",
    "year": "2005",
    "story": "2005 年 7 月波士顿学校委员会投票放弃“波士顿机制”，在罗斯等经济学家推动下改用延迟接受算法分配学位"
@@ -1045,7 +1045,7 @@
    "en": "One-Way and Two-Way Doors",
    "discipline": "thinking",
    "one_line": "能退回来的决定快点做，退不回来的才慢慢想。",
-   "rank": 90,
+   "rank": 95,
    "tier": "core",
    "year": "1985",
    "story": "1985 年 4 月 23 日可口可乐宣布换新配方，7 月 11 日（79 天后）恢复为“经典可口可乐”并付出代价"
@@ -1056,7 +1056,7 @@
    "en": "Price Elasticity",
    "discipline": "economics",
    "one_line": "涨价能不能多收钱，要看买家会走掉多少。",
-   "rank": 91,
+   "rank": 96,
    "tier": "core",
    "year": "2011",
    "story": "2011 年 Netflix 拆分流媒体与 DVD 套餐，两样都用从每月 9.99 涨到 15.98 美元，第三季度美国订户净减约 80 万"
@@ -1067,7 +1067,7 @@
    "en": "Lollapalooza Effect",
    "discipline": "psychology",
    "one_line": "几种心理倾向一起往同一个方向推，人就会做出极端的事。",
-   "rank": 92,
+   "rank": 97,
    "tier": "core",
    "year": "1951",
    "story": "1951 年前后特百惠撤出商店、改在家庭聚会里卖，芒格 1995 年哈佛演讲把特百惠聚会列为几种心理倾向合力的例子"
@@ -1078,7 +1078,7 @@
    "en": "Network Models",
    "discipline": "systems",
    "one_line": "消息传多远，不看你认识多少人，要看人和人是怎么连起来的。",
-   "rank": 93,
+   "rank": 98,
    "tier": "core",
    "year": "1967",
    "story": "1967 年米尔格拉姆小世界信件实验：中西部的人经熟人转递文件夹给波士顿股票经纪人，送到的链子中间只隔五六人（同年 5 月《今日心理学》）"
@@ -1089,7 +1089,7 @@
    "en": "Divide and Conquer",
    "discipline": "computing",
    "one_line": "大问题拆成同样的小问题，一个个解决，再拼回去。",
-   "rank": 94,
+   "rank": 99,
    "tier": "core",
    "year": "2019",
    "story": "2019 年 7 月 14 日温网男单决赛德约科维奇五盘胜费德勒；128 人签表逐层分区、七轮淘汰"
@@ -1100,7 +1100,7 @@
    "en": "Adverse Selection",
    "discipline": "economics",
    "one_line": "一方更清楚底细时，统一的价格会先把好的赶走。",
-   "rank": 95,
+   "rank": 101,
    "tier": "core",
    "year": "1995",
    "story": "1995 年哈佛教职工医保改为固定补贴，健康员工转投便宜计划，卡特勒与雷伯追踪到贵计划留下高费用参保人"
@@ -1111,7 +1111,7 @@
    "en": "Transaction Costs",
    "discipline": "economics",
    "one_line": "找人、谈价、盯着对方守约都要花钱，这些价签上看不见。",
-   "rank": 96,
+   "rank": 102,
    "tier": "core",
    "year": "1932",
    "story": "1931–32 年科斯拿卡塞尔旅行奖学金访美，参观福特、通用汽车，追问企业为什么存在；1932 年 10 月在邓迪讲出雏形，1937 年发表《企业的性质》"
@@ -1122,7 +1122,7 @@
    "en": "Financial Leverage",
    "discipline": "investing",
    "one_line": "借钱放大了盈亏，还可能在价格回头之前把你逼出局。",
-   "rank": 97,
+   "rank": 103,
    "tier": "adv",
    "year": "1998",
    "story": "1998 年长期资本管理公司以 47 亿美元资本持有逾千亿美元资产，价差扩大后被接管"
@@ -1133,7 +1133,7 @@
    "en": "Simpson's Paradox",
    "discipline": "math",
    "one_line": "每一组都赢的一方，合起来反而可能输。",
-   "rank": 98,
+   "rank": 104,
    "tier": "core",
    "year": "1986",
    "story": "1986 年查里格等人的肾结石治疗研究：开放手术分组都领先，合计却落后"
@@ -1144,7 +1144,7 @@
    "en": "Queueing Theory",
    "discipline": "computing",
    "one_line": "忙到快满的时候，再多来一点人，队伍就会长得吓人。",
-   "rank": 99,
+   "rank": 105,
    "tier": "core",
    "year": "2021",
    "story": "2021 年秋洛杉矶港外集装箱船排队，拜登宣布港口全天候作业"
@@ -1155,7 +1155,7 @@
    "en": "Discounting",
    "discipline": "economics",
    "one_line": "以后的钱不如现在的钱值钱，要先折算成今天再比。",
-   "rank": 100,
+   "rank": 106,
    "tier": "core",
    "year": "2000",
    "story": "2000 年纽约大都会与博尼拉约定 590 万美元延至 2011–2035 年每年付约 119 万美元"
@@ -1166,7 +1166,7 @@
    "en": "Credible Commitment",
    "discipline": "games",
    "one_line": "让自己没法反悔，别人才会真信你会照做。",
-   "rank": 101,
+   "rank": 107,
    "tier": "core",
    "year": "-207",
    "story": "公元前 207 年巨鹿之战，项羽渡河后沉船、破釜甑、烧庐舍、只带三日粮，大破秦军"
@@ -1177,7 +1177,7 @@
    "en": "Limits to Growth",
    "discipline": "systems",
    "one_line": "撑着增长的东西有上限，越接近长得越慢，冲过头还会伤到根本。",
-   "rank": 102,
+   "rank": 108,
    "tier": "adv",
    "year": "1960",
    "story": "1960 年代起苏联引河水浇棉田，咸海干到只剩约十分之一，湖底的盐又吹回棉田"
@@ -1188,7 +1188,7 @@
    "en": "Signal Detection Theory",
    "discipline": "psychology",
    "one_line": "判断总会出两种错，想少漏掉真的，就得多忍几次虚惊。",
-   "rank": 103,
+   "rank": 109,
    "tier": "core",
    "year": "1941",
    "story": "1941 年 12 月 7 日奥帕纳角雷达兵洛卡德和埃利奥特报告大批回波，值班军官答“别担心”，不到一小时后珍珠港遇袭"
@@ -1199,7 +1199,7 @@
    "en": "Overconfidence",
    "discipline": "psychology",
    "one_line": "人觉得有九成把握的事，实际对得没那么多。",
-   "rank": 104,
+   "rank": 111,
    "tier": "core",
    "year": "1981",
    "story": "1981 年斯文森请美国和瑞典学生给自己的驾驶技术定位，美国 93%、瑞典 69% 自认高于中位"
@@ -1210,7 +1210,7 @@
    "en": "Checks and Balances",
    "discipline": "society",
    "one_line": "让能说「不」的人互相盯着，谁也没法一个人说了算。",
-   "rank": 105,
+   "rank": 112,
    "tier": "adv",
    "year": "1974",
    "story": "1974 年最高法院“美国诉尼克松案”8:0 判总统交出水门录音，尼克松辞职"
@@ -1221,7 +1221,7 @@
    "en": "Overfitting",
    "discipline": "computing",
    "one_line": "把旧数据里的巧合也当成规律，看着很准，一用就失灵。",
-   "rank": 106,
+   "rank": 113,
    "tier": "core",
    "year": "2008",
    "story": "2008 年谷歌流感趋势上线，2009 年 H1N1 第一波中低估疫情"
@@ -1232,7 +1232,7 @@
    "en": "Kelly Criterion",
    "discipline": "investing",
    "one_line": "反复下注时，每次押多少能让本钱长得最快，有一个算得出来的比例。",
-   "rank": 107,
+   "rank": 114,
    "tier": "core",
    "year": "1961",
    "story": "1961 年索普带资助者的 1 万美元到里诺和太浩湖赌场验证二十一点算牌法，牌面有利加注、不利减注"
@@ -1243,7 +1243,7 @@
    "en": "Confidence Intervals",
    "discipline": "math",
    "one_line": "估一个数时，连同它可能差多少一起报出来。",
-   "rank": 108,
+   "rank": 116,
    "tier": "adv",
    "year": "2020",
    "story": "2020 年《新英格兰医学杂志》发表莫德纳疫苗三期试验：效力 94.1%（89.3%–96.8%）"
@@ -1254,7 +1254,7 @@
    "en": "Default Effect",
    "discipline": "psychology",
    "one_line": "大多数人懒得改，设好的默认选项就替他们做了决定。",
-   "rank": 109,
+   "rank": 117,
    "tier": "core",
    "year": "2003",
    "story": "2003 年约翰逊与戈尔德斯坦在《科学》比较器官捐献默认规则：德国 12% 对奥地利 99.98%"
@@ -1265,7 +1265,7 @@
    "en": "Creative Destruction",
    "discipline": "economics",
    "one_line": "新东西冒出来，旧行当被挤垮，人和钱跟着换地方。",
-   "rank": 110,
+   "rank": 118,
    "tier": "core",
    "year": "1975",
    "story": "1975 年柯达工程师萨松造出数码相机，数码摄影最终让柯达 2012 年破产"
@@ -1276,7 +1276,7 @@
    "en": "Swiss Cheese Model",
    "discipline": "systems",
    "one_line": "每道防线都有洞，事故发生在几个洞刚好对齐的时候。",
-   "rank": 111,
+   "rank": 119,
    "tier": "adv",
    "year": "1987",
    "story": "1987 年 3 月 6 日渡轮“自由企业先驱号”敞着艏门驶离泽布吕赫后倾覆，193 人遇难；谢恩主持的正式调查同年 7 月作出结论，责任追到公司管理层"
@@ -1287,7 +1287,7 @@
    "en": "Fundamental Attribution Error",
    "discipline": "psychology",
    "one_line": "看别人出错，先怪他的性格，忘了他当时的处境。",
-   "rank": 112,
+   "rank": 120,
    "tier": "adv",
    "year": "1977",
    "story": "1977 年李·罗斯等人的问答者实验：随机分配的出题者被评为更博学"
@@ -1298,7 +1298,7 @@
    "en": "Chesterton's Fence",
    "discipline": "thinking",
    "one_line": "拆掉一道看似没用的规矩之前，先弄清当初为什么立它。",
-   "rank": 113,
+   "rank": 121,
    "tier": "adv",
    "year": "2012",
    "story": "2012 年 J.C. Penney 的约翰逊取消优惠券改日常低价，销售额降约四分之一"
@@ -1309,7 +1309,7 @@
    "en": "Conjunction Fallacy",
    "discipline": "psychology",
    "one_line": "细节越多，故事听着越真，可它成立的机会只会越小。",
-   "rank": 114,
+   "rank": 122,
    "tier": "core",
    "year": "1983",
    "story": "1983 年特沃斯基与卡尼曼在《心理学评论》报告琳达问题：多数人把“出纳员且女权活动者”排在“出纳员”之前"
@@ -1320,7 +1320,7 @@
    "en": "Thought Experiment",
    "discipline": "thinking",
    "one_line": "不用动手，在脑子里把条件推到极端，看会推出什么。",
-   "rank": 115,
+   "rank": 123,
    "tier": "adv",
    "year": "1907",
    "story": "1907 年爱因斯坦在伯尔尼专利局想到“下落的人感觉不到自身重量”"
@@ -1331,7 +1331,7 @@
    "en": "SIR Model and R0",
    "discipline": "biology",
    "one_line": "一个病人平均传给不到一个人，疫情就会自己退下去。",
-   "rank": 116,
+   "rank": 124,
    "tier": "adv",
    "year": "1978",
    "story": "1978 年 1—2 月英格兰北部一所男子寄宿学校流感：763 名学生中 512 人卧床，《英国医学杂志》1978 年 3 月 4 日报告"
@@ -1342,7 +1342,7 @@
    "en": "Present Bias",
    "discipline": "psychology",
    "one_line": "眼前的好处显得格外大，为将来定的计划一到眼前就变卦。",
-   "rank": 117,
+   "rank": 125,
    "tier": "adv",
    "story": "2009 年研究发现，租来的纪录片在顾客家里压得比动作片久",
    "year": "2009"
@@ -1353,7 +1353,7 @@
    "en": "Contrast Effect",
    "discipline": "psychology",
    "one_line": "同一样东西，跟什么放在一起比，看起来就完全不同。",
-   "rank": 118,
+   "rank": 126,
    "tier": "core",
    "year": "1980",
    "story": "1980 年肯里克与古铁雷斯发表宿舍实验：看完《霹雳娇娃》的男生给普通女性照片打分更低"
@@ -1364,7 +1364,7 @@
    "en": "Ergodicity",
    "discipline": "math",
    "one_line": "一百个人各赌一次的平均，不等于你一个人赌一百次的结果。",
-   "rank": 119,
+   "rank": 127,
    "tier": "core",
    "year": "2010",
    "story": "2010 年 2 月巴菲特股东信业绩表：标普 500 含股息 2008 年 -37%、2009 年 +26.5%，两年后仍少约五分之一（随 volatility-drag 并入本卡）"
@@ -1375,7 +1375,7 @@
    "en": "Collective Action Problem",
    "discipline": "society",
    "one_line": "好处人人有份，出力的事却没人愿意先上。",
-   "rank": 120,
+   "rank": 128,
    "tier": "core",
    "year": "1955",
    "story": "1955 年 12 月帕克斯被捕后，蒙哥马利黑人乘客拒乘公交 381 天，靠教会联络、志愿者拼车，1956 年 12 月公交取消隔离"
@@ -1386,7 +1386,7 @@
    "en": "Statistical vs Practical Significance",
    "discipline": "math",
    "one_line": "测得出来的差别，不一定大到值得在乎。",
-   "rank": 121,
+   "rank": 129,
    "tier": "core",
    "year": "2014",
    "story": "2014 年 Facebook 情绪传染实验：68.9 万用户正面词比例下降约 0.1 个百分点"
@@ -1397,7 +1397,7 @@
    "en": "Ecological Niche",
    "discipline": "biology",
    "one_line": "每个物种都靠一套自己的条件活着，对手会把它的地盘挤得更小。",
-   "rank": 122,
+   "rank": 131,
    "tier": "core",
    "year": "1961",
    "story": "1961 年康奈尔在苏格兰坎布雷岛移除大藤壶，小藤壶能在低处存活"
@@ -1408,7 +1408,7 @@
    "en": "Critical Mass and Phase Transitions",
    "discipline": "physics",
    "one_line": "每一轮带出的下一轮多于一个就越烧越旺，少于一个就慢慢熄灭。",
-   "rank": 123,
+   "rank": 132,
    "tier": "core",
    "year": "1942",
    "story": "1942 年 12 月 2 日费米团队在芝加哥大学看台下的壁球场逐截抽出镉控制棒，芝加哥一号堆首次自持链式反应，运行 28 分钟"
@@ -1419,7 +1419,7 @@
    "en": "Selection Bias / Berkson's Paradox",
    "discipline": "math",
    "one_line": "只看被筛进来的人，本来不相干的两样东西会显得此消彼长。",
-   "rank": 124,
+   "rank": 133,
    "tier": "adv",
    "year": "1946",
    "story": "1946 年梅奥诊所的伯克森在《生物统计学通报》发文，指出住院这道筛选会让医院四格表里本无关的两种病显出假关联"
@@ -1430,7 +1430,7 @@
    "en": "Catalyst",
    "discipline": "physics",
    "one_line": "不改变终点，只让事情更快走到，自己还能反复用。",
-   "rank": 125,
+   "rank": 134,
    "tier": "adv",
    "year": "1913",
    "story": "1913 年 9 月巴斯夫奥堡合成氨工厂投产，博施团队放大哈伯法，同一批铁基催化剂反复使用"
@@ -1441,7 +1441,7 @@
    "en": "Mutualism",
    "discipline": "biology",
    "one_line": "双方各补对方的缺，都得的比给的多，关系才长久。",
-   "rank": 126,
+   "rank": 135,
    "tier": "adv",
    "year": "1984",
    "story": "1984 年丰田与通用在加州弗里蒙特关闭的通用旧厂合资成立 NUMMI（新联合汽车制造公司）"
@@ -1452,7 +1452,7 @@
    "en": "Unit Economics",
    "discipline": "business",
    "one_line": "先算清一单赚不赚钱，再决定要不要做大。",
-   "rank": 127,
+   "rank": 136,
    "tier": "core",
    "year": "2017",
    "story": "2017 年 MoviePass 推出 9.95 美元每月每天一场，每次观影按全价付影院票款"
@@ -1463,7 +1463,7 @@
    "en": "Conservation Laws",
    "discipline": "physics",
    "one_line": "有些东西不会凭空没了，少了一块，一定是去了别处。",
-   "rank": 128,
+   "rank": 137,
    "tier": "core",
    "year": "1845",
    "story": "1845 年焦耳用下落重物带动桨轮搅水，测出功与热的当量"
@@ -1474,7 +1474,7 @@
    "en": "Self-Serving Bias",
    "discipline": "psychology",
    "one_line": "成功归自己，失败怪环境。",
-   "rank": 129,
+   "rank": 138,
    "tier": "adv",
    "year": "1980",
    "story": "1980 年劳与拉塞尔归类报纸体育版里球员、教练谈输赢的原因：赢了归自己，输了归队外"
@@ -1485,7 +1485,7 @@
    "en": "Social Capital",
    "discipline": "society",
    "one_line": "信得过的关系，能替你省下找人、核实和讨价还价的工夫。",
-   "rank": 130,
+   "rank": 139,
    "tier": "adv",
    "year": "1997",
    "story": "1997 年爱信精机工厂火灾致丰田停产，供应商网络自发协作数日内复产"
@@ -1496,7 +1496,7 @@
    "en": "Pareto Efficiency",
    "discipline": "economics",
    "one_line": "没法在不亏待谁的情况下让谁更好，就是没有浪费了，但不等于公平。",
-   "rank": 131,
+   "rank": 141,
    "tier": "core",
    "year": "1945",
    "story": "二战期间拉德福德所在战俘营里互换红十字会包裹，香烟成了通用的钱（1945 年 11 月《Economica》）"
@@ -1507,7 +1507,7 @@
    "en": "Multiple Comparisons",
    "discipline": "math",
    "one_line": "试的花样越多，越容易碰上一个纯属偶然的「发现」。",
-   "rank": 132,
+   "rank": 142,
    "tier": "core",
    "year": "2005",
    "story": "克雷格·贝内特用死鲑鱼做 fMRI，未校正多重比较时“发现”脑激活（2005 年扫描，2009 年报告）"
@@ -1518,7 +1518,7 @@
    "en": "Resonance",
    "discipline": "physics",
    "one_line": "跟着它自己的节拍推，小小的力也能推出大摆幅。",
-   "rank": 133,
+   "rank": 143,
    "tier": "adv",
    "year": "1831",
    "story": "1831 年士兵齐步走过曼彻斯特附近的布劳顿悬索桥致桥坍塌"
@@ -1529,7 +1529,7 @@
    "en": "Game of Chicken",
    "discipline": "games",
    "one_line": "谁先让谁吃亏，可谁都不让，就一起完蛋。",
-   "rank": 134,
+   "rank": 144,
    "tier": "adv",
    "year": "1962",
    "story": "1962 年古巴导弹危机，美苏对峙后以撤弹换不入侵与秘密撤走土耳其导弹收场"
@@ -1540,7 +1540,7 @@
    "en": "Spatial Competition (Hotelling/Downs)",
    "discipline": "economics",
    "one_line": "两家店争同一批顾客，最后会挤在一起，开在中间。",
-   "rank": 135,
+   "rank": 145,
    "tier": "adv",
    "year": "1995",
    "story": "1995 年布莱尔在特别党代会改写工党党章第四条（公有制条款），向中间靠拢，1997 年大选工党大胜"
@@ -1551,7 +1551,7 @@
    "en": "Optionality",
    "discipline": "investing",
    "one_line": "花点小钱买一个「先看看再决定」的机会，这个机会本身就值钱。",
-   "rank": 136,
+   "rank": 146,
    "tier": "adv",
    "year": "2011",
    "story": "2011 年伯克希尔投资美国银行 50 亿美元优先股并获认股权证，2017 年行权"
@@ -1562,7 +1562,7 @@
    "en": "Fermi Estimation",
    "discipline": "math",
    "one_line": "没法直接猜的大数，拆成几个能猜的小数，再乘起来。",
-   "rank": 137,
+   "rank": 147,
    "tier": "core",
    "year": "1945",
    "story": "1945 年“三位一体”核试验，费米撒纸片估出约一万吨 TNT 当量"
@@ -1573,7 +1573,7 @@
    "en": "Backward Induction",
    "discipline": "games",
    "one_line": "从最后一步往回推，就知道现在每一步该怎么走。",
-   "rank": 138,
+   "rank": 148,
    "tier": "core",
    "year": "1858",
    "story": "1858 年巴黎歌剧院包厢，墨菲对布伦瑞克公爵与伊苏阿尔伯爵，第 16 步弃后、下一步将杀（歌剧院对局）"
@@ -1584,7 +1584,7 @@
    "en": "Square-Cube Law",
    "discipline": "physics",
    "one_line": "东西放大一倍，重量涨八倍，撑住它的截面只涨四倍。",
-   "rank": 139,
+   "rank": 149,
    "tier": "adv",
    "year": "1935",
    "story": "胡佛大坝（1935 年落成）分块浇筑并埋设冷却水管以散出巨大坝体的水化热"
@@ -1595,7 +1595,7 @@
    "en": "Tight Coupling and Cascading Failure",
    "discipline": "systems",
    "one_line": "环环相扣又没有缓冲，一处出事就一路传下去。",
-   "rank": 140,
+   "rank": 150,
    "tier": "core",
    "year": "2003",
    "story": "2003 年 8 月 14 日美加东北大停电，俄亥俄线路触树跳闸、报警系统失灵后级联扩展，约五千万人断电"
@@ -1606,7 +1606,7 @@
    "en": "Price vs Value",
    "discipline": "investing",
    "one_line": "价格是你付出去的，价值是你将来拿得回来的，两者常常对不上。",
-   "rank": 141,
+   "rank": 151,
    "tier": "adv",
    "year": "2008",
    "story": "2008 年 2 月微软出价每股 31 美元（约 446 亿美元）收购雅虎，高出前日收盘六成多，雅虎董事会以低估为由拒绝，5 月微软撤回"
@@ -1617,7 +1617,7 @@
    "en": "Winner's Curse",
    "discipline": "games",
    "one_line": "大家抢一件估不准的东西，赢的往往是估得最乐观的那个。",
-   "rank": 142,
+   "rank": 152,
    "tier": "core",
    "year": "1983",
    "story": "1983 年巴泽曼与萨缪尔森在波士顿大学让 MBA 学生竞拍硬币罐，赢家平均出价 10.01 美元而罐值 8 美元"
@@ -1628,7 +1628,7 @@
    "en": "BATNA",
    "discipline": "games",
    "one_line": "谈判桌上的底气，来自谈崩以后你还有哪条路。",
-   "rank": 143,
+   "rank": 153,
    "tier": "core",
    "year": "1996",
    "story": "1996 年苹果找新操作系统，Be 收购谈判破裂后转而以约 4 亿美元收购 NeXT"
@@ -1639,7 +1639,7 @@
    "en": "Abstraction and Modularity",
    "discipline": "computing",
    "one_line": "把复杂的部分包起来，只留简单的接口，用的人不必懂里面。",
-   "rank": 144,
+   "rank": 154,
    "tier": "core",
    "year": "1956",
    "story": "1956 年 4 月 26 日麦克莱恩的“理想 X 号”载 58 个集装箱从纽瓦克驶往休斯敦，集装箱运输起步"
@@ -1650,7 +1650,7 @@
    "en": "Substitutes and Complements",
    "discipline": "economics",
    "one_line": "一样东西涨价，能顶替它的卖得更好，跟它搭着用的卖得更差。",
-   "rank": 145,
+   "rank": 156,
    "tier": "core",
    "year": "1973",
    "story": "1973 年石油禁运后油价上涨，美国购车者转向省油小车"
@@ -1661,7 +1661,7 @@
    "en": "Strategy as Trade-offs",
    "discipline": "business",
    "one_line": "战略就是决定不做什么。",
-   "rank": 146,
+   "rank": 157,
    "tier": "adv",
    "year": "1997",
    "story": "1997 年乔布斯回归苹果，把产品线收成四格，1998 年宣布停掉牛顿"
@@ -1672,7 +1672,7 @@
    "en": "Compression",
    "discipline": "computing",
    "one_line": "能把东西说得更短又不丢信息，说明你找到了里面的规律。",
-   "rank": 147,
+   "rank": 158,
    "tier": "adv",
    "year": "1951",
    "story": "1951 年 MIT 研究生霍夫曼为免考法诺的信息论期末考，想出先合并最少见两个符号的最优编码，1952 年发表"
@@ -1683,7 +1683,7 @@
    "en": "Cooperative Games and the Shapley Value",
    "discipline": "games",
    "one_line": "合作赚的钱，按每个人平均多带来了多少来分。",
-   "rank": 148,
+   "rank": 159,
    "tier": "adv",
    "year": "1954",
    "story": "1954 年夏普利与舒比克在《美国政治学评论》提出投票权力指数，以 11 国安理会（7 票、须含五常）为例，五常合占约 98.7%"
@@ -1694,7 +1694,7 @@
    "en": "Combinatorial Explosion",
    "discipline": "computing",
    "one_line": "每多一个选择就乘一轮，组合很快多到数不过来。",
-   "rank": 149,
+   "rank": 160,
    "tier": "core",
    "year": "1997",
    "story": "1997 年深蓝以 3.5:2.5 击败卡斯帕罗夫，每秒评估约两亿局面仍需剪枝"
@@ -1705,7 +1705,7 @@
    "en": "Five Whys",
    "discipline": "thinking",
    "one_line": "出了问题连问几次为什么，直到找到能改的那个根子。",
-   "rank": 150,
+   "rank": 161,
    "tier": "adv",
    "year": "1999",
    "story": "1999 年 9 月 23 日火星气候轨道器入轨时失联，调查追到地面软件按磅力秒输出、导航按牛顿秒读取的单位错误"
@@ -1716,7 +1716,7 @@
    "en": "Reason-Respecting Tendency",
    "discipline": "psychology",
    "one_line": "请人帮忙时说出理由，对方更容易答应。",
-   "rank": 151,
+   "rank": 162,
    "tier": "adv",
    "year": "1978",
    "story": "1978 年兰格等人在纽约市立大学研究生中心复印机插队实验：“因为我要复印”与真实理由的同意率几乎相同（93% 对 94%）"
@@ -1727,7 +1727,7 @@
    "en": "Convexity and Asymmetric Payoffs",
    "discipline": "investing",
    "one_line": "亏的有底、赚的没顶，波动越大，平均反而越占便宜。",
-   "rank": 152,
+   "rank": 163,
    "tier": "adv",
    "year": "2004",
    "story": "2004 年蒂尔向 Facebook 投 50 万美元，下行有限、上行无上限，2012 年上市后获利巨大"
@@ -1738,7 +1738,7 @@
    "en": "Jevons Paradox",
    "discipline": "economics",
    "one_line": "东西用起来更省了，人反而用得更多，总量不降反升。",
-   "rank": 153,
+   "rank": 164,
    "tier": "adv",
    "year": "1769",
    "story": "1769 年瓦特独立冷凝器获专利，蒸汽机更省煤，英国用煤总量却持续增长"
@@ -1749,7 +1749,7 @@
    "en": "Convergent Evolution",
    "discipline": "biology",
    "one_line": "毫无亲缘的生物碰上同样的难题，会各自长出相似的办法。",
-   "rank": 154,
+   "rank": 165,
    "tier": "adv",
    "year": "1811",
    "story": "1811 年约瑟夫·安宁在莱姆里吉斯挖出鱼龙头骨，妹妹玛丽随后挖出骨架；鱼龙体形与海豚趋同"
@@ -1760,7 +1760,7 @@
    "en": "Liquidity",
    "discipline": "investing",
    "one_line": "急用钱的那天，手里的东西能多快、少亏多少地换成现金。",
-   "rank": 155,
+   "rank": 166,
    "tier": "adv",
    "year": "2019",
    "story": "2019 年 6 月 3 日伍德福德股票收益基金因赎回不断、手中多为难卖股份而暂停按日赎回"
@@ -1771,7 +1771,7 @@
    "en": "Rent-Seeking",
    "discipline": "economics",
    "one_line": "大家花力气去抢一份现成的好处，抢得越凶，浪费越多，什么也没多出来。",
-   "rank": 156,
+   "rank": 167,
    "tier": "adv",
    "year": "1815",
    "story": "1815 年 3 月英国议会通过《谷物法》，国内小麦每夸特不到 80 先令即禁止进口，地主的地租和面包价一起留在高处"
@@ -1782,7 +1782,7 @@
    "en": "Outcome Bias",
    "discipline": "psychology",
    "one_line": "结局好不等于决定对，也可能只是运气好。",
-   "rank": 157,
+   "rank": 168,
    "tier": "adv",
    "year": "1986",
    "story": "1986 年挑战者号失事，此前密封圈受损而平安返航被当作继续发射的依据；费曼在调查报告附录里用俄罗斯轮盘赌作比"
@@ -1793,7 +1793,7 @@
    "en": "Lindy Effect",
    "discipline": "society",
    "one_line": "一本书已经流传得越久，往后通常还能流传越久。",
-   "rank": 158,
+   "rank": 169,
    "tier": "adv",
    "year": "1997",
    "story": "1997 年 6 月 12 日伊丽莎白二世出席伦敦重建的莎士比亚环球剧院开幕"
@@ -1804,7 +1804,7 @@
    "en": "Technical Debt",
    "discipline": "computing",
    "one_line": "今天抄的近路，以后每次改动都要付利息。",
-   "rank": 159,
+   "rank": 170,
    "tier": "adv",
    "year": "2012",
    "story": "2012 年 8 月 1 日骑士资本复用旧开关，漏更新的服务器激活 2003 年停用的旧代码，约 45 分钟亏损逾 4.6 亿美元"
@@ -1815,7 +1815,7 @@
    "en": "Narrative Fallacy",
    "discipline": "psychology",
    "one_line": "人爱把零散的事串成一个顺的故事，然后就信了它。",
-   "rank": 160,
+   "rank": 171,
    "tier": "adv",
    "year": "1995",
    "story": "1995 年奥米迪亚创办网上拍卖网站（eBay）；“为女友交易 PEZ 糖果盒”的起源故事是 1997 年公关编的，2002 年科恩《完美的商店》揭出"
@@ -1826,7 +1826,7 @@
    "en": "Authority Bias",
    "discipline": "psychology",
    "one_line": "有权威的人一发话，人就容易把自己的判断交出去。",
-   "rank": 161,
+   "rank": 172,
    "tier": "adv",
    "year": "1961",
    "story": "1961 年耶鲁米尔格拉姆服从实验，40 人中 26 人按到 450 伏"
@@ -1837,7 +1837,7 @@
    "en": "Price Discrimination",
    "discipline": "economics",
    "one_line": "同样的东西，向愿意多付的人多收钱。",
-   "rank": 162,
+   "rank": 173,
    "tier": "adv",
    "year": "2014",
    "story": "2014 年 Spotify 在美国推出学生半价 Premium，经 SheerID 核验身份"
@@ -1848,7 +1848,7 @@
    "en": "Focal Point",
    "discipline": "games",
    "one_line": "没法商量时，大家会不约而同选那个最显眼的答案。",
-   "rank": 163,
+   "rank": 174,
    "tier": "adv",
    "year": "1960",
    "story": "1960 年谢林《冲突的战略》报告纽约会面题：答案集中在中央车站和正午"
@@ -1859,7 +1859,7 @@
    "en": "Porter's Five Forces",
    "discipline": "business",
    "one_line": "一个行业能赚多少，要看五股力量各从它身上挤走多少。",
-   "rank": 164,
+   "rank": 176,
    "tier": "adv",
    "year": "1978",
    "story": "1978 年卡特签署《航空业放松管制法》，票价下降、航空公司难以留住利润"
@@ -1870,7 +1870,7 @@
    "en": "Braess's Paradox",
    "discipline": "systems",
    "one_line": "多修一条捷径，所有人反而可能都更慢了。",
-   "rank": 165,
+   "rank": 177,
    "tier": "adv",
    "year": "1990",
    "story": "1990 年地球日纽约封闭第 42 街，据《纽约时报》报道交通未瘫痪反而顺畅"
@@ -1881,7 +1881,7 @@
    "en": "Peter Principle",
    "discipline": "society",
    "one_line": "干得好就提拔，人往往会一路升到自己干不好的位置上。",
-   "rank": 166,
+   "rank": 178,
    "tier": "adv",
    "year": "1862",
    "story": "1862 年伯恩赛德升任波托马克军团司令，弗雷德里克斯堡惨败"
@@ -1892,7 +1892,7 @@
    "en": "Material Fatigue",
    "discipline": "physics",
    "one_line": "一次扛得住的力，反复来上几千次，也会把东西弄断。",
-   "rank": 167,
+   "rank": 179,
    "tier": "adv",
    "year": "1954",
    "story": "1954 年彗星客机在厄尔巴岛附近空中解体，法恩伯勒水槽试验重现增压疲劳裂纹"
@@ -1903,7 +1903,7 @@
    "en": "Feynman Technique",
    "discipline": "thinking",
    "one_line": "用外行听得懂的话讲一遍，卡住的地方就是你没懂的地方。",
-   "rank": 168,
+   "rank": 180,
    "tier": "adv",
    "year": "1989",
    "story": "古德斯坦请费曼讲清自旋 1/2 粒子为何服从费米—狄拉克统计，费曼说降不到大一水平，说明我们并不真懂（1989 年《今日物理》，1996 年收入《费曼遗失的讲义》）"
@@ -1914,7 +1914,7 @@
    "en": "Conway's Law",
    "discipline": "society",
    "one_line": "团队怎么分工，做出来的系统就长成什么样。",
-   "rank": 169,
+   "rank": 181,
    "tier": "adv",
    "year": "1998",
    "story": "1998 年后亚马逊把单体网站程序拆成服务，同时把组织改成独立小团队"
@@ -1925,7 +1925,7 @@
    "en": "Steelmanning",
    "discipline": "thinking",
    "one_line": "反驳之前，先把对方的观点说成他自己最满意的样子。",
-   "rank": 170,
+   "rank": 182,
    "tier": "adv",
    "year": "2009",
    "story": "2009 年卡尼曼与克莱因合写《直觉专长的条件：一次没能分歧的分歧》，刊于《美国心理学家》"
@@ -1936,7 +1936,7 @@
    "en": "Stag Hunt",
    "discipline": "games",
    "one_line": "一起合作收获最大，可怕对方掉链子，大家宁可各顾各的。",
-   "rank": 171,
+   "rank": 183,
    "tier": "core",
    "year": "1972",
    "story": "1972 年美苏签约后共同准备三年，1975 年阿波罗—联盟号对接，宇航员在轨道上握手"
@@ -1947,7 +1947,7 @@
    "en": "Experience Curve",
    "discipline": "business",
    "one_line": "做得越多，每件的成本就越低。",
-   "rank": 172,
+   "rank": 184,
    "tier": "adv",
    "year": "1936",
    "story": "1936 年赖特发表《影响飞机成本的因素》：累计架数每翻一倍，每架机体直接人工约剩八成"
@@ -1958,7 +1958,7 @@
    "en": "Switching Costs and Lock-in",
    "discipline": "business",
    "one_line": "不换到更好的，常常是因为换一次太麻烦。",
-   "rank": 173,
+   "rank": 186,
    "tier": "adv",
    "year": "2007",
    "story": "2007 年 4 月 2 日苹果与百代在伦敦宣布 iTunes 将出售无 DRM 歌曲"
@@ -1969,7 +1969,7 @@
    "en": "Resilience and Antifragility",
    "discipline": "systems",
    "one_line": "能扛住冲击是韧性，被冲击反而变强才是反脆弱。",
-   "rank": 174,
+   "rank": 187,
    "tier": "adv",
    "year": "2011",
    "story": "2011 年 4 月 21 日亚马逊云美东故障，多家网站瘫痪，早用混乱猴子随机关机演练的网飞大体照常"
@@ -1980,7 +1980,7 @@
    "en": "Hormesis",
    "discipline": "biology",
    "one_line": "一点点压力让身体变强，太多就伤身，关键在剂量。",
-   "rank": 175,
+   "rank": 188,
    "tier": "adv",
    "year": "1943",
    "story": "1943 年索瑟姆与埃利希发现西部红柏心材提取物低浓度促进、高浓度抑制木腐菌生长，并造词 hormesis"
@@ -1991,7 +1991,7 @@
    "en": "Legitimacy",
    "discipline": "society",
    "one_line": "人们认可谁有资格做主，不用威逼利诱也会听他的。",
-   "rank": 176,
+   "rank": 189,
    "tier": "adv",
    "year": "2000",
    "story": "2000 年 12 月 13 日戈尔在最高法院叫停重新计票后发表认输讲话"
@@ -2002,7 +2002,7 @@
    "en": "Capital Allocation",
    "discipline": "investing",
    "one_line": "钱放在哪儿最划算，年年这样选，就决定了公司变成什么样。",
-   "rank": 177,
+   "rank": 190,
    "tier": "adv",
    "year": "1967",
    "story": "1967 年巴菲特用伯克希尔纺织业务的现金买下国民赔偿保险，1985 年关闭纺织厂"
@@ -2013,7 +2013,7 @@
    "en": "Mental Accounting",
    "discipline": "psychology",
    "one_line": "同样是一百块，人会因为它从哪来、打算干嘛而花得不一样。",
-   "rank": 178,
+   "rank": 191,
    "tier": "adv",
    "story": "达斯汀·霍夫曼成名前把钱分罐存放，伙食罐空了就向哈克曼借钱，别的罐里的钱不碰（塞勒转述的轶事）"
   },
@@ -2023,7 +2023,7 @@
    "en": "Optimal Stopping",
    "discipline": "computing",
    "one_line": "选项一个个来、错过不再回头时，先看一批定个标准，再挑第一个超过它的。",
-   "rank": 179,
+   "rank": 192,
    "tier": "core",
    "year": "1969",
    "story": "1969 年阿姆斯特朗驾登月舱飞越巨石区，在燃料告急前选定落点"
@@ -2034,7 +2034,7 @@
    "en": "Denial",
    "discipline": "psychology",
    "one_line": "现实太痛，人就先假装它不存在。",
-   "rank": 180,
+   "rank": 193,
    "tier": "adv",
    "year": "2003",
    "story": "2003 年琼·狄迪恩丈夫猝死，她仍无法送走他的鞋（《奇想之年》）"
@@ -2045,7 +2045,7 @@
    "en": "Resource Curse",
    "discipline": "society",
    "one_line": "钱来得太容易，就没人肯费力练别的本事，也没人追问钱去了哪。",
-   "rank": 181,
+   "rank": 194,
    "tier": "adv",
    "year": "1974",
    "story": "1974 年佩雷斯就任委内瑞拉总统，借油价暴涨推“大委内瑞拉”扩张、举外债；1983 年 2 月 18 日政府下令暂停外汇交易（“黑色星期五”）"
@@ -2056,7 +2056,7 @@
    "en": "Public Choice",
    "discipline": "society",
    "one_line": "官员和议员也在算自己的得失，看一项政策，先问谁得好处、谁买单。",
-   "rank": 182,
+   "rank": 195,
    "tier": "adv",
    "year": "2005",
    "story": "2005 年美国国会为阿拉斯加“无处之桥”预留 2.23 亿美元，参议院 82 比 15 否决把钱改拨飓风重建"
@@ -2067,7 +2067,7 @@
    "en": "Caching and Locality",
    "discipline": "computing",
    "one_line": "常用的东西放手边，多占一点地方，换来每次省事。",
-   "rank": 183,
+   "rank": 196,
    "tier": "core",
    "year": "2012",
    "story": "2012 年 Netflix 推出 Open Connect，把存热门影片的缓存服务器装进各地运营商机房"
@@ -2078,7 +2078,7 @@
    "en": "Schelling Segregation Model",
    "discipline": "society",
    "one_line": "每户只是不想身边同类太少，一轮轮搬下来，整片地方就分成了两块。",
-   "rank": 184,
+   "rank": 197,
    "tier": "adv",
    "year": "1969",
    "story": "1969 年谢林发表《隔离模型》，1971 年《隔离的动态模型》在格子纸上用两种硬币推演搬家：温和的同类偏好也聚成成片隔离"
@@ -2089,7 +2089,7 @@
    "en": "Historical Contingency",
    "discipline": "society",
    "one_line": "历史本来可以走另一条路，有时换掉一个小环节，后面就全不一样。",
-   "rank": 185,
+   "rank": 198,
    "tier": "adv",
    "year": "1989",
    "story": "1989 年 11 月 9 日沙博夫斯基口误称新旅行规定“立即生效”，柏林墙当晚开放"
@@ -2100,7 +2100,7 @@
    "en": "Preference Falsification",
    "discipline": "society",
    "one_line": "人人都不敢说真话时，表面的一致可能一夜之间垮掉。",
-   "rank": 186,
+   "rank": 199,
    "tier": "adv",
    "year": "1989",
    "story": "1989 年 12 月 21 日齐奥塞斯库在布加勒斯特阳台讲话时人群突然嘘声，政权数日内倒台"
@@ -2111,7 +2111,7 @@
    "en": "Mr. Market",
    "discipline": "investing",
    "one_line": "市场每天给你报个价，你可以不理，也可以趁它犯傻占便宜。",
-   "rank": 187,
+   "rank": 200,
    "tier": "adv",
    "year": "2008",
    "story": "2008 年 10 月 16 日巴菲特在《纽约时报》发文《买入美国》：个人账户此前只持有美国国债，恐慌中改买美国股票"
@@ -2122,7 +2122,7 @@
    "en": "Brooks's Law",
    "discipline": "computing",
    "one_line": "项目已经晚了还往里加人，只会更晚。",
-   "rank": 188,
+   "rank": 201,
    "tier": "adv",
    "year": "1964",
    "story": "1964 年起 IBM 为 OS/360 不断增员仍延期，布鲁克斯据此写《人月神话》"
@@ -2133,7 +2133,7 @@
    "en": "Impedance Matching",
    "discipline": "physics",
    "one_line": "两边接不上，力气再大也会被弹回来，把交界处接顺才送得过去。",
-   "rank": 189,
+   "rank": 202,
    "tier": "adv",
    "year": "1958",
    "story": "1958 年伊恩·唐纳德等在格拉斯哥发表腹部超声研究，用耦合剂排除空气"
@@ -2144,7 +2144,7 @@
    "en": "First-Mover vs Second-Mover Advantage",
    "discipline": "business",
    "one_line": "早到只是占了先机，能不能变成别人追不上的积累，才决定输赢。",
-   "rank": 190,
+   "rank": 203,
    "tier": "adv",
    "year": "1998",
    "story": "1998 年佩奇和布林在雅虎、AltaVista 之后创办 Google，后来居上"
@@ -2155,7 +2155,7 @@
    "en": "Coase Theorem",
    "discipline": "economics",
    "one_line": "只要谈判不费事，权利先给谁，东西最后都会落到最会用它的人手里。",
-   "rank": 191,
+   "rank": 204,
    "tier": "adv",
    "year": "1879",
    "story": "1879 年斯特奇斯诉布里奇曼案：医生新盖诊室受糖果商研磨机噪声干扰，上诉法院维持禁令；科斯 1960 年重提"
@@ -2166,7 +2166,7 @@
    "en": "Iron Law of Oligarchy",
    "discipline": "society",
    "one_line": "再民主的组织，权力也会慢慢落到少数办事的人手里。",
-   "rank": 192,
+   "rank": 205,
    "tier": "adv",
    "year": "1911",
    "story": "米歇尔斯在讲平等的德国社会民主党里看到，专职干部握住了议题和候选名单，1911 年写成《政党》。"
@@ -2177,7 +2177,7 @@
    "en": "Money Illusion",
    "discipline": "economics",
    "one_line": "只看钱数涨了，忘了问它还能买多少东西。",
-   "rank": 193,
+   "rank": 206,
    "tier": "adv",
    "year": "1922",
    "story": "1922 年费雪在柏林买衬衫，店主在恶性通胀中仍以为卖价高于进价就是赚钱"
@@ -2188,7 +2188,7 @@
    "en": "Two-Sided Platforms",
    "discipline": "business",
    "one_line": "两群人互相需要时，常常补贴一边，向另一边收钱。",
-   "rank": 194,
+   "rank": 207,
    "tier": "core",
    "year": "1950",
    "story": "1950 年麦克纳马拉与施奈德在纽约推出大来卡，同时争取持卡人与餐馆"
@@ -2199,7 +2199,7 @@
    "en": "Value Chain",
    "discipline": "business",
    "one_line": "把生意拆成一段段，看每段花了多少、给客户添了多少。",
-   "rank": 195,
+   "rank": 208,
    "tier": "adv",
    "year": "1950",
    "story": "1950 年代宜家设计师伦德格伦为装车卸下桌腿，宜家随后做平板盒装，把装配挪到顾客家里"
@@ -2210,7 +2210,7 @@
    "en": "Return on Invested Capital",
    "discipline": "investing",
    "one_line": "赚多少要和压进去多少一起看。",
-   "rank": 196,
+   "rank": 209,
    "tier": "adv",
    "year": "1986",
    "story": "1986 年可口可乐把自有装瓶厂并成可口可乐装瓶企业上市，自留 49%"
@@ -2221,7 +2221,7 @@
    "en": "Evolutionarily Stable Strategy",
    "discipline": "biology",
    "one_line": "大家都这么做时，少数换了做法的占不到便宜，这个做法就留得住。",
-   "rank": 197,
+   "rank": 210,
    "tier": "adv",
    "year": "1930",
    "story": "1930 年费希尔《自然选择的遗传理论》数孙辈，解释雌雄比例为何停在一比一附近"
@@ -2232,7 +2232,7 @@
    "en": "Peak-End Rule",
    "discipline": "psychology",
    "one_line": "回想一段经历，人只记得最强烈的那一刻和结尾。",
-   "rank": 198,
+   "rank": 211,
    "tier": "adv",
    "year": "2003",
    "story": "雷德尔迈尔的结肠镜随机试验（1994–95 年进行，2003 年发表）：延长一段较轻不适后整体评价更好"
@@ -2243,7 +2243,7 @@
    "en": "Cannibalization",
    "discipline": "business",
    "one_line": "新品卖得好，可能只是抢了自家老产品的客人。",
-   "rank": 199,
+   "rank": 212,
    "tier": "adv",
    "year": "2007",
    "story": "2007 年 1 月 9 日乔布斯在旧金山 Macworld 发布能放音乐的 iPhone，苹果当时的主力产品之一是 iPod"
@@ -2254,7 +2254,7 @@
    "en": "Supernormal Stimulus",
    "discipline": "biology",
    "one_line": "比真东西更夸张的假信号，能让本能反应得更强烈。",
-   "rank": 200,
+   "rank": 213,
    "tier": "adv",
    "year": "1951",
    "story": "1951 年廷伯根《本能研究》报告蛎鹬弃真蛋而孵超大假蛋"
@@ -2265,7 +2265,7 @@
    "en": "Shifting the Burden",
    "discipline": "systems",
    "one_line": "救急的办法越好用，人越不去治根本，也越离不开它。",
-   "rank": 201,
+   "rank": 214,
    "tier": "adv",
    "year": "1887",
    "story": "1887 年安妮·沙利文到塔斯坎比亚教海伦·凯勒，家人的迁就让教学难以推进"
@@ -2276,7 +2276,7 @@
    "en": "End-to-End Principle",
    "discipline": "computing",
    "one_line": "结果对不对，最后只能由两头来确认。",
-   "rank": 202,
+   "rank": 215,
    "tier": "adv",
    "year": "2016",
    "story": "2016 年 4 月 WhatsApp 宣布默认端到端加密，服务器照常转发消息却没有解密密钥"
@@ -2287,7 +2287,7 @@
    "en": "Host and Parasite",
    "discipline": "biology",
    "one_line": "寄生者下手太狠，宿主死了，自己也跟着完。",
-   "rank": 203,
+   "rank": 216,
    "tier": "adv",
    "year": "1950",
    "story": "1950 年澳大利亚引入黏液瘤病毒灭兔，毒力随后演化减弱"
@@ -2298,7 +2298,7 @@
    "en": "Razor and Blades",
    "discipline": "business",
    "one_line": "主件便宜卖，靠用户一次次买耗材赚回来。",
-   "rank": 204,
+   "rank": 217,
    "tier": "adv",
    "year": "1921",
    "story": "1921 年吉列把旧款剃须刀套装从 5 美元降到 1 美元，刀片维持原价"
@@ -2309,7 +2309,7 @@
    "en": "Replication Crisis and Publication Bias",
    "discipline": "math",
    "one_line": "显著的结果才容易发表，登出来的发现有不少重做一遍就没了。",
-   "rank": 205,
+   "rank": 60,
    "tier": "core",
    "year": "2011",
    "story": "2011 年贝姆发表九个「预感未来」实验，三位英国心理学家照做三次都不显著，原期刊以不发重复实验为由拒稿"
@@ -2320,7 +2320,7 @@
    "en": "Absolute vs Relative Risk",
    "discipline": "math",
    "one_line": "风险翻一倍听着吓人，先问是从一千人里几个变成几个。",
-   "rank": 206,
+   "rank": 45,
    "tier": "core",
    "year": "1995",
    "story": "1995 年英国警告第三代避孕药让血栓风险翻倍，实为七千人里从 1 人到 2 人，次年人工流产估计多出约一万三千例"
@@ -2331,7 +2331,7 @@
    "en": "Causal Diagrams",
    "discipline": "math",
    "one_line": "先画出谁影响谁，再决定控制什么，控制错了反而造出假相关。",
-   "rank": 207,
+   "rank": 110,
    "tier": "adv",
    "year": "2020",
    "story": "2020 年巴黎一家医院的新冠病人里吸烟者很少，法国一度限购尼古丁替代品，后来的大样本数据显示吸烟反而让重症更多"
@@ -2342,7 +2342,7 @@
    "en": "Stable Matching",
    "discipline": "games",
    "one_line": "两边互相挑时，要排到没有哪两方想撇下现有搭档另配一对，配对才守得住。",
-   "rank": 208,
+   "rank": 175,
    "tier": "adv",
    "year": "1952",
    "story": "1940 年代美国医院抢实习医生抢到医学生三年级开学、录取电报定在凌晨零点零一分，1952 年起改由中心按双方排序统一配对"
@@ -2353,7 +2353,7 @@
    "en": "Amdahl's Law",
    "discipline": "computing",
    "one_line": "一件事能提速多少，被其中改不了的那一段卡住。",
-   "rank": 209,
+   "rank": 185,
    "tier": "adv",
    "year": "1967",
    "story": "1967 年 4 月大西洋城计算机会议上，阿姆达尔用三页无公式的短文指出四成指令只能串行做，并行机器最多快五到七倍"
@@ -2364,7 +2364,7 @@
    "en": "Common Knowledge",
    "discipline": "games",
    "one_line": "光是人人都知道还不够，得人人知道别人也知道，大家才敢一起动。",
-   "rank": 210,
+   "rank": 155,
    "tier": "adv",
    "year": "1984",
    "story": "1984 年 1 月 22 日苹果在超级碗第三节只播一次 Macintosh 广告，看到的人也知道全国在同一刻看到了它"
@@ -2375,7 +2375,7 @@
    "en": "Baumol's Cost Disease",
    "discipline": "economics",
    "one_line": "别的行业越来越省人工，省不了人工的行业就显得越来越贵。",
-   "rank": 211,
+   "rank": 130,
    "tier": "core",
    "year": "1966",
    "story": "1966 年鲍莫尔和鲍恩发现美国表演艺术一年亏约 2500 万美元，四个人演一首贝多芬四重奏仍要 40 分钟，和 1826 年一样"
@@ -2386,7 +2386,7 @@
    "en": "Natural Experiments and Quasi-Experiments",
    "discipline": "math",
    "one_line": "没法抽签做实验时，就去找一件碰巧把人分成两组的事。",
-   "rank": 212,
+   "rank": 140,
    "tier": "adv",
    "year": "1992",
    "story": "1992 年新泽西把最低时薪从 4.25 提到 5.05 美元，卡德和克鲁格拿隔河的宾州快餐店当对照，涨薪一边相对多出约 2.8 个人手"
@@ -2397,7 +2397,7 @@
    "en": "Information Cascades",
    "discipline": "society",
    "one_line": "人人都跟着前面的人走，自己知道的就没人用了，一群人可以一起错。",
-   "rank": 213,
+   "rank": 115,
    "tier": "adv",
    "year": "2010",
    "story": "美国肾移植等候名单上，病人只知道一颗肾被前面的人拒过、不知道原因，就更倾向于跟着拒"
@@ -2408,7 +2408,7 @@
    "en": "Illusion of Explanatory Depth",
    "discipline": "psychology",
    "one_line": "你以为懂一样东西怎么运转，一让你一步步讲，才发现只懂个大概。",
-   "rank": 214,
+   "rank": 90,
    "tier": "core",
    "year": "2006",
    "story": "2006 年劳森请人补画自行车的车架、脚踏和链条，64 位不常骑车的人里 44% 把链条画错"
@@ -2419,7 +2419,7 @@
    "en": "Outside View",
    "discipline": "thinking",
    "one_line": "先别看这件事有多特别，先查一批同类事后来实际怎样。",
-   "rank": 215,
+   "rank": 40,
    "tier": "core",
    "year": "1996",
    "story": "1996 年芝加哥五家临终关怀机构，343 位医生估 468 位病人还能活多久，平均估长 5.3 倍，越熟悉病人估得越偏"
@@ -2430,7 +2430,7 @@
    "en": "Calibration and Superforecasting",
    "discipline": "thinking",
    "one_line": "预测写成几成把握、事后记分，几年下来才看得出谁真的准。",
-   "rank": 216,
+   "rank": 100,
    "tier": "adv",
    "year": "2011",
    "story": "2011 年起美国情报界办地缘政治预测比赛，第一年最准的 60 人编成超级预测者队，此后两年不退反进"
@@ -2441,7 +2441,7 @@
    "en": "Noise in Judgment",
    "discipline": "psychology",
    "one_line": "同一件事交给不同的人，甚至同一个人换一天，判出来也会差很多。",
-   "rank": 217,
+   "rank": 70,
    "tier": "core",
    "year": "1974",
    "story": "1974 年第二巡回区 50 位联邦法官判同一批卷宗，同一桩海洛因案从一年判到十年，20 案中 16 案连该不该坐牢都不一致"
