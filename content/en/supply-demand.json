@@ -22,13 +22,13 @@
    {
     "year": 1980,
     "who": "Grossman and Stiglitz",
-    "text": "They asked this. If a price already reflects everything everyone knows, nobody would pay to find things out. But if nobody does, where would the price get its information? Their answer is that a price reflects only part of what the informed people know, and the part it leaves out is just enough to let the people who paid to find out earn their cost back. Hayek said prices pass information along. This adds that they pass it along incompletely, and they must.",
+    "text": "They asked this. If a price already reflects everything everyone knows, nobody would pay to find things out. But if nobody does, where would the price get its information? Their answer is that a price reflects only part of what the informed people know, and the part it leaves out is just enough to let the people who paid to find out earn their cost back. Hayek said prices pass information along. This adds that when finding things out costs money, prices pass it along incompletely, and they must.",
     "src": "Grossman & Stiglitz 1980, American Economic Review 70(3):393–408"
    },
    {
     "year": 1993,
     "who": "Gode and Sunder",
-    "text": "They replaced the people in a double auction with programs that placed random bids. In this kind of auction buyers and sellers call prices at the same time, and a deal is made when the prices match. The programs had one rule: never sell below cost and never buy above your own value. The result was allocation efficiency of nearly 100%. Most of the coordinating power of prices comes from the auction rules themselves, not only from traders being smart or learning.",
+    "text": "They replaced the people in a double auction with programs that placed random bids. In this kind of auction buyers and sellers can post prices at any time, and a deal is made when someone accepts a posted price or a bid meets an ask. The programs had one rule: never sell below cost and never buy above your own value. The result was allocation efficiency of nearly 100%. Most of the coordinating power of prices comes from the auction rules themselves, not only from traders being smart or learning.",
     "src": "Gode & Sunder 1993, Journal of Political Economy 101(1):119–137"
    },
    {
@@ -40,7 +40,7 @@
    {
     "year": 2019,
     "who": "Cengiz and others",
-    "text": "They pooled 138 clear minimum wage increases across US states from 1979 to 2016. They counted how many more jobs there were just above the new minimum wage and how many fewer just below it. Five years after the raise, the total number of low-wage jobs was basically unchanged, and wages near the bottom had risen a little. Only in tradable industries did they see some signs of fewer jobs.",
+    "text": "They pooled 138 clear minimum wage increases across US states from 1979 to 2016. They compared how many fewer jobs paid below the new minimum wage with how many more paid from it up to 4 dollars above it. Five years after the raise, the total number of low-wage jobs was basically unchanged, and wages near the bottom had risen a little. Only in tradable industries did they see some signs of fewer jobs.",
     "src": "Cengiz, Dube, Lindner & Zipperer 2019, Quarterly Journal of Economics 134(3):1405–1454"
    }
   ]
