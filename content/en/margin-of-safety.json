@@ -14,6 +14,19 @@
   "origin": "In 1934 Benjamin Graham wrote *Security Analysis* with David Dodd, and in 1949, in *The Intelligent Investor*, he made the margin of safety the central idea of investing. The safety factor in engineering is older: the Scottish engineer William Rankine was already discussing it in his *Manual of Applied Mechanics* of 1858.",
   "limits": "A margin is worth the most when the valuation rests on evidence and a wrong call can't be undone: buying stocks, building bridges and signing fixed-price contracts all count. When the valuation hangs on something that hasn't happened yet, such as a new drug getting approved or a lawsuit being won, it is worth a lot if it comes off and next to nothing if it doesn't. You can't estimate a range, and no amount of haggling the price down creates a margin. Taking a quick discount off an optimistic valuation and calling that protection is fooling yourself, because the starting point of the discount was too high in the first place. The same goes for engineering: however big the factor, it can't guard against a kind of failure left out at the design stage."
  },
+ "later": {
+  "born": 1934,
+  "status": "holds",
+  "now": "Pay a price low enough that you do not lose even if your estimate is wrong. This is still used as it always was. In engineering, margins are now mostly set separately for how uncertain the loads and the materials each are, rather than by one overall multiple.",
+  "steps": [
+   {
+    "year": 1982,
+    "who": "Ellingwood and others",
+    "text": "For the American load code, they worked out by probability a set of load factors and load combinations that common building materials could all share. They first fixed the equation used to check a design, then used optimization with constraints to calculate how much each kind of load should be multiplied by. As a result, the margin is set separately for how uncertain each load is, instead of multiplying everything by one overall number.",
+    "src": "Ellingwood, MacGregor, Galambos & Cornell 1982, Journal of the Structural Division (ASCE) 108(5):978–997"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

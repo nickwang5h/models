@@ -14,6 +14,37 @@
   "origin": "In 1957 Schelling published \"Bargaining, Communication, and Limited War\" in the *Journal of Conflict Resolution*, and it already discussed answers that \"stand out\" like this. *The Strategy of Conflict* in 1960 turned the idea into a method, and the New York meeting puzzle is the book's most famous demonstration. He won the 2005 Nobel Prize in economics for his work on game theory.",
   "limits": "Schelling points work best when both sides want to end up choosing the same thing and share some history. When two groups mean different things by the same word, there is no answer that stands out to both. A Schelling point also only gets people to think of the same place. If everyone watches a round-number price, that only shows they will all pay attention to it at once; whether the price stops falling there depends on how much buyers and sellers are willing to pay."
  },
+ "later": {
+  "born": 1957,
+  "status": "refined",
+  "now": "When you cannot talk but both want to meet, look for the answer you both recognize. This still works well. But once one side gains even a little more from meeting, the obvious answer mostly stops working.",
+  "steps": [
+   {
+    "year": 1969,
+    "who": "Lewis",
+    "text": "The philosopher Lewis used Schelling's idea of the obvious choice to explain how conventions arise. Which side of the road to drive on, or what a word means, could at first go several ways. Whichever one stands out, because of precedent, because someone said it, or just because it is eye-catching, is the one people follow, and after a while it becomes the convention. The Schelling point went from a meeting puzzle to a tool for explaining how language and rules come about.",
+    "src": "Lewis 1969, Convention: A Philosophical Study, Harvard University Press"
+   },
+   {
+    "year": 1994,
+    "who": "Mehta, Starmer and Sugden",
+    "text": "They moved Schelling's kind of puzzle into controlled experiments, where two people are paid real money if they write down the same answer. What Schelling saw by asking questions in class appeared again once there was money on the table and the conditions were controlled. The Schelling point went from an interesting set of questions and answers to a result that can be tested in experiments.",
+    "src": "Mehta, Starmer & Sugden 1994, American Economic Review 84(3):658–673"
+   },
+   {
+    "year": 2008,
+    "who": "Crawford, Gneezy and Rottenstreich",
+    "text": "They had two people each pick one labeled option, and both got paid if they picked the same one. When both were paid the same amount, the eye-catching label let most pairs match. As soon as one side could gain even slightly more, the label mostly stopped working, and failing to match became common. This spelled out when the Schelling point works: the two people must also gain about the same from meeting.",
+    "src": "Crawford, Gneezy & Rottenstreich 2008, American Economic Review 98(4):1443–1458"
+   },
+   {
+    "year": 2010,
+    "who": "Bardsley and others",
+    "text": "There are two explanations of how people find the obvious answer. One says each person guesses the other's first reaction. The other says people reason from the standpoint of the two of them together, and pick what is best for the pair. They ran two sets of experiments. One clearly supported the second explanation, and the other supported the first. How people reason their way to a Schelling point changes with the setting, and there is no single formula.",
+    "src": "Bardsley, Mehta, Starmer & Sugden 2010, Economic Journal 120(543):40–79"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

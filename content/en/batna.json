@@ -14,6 +14,19 @@
   "origin": "Roger Fisher and William Ury coined the name in 1981 in *Getting to Yes*; it means the best alternative to a negotiated agreement, what you do if the talks don't succeed. The mathematics behind it is older: in John Nash's 1950 bargaining model, what each side gets if the talks break down is called the disagreement point. *Getting to Yes* is a framework for practical negotiating; the book has no landmark experiment.",
   "limits": "A BATNA is most useful in deals where both sides can negotiate the price and each has somewhere else to go if talks fail: selling a house, signing a supply contract, weighing two job offers. It is no use when buying a share: nobody will lower the price to keep you, and having better government bonds on hand won't make the share price fall. Letting the other side know you have a fallback is enough; don't say what it's worth. Once they know your path nets 2,300 yuan, they'll only offer a little more than 2,300."
  },
+ "later": {
+  "born": 1981,
+  "status": "refined",
+  "now": "Before negotiating, work out what the walk-away option is worth, because that is your floor. It lifts your price only if it beats what you would have got at the table and you would really walk. Otherwise raising it gets you no more.",
+  "steps": [
+   {
+    "year": 1989,
+    "who": "Binmore, Shaked and Sutton",
+    "text": "Older economic models treated each side's fallback as its payoff if talks fail, with the deal landing exactly halfway between them, so a fallback that rises by 100 yuan lifts the price by 50 yuan. They worked it out from the two sides taking turns to make offers. A fallback lifts your price only when it beats what you would have got at the table and you would really walk away, and experiments came out on their side. Take selling a camera. Suppose that, leaving the online option out, you two would settle at 2400 yuan. If that online option rises from 2300 yuan to 2350 yuan, the price does not move at all. Only when it rises to 2420 yuan does the price follow it to 2420 yuan.",
+    "src": "Binmore, Shaked & Sutton 1989, Quarterly Journal of Economics 104(4):753–770"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

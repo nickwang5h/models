@@ -14,6 +14,31 @@
   "origin": "In 1971, the petroleum engineers Ed Capen, Bob Clapp and Bill Campbell published a paper on bidding for oil and gas leases in the US Gulf of Mexico: the companies that won tended to earn less than they had expected beforehand. In 1983, Bazerman and Samuelson confirmed the effect with classroom auctions of jars whose true value was known in advance.",
   "limits": "The winner's curse is most useful when a thing is worth the same to everyone and everyone's information has errors, such as the reserves in an oil field or the true cost of a construction contract. If you're buying an instrument you'll play yourself, only you can say what it's worth: other people bidding lower doesn't mean you guessed too high. Blaming the winner's curse every time you overpay is another mistake: losses from building accidents or sudden market shifts have nothing to do with how the bidding picked the winner."
  },
+ "later": {
+  "born": 1971,
+  "status": "refined",
+  "now": "When many people estimate the same true value, winning is itself bad news, so the more bidders there are, the more you should bid low. Experts shave their bids enough in their home field, then fall for it again in an unfamiliar role.",
+  "steps": [
+   {
+    "year": 1986,
+    "who": "Kagel and Levin",
+    "text": "In the lab, they had subjects who had played a few earlier rounds bid on the same item, each with only a noisy clue about its value. With three or four bidders, bids came close to what a rational bidder should offer. With six or seven, bids got more aggressive instead, and winners lost money on average. When the seller published information that cut the noise, it raised the price only if bidders had not fallen for the curse. If they had, publishing it made the seller collect less.",
+    "src": "Kagel & Levin 1986, American Economic Review 76(5):894–920"
+   },
+   {
+    "year": 2005,
+    "who": "Eyster and Rabin",
+    "text": "They turned the winner's curse into a model you can calculate with, called cursed equilibrium. People in the model guess correctly what others will bid on average, but miss that others' bids rise and fall with their own clues. A single number says how much they miss. Fitting that number to many sets of experimental data, the best-fitting values lean toward missing it. The same flaw also explains why trades go through in resale markets even when one side knows the other knows more.",
+    "src": "Eyster & Rabin 2005, Econometrica 73(5):1623–1672"
+   },
+   {
+    "year": 2008,
+    "who": "Harrison and List",
+    "text": "They went looking for real trading markets with matching conditions. People with experience, bidding in the role they know, did not fall for the winner's curse. Moved to an unfamiliar role, they fell for it as before. The curse follows the role, and an expert's experience does not carry over to a strange position.",
+    "src": "Harrison & List 2008, Economic Journal 118(528):822–843"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

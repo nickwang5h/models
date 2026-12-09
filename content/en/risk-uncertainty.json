@@ -14,6 +14,31 @@
   "origin": "Frank Knight published *Risk, Uncertainty and Profit* in 1921 and used this distinction to explain where a company's profit comes from. Losses that can be grouped with similar cases and counted can be built into costs in advance. The outcome of a one-of-a-kind decision can't be priced in advance, and that is where profit comes from. His argument was reasoning on paper, with no experiment behind it. Keynes wrote something similar in 1937. In 1961 Ellsberg used his jar to put on the table the fact that people shy away from probabilities they can't state.",
   "limits": "Telling risk from uncertainty helps most with things that have no records of similar cases, whose rules have just changed, or whose outcome is settled in one go. It only judges whether a probability has enough behind it; it doesn't judge for you whether something is worth doing. How big the loss is and how big the gain is still decide the choice. Even when you can't estimate the probability, you can compare what you'd gain and lose in a few scenarios and pick the one you can still survive at its worst. Without records of similar cases, the decimals a piece of software works out are still only guesses; treating them as known probabilities is passing off a guess as a record."
  },
+ "later": {
+  "born": 1921,
+  "status": "refined",
+  "now": "Unknowns whose odds you can count and unknowns whose odds you cannot should still be treated differently. When you cannot name the odds, try several plausible probabilities in turn and choose the action that still holds up in the worst case.",
+  "steps": [
+   {
+    "year": 1987,
+    "who": "LeRoy and Singell",
+    "text": "They reread Knight and argued the usual reading is off. Knight in fact agreed that when people decide, they can act as if they hold a probability in mind. By uncertainty he meant the cases where an insurance company cannot do business: people who are insured stop being careful, or the people most likely to have an accident are the keenest to buy cover. For Knight, the line between risk and uncertainty is whether it can be insured, not only whether the probability has a basis.",
+    "src": "LeRoy & Singell 1987, Journal of Political Economy 95(2):394–406"
+   },
+   {
+    "year": 1989,
+    "who": "Gilboa and Schmeidler",
+    "text": "They found a way to calculate with unknowns whose odds you cannot name. Instead of holding one probability in mind, hold a set of probabilities that all seem plausible. For each action, work out the expected value under the worst of them, then pick the action that is best. They proved that a person who prefers to avoid vagueness, and also meets a few other reasonable requirements, chooses exactly as this calculation says. That makes sense of betting on red rather than black in Ellsberg's jar.",
+    "src": "Gilboa & Schmeidler 1989, Journal of Mathematical Economics 18(2):141–153"
+   },
+   {
+    "year": 2018,
+    "who": "Kocher and others",
+    "text": "Using one and the same method, they measured systematically three cases, gaining, losing and a mix of both, and different levels of probability. Faced with a medium-probability chance to gain, people on average still leaned toward avoiding the unnamed odds. With losses, or with small probabilities, most people became indifferent, or even preferred the option with unnamed odds. Avoiding vagueness is not universal.",
+    "src": "Kocher, Lahno & Trautmann 2018, European Economic Review 101:268–283"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

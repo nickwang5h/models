@@ -14,6 +14,37 @@
   "origin": "Harry Markowitz, who won the Nobel Prize in economics in 1990, published \"Portfolio Selection\" in *The Journal of Finance* in 1952. He moved the focus from single securities to the portfolio as a whole, using returns, variances and covariances to show that a portfolio's risk depends on how its holdings move together.",
   "limits": "Spreading out works best when each risk has its own source; when all of them rest on the same condition, adding more doesn't help. Correlations are mostly measured in calm years, and in the weeks of a sell-off they often jump, so the protection you counted on from normal times doesn't show up. If you only count how many funds you bought and how many industries you're spread across, without asking what each sum of money earns from and what could drag them all down together, diversification is just a number. Spreading out also doesn't raise the expected return, and the extra fees paid just to add more holdings eat into the return."
  },
+ "later": {
+  "born": 1952,
+  "status": "refined",
+  "now": "Spreading out works when the pieces earn money from different sources, not from how many you hold. The best mix computed from past data often does worse than an even split, and in a crash the measured correlation is higher than usual.",
+  "steps": [
+   {
+    "year": 1964,
+    "who": "Sharpe",
+    "text": "Sharpe showed that when everyone in the market can diversify, nobody is paid for the part of risk that diversifying removes, and an asset's expected return depends only on how much it moves with the market. Carrying risk you could have diversified away, and not doing it, is carrying it for nothing.",
+    "src": "Sharpe 1964, Journal of Finance 19(3):425–442"
+   },
+   {
+    "year": 2001,
+    "who": "Longin and Solnik",
+    "text": "Using statistics built to look at the most extreme market moves, they tested stock markets in different countries. They found correlation between countries rises in big falls, but not in big rises. Correlation changes with which way the market is going, not with how large the swings are. The time diversification should help most is the time it is worth less.",
+    "src": "Longin & Solnik 2001, Journal of Finance 56(2):649–676"
+   },
+   {
+    "year": 2002,
+    "who": "Forbes and Rigobon",
+    "text": "They pointed out that when markets swing wildly, the correlation you compute rises automatically, even if the links between countries' stock markets have not changed. Correct for that, and during the 1987 US crash, the 1994 Mexican peso devaluation and the 1997 Asian financial crisis, correlation hardly rose at all. The markets had simply been moving closely together all along. The correlation measured in a crisis really is higher. What is disputed is whether it comes from tighter links or from larger swings.",
+    "src": "Forbes & Rigobon 2002, Journal of Finance 57(5):2223–2261"
+   },
+   {
+    "year": 2009,
+    "who": "DeMiguel, Garlappi and Uppal",
+    "text": "They took 14 methods for working out the best mix, including Markowitz's original and versions reworked to reduce estimation error. On 7 sets of real data, they compared them with the simplest rule, an even split. None beat it consistently out of sample. Returns and correlations both have to be estimated from past data, and the estimation error eats up what the optimizing gains. Using parameters from the US stock market, for 25 assets the best method needs about 3000 months of data, which is 250 years, before it beats an even split.",
+    "src": "DeMiguel, Garlappi & Uppal 2009, Review of Financial Studies 22(5):1915–1953"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

@@ -14,6 +14,25 @@
   "origin": "The gambler's ruin problem works out how likely you are to lose everything first if you keep gambling. It entered mathematics in the mid-17th century: Pascal raised problems of this kind in letters to Fermat. Christiaan Huygens's 1657 *On Reasoning in Games of Chance* also ends with exercises on it, and Jacob Bernoulli later gave the solutions.",
   "limits": "Avoiding ruin matters most when what you're staking is something like your home, your health, or money other people trusted you with, things where losing means there's no next time. For losses you can earn back, like spending a few hundred yuan to try out a side job, just weigh what you gain against what you lose. If you treat losing face or being turned down once as being knocked out too, you won't dare try anything new."
  },
+ "later": {
+  "born": 1656,
+  "status": "holds",
+  "now": "A loss that ends the game leaves no next round, so first make sure you stay in, then think about how much you win. How much to bet each round can be calculated, but people often bet only half of it, because win rates are usually estimated too high.",
+  "steps": [
+   {
+    "year": 1956,
+    "who": "Kelly",
+    "text": "Kelly of Bell Labs worked out that to make your capital grow fastest over the long run, you should bet a fixed share of it each round, and betting more or less makes it grow slower. Take a business that wins 70% of the time, doubling your stake when it wins and losing all of it when it loses. Betting 40% each round grows fastest, by about 8.6% a round on average. Betting above about 72%, your money shrinks in the long run, and the more you bet, the faster. Betting less went from a warning to a number you can calculate.",
+    "src": "Kelly 1956, Bell System Technical Journal 35(4):917–926"
+   },
+   {
+    "year": 1992,
+    "who": "MacLean and others",
+    "text": "They measured betting rules against two yardsticks at once, growth and safety, and worked out how the two trade off when you bet only a fraction of the Kelly share. For that same business, betting 20% keeps about three quarters of the long-run growth, with far smaller swings, and overestimating the win rate does not push you into betting too much. In practice many people bet only half of Kelly or less, and this safety is what they are paying for.",
+    "src": "MacLean, Ziemba & Blazenko 1992, Management Science 38(11):1562–1585"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

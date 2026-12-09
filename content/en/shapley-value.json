@@ -14,6 +14,31 @@
   "origin": "Shapley proposed this way of splitting in his 1953 paper \"A Value for n-Person Games,\" and in 1954 he and Shubik used it to measure voting power. In 2012 Shapley shared the Nobel Prize in economics with Alvin Roth, for the theory of stable allocations and market design. In 2017 Scott Lundberg and Su-In Lee proposed SHAP, which uses it to work out how much each input feature contributed to one prediction of a machine learning model.",
   "limits": "The Shapley value works best when you can say what every group is worth and the result can be divided up. Each extra member doubles the number of groups: thirty members (thirty features, say) make more than a billion, and usually it can only be approximated by sampling. A fair share also doesn't stop a few people from deciding they'd do better leaving to start on their own, and in some partnerships they really would earn more alone."
  },
+ "later": {
+  "born": 1953,
+  "status": "refined",
+  "now": "It is still the only way of splitting a team's gains that meets a few fairness rules. Used to explain a model's predictions, the result changes with how you fill in the missing features, and it does not show cause and effect.",
+  "steps": [
+   {
+    "year": 2017,
+    "who": "Lundberg and Lee",
+    "text": "At the time there were six methods for dividing credit for a single prediction. They proved these all belong to one family, and that within that family only one split meets a few reasonable requirements, the Shapley value. They also gave an approximation that is fast enough to run, and named it SHAP. This made the Shapley value the main way to give reasons for a machine learning model's output.",
+    "src": "Lundberg & Lee 2017, Advances in Neural Information Processing Systems 30"
+   },
+   {
+    "year": 2020,
+    "who": "Janzing and others",
+    "text": "To work out one feature's credit, you first have to take it out. The theory behind SHAP says to guess the missing feature from the values of the other features. Using Pearl's framework of cause and effect, they argued you should instead plug in its average over all the data. Guessing it from the other features credits it with the correlations between features. Which way to fill in the gap is itself a question about cause and effect, and the numbers in the chart cannot be read as how much the feature changed the result.",
+    "src": "Janzing, Minorics & Blöbaum 2020, AISTATS 2020, PMLR 108:2907–2916"
+   },
+   {
+    "year": 2020,
+    "who": "Sundararajan and Najmi",
+    "text": "They pointed out that there are several ways to carry the Shapley value over to explaining models. They differ in how they treat the model, the training data and the case being explained, and their answers can be far apart. Some even give credit to a feature the model never used. The claim that four fairness rules leave only one split is true when dividing money. For explaining a model, you first have to choose which game you are playing.",
+    "src": "Sundararajan & Najmi 2020, ICML 2020, PMLR 119:9269–9278"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

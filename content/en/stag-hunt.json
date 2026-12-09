@@ -14,6 +14,31 @@
   "origin": "The stag story comes from Rousseau's 1755 *Discourse on the Origin and Basis of Inequality Among Men*: several hunters surround a stag, one of them turns away to grab a passing hare, and the hunt falls apart. Game theory later turned it into a coordination game, meaning one where things turn out well only if everyone picks the same course. In 1990 Van Huyck, Battalio and Beil ran the minimum-effort experiment: a team's payoff was set by whoever put in the least, and larger groups slid more easily toward low effort.",
   "limits": "It fits best when doing it together makes money, going alone loses money, and each going their own way already brings in an income, such as two companies switching to a new interface at the same time. If you could make more by backing out while the other side cooperates, that's a different matter: what holds people back is the payoff, and no amount of trust will stop someone taking advantage. Nor should it be used to blame people who hold back. Someone who can't afford the loss of going alone and keeps the safe option has done the sums right; what needs to change is the loss of going alone."
  },
+ "later": {
+  "born": 1755,
+  "status": "refined",
+  "now": "The steadier your safe option and the more it costs to be left alone, the more everyone settles for going it alone. To get people to cooperate, first shrink the loss from being left alone, or start with a few people so that those willing to cooperate find each other first.",
+  "steps": [
+   {
+    "year": 1993,
+    "who": "Kandori and others",
+    "text": "They had a group play this kind of game over and over. Everyone adjusts toward whatever pays more right now, and sometimes picks at random by mistake. Over a long time, the group almost always ends up at the outcome that is safer when you are unsure whether the other side will show up. By the sunrise example's scores, getting up needs a 75% chance the other person comes, a threshold above one half, so in the long run everyone sleeps in. Only when the payoff for going alone rises above 2, and the threshold falls below one half, does hiking together become the long-run winner.",
+    "src": "Kandori, Mailath & Rob 1993, Econometrica 61(1):29–56"
+   },
+   {
+    "year": 2004,
+    "who": "Skyrms",
+    "text": "Skyrms argued that the model of social cooperation is the stag hunt, not the prisoner's dilemma. Once a prisoner's dilemma is played over and over and reputation starts to matter, it becomes a stag hunt, and the difficulty shifts from guarding against cheats to getting everyone to dare to take the risk together. In his model, when people can choose whom to deal with, and switching partners is faster than switching what you do, those willing to hunt stag find each other first and then are slowly copied by others, until the whole group moves to cooperation.",
+    "src": "Skyrms 2004, The Stag Hunt and the Evolution of Social Structure, Cambridge University Press"
+   },
+   {
+    "year": 2006,
+    "who": "Weber",
+    "text": "In earlier minimum-effort experiments, groups that were large from the start never reached a high level of coordination. Weber let a small group coordinate first, then added new people one at a time, each told the group's history. The large groups grown this way held steady at high efficiency, which no experiment had done before. A group sliding toward low effort as it grows is not fixed fate. Growing from small to large, in that order, can avoid it.",
+    "src": "Weber 2006, American Economic Review 96(1):114–126"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {
