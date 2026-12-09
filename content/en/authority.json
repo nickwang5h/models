@@ -14,6 +14,37 @@
   "origin": "Milgram began the obedience experiments at Yale in 1961 and published the classic report in 1963. In 1974 he published *Obedience to Authority*, putting forward the \"agentic state\" as the explanation. Cialdini's *Influence* in 1984 listed authority as one of the principles that lead people to comply. The agentic state is only Milgram's explanation; whether volunteers believed the researcher's reassurances also played a part. And 65% (26 of 40 people) is the share under that particular setup, not the obedience rate of people in general.",
   "limits": "When the authority's expertise fits the question, the advice is backed by evidence and mistakes can be corrected, listening to authority is both easier and more accurate; at an emergency scene, someone giving unified orders is all the more needed. The trouble is using a title to overrule other people's views. The opposite, deciding you know better than every expert, is just as much trouble."
  },
+ "later": {
+  "born": 1963,
+  "status": "refined",
+  "now": "When an authority pushes, most people still comply, and a redo today finds the same. Handing off blame is only part of why. Some people share the authority's goal, some think it is not that dangerous, and some do not believe anyone is hurt.",
+  "steps": [
+   {
+    "year": 2009,
+    "who": "Burger",
+    "text": "Burger took volunteers only up to 150 volts, the level where the student in the next room first calls for a stop, because almost 80% of Milgram's volunteers who passed that level went all the way. Of 40 people, 70% kept going. Milgram's same setup gave 82.5%. The two are close, and statistically they cannot be told apart. In another group, people first saw a fellow volunteer refuse, and 63% still kept going. Seeing someone else rebel did not make people stop.",
+    "src": "Burger 2009, American Psychologist 64(1):1–11"
+   },
+   {
+    "year": 2012,
+    "who": "Reicher and others",
+    "text": "They compared Milgram's many versions side by side. The more volunteers saw themselves as being on the side of the researcher and of science, the further they went. The more they identified with the ordinary person in the next room, the sooner they stopped. They call this engaged followership: people actively help finish a goal they identify with, rather than giving up their own judgment. In 2014, Haslam and others ran a similar experiment in a different form and found that the prod that sounded most like an order worked least.",
+    "src": "Reicher, Haslam & Smith 2012, Perspectives on Psychological Science 7(4):315–324; Haslam, Reicher & Birney 2014, Journal of Social Issues 70(3):473–488"
+   },
+   {
+    "year": 2017,
+    "who": "Hollander and Turowetz",
+    "text": "They listened to 91 recordings from the Yale archive, made just after each session, of the researcher talking with the volunteer. Volunteers who went all the way rarely said they did it for science. More often they said it did not look that dangerous and the researcher knew what he was doing. Engaged followership does not fully explain what obedient people were thinking at the time. Several states of mind were at work together.",
+    "src": "Hollander & Turowetz 2017, British Journal of Social Psychology 56(4):655–674"
+   },
+   {
+    "year": 2019,
+    "who": "Perry and others",
+    "text": "One of Milgram's assistants had asked volunteers whether they believed the student was really suffering, and that questionnaire was never published. Perry and others reanalyzed it. In 18 of 23 versions, people who fully believed pressed to a lower voltage on average than people who half believed. Some of those who went all the way did not believe anyone was hurt. So the original obedience rate is too high, and using it to explain real atrocities needs a discount.",
+    "src": "Perry, Brannigan, Wanner & Stam 2019, Social Psychology Quarterly 83(1):88–106"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

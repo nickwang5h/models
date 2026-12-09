@@ -14,6 +14,31 @@
   "origin": "In 1980 Thaler put forward the idea in a paper about consumer choice. In 1985 he set it out in full, and in 1999 he summed it up again. In 2017 he won the Nobel Prize in economics for his contributions to behavioral economics.",
   "limits": "Separate accounts work best for guarding rent, school fees and savings from the part of you that can't stop spending. For a big decision like quitting a job to start a business, people mostly add their accounts together and do the sums as a whole, and then mental accounting doesn't explain much. Treating every split account as a flaw, and tearing down even the savings rules you set on purpose, is a mistake of a different kind."
  },
+ "later": {
+  "born": 1980,
+  "status": "refined",
+  "now": "People spend money in separate accounts by where it came from and what it is for. This holds up in a 21-country redo and in real purchase records. When designing payment methods and subsidies, it is more accurate to treat money as having separate accounts.",
+  "steps": [
+   {
+    "year": 1998,
+    "who": "Prelec and Loewenstein",
+    "text": "They treated the pain of paying and the pleasure of using as two accounts that pull on each other. If you pay first, using it feels almost free. If you pay after, every bite reminds you of the bill. On this idea, people prefer to prepay or buy a flat-rate plan, even when the total costs more. In their questionnaires, this model fit 60% of people better, while the standard model that only counts interest fit 29%.",
+    "src": "Prelec & Loewenstein 1998, Marketing Science 17(1):4–28"
+   },
+   {
+    "year": 2018,
+    "who": "Hastings and Shapiro",
+    "text": "Food aid in the US can only be used to buy food. Using one retailer's purchase records, they found that for every extra 1 dollar of aid, a household spent 0.5 to 0.6 dollars more on food. An extra 1 dollar of cash raised food spending far less than that. It was the same for households whose aid was smaller than their usual food spending. In theory, that aid and cash should make no difference. But once money carries a food label, most of it goes to food.",
+    "src": "Hastings & Shapiro 2018, American Economic Review 108(12):3493–3540"
+   },
+   {
+    "year": 2026,
+    "who": "Priolo and others",
+    "text": "They recruited 5,589 people in 21 countries and gave them the same set of mental accounting scenarios. Country by country, 133 of 147 effects replicated. Pooled together, every scenario replicated. The effects were weaker in lower-income countries. Mental accounts exist in every country, and how strong they are tracks income.",
+    "src": "Priolo et al. 2026, Journal of Consumer Research, doi:10.1093/jcr/ucag022"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

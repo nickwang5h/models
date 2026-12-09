@@ -14,6 +14,31 @@
   "origin": "In 1993, Kahneman and his colleagues used the cold-water experiment to propose that people's later ratings of pain follow the most painful moment and the final feeling more closely. In 1996, Redelmeier and Kahneman saw the same pattern in real colonoscopy patients. In 2003, they and Joel Katz used the randomized trial from the opening to confirm that changing the ending changes the memory.",
   "limits": "The peak-end rule fits best a single experience with a clear beginning and end and feelings that rise and fall within it: an exam, a show, a trip. For a marriage of many years or the same commute every day, no single peak or end can stand for the whole, so the average feeling comes back into play. Some businesses first put customers through misery, then try to make up for it with a gift and an apology at the end. But when the peak itself is awful, an ending like that can't rescue it; and even if the memory gets better, the time and health already spent don't come back."
  },
+ "later": {
+  "born": 1993,
+  "status": "refined",
+  "now": "How good or bad an experience feels afterward depends mainly on its most intense moment and its ending, and hardly at all on its length. But for something made of many parts, like a whole day, the average over the whole day predicts better.",
+  "steps": [
+   {
+    "year": 2003,
+    "who": "Redelmeier and others",
+    "text": "The randomized colonoscopy trial also followed whether patients would come back later. The median follow-up was 5.3 years. About half came back for a repeat exam, and slightly more came back in the group whose ending had been made gentler. Changing the ending changed not only memory but also the person's next choice, though only by a small amount.",
+    "src": "Redelmeier, Katz & Kahneman 2003, Pain 104(1–2):187–194"
+   },
+   {
+    "year": 2009,
+    "who": "Miron-Shatz",
+    "text": "She asked 2,435 people in the US, France and Denmark to recall their mood for each episode of the previous day, and then to rate the whole day. The best predictor of that overall rating was the average mood weighted by duration. The ending hardly mattered, and the worst moment had some weight. When an experience is made of many parts, the peak-end rule gives way to the average.",
+    "src": "Miron-Shatz 2009, Emotion 9(2):206–213"
+   },
+   {
+    "year": 2022,
+    "who": "Alaybek and others",
+    "text": "They pooled 174 sets of results. The peak and the end were closely tied to the overall rating afterward, with a correlation of about 0.58, and this held under many conditions. The length of the experience had almost no effect. But the average score over the whole experience predicted just as well as the peak and the end. The peak-end rule is a quick summary that is good enough, not more accurate than the average. The most solid finding is that length is ignored.",
+    "src": "Alaybek et al. 2022, Organizational Behavior and Human Decision Processes 170:104149"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

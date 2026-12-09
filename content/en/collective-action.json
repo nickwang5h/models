@@ -14,6 +14,37 @@
   "origin": "Mancur Olson set out this explanation in *The Logic of Collective Action* in 1965. He wrote the book because he didn't believe that people with a shared interest naturally band together. His material was mainly labor unions and trade associations, and his argument rested on theoretical reasoning plus cases from these organizations.",
   "limits": "The collective action problem predicts who gets organized first, not who wins in the end: the pig farms may hire someone full-time to lobby, and the regulator can still tighten the rule because of data from environmental inspections. Reading it as \"the few always beat the many\" gets it backward. All Olson said is which side finds it easier to get people organized."
  },
+ "later": {
+  "born": 1965,
+  "status": "refined",
+  "now": "When a group is large and the benefits are spread out, nobody wants to put in effort first. That is still true. But groups with clear boundaries, members who can watch each other and graded penalties for breaking rules can often solve the problem themselves. A big group does not have to lose.",
+  "steps": [
+   {
+    "year": 1990,
+    "who": "Ostrom",
+    "text": "Ostrom compared long-running cases of mountain meadows, forests, irrigation communities and fisheries. The users often made their own rules, watched one another and punished violations according to how serious they were. They managed shared resources for the long term, without a state takeover and without splitting them into private property. From this she drew eight design principles. In 2010, Cox and others checked 91 studies that tested these principles. They found the evidence supported them well, and they reworded a few of the principles.",
+    "src": "Ostrom 1990, Governing the Commons, Cambridge University Press; Cox, Arnold & Villamayor Tomás 2010, Ecology and Society 15(4):38"
+   },
+   {
+    "year": 2000,
+    "who": "Fehr and Gächter",
+    "text": "They had participants play a game of pooling money for a shared good, where each person decides how much to put into a common pot. They added a rule that lets players pay out of their own pockets to punish others. People who put in little were punished heavily, even though punishing gave the punisher no benefit. With this rule, cooperation rose to nearly complete.",
+    "src": "Fehr & Gächter 2000, American Economic Review 90(4):980–994"
+   },
+   {
+    "year": 2001,
+    "who": "Esteban and Ray",
+    "text": "Olson said large groups find it harder to get things done. In a model of several groups competing against each other, they proved this holds only under certain conditions. When the cost of lobbying grows with effort as fast as a square or faster, the larger side does better no matter what is being fought over. The more the prize looks like a benefit everyone shares, the more the large group wins.",
+    "src": "Esteban & Ray 2001, American Political Science Review 95(3):663–672"
+   },
+   {
+    "year": 2008,
+    "who": "Herrmann and others",
+    "text": "They reran the pooling game with punishment on 16 groups of participants around the world and found that many people punished those who put in a lot. In some places, people punished big contributors as much as small ones. In others, this revenge was so strong that it wiped out all the cooperation that punishment brought. Revenge was more common in countries with a weak civic cooperation culture and a weak rule of law. Whether watching each other can solve the problem depends on whether the place has a culture of following the rules.",
+    "src": "Herrmann, Thöni & Gächter 2008, Science 319(5868):1362–1367"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

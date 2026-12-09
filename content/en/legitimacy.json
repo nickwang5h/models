@@ -14,6 +14,31 @@
   "origin": "The systematic account of legitimacy comes from sociology. Weber's *Economy and Society*, published in 1922 after his death, distinguished three types of rule: traditional, charismatic and legal-rational. In 1990 the social psychologist Tom Tyler published *Why People Obey the Law*. From a survey of Chicago residents, he found that whether people felt procedures were fair, and whether they accepted the authorities, were both linked to how willing they were to obey the law.",
   "limits": "Legitimacy is best at explaining obedience and cooperation over the long run. From a single nod, you can't tell acceptance from fear: an employee who complies may just be afraid of losing the job. Acceptance also covers only particular things: an employee who accepts the manager's right to set shifts doesn't thereby accept him prying into her private life. And being accepted doesn't make something morally right: people have sincerely accepted unjust systems."
  },
+ "later": {
+  "born": 1922,
+  "status": "refined",
+  "now": "People who see a process as fair accept authority more and obey the law more. This correlation is very stable. In one trial, training police to act fairly reduced arrests and recorded crime, but no rise in acceptance was measured.",
+  "steps": [
+   {
+    "year": 2013,
+    "who": "Mazerolle and others",
+    "text": "This systematic review pooled 30 studies from Australia, the US and the UK on what happens when police deliberately act with procedural justice. That means letting people speak, being neutral, treating people politely and getting people to trust their motives. These practices clearly raised public satisfaction with and confidence in the police, and brought more cooperation and compliance, but had very little effect on reoffending. Acceptance that the police have the right to act also went up, but the estimate was very uncertain and not statistically significant.",
+    "src": "Mazerolle, Bennett, Davis, Sargeant & Manning 2013, Campbell Systematic Reviews 9(1)"
+   },
+   {
+    "year": 2017,
+    "who": "Nagin and Telep",
+    "text": "The two went through the evidence on procedural justice and compliance. Survey studies consistently show that people who see the police as fair accept them more, and the more they accept them, the more they obey the law. But no study had yet shown that actually changing what police do makes people accept them more or obey more. Tyler's chain from fairness to acceptance to compliance was, at that point, confirmed only as a correlation.",
+    "src": "Nagin & Telep 2017, Annual Review of Law and Social Science 13:5–28"
+   },
+   {
+    "year": 2022,
+    "who": "Weisburd and others",
+    "text": "In three US cities, they randomly split 120 high-crime spots into groups, and half were patrolled by 28 officers who had received 5 days of procedural justice training. The trained officers made far fewer arrests, residents were less likely to feel harassed or subjected to excessive force, and recorded crime was 14% lower. But residents' calls to the police did not change significantly, and making fewer arrests could itself lower recorded crime. Residents' views of how fair and legitimate the police were were about the same in both groups. The authors think untrained officers also on the street may have blurred the difference.",
+    "src": "Weisburd, Telep, Vovak, Zastrow, Braga & Turchan 2022, PNAS 119(14):e2118780119"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

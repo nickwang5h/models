@@ -14,6 +14,25 @@
   "origin": "The mixed government of ancient Rome already had similar arrangements. Montesquieu set out the separation of powers systematically in *The Spirit of the Laws* in 1748, and the US Constitution of 1787 built it into a system. In 1788, in No. 51 of *The Federalist Papers*, Madison argued that \"ambition must be made to counteract ambition.\"",
   "limits": "Splitting power suits decisions that affect other people's interests, where someone has to answer for it if things go wrong. A sudden accident can't wait for joint signing, so the person in charge on the spot should be given time-limited authority in advance, with a review afterward. The easiest place for it to go wrong is where several parties can all say no, but nobody is responsible for the result: each person only looks after their own checkpoint, and when a bad result comes, there's nobody who has to answer for it."
  },
+ "later": {
+  "born": 1748,
+  "status": "refined",
+  "now": "Requiring several parties with clashing interests to agree before anything gets done is still the main way to prevent abuse of power. What to count is how many parties actually have to agree, not only how many powers the law separates.",
+  "steps": [
+   {
+    "year": 1995,
+    "who": "Tsebelis",
+    "text": "He called the people or parties who must agree before the status quo can change veto players. The more veto players there are, and the further apart their positions, the harder it is to change policy. A British-style one-party majority government has one veto player. Coalition governments, presidential systems and federal systems have several. How strong the checks are should be counted by how many people actually have to agree. Under the same constitution, when the party landscape changes, the checks change with it.",
+    "src": "Tsebelis 1995, British Journal of Political Science 25(3):289–325"
+   },
+   {
+    "year": 1997,
+    "who": "Persson and others",
+    "text": "They used a model to show that separating the executive from the legislature is not enough. The two sides must also have clashing interests, and a policy must need both to agree. Only then do they watch each other and keep abuse of power down for the voters. In 2000 they went on to compare two systems. Under presidential systems, politicians take less for themselves and government is smaller, but public services are also lower. Parliamentary systems are the reverse. The benefits of separating powers come at a cost. More separation is not always better.",
+    "src": "Persson, Roland & Tabellini 1997, Quarterly Journal of Economics 112(4):1163–1202; Persson, Roland & Tabellini 2000, Journal of Political Economy 108(6):1121–1161"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

@@ -14,6 +14,31 @@
   "origin": "Denial comes from psychoanalytic research on how the mind defends itself. In the early 20th century Freud discussed how people refuse to acknowledge a painful reality; in 1936 his daughter Anna Freud set out the various defenses systematically in *The Ego and the Mechanisms of Defence*. In 1969 Elisabeth Kübler-Ross recorded interviews with dying patients in *On Death and Dying*, including the denial of patients who learned they were going to die.",
   "limits": "\"Denial\" explains best when the evidence is already right in front of someone, yet they refuse to accept it at exactly the point that hurts most. Someone who has just lost a family member and can't believe it for a few days is giving themselves a cushion; there's no need to hurry them. But for things with a deadline, like a surgery consent form that must be signed next week, first help them through the one necessary step. Calling every disagreement from a coworker denial is a misuse: an objection that has evidence has to be answered with evidence."
  },
+ "later": {
+  "born": 1936,
+  "status": "refined",
+  "now": "Denial is fairly common among seriously ill patients. Early on, it can help a person stay steady. If it drags on, it delays treatment. To tell the two apart, first check whether the person has really understood the facts.",
+  "steps": [
+   {
+    "year": 1987,
+    "who": "Levine and others",
+    "text": "They interviewed 45 male patients in the hospital for a heart attack or bypass surgery, measured how much each denied the illness, and followed 30 of them for a year. During the hospital stay, those who denied the most spent fewer days in intensive care and showed fewer signs of heart trouble. After discharge, the same people were worse at following medical advice and spent more days back in the hospital. In the acute phase, denial was a buffer. In long-term recovery, it became a drag.",
+    "src": "Levine et al. 1987, Psychosomatic Medicine 49(2):109–117"
+   },
+   {
+    "year": 2007,
+    "who": "Maciejewski and others",
+    "text": "They followed 233 bereaved people for two years and measured five reactions: disbelief, yearning, anger, depression and acceptance. Disbelief is the one that matches denial in the stage theory. Disbelief was highest in the first month and then fell steadily, but it was never the main reaction. People admitted acceptance the most throughout, and the strongest negative feeling was yearning. The five reactions did peak one after another in the order the stage theory gives, and the authors take this as support for the theory. But disbelief is at most an early reaction. It is not a gate the bereaved must pass through first.",
+    "src": "Maciejewski, Zhang, Block & Prigerson 2007, JAMA 297(7):716–723"
+   },
+   {
+    "year": 2023,
+    "who": "Patierno and others",
+    "text": "From 14,098 papers they selected 176 studies and pooled how patients deny their illness across many diseases. Denial is fairly common. Sometimes it helps a person get through one stage of treatment. Sometimes it makes people put off seeing a doctor or skip their medicine, and outcomes are worse. To tell which one it is, first ask whether the doctor ever explained the illness clearly. If not, it cannot be called denial.",
+    "src": "Patierno, Fava & Carrozzino 2023, Psychotherapy and Psychosomatics 92(4):211–226"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

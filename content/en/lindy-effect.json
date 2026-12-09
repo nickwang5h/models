@@ -14,6 +14,25 @@
   "origin": "The name comes from Albert Goldman's 1964 article \"Lindy's Law,\" taken from what comedians said about how long careers last as they talked at Lindy's, a deli in New York. In 1982 Mandelbrot gave it a mathematical form in *The Fractal Geometry of Nature*, and in 2012 Taleb extended it to books and technologies in *Antifragile*. The Lindy effect rests on observation and lifespan statistics; there is no accepted decisive experiment.",
   "limits": "It suits best things that can be copied and handed on, like books, crafts and customs. Human bodies and machine parts break down more easily as they age, so using age to estimate their remaining life gets it backward. Some institutions keep their users only by force or because switching away costs too much; however many years they have lasted, that only shows the users can't get out, not that the institution is good."
  },
+ "later": {
+  "born": 1982,
+  "status": "refined",
+  "now": "For things that can be passed down, like books, crafts and rules, the longer they have lasted, the longer they are expected to last. This is a rule of thumb drawn from lifetime distributions. It does not apply to people or machines.",
+  "steps": [
+   {
+    "year": 2012,
+    "who": "Taleb",
+    "text": "Mandelbrot's 1982 statement covered only the careers of people who create, so the upper limit was one person's lifetime. In Antifragile, Taleb named it the Lindy effect and extended it to anything with no natural upper limit on its lifespan. He also drew a line. People and machines age naturally, so the older they get, the less they have left. Books, technologies and ideas do not age. Their lifespans follow a power law, so the older they get, the more they have left.",
+    "src": "Taleb 2012, Antifragile: Things That Gain from Disorder, Random House"
+   },
+   {
+    "year": 2017,
+    "who": "Eliazar",
+    "text": "He proved that the number of years something has lasted being in fixed proportion to its average remaining years is equivalent to lifespans following a Pareto distribution. Each is both necessary and sufficient for the other. So the strict Lindy effect holds only when lifespans really follow this distribution. Before using it to estimate a lifespan, check whether the lifespan data for that kind of thing is distributed this way. He also gave a version stated in terms of the median, which covers more distributions.",
+    "src": "Eliazar 2017, Physica A 486:797–805"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

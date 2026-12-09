@@ -14,6 +14,31 @@
   "origin": "Hanifan used the term in 1916 to explain how people in rural communities helped one another. Bourdieu in 1980 and Coleman in 1988 each built it into a theory of how relationships become a resource and how they get people to cooperate. Coleman described how New York diamond merchants, relying on their reputation in the community, would hand diamonds to another dealer to take away and examine. Putnam brought it into political science in 1993 with a study of Italy's regions.",
   "limits": "Social capital saves the most where the circle is stable and news gets around, as with longtime neighbors or a supplier of many years. On a platform where half the people change every year, they leave before a reputation can spread, and trust can't build up. Someone with a thousand people in their contacts thinks they hold this asset, and when trouble comes finds that only two or three will call back. Trust inside a circle can also become a barrier that keeps newcomers out, and it can lead people to keep quiet about a colleague's mistakes so as not to hurt feelings."
  },
+ "later": {
+  "born": 1916,
+  "status": "refined",
+  "now": "Relationships you can trust do save effort, but they should be looked at separately. A poor child's chance of moving up is most closely tied to having acquaintances across class lines. A circle that holds too tight tends to shut people out and burden its members.",
+  "steps": [
+   {
+    "year": 1998,
+    "who": "Portes",
+    "text": "He went through the definitions of Bourdieu, Coleman and others, and pointed out that the same mechanism that makes a circle help its members has four harms. The circle keeps outsiders out. It demands too much from members who do well. It controls members' private lives. And it pushes down anyone who tries to stand out. Social capital went from a word that spoke only of benefits to an account where the costs must be counted too.",
+    "src": "Portes 1998, Annual Review of Sociology 24:1–24"
+   },
+   {
+    "year": 2022,
+    "who": "Chetty and others",
+    "text": "Using 21 billion friendships on Facebook, they measured three kinds of social capital separately by ZIP code in the US: friendships across class lines, how tight the circles are, and civic engagement. The three are not strongly related to one another. Only friendships across class lines were closely tied to whether poor children moved up as adults, one of the strongest predictors found so far. The other two had little to do with it. If this correlation is extrapolated, a poor child growing up in a county with as many cross-class friendships as rich children have would earn 20% more as an adult, on average.",
+    "src": "Chetty et al. 2022, Nature 608:108–121"
+   },
+   {
+    "year": 2022,
+    "who": "Rajkumar and others",
+    "text": "Over 5 years, LinkedIn randomly adjusted its friend-recommendation algorithm, which randomly changed how many weak ties more than 20 million users had in their networks. In that time, 2 billion new connections were made and 600,000 new jobs resulted. Weak ties do help people change jobs, but weaker is not always better. Measured by the number of mutual friends, moderately weak ties helped most. Measured by how much two people interact, the weakest ties helped most. In highly digital industries, weak ties were more useful. In traditional industries, strong ties helped more.",
+    "src": "Rajkumar, Saint-Jacques, Bojinov, Brynjolfsson & Aral 2022, Science 377(6612):1304–1310"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

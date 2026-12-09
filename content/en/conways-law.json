@@ -14,6 +14,31 @@
   "origin": "Melvin Conway put forward this observation in 1967, and it was published in April 1968 in the magazine *Datamation* under the title \"How Do Committees Invent?\" He recorded an example: a group of five people wrote one compiler, and the finished product was split into five processing stages; a group of three wrote another, and it was split into three. Brooks later called it Conway's law in *The Mythical Man-Month*.",
   "limits": "Conway's law governs software and processes that many people work on together, where there are still design choices to make. When one person designs alone, there's no communication to copy; the load-bearing structure of a bridge is decided by mechanics, and the organization doesn't get a say. Treating it as a prescription for how things should be split up is also wrong: it only says what shape the structure will grow into, not whether that shape is good."
  },
+ "later": {
+  "born": 1968,
+  "status": "refined",
+  "now": "The way teams communicate is roughly how the system gets split into parts, and this is still reliable inside companies. Open-source work, coordinated with digital tools, often does not follow it, and a company can break it on purpose by drawing clear module boundaries.",
+  "steps": [
+   {
+    "year": 2008,
+    "who": "Nagappan and others",
+    "text": "On Microsoft's Windows Vista, they measured how complex the organization behind each program module was, such as how many engineers touched it and how many departments they were spread across. Using these organizational measures to predict which modules would fail after release was more accurate than the traditional measures: code churn, complexity, test coverage and dependencies. How an organization divides its work not only shapes how the system is split up. It can also flag in advance where errors are likely.",
+    "src": "Nagappan, Murphy & Basili 2008, Proceedings of ICSE 2008, pp. 521–530"
+   },
+   {
+    "year": 2012,
+    "who": "MacCormack and others",
+    "text": "They picked pairs of software with the same function, one from a tightly collaborating commercial company and one from a loosely organized open-source community, and compared how tightly the parts of the code were tied together. In every pair, the open-source version was clearly more modular. The range of other code that a change in one place might affect differed by up to eight times. Organization structure mirrors product structure, which scholars call the mirroring hypothesis, and this is some of the most direct evidence for it.",
+    "src": "MacCormack, Rusnak & Baldwin 2012, Research Policy 41(8):1309–1324"
+   },
+   {
+    "year": 2016,
+    "who": "Colfer and Baldwin",
+    "text": "The two reviewed 142 empirical studies. In studies of industries and firms, products being split along the organization's lines is a common pattern but not an iron law. Companies can break it on purpose by drawing clear module boundaries inside the firm or by signing long-term deals across firms. Most studies of open-source projects do not support the pattern. They argue that digital tools let scattered people build things together without coordinating in the old ways.",
+    "src": "Colfer & Baldwin 2016, Industrial and Corporate Change 25(5):709–738"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {
