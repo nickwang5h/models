@@ -14,6 +14,37 @@
   "origin": "The name comes from a game young Americans played, driving straight at each other to see who had more nerve; whoever swerved first was called chicken. In 1959 Russell used it in Common Sense and Nuclear Warfare as a picture of the standoff between nuclear powers; in 1960 Schelling analyzed threats and brinkmanship in The Strategy of Conflict.",
   "limits": "It fits best when both sides fear a crash more than backing down and there's only one chance, like two cars meeting head-on, or a standoff before a deadline. If one side can push its losses onto others, or cares more about not backing down than about its own safety, counting on fear to make it back down will fail. Taking the other side's backing down this time as a sign they're scared and will back down again next time is also a mistake: the same opponent, meeting you a second time, remembers last time and is often less willing to give way."
  },
+ "later": {
+  "born": 1959,
+  "status": "holds",
+  "now": "If the other side swerves you hold firm, and if the other side holds firm you swerve. This structure is still used as it is. Crashes are avoided by deciding in advance who gives way. They are most likely when each waits for the other to flinch first.",
+  "steps": [
+   {
+    "year": 1976,
+    "who": "Maynard Smith and Parker",
+    "text": "In 1973, Maynard Smith and Price wrote animal fights as a game, later usually called the hawk-dove game. When what is fought over is worth less than the cost of injury, and there is no way to tell who should give way, tough hawks and yielding doves live side by side, and some fights always end in injury. Maynard Smith and Parker pointed out that if both sides can see some difference unrelated to who would win, such as who arrived first, they can use it to decide who yields. Both 'the first to arrive stays' and 'the last to arrive stays' are stable. Which one is used is a matter of convention.",
+    "src": "Maynard Smith & Parker 1976, Animal Behaviour 24(1):159–175"
+   },
+   {
+    "year": 1985,
+    "who": "Diekmann",
+    "text": "He extended the game of chicken to many players. If even one person steps up, everyone benefits, but the one who steps up pays a cost and ends up with somewhat less than those who stay back. This is called the volunteer's dilemma. In the equilibrium where everyone decides at random, the more people there are, the more likely it is that nobody steps up. Suppose the cost of stepping up is one tenth of the benefit. With two people, the chance that nobody steps up is 1%. With ten people, it rises to about 8%.",
+    "src": "Diekmann 1985, Journal of Conflict Resolution 29(4):605–610"
+   },
+   {
+    "year": 1997,
+    "who": "Bornstein and others",
+    "text": "They had two teams of two play chicken against each other. The gain from winning was shared by the whole team, and if neither team gave way, both lost. Compared with two individuals playing, and with four people playing in one group, players in team-against-team games were the toughest and lost the most in payoffs. Group standoffs such as strikes and wars are harder to back out of than standoffs between two people.",
+    "src": "Bornstein, Budescu & Zamir 1997, Journal of Conflict Resolution 41(3):384–406"
+   },
+   {
+    "year": 2004,
+    "who": "Hauert and Doebeli",
+    "text": "In the prisoner's dilemma, letting cooperators deal only with their neighbors is widely accepted as helping cooperation hold its ground. They ran the same kind of simulation in the game of chicken. With no neighborhoods, cooperators could stay at a middle share. Once arranged into neighborhoods, there were fewer of them over a wide range of settings. When the cost of cooperating is high relative to the benefit, they were wiped out. What was learned from the prisoner's dilemma often cannot be carried over directly to chicken.",
+    "src": "Hauert & Doebeli 2004, Nature 428:643–646"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

@@ -14,6 +14,31 @@
   "origin": "Thomas Schelling set this idea out systematically in his 1960 book *The Strategy of Conflict*: a negotiator can change what the other side expects of him by limiting his own actions. Breaking the cauldrons and sinking the boats was a much earlier practice; Schelling distilled such moves into a tool for analyzing threats, commitments and bargaining.",
   "limits": "Credible commitment is strongest in one-off deals between strangers: the other side has no other way to know you, and can only look at what you've put on the table in front of them. When the other side has another way out, however tightly you lock yourself in, they can just turn and walk away. Don't lock in too tightly on things you expect to change: if circumstances shift, you can only keep going down the old road."
  },
+ "later": {
+  "born": 1960,
+  "status": "refined",
+  "now": "Making it impossible for yourself to back out is still how you get others to believe you. It is used from contracts to central banks. How tight to lock needs thought. For things with a lot of uncertainty, leaving a little room works better.",
+  "steps": [
+   {
+    "year": 1977,
+    "who": "Kydland and Prescott",
+    "text": "They pointed out that the best policy a government announces in advance is often no longer best on the day it has to carry it out. So the government has a reason to change its word. The public expects this and does not believe the first announcement. As a result, deciding case by case does worse than sticking to a rule set in advance. This is the same logic as Schelling's commitment, only with the government and the public as the two sides.",
+    "src": "Kydland & Prescott 1977, Journal of Political Economy 85(3):473–491"
+   },
+   {
+    "year": 1985,
+    "who": "Rogoff",
+    "text": "He worked out that society can put someone who fears inflation more than the public does in charge of the central bank. That pushes down what people expect inflation to be. But the more this governor fears inflation, the less willing he is to step in to protect jobs when a shock hits, such as a sudden jump in oil prices. So the best person cares a lot about inflation, but not only about inflation. A commitment is not better the more rigid it is. How far to lock it means trading away flexibility.",
+    "src": "Rogoff 1985, Quarterly Journal of Economics 100(4):1169–1189"
+   },
+   {
+    "year": 2002,
+    "who": "Stasavage",
+    "text": "In 1989, North and Weingast argued that after the Glorious Revolution, Parliament could restrain the king, and that is why people believed the English government when it borrowed. Stasavage looked at this history again using the public debt of Britain and France in the 18th century. More veto points can indeed make a commitment more credible, but not automatically. Whether it works depends on how the power of landowners and capitalists is spread, on whether they can form alliances across issues, and on how much power over the debt has been handed off.",
+    "src": "Stasavage 2002, Journal of Law, Economics, and Organization 18(1):155–186"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

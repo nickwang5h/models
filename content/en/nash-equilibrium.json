@@ -14,6 +14,37 @@
   "origin": "John Nash published \"Equilibrium Points in n-Person Games\" in 1950 and \"Non-Cooperative Games\" in 1951. He proved that when the number of players and the number of strategies they can choose from are both finite, there is always at least one equilibrium, as long as choosing at random is allowed. In 1994 he shared the Nobel Prize in Economics with two other scholars.",
   "limits": "Nash equilibrium fits best where everyone decides at the same time and nobody can bind anyone else in advance. When there is more than one equilibrium, the definition can't pick which one; in Sweden, driving on the left and driving on the right were both stable. It is a mistake to read an equilibrium as best for everyone or as fairest. All it guarantees is that nobody gains by changing alone."
  },
+ "later": {
+  "born": 1950,
+  "status": "refined",
+  "now": "Nash equilibrium is still the starting point for analyzing strategic situations. It finds the outcomes where nobody wants to change alone. Whether real people end up there depends on the payoffs and on the opponents, so it should not be used directly as a prediction.",
+  "steps": [
+   {
+    "year": 1965,
+    "who": "Selten",
+    "text": "He found that in games where players move in turn, some Nash equilibria rest on threats that would not be carried out when the time came. He required that every stage of the game be an equilibrium on its own. That removes equilibria held up by empty talk. It is called subgame perfect equilibrium. Since then, for situations with an order of moves, people usually pick from these first. They no longer treat every Nash equilibrium as an answer.",
+    "src": "Selten 1965, Zeitschrift für die gesamte Staatswissenschaft 121:301–324, 667–689"
+   },
+   {
+    "year": 1967,
+    "who": "Harsanyi",
+    "text": "Nash's definition assumes everyone knows everyone else's payoffs. In real life you often do not know what kind of person your opponent is. Harsanyi had each player hold a probability estimate of the opponent's type, with everyone's estimates coming from the same distribution. A situation where each side has private information could then be rewritten as a game whose Nash equilibrium can be found. Problems like auctions, negotiations and insurance are mostly worked out today with this Bayesian Nash equilibrium.",
+    "src": "Harsanyi 1967–68, Management Science 14(3):159–182, 14(5):320–334, 14(7):486–502"
+   },
+   {
+    "year": 2001,
+    "who": "Goeree and Holt",
+    "text": "They chose ten games that are played only once. In the baseline versions, players' choices matched the Nash equilibrium or its refinement. With only a small change to the payoffs, the choices moved far from what the theory predicts. They blamed the gap on unequal payoffs and on the errors people make when guessing what others will do.",
+    "src": "Goeree & Holt 2001, American Economic Review 91(5):1402–1422"
+   },
+   {
+    "year": 2009,
+    "who": "Daskalakis and others; Xi Chen and others",
+    "text": "Daskalakis and others proved that finding one Nash equilibrium of a three-player game belongs to a class of hard problems called PPAD-complete. Xi Chen, Xiaotie Deng and Shang-Hua Teng proved that even the simplest case, a two-player game, is too. No fast method is currently known for this kind of problem. As the game gets larger, the amount of computation can explode. An equilibrium always exists, but the players may not be able to find it. So the claim that people will end up at equilibrium needs a discount.",
+    "src": "Daskalakis, Goldberg & Papadimitriou 2009, SIAM Journal on Computing 39(1):195–259; Chen, Deng & Teng 2009, Journal of the ACM 56(3):1–57"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

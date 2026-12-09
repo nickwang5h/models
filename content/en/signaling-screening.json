@@ -14,6 +14,37 @@
   "origin": "Spence published \"Job Market Signaling\" in 1973; in 1976 Rothschild and Stiglitz used insurance contracts to study screening. Spence and Stiglitz shared the Nobel Prize in economics in 2001. Zahavi proposed the handicap principle in 1975 (the more an ornament burdens its owner, the more believable it is), and Grafen modeled it in 1990. In 1994 Petrie and Halliday cut eyespots off the tails of some male peacocks at Whipsnade Zoo in England, and the trimmed males mated less successfully than the untrimmed ones. But in 2008 Japanese researchers who had watched a free-ranging flock of peafowl for seven years saw no sign that peahens preferred males with showier tails.",
   "limits": "A signal is reliable when one side knows the truth and someone faking it has to pay a good deal more than someone who has the real thing; job hunting, warranties and pet adoptions are all like this. Things you can check directly don't need signals: whether a bedroom is noisy at night, you can find out by spending a few dozen yuan to test it for a night. If the same effort is light for the rich and heavy for the poor, what it reveals is family wealth: the same tuition is easy for a rich student to pay, while a poor student has to borrow it."
  },
+ "later": {
+  "born": 1973,
+  "status": "refined",
+  "now": "A cost that imposters cannot afford can tell people apart. This is still the standard way to explain warranties and diplomas. How much of a diploma is signal, and whether more waste means more trust, are both still debated.",
+  "steps": [
+   {
+    "year": 1987,
+    "who": "Cho and Kreps",
+    "text": "Signaling models often have many equilibria. For a signal that no one is supposed to send, the receiver can guess freely who sent it, so many outcomes can be called stable. They put limits on such guesses. For example, if a deviation could not pay off for the weak type under any circumstances but might pay off for the good type, the receiver should conclude that the good type sent it. This often removes unreasonable equilibria. Papers that apply signaling models today often first filter the equilibria with limits of this kind.",
+    "src": "Cho & Kreps 1987, Quarterly Journal of Economics 102(2):179–221"
+   },
+   {
+    "year": 2001,
+    "who": "Bedard",
+    "text": "She compared areas with and without a college nearby. The signaling model predicts that where people cannot go to college, some who would have dropped out will finish high school, to stand alongside the able. Under human capital theory, how far away a college is should not affect the high school dropout rate. Data from the US in the late 1960s and early 1970s show a higher dropout rate in areas with a college. The result favors the signaling model.",
+    "src": "Bedard 2001, Journal of Political Economy 109(4):749–775"
+   },
+   {
+    "year": 2014,
+    "who": "Clark and Martorell",
+    "text": "A diploma is just a piece of paper. If it raises wages, it can only be through signaling. Using Texas data, they compared people who barely passed the high school exit exam with people who barely failed it. The two groups have almost the same ability. The only difference is whether they got the diploma. They found almost no extra wage from the diploma. At least at the high school level, the paper alone does not raise wages much.",
+    "src": "Clark & Martorell 2014, Journal of Political Economy 122(2):282–318"
+   },
+   {
+    "year": 2020,
+    "who": "Penn and Számadó",
+    "text": "They traced the history of the handicap principle. They pointed out that Grafen's 1990 model does not actually support the idea that more waste means more trust. It supports males investing in ornaments in proportion to what they can afford. Later theory shows that the cost paid at equilibrium is neither sufficient nor necessary for honesty. A signal can also be credible when the benefits differ by type. They argued that the handicap principle should be retired. Animal signals should instead be explained by investment that involves trade-offs.",
+    "src": "Penn & Számadó 2020, Biological Reviews 95(1):267–290"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

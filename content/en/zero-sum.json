@@ -14,6 +14,31 @@
   "origin": "In 1928 John von Neumann proved the minimax theorem for two-person zero-sum games. In 1944 he and Oskar Morgenstern published *Theory of Games and Economic Behavior*, which turned this kind of analysis into a system. Poker is the textbook example of a zero-sum game. The term \"positive-sum\" turned the question toward whether trade and cooperation can make the total gain bigger.",
   "limits": "When the prize is fixed, such as a single championship or a set amount of prize money, the total can't grow, and all you can fight over is how to split it. When you add up the total, you also have to count people outside the deal. The buyer and seller may both profit while the neighbor next door can't sleep because of trucks at night, so the total isn't necessarily positive. Telling the side that loses out to go along first because \"we all come out ahead overall,\" without saying how they'll be made whole, is not an argument that holds up."
  },
+ "later": {
+  "born": 1928,
+  "status": "holds",
+  "now": "When the total is fixed, the fight is over how to split it, and one side's gain is the other's loss. That has not changed. The more common mistake is to see something that could grow as a fixed pie.",
+  "steps": [
+   {
+    "year": 2003,
+    "who": "Palacios-Huerta",
+    "text": "He used penalty kick records from professional soccer to test von Neumann's minimax theorem. By the theorem, the chance of scoring should be the same whether the kicker aims left or right. Which way a kick goes should also not depend on the last kick. Professional kickers and goalkeepers met both conditions. He called this the first time both had been confirmed together in real games. At least on penalty kicks, experts really do keep their opponents guessing wrong.",
+    "src": "Palacios-Huerta 2003, Review of Economic Studies 70(2):395–415"
+   },
+   {
+    "year": 2010,
+    "who": "Meegan",
+    "text": "He showed 556 undergraduates the grades of the first 19 students in a course that graded on absolute scores. They had to guess the grade of the 20th student. When many of the earlier students had high grades, students more often guessed that the 20th would get a low one, as if the high grades were running out. In fact one student's A does not take away anyone else's. When many earlier students had low grades, nobody guessed higher grades because of it. He called this error, which appears only when good things are being handed out, zero-sum bias.",
+    "src": "Meegan 2010, Frontiers in Psychology 1:191"
+   },
+   {
+    "year": 2015,
+    "who": "Różycka-Tran and others",
+    "text": "They built a questionnaire that measures how strongly a person believes that one person's gain can only come from another's loss. They gave it in 37 countries. The more strongly people and countries believed this, the more they saw dealings with others as a win-or-lose fight over limited resources. Scores differed from country to country with culture and economic conditions. Zero-sum thinking went from a judgment about one situation to a worldview that can be measured.",
+    "src": "Różycka-Tran, Boski & Wojciszke 2015, Journal of Cross-Cultural Psychology 46(4):525–548"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

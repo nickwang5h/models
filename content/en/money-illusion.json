@@ -14,6 +14,37 @@
   "origin": "In 1928 Fisher published *The Money Illusion*, which set out this mistake in full. In 1997 Eldar Shafir, Peter Diamond and Amos Tversky published a questionnaire study: most respondents rated the person with the bigger raise on the payslip as happier, even when that person's raise was smaller once rising prices were taken out.",
   "limits": "To compare price tags at two shops in the same month, or pay in two years when prices were steady, comparing the amounts directly is enough. It's when you compare pay, savings and budgets across years that you need to convert, and you should use the basket of things you yourself usually buy. Rent and tuition rise faster than average prices across the country. Convert using the national average increase, and the \"real income\" you get will look better than it really is."
  },
+ "later": {
+  "born": 1928,
+  "status": "refined",
+  "now": "People really are fooled by the number on the money, and that holds up. When you do your own accounts and get burned, you learn. When everyone sets prices by guessing what others will do, or buys a house, the illusion lasts longer and does more damage.",
+  "steps": [
+   {
+    "year": 2001,
+    "who": "Fehr and Tyran",
+    "text": "In a lab, they had people set prices over and over, where each person's earnings also depended on the prices others set. Partway through, they announced a money supply cut in advance. In real terms, everyone should have lowered prices. Each person had only a small amount of money illusion, yet prices stayed too high for many rounds. When prices should have gone up, they adjusted quickly. A small bias in each person, placed in a market where everyone watches everyone else's prices, grows into sticky prices overall. The effect is clearest when prices need to fall.",
+    "src": "Fehr & Tyran 2001, American Economic Review 91(5):1239–1262"
+   },
+   {
+    "year": 2007,
+    "who": "Fehr and Tyran",
+    "text": "They built a game with two stable outcomes. One was good for everyone and one was bad for everyone. When payoffs were shown in nominal amounts, most players ended up at the bad outcome. When the same payoffs were shown in real purchasing power, players reached the good one. When a person decides alone, money illusion disappears after a few rounds. When a person has to guess what others will do, it never goes away.",
+    "src": "Fehr & Tyran 2007, Games and Economic Behavior 58(2):246–268"
+   },
+   {
+    "year": 2008,
+    "who": "Brunnermeier and Julliard",
+    "text": "They split the ratio of house prices to rents into two parts. One part has a sound explanation. The other is mispricing. A large share of the rises and falls in the mispricing follows inflation and nominal interest rates. Home buyers compare the monthly mortgage payment with the rent. When inflation drops, interest rates drop too, and the payment looks light. But buyers fail to see that when inflation is low, later payments will no longer be eroded by rising prices. Money illusion went from an answer on a questionnaire to a force that helps explain why house prices overshoot.",
+    "src": "Brunnermeier & Julliard 2008, Review of Financial Studies 21(1):135–180"
+   },
+   {
+    "year": 2014,
+    "who": "Petersen and Winn",
+    "text": "They changed the design of Fehr and Tyran's 2001 experiment and ran it again. They found no sign that people prefer higher nominal payoffs. Prices adjusted slowly mainly because the task was hard to work out, and money illusion was only a minor cause. Fehr and Tyran replied in the same period. They argued that money illusion changes what players expect others to bid, and that the other side had misread the data. How much money illusion can grow in a market has been an open debate ever since.",
+    "src": "Petersen & Winn 2014, American Economic Review 104(3):1047–1062"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

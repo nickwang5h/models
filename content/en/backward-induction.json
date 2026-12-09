@@ -14,6 +14,37 @@
   "origin": "Ernst Zermelo's 1913 paper on chess is often cited as the earliest mathematical argument of this kind, reasoning back from the end of the game. In 1953 Harold Kuhn proved that every finite game in which each move can see all the moves made before it can be solved this way. In 1965 Reinhard Selten introduced subgame perfect equilibrium: a threat that is only meant to scare, and that would not be carried out when the time came, does not count in the answer.",
   "limits": "Backward induction works best when the end is clear and all earlier moves can be seen: board games, installment payments, taking turns making offers. When there are many moves, as in chess, there are too many lines to work back through, so you can only work back a few moves ahead and estimate a score there. Scheduling a project backward from its delivery date looks like backward induction but is not: there is no second person making a choice at the last step."
  },
+ "later": {
+  "born": 1913,
+  "status": "refined",
+  "now": "When the end is clear and every move can be seen, working backward from the end is still the most reliable way to calculate. But do not assume the opponent has worked it out all the way. Most people cannot reason that far.",
+  "steps": [
+   {
+    "year": 1992,
+    "who": "McKelvey and Palfrey",
+    "text": "They had people play the centipede game. Two players take turns choosing to take the pot or pass it to the other. Each time it is passed, the money on the table doubles. Backward induction says the first player should take it right away. Players rarely took on the first move. Most passed for a few rounds before taking. The authors' explanation is that if you believe a few of your opponents will keep passing, even a selfish player gains by passing a few times. Add the fact that people sometimes make mistakes, and the model fits the data.",
+    "src": "McKelvey & Palfrey 1992, Econometrica 60(4):803–836"
+   },
+   {
+    "year": 1995,
+    "who": "Aumann",
+    "text": "He proved that in a game where every move can be seen, if everyone is rational, everyone knows everyone is rational, and so on through every level, the outcome is the backward induction outcome. This conclusion is still disputed. Binmore, Reny, Stalnaker and others pointed out that once someone makes a move a rational player would not make, how the others revise their view of that person decides whether working backward still holds. Whichever side is right, the prediction of backward induction rests on a very strong assumption. If the opponent might be less than fully rational, the chain of reasoning backward loosens.",
+    "src": "Aumann 1995, Games and Economic Behavior 8(1):6–19; Reny 1992, Econometrica 60(3):627–649; Binmore 1996, Games and Economic Behavior 17(1):135–137; Stalnaker 1996, Economics and Philosophy 12(2):133–163"
+   },
+   {
+    "year": 2002,
+    "who": "Johnson and others",
+    "text": "They had people play a three-round bargaining game. By backward induction, the first offer should be 1.25 dollars out of a pot where an even split is 2.50 dollars. Players offered a real opponent 2.11 dollars on average. They offered a computer known to play by backward induction 1.84 dollars. After being taught backward induction, they offered 1.22 dollars. The computer recorded which amounts they opened. Untrained people did not look at the later rounds in the order or for the time that working backward would require. The gap came mainly from not being able to calculate, and in part from caring about fairness.",
+    "src": "Johnson, Camerer, Sen & Rymon 2002, Journal of Economic Theory 104(1):16–47"
+   },
+   {
+    "year": 2011,
+    "who": "Levitt and others",
+    "text": "In 2009, Palacios-Huerta and Volij found that when high-level chess players played the centipede game, about 69% took on the first move, and grandmasters did so 100% of the time. Levitt, List and Sadoff ran an experiment with other world-class chess players. They almost never followed backward induction in the centipede game. In the race-to-100 counting game, which can be won purely by working backward, many of them reasoned correctly. The two results were unrelated. So the centipede game does not measure skill at working backward.",
+    "src": "Levitt, List & Sadoff 2011, American Economic Review 101(2):975–990"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

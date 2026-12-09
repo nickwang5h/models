@@ -14,6 +14,31 @@
   "origin": "In 1950, Merrill Flood and Melvin Dresher at the RAND Corporation designed this payoff structure and had two colleagues play it 100 rounds in a row to see what they would choose. Albert Tucker then explained it with a story of two suspects questioned separately, which is where the name comes from.",
   "limits": "The prisoner's dilemma fits best when each side decides on its own, neither can bind the other beforehand, and the payoff mostly depends on the account right in front of them. Price wars and ad wars are like this. When the same people deal with each other over many rounds, breaking away today brings revenge tomorrow, and the account changes. Calling every competition and conflict a prisoner's dilemma is a misreading. When two teams go after the same player, one side's win is the other's loss, and there is no cell where \"both cooperating is better.\" That is zero-sum, not a dilemma."
  },
+ "later": {
+  "born": 1950,
+  "status": "refined",
+  "now": "In a game played only once, defecting pays best, and that reasoning has not changed. Yet real people often cooperate. The more both gain from cooperating rather than both defecting, the more people cooperate.",
+  "steps": [
+   {
+    "year": 1992,
+    "who": "Shafir and Tversky",
+    "text": "They had people play a one-shot prisoner's dilemma, sometimes telling them first what the other player had chosen. Many defected when told the other defected. Many also defected when told the other cooperated. But when they did not know the other's choice, quite a few cooperated. The authors argued that one-shot cooperation is not always a failure to read the payoff table. Part of it is that, under uncertainty, people do not think each case through to the end.",
+    "src": "Shafir & Tversky 1992, Cognitive Psychology 24(4):449–474"
+   },
+   {
+    "year": 2018,
+    "who": "Mengel",
+    "text": "She pooled 96 prisoner's dilemma studies with more than 3,500 participants. She used two indexes to explain cooperation rates. One measures how much you lose when you cooperate and the other player defects. The other measures how much extra you gain by defecting on a cooperator. In one-shot games, the first index best predicts the cooperation rate. In games with a fixed number of rounds, the second one does. Cooperation changes with the payoff table. To ask whether people will cooperate, you first have to say which table.",
+    "src": "Mengel 2018, Economic Journal 128(616):3182–3209"
+   },
+   {
+    "year": 2024,
+    "who": "Gächter and others",
+    "text": "They ran three experiments with 1,993 people in all. They changed the payoffs of the one-shot prisoner's dilemma one at a time. The most robust result is that the more both gain from cooperating rather than both defecting, the more people cooperate. To get strangers who meet only once to cooperate, you can start by making the shared gain from cooperation bigger.",
+    "src": "Gächter, Lee, Sefton & Weber 2024, European Economic Review 166:104753"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

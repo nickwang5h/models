@@ -14,6 +14,37 @@
   "origin": "The arms race has no single inventor. In the 1930s Lewis Fry Richardson used equations to describe how countries build up their forces when they see a rival doing so, and this work was collected in 1960 as *Arms and Insecurity*. The Red Queen hypothesis comes from Van Valen's 1973 paper on evolution. It is named after the Red Queen in *Through the Looking-Glass*, who has to run as hard as she can to stay in the same place. The race to the bottom comes from criticism of US states competing to loosen their corporate laws; William Cary wrote the classic account in 1974.",
   "limits": "For things handed out by relative position, like rankings, quotas and fixed prize money, whether spending is worth it depends on whether rivals follow. Repairs as equipment ages, or adjustments when the weather changes, have no rival responding, so they aren't arms races. Investment in technology that rivals can't catch up with can leave a lasting advantage. If you treat every step-up by your competitors as wasted and cut back on your own, what you lose will be real customers."
  },
+ "later": {
+  "born": 1939,
+  "status": "refined",
+  "now": "Races where each side keeps adding and neither can break away really are common. But adding more is not always a waste, and it does not necessarily lead to war. It depends on whether the opponent is truly responding and on how far the hostility has gone.",
+  "steps": [
+   {
+    "year": 1983,
+    "who": "Diehl",
+    "text": "In 1979, Wallace counted that when a dispute between great powers had been preceded by an arms race, 23 of 28 escalated into war. Of 71 disputes with no race, only 3 did. Diehl redid the work with different coding and calculation methods. Only about a quarter of the disputes after a race escalated, and about 77% of wars were not preceded by an arms race. Whether a race pushes a dispute toward war has been argued over for decades since.",
+    "src": "Diehl 1983, Journal of Peace Research 20(3):205–212"
+   },
+   {
+    "year": 2000,
+    "who": "Glaser",
+    "text": "He argued that you should first ask whether building up is the best choice for that country right now, and only then talk about the effects of a race. If it is, the race is just a rational response to an outside threat and adds no harm of its own. Only when domestic interest groups bend policy and push the buildup past what is needed does a race bring extra bad effects.",
+    "src": "Glaser 2000, Annual Review of Political Science 3:251–276"
+   },
+   {
+    "year": 2009,
+    "who": "Benton",
+    "text": "He compared two ways of explaining the rise and fall of species. The Red Queen looks at competition and predation among living things. The Court Jester looks at outside changes such as climate, ocean currents and plate movements. The first works mainly at local scales and over short times. Species diversity across regions, over thousands to millions of years, is driven mainly by outside factors. By this review, the Red Queen is no longer a general law of evolution. It governs only the smaller scales.",
+    "src": "Benton 2009, Science 323(5915):728–732"
+   },
+   {
+    "year": 2011,
+    "who": "Rider and others",
+    "text": "They looked at pairs of countries from 1816 to 2000 within long-running hostile relationships. Arms races mostly happened between sides locked in long hostility. Races appeared mostly in the middle and late stages of the hostility. But only races in the late stage came with a higher chance of war. A race is not in itself the master switch for war. What matters is where in the hostile relationship it falls.",
+    "src": "Rider, Findley & Diehl 2011, Journal of Peace Research 48(1):85–100"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

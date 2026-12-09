@@ -14,6 +14,31 @@
   "origin": "Mechanism design comes from economics and game theory. Leonid Hurwicz's work in 1960 laid the foundation, and later the idea of incentive compatibility was pinned down: arranging things so that telling the truth is exactly what serves you best. Eric Maskin and Roger Myerson developed implementation theory and the revelation principle, and the three shared the 2007 Nobel Prize in economics. The 1994 US spectrum auctions and the 2005 school choice reform in Boston were major cases of it being put into practice.",
   "limits": "For mechanism design to be of use, the rules have to be open to change and someone has to enforce them. If neither is true, first fight for the power to make the rules. Adding a bonus doesn't finish the design: reward only signed deals, and salespeople will care only about signing, pushing through a batch of poor-quality orders. With one buyer and one seller, if each keeps their valuation secret, you can't have all four of these at once: honest bids, voluntary participation, no subsidy, and a deal that always happens when the buyer values the item more. The designer has to give up one."
  },
+ "later": {
+  "born": 1960,
+  "status": "refined",
+  "now": "Setting the rules around what each party is trying to gain has not changed. Today the aim is more demanding. The rules should be so simple that participants can see at a glance that telling the truth costs them nothing. Resisting manipulation in theory alone is not enough.",
+  "steps": [
+   {
+    "year": 1973,
+    "who": "Gibbard and Satterthwaite",
+    "text": "The two proved, one after the other, that when there are three or more possible outcomes, any voting rule that is not a dictatorship lets someone gain by misreporting their preferences. To make truth-telling the best choice, the designer can only narrow the setting. For example, money can be allowed to make up differences, or preferences can be assumed to line up in an orderly way. Auctions can make honest bidding best because each person's gains and losses can be measured in money, and money can pass from hand to hand.",
+    "src": "Gibbard 1973, Econometrica 41(4):587–601; Satterthwaite 1975, Journal of Economic Theory 10(2):187–217"
+   },
+   {
+    "year": 2017,
+    "who": "Li",
+    "text": "He told apart two kinds of manipulation-proofness. In a sealed-bid auction where the winner pays the second-highest price, bidding your true value is indeed best, but you have to think it through to see why. In an auction where the price climbs and you stay in while the price is below your value, you can see at once that you cannot lose by doing so. He called the second kind obviously strategy-proof. It is defined this way. The best result you can get by deviating is no better than the worst result you can get by following the rule.",
+    "src": "Li 2017, American Economic Review 107(11):3257–3287"
+   },
+   {
+    "year": 2018,
+    "who": "Rees-Jones",
+    "text": "Medical students in the US apply for residency positions through a matching system. In theory, the system makes it best to rank programs by your true preferences. He surveyed students and found that some still did not rank by their true preferences. They hoped to gain by ranking differently, but in this system that gains them nothing. A rule that cannot be manipulated in theory does not automatically make everyone tell the truth.",
+    "src": "Rees-Jones 2018, Games and Economic Behavior 108:317–330"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {
