@@ -1,0 +1,177 @@
+{
+ "id": "absolute-vs-relative-risk",
+ "name": "Absolute vs Relative Risk",
+ "en": "绝对风险与相对风险",
+ "discipline": "math",
+ "one_line": "When a risk doubles, first ask how many people out of a thousand that means.",
+ "story": "Britain warns that third-generation birth control pills double the risk of blood clots, which really meant 2 cases in 7,000 instead of 1, and the next year saw an estimated 13,000 more abortions",
+ "shallow": {
+  "scene": "In October 1995, Britain's Committee on Safety of Medicines issued a warning: third-generation birth control pills doubled the risk of blood clots in the legs or lungs. The warning went out as a letter to about 190,000 family doctors, pharmacists and public health officials, and it was released to the media as an emergency. Many women stopped taking the pill in a panic.\n\nBehind \"doubled\" were these numbers: out of every 7,000 women on second-generation pills, about 1 got a blood clot; on third-generation pills, it was 2. The extra was 1 in 7,000. The next year, England and Wales had an estimated 13,000 more abortions. And pregnancy and abortion themselves carry a higher risk of blood clots than the third-generation pill does.",
+  "plain": "Suppose an ad for a health supplement says it cuts the risk of a certain disease by 50%. That sounds as if half of people will never get the disease. Now put it in people: out of 1,000 people who don't take it, 2 get the disease over ten years; out of 1,000 who do, 1 does.\n\n\"Cuts by 50%\" means 2 became 1. That is the relative risk. One fewer person out of 1,000 is the absolute risk, which is 0.1 percentage points. A thousand people take it for ten years so that one of them avoids the disease. The relative number tells you how strong the drug is; the absolute number tells you how much difference it makes to you. Whether it's worth the money and the risk of side effects depends on the second one."
+ },
+ "deep": {
+  "mechanism": "### The lower the starting point, the bigger the relative number looks\n\nCall the risk without the drug $a$ and the risk with it $b$. The relative reduction is the share of the original risk that was removed, $(a-b)/a$; the absolute reduction is simply the difference, $a-b$. One drug lowers a risk from 20% to 10%, another from 2 in 10,000 to 1 in 10,000. Both have a relative reduction of 50%. But the absolute reduction is 10 percentage points for one and 0.01 percentage points for the other, a thousandfold difference. Report only the 50%, and the two drugs sound equally good.\n\n### Put it as so many out of 1,000, and doctors get it right too\n\nMammogram screening is often described as \"reducing the risk of dying from breast cancer by 25%.\" In people, that is about 1 fewer death for every 1,000 women screened. At a continuing education session, Gigerenzer asked 150 gynecologists how many fewer deaths out of 1,000 this 25% meant. Two-thirds correctly answered 1; 16% chose 25, and 15% chose 250. Written as so many out of 1,000, whose risk it is and how many people are involved are both out in the open, so there is less room to get the sum wrong.\n\n### Measure benefits and harms with the same ruler\n\nDrug ads often give the benefit as a relative number and the harm as an absolute one, for example \"cuts heart attack risk by 30%\" next to \"1% of people get muscle pain.\" The first number is big and the second small, so the comparison is tilted. Turn both into so many out of 1,000 before you compare. The absolute reduction can also be read upside down: its reciprocal is called the number needed to treat. An absolute reduction of 0.5 percentage points means 200 people take the drug for 1 of them to benefit.",
+  "origin": "In 1988 Laupacis, Sackett and Roberts proposed the number needed to treat in the *New England Journal of Medicine*, turning a treatment's effect into how many people must be treated to save one more. In 1992 Naylor and colleagues found that when the same trial results were written as a relative reduction, doctors rated the treatment as more effective. In 1995 Gigerenzer and Hoffrage showed that writing probabilities as counts of people makes people make far fewer mistakes when working them out. In 2007 a long review by Gigerenzer and colleagues in *Psychological Science in the Public Interest* gathered this evidence together, and it opens with the birth control pill scare.",
+  "limits": "An absolute number also needs the group and the time spelled out: how many out of 1,000 fifty-year-old women over ten years is a different thing from how many out of everyone over a lifetime. Relative numbers have their uses. They tend to be steadier across different groups of people, and doctors often multiply one by a patient's own starting risk to work out that patient's absolute benefit. The opposite misuse is using an absolute number to make something big sound small: when the starting risk is high, a modest relative change still means many people."
+ },
+ "later": {
+  "born": 1988,
+  "status": "refined",
+  "now": "When you hear a risk went up or down by some amount, first ask how many it went from and to, then turn both the benefits and the harms into so many out of 1,000 to compare them.",
+  "steps": [
+   {
+    "year": 2009,
+    "who": "Schwartz, Woloshin and Welch",
+    "text": "They replaced the small print on the back of prescription drug ads with a drug facts box, listing how many people who took the drug and how many who didn't got the disease, and how many had side effects. In a trial with a random national sample of Americans, 72% of those who saw the facts box correctly stated the absolute benefit of a statin, against only 9% of those who saw the original ad, and 65% of the latter overestimated the benefit more than tenfold.",
+    "src": "Schwartz, Woloshin & Welch 2009, Annals of Internal Medicine 150(8):516–527"
+   },
+   {
+    "year": 2010,
+    "who": "Schulz, Altman and Moher",
+    "text": "The 2010 version of CONSORT, the reporting guideline for clinical trials, states that for outcomes with only two possibilities, such as died or didn't, got sick or didn't, both absolute and relative effects should be reported. From then on, a paper that gives only a relative reduction is missing an item by the guideline.",
+    "src": "Schulz, Altman & Moher 2010, BMJ 340:c332"
+   },
+   {
+    "year": 2011,
+    "who": "Akl and others",
+    "text": "They pooled 35 studies: counts of people are easier to understand than probabilities; relative reductions make an effect seem bigger and are more persuasive; and the number needed to treat is harder to understand than the absolute reduction. The number needed to treat, once held in high hopes, is not the best way to explain things to patients. Writing out how many people in each group is the safer choice.",
+    "src": "Akl et al. 2011, Cochrane Database of Systematic Reviews CD006776"
+   }
+  ]
+ },
+ "use": {
+  "uses": [
+   {
+    "use": "communicate",
+    "text": "When you explain a risk to family or a client, say \"over ten years, from 2 out of 1,000 to 1,\" not \"cut by 50%.\""
+   },
+   {
+    "use": "act",
+    "text": "When you see a percentage in an ad for a drug, a supplement or insurance, first find the starting number, work out how many out of 1,000 it changes, and then decide whether it's worth the money and the risk of side effects."
+   },
+   {
+    "use": "explain",
+    "text": "When a \"risk doubles\" news story causes a panic, it is usually because the starting point was very low: 1 in 7,000 doubled is just 1 more, but the headline only said \"doubled.\""
+   }
+  ],
+  "examples": [
+   {
+    "field": "Diet",
+    "title": "The 18% in bacon",
+    "text": "In October 2015, the World Health Organization's International Agency for Research on Cancer classified processed meat as a cause of cancer, saying that every extra 50 grams a day raises the risk of bowel cancer by about 18%. The same day, Cancer Research UK turned this into people: out of 1,000 British people who eat the least processed meat, about 56 get bowel cancer in their lifetime; out of 1,000 who eat the most, about 66. The extra is 10 people out of 1,000."
+   },
+   {
+    "field": "Weather",
+    "title": "A 30% chance of rain",
+    "text": "In 2005, Gigerenzer and colleagues asked people on the streets of Amsterdam, Athens, Berlin, Milan and New York what \"a 30% chance of rain tomorrow\" means. Only in New York did most people give the forecasters' meaning: on about three out of ten days like tomorrow, it rains. In the European cities, people mostly took it to mean it would rain 30% of the time tomorrow, or over 30% of the area. When a percentage doesn't say what it's a percentage of, each person fills in their own."
+   },
+   {
+    "field": "Information security",
+    "title": "Phishing training",
+    "text": "You run information security at a company. A vendor says its training cuts the risk of employees clicking on phishing emails by 60% (the numbers here are made up). You ask for the raw data: without training, about 5 out of 1,000 people click each month; after training, about 2. That is 3 fewer clicks a month, at a cost of a 3-hour course per person per year. You put this next to the quote for upgrading the email filter and have everyone compare the same kind of number: how many fewer clicks per 1,000 people per month."
+   }
+  ],
+  "ask": [
+   "What is this percentage compared with? How many was it before, and how many now?",
+   "Turned into so many out of 1,000, over what length of time, and for which group of people?",
+   "Are the benefits and the harms written in the same kind of number?"
+  ],
+  "with": [
+   {
+    "id": "base-rate",
+    "sees": "The base rate card says don't forget the starting point when you judge; this card is about how to say the starting point out loud. Faced with a \"risk doubles\" news story, the base rate reminds you to ask how common the thing was to begin with; absolute risk writes the answer in people: from 1 out of 7,000 to 2. Find the starting point first, then describe the change in people. Put the two steps together, and numbers can neither scare nor fool you."
+   },
+   {
+    "id": "framing-effect",
+    "sees": "\"Cut by 50%\" and \"1 fewer out of 1,000\" say the same thing, yet listeners react differently: that part is the framing effect. The difference is that in the framing effect, both versions carry all the information, while the relative number is missing its starting point, so from it alone you can't work out how much difference it makes to people. So the fix isn't just to say it both ways. It is to put the starting point back first."
+   },
+   {
+    "id": "expected-value",
+    "sees": "Expected value multiplies each outcome's chance by how much it matters, and the chance used here is exactly the absolute risk. One fewer death out of 1,000, weighed against the cost of the drug and its side effects, tells you whether it's worth it. Calculating with only the relative reduction means you don't know what to multiply by."
+   }
+  ],
+  "questions": [
+   {
+    "stem": "The leaflet for a cholesterol drug says that taking it for five years cuts the risk of a heart attack by 25%. In the trial, about 2 out of every 100 people who didn't take the drug had a heart attack within five years.",
+    "question": "About how many people need to take it for five years to prevent one heart attack compared with not taking it?",
+    "explain": "Without the drug, 2 out of every 100 people have a heart attack. Cutting that by 25% removes a quarter of the 2, which is 0.5 of a person, so about 1.5 out of every 100 people on the drug have a heart attack. With 0.5 fewer cases per 100 people, it takes 200 people to prevent 1. The 25% on the leaflet is a relative number. In people, it means 200 take the drug for five years so that one doesn't have a heart attack.",
+    "options": [
+     {
+      "text": "About 4: a 25% cut means 1 in every 4 people on the drug benefits.",
+      "correct": false,
+      "feedback": "This takes the relative reduction to be the share of people who benefit. The 25% means a quarter of the 2 heart attacks are removed, not that one in four people on the drug benefits."
+     },
+     {
+      "text": "About 50: without the drug, only 1 in 50 people has a heart attack.",
+      "correct": false,
+      "feedback": "50 is the number of people for one heart attack without the drug. It leaves out that the drug only prevents a quarter of them."
+     },
+     {
+      "text": "About 200: there are only 0.5 fewer heart attacks per 100 people.",
+      "correct": true,
+      "feedback": "2 people cut by 25% is 1.5 people, so there are 0.5 fewer cases per 100, and it takes 200 people to prevent 1."
+     },
+     {
+      "text": "About 25: a 25% cut means 25 people for 1 to benefit.",
+      "correct": false,
+      "feedback": "This takes the number in the percentage straight as a number of people. You should divide 1 by the absolute reduction, here 1 divided by 0.5%."
+     }
+    ]
+   },
+   {
+    "stem": "A health checkup center's flyer says that one round of this cancer screening lowers the risk of dying of this cancer over the next ten years by 20%. The small print on the back says that about 10 out of every 100 people screened get a false positive and need a biopsy to rule it out. The flyer also has a line saying that among people who aren't screened, about 5 out of every 1,000 die of this cancer within ten years. A coworker reads it and says, \"20% benefit, 10% harm. Get screened.\"",
+    "question": "How should the comparison be made so that benefits and harms are measured with the same ruler?",
+    "explain": "The 20% removes a fifth of the 5 deaths, which means 1 fewer death from this cancer per 1,000 people. The 10% means 10 out of 100 people get a false positive, which is 100 out of 1,000 people who have to get a biopsy. Your coworker compared a relative 20% with an absolute 10%, which blows up the benefit and shrinks the harm. Put in the same kind of count, what you're looking at is 1 against 100, and each person can weigh whether that's worth it.",
+    "options": [
+     {
+      "text": "Put both per 1,000 people: about 1 fewer cancer death, about 100 false positives and biopsies.",
+      "correct": true,
+      "feedback": "20% of the 5 deaths per 1,000 is 1 death; a 10% false positive rate is 100 people per 1,000."
+     },
+     {
+      "text": "20% is bigger than 10%, so the benefit number is larger and screening is worth it.",
+      "correct": false,
+      "feedback": "20% is a relative reduction and 10% is an absolute share, so the two aren't on the same ruler. In people, the 20% is only 1 fewer death per 1,000."
+     },
+     {
+      "text": "False positives turn out not to be cancer, so they aren't a harm; just compare deaths.",
+      "correct": false,
+      "feedback": "A false positive brings worry and a biopsy, which are real costs. It should be set beside the benefit in the same kind of count."
+     },
+     {
+      "text": "Death and false positives aren't equally serious, so they can't be compared and these numbers don't help.",
+      "correct": false,
+      "feedback": "Because they aren't equally serious, you need the counts laid out first. Once you know it's 1 against 100, each person can weigh it by what matters to them."
+     }
+    ]
+   },
+   {
+    "stem": "A blood pressure drug lowers the ten-year risk of a stroke by a third. Your 60-year-old father's ten-year stroke risk is about 15%; yours, at 40, is about 1.5%. The doctor says, \"This drug works just as well for both of you.\"",
+    "question": "In terms of how many fewer strokes there are over ten years, how different is the benefit for the two of you?",
+    "explain": "Your father's 15% risk, cut by a third, leaves 10%, so among 100 people like him there are 5 fewer strokes over ten years. Your 1.5% risk, cut by a third, leaves 1%, so there are 5 fewer strokes only per 1,000 people. When the doctor says it works just as well, he means the relative reduction is the same; in people, your father's benefit is ten times yours. For people with a higher starting point, the same relative reduction brings much more benefit.",
+    "options": [
+     {
+      "text": "The same: both your risks drop by a third.",
+      "correct": false,
+      "feedback": "A third is the relative reduction. Multiplied by different starting points, the number of people it removes is very different."
+     },
+     {
+      "text": "You benefit more: you're younger and will take the drug for more years.",
+      "correct": false,
+      "feedback": "The question is about benefit over the same ten years. Over those ten years your starting point is only a tenth of your father's, so what's removed is only a tenth too."
+     },
+     {
+      "text": "It can't be worked out without knowing the drug's side effects first.",
+      "correct": false,
+      "feedback": "Side effects decide whether the drug is worth taking, not how many strokes it prevents. Multiply the starting point by the reduction, and you get how many fewer cases."
+     },
+     {
+      "text": "About 5 fewer per 100 people like your father, about 5 fewer per 1,000 like you: a tenfold difference.",
+      "correct": true,
+      "feedback": "15% cut by a third leaves 10%, and 1.5% cut by a third leaves 1%, so the absolute benefit differs tenfold."
+     }
+    ]
+   }
+  ]
+ }
+}

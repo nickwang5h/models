@@ -1,0 +1,183 @@
+{
+ "id": "replication-publication-bias",
+ "name": "Replication Crisis and Publication Bias",
+ "en": "复现危机与发表偏倚",
+ "discipline": "math",
+ "one_line": "Striking results get published more easily, and many vanish when someone runs the study again.",
+ "story": "Bem publishes nine experiments on sensing the future; three British psychologists repeat one three times with no result, and the original journal rejects them because it doesn't publish replications",
+ "shallow": {
+  "scene": "In 2011, Daryl Bem, a psychologist at Cornell University, published nine experiments in the *Journal of Personality and Social Psychology*. More than a thousand people took part, eight of the experiments had statistically significant results, and the conclusion was that people can sense the future. In one experiment, people first looked at a list of words and wrote down as many as they could remember; then a computer picked half of the words at random for them to practice typing. The words people remembered better turned out to be the very ones they practiced afterward.\n\nThree British psychologists repeated it exactly, three times, registering their plan in advance. None of the three was significant. They sent their paper to the same journal, and the editor wrote back that the journal does not publish replications, successful or not. The paper went to several more journals before it finally appeared in *PLoS ONE* in 2012.",
+  "plain": "Suppose twenty friends each try the same spray that claims to help you sleep. Nineteen of them notice nothing and say nothing; one happens to sleep well those few nights and posts a long message in the group chat. The only evidence you see in the chat is that one rave review.\n\nAcademic journals have the same kind of sieve: studies with significant results get published easily, while those without mostly get locked in a drawer. This is called publication bias. Researchers also have plenty of leeway when they analyze their data: switch to another measure, drop a few data points, and the result clears the bar. Put the two together, and the published findings include a batch of plain luck. When someone else runs the study again, the effect disappears. A string of these failed repeats is the replication crisis."
+ },
+ "deep": {
+  "mechanism": "### What the journal gets is the one that cleared the bar\n\nSuppose an effect doesn't exist at all, and twenty labs each test it once. With a 5% threshold, on average one of them clears the bar by chance. That lab submits and gets published; the other nineteen find nothing interesting and lock their results in a drawer. Readers see one clean positive paper and never see the nineteen misses behind it.\n\n### A little leeway in a few places multiplies the false alarms\n\nIn 2011, Simmons and colleagues showed that measuring one more outcome, collecting another batch of people after looking at the data, adding one control variable, or dropping one experimental group, used all four together, push a nominal 5% false alarm rate up to about 61%. They also used these methods to \"prove\" that listening to the Beatles' \"When I'm Sixty-Four\" makes people almost a year and a half younger in actual age.\n\n### Effects that clear the bar are often inflated\n\nFor a small study to clear the bar, the effect it measures has to be large enough, and only the runs that got lucky manage that. So published effects run high overall, and when the study is repeated they fall back toward the true value. In the 2015 large-scale repeat of a hundred psychology studies, effects on average were only half their original size. Ioannidis turned this reckoning into a formula. Plug in some numbers: of 1,000 ideas tested, 100 are true; samples are small, so only half the true effects get detected, giving 50 positives. The 900 false ideas, with 5% false alarms, give another 45. Of the 95 positives, nearly half are false.",
+  "origin": "In 1959 the statistician Sterling found that about 97% of papers in psychology journals that used significance tests reported significant results. In 1979 Rosenthal called the negative results locked in drawers the \"file drawer problem.\" In 2005 Ioannidis published *Why Most Published Research Findings Are False*, and in 2011 Simmons, Nelson and Simonsohn showed what analytic leeway can do. In 2015 the Open Science Collaboration repeated 100 psychology studies: 97% of the originals were significant, but only 36% of the repeats were.",
+  "limits": "A single failed repeat may also come from a flaw in the repeat itself: the people, materials or procedure differed from the original, or the sample still wasn't big enough. Fields also differ a lot; studies with plans registered in advance and large samples have much steadier rates of positive results and successful replication. The most common misuse is hearing that there's a replication crisis, deciding that no research can be trusted, and going back to gut feeling. What you should do is sort by grade: discount single, small, surprising findings that barely cleared the bar, and give extra credit to large, preregistered results that others have repeated."
+ },
+ "later": {
+  "born": 1959,
+  "status": "refined",
+  "now": "Cut single, small, surprising findings that barely cleared the bar in half first; only results that were registered in advance, have large samples and have been repeated by others are worth betting on.",
+  "steps": [
+   {
+    "year": 2013,
+    "who": "Chambers",
+    "text": "He launched Registered Reports at the journal *Cortex*: authors first submit their research question and analysis plan, and if it passes review, the journal commits to publishing it whether or not the results are significant. Whether a paper gets published is settled before anyone sees the data, which blocks both the drawer and changing the plan afterward.",
+    "src": "Chambers 2013, Cortex 49(3):609–610"
+   },
+   {
+    "year": 2016,
+    "who": "Gilbert and others",
+    "text": "They reanalyzed the 2015 repeat of a hundred studies and pointed out that many of the repeats differed quite a bit from the originals in their people and materials. Repeats whose plans the original authors had approved beforehand succeeded almost four times as often as those they hadn't (59.7% against 15.4%), and from this they argued that the replication rate had been underestimated. The original team replied that neither the optimistic nor the pessimistic conclusion could be drawn yet. Since then, talk of a failed replication starts by asking how close the repeat was.",
+    "src": "Gilbert, King, Pettigrew & Wilson 2016, Science 351(6277):1037"
+   },
+   {
+    "year": 2018,
+    "who": "Camerer and others",
+    "text": "They repeated 21 social science experiments published in *Nature* and *Science* from 2010 to 2015, with samples on average about five times as large as the originals. 13 produced significant results in the same direction, with effects on average about half their original size. Fellow researchers bet in a prediction market on which ones would replicate and called 18 of the 21 correctly: results that wouldn't hold up could partly be spotted in advance.",
+    "src": "Camerer et al. 2018, Nature Human Behaviour 2(9):637–644"
+   },
+   {
+    "year": 2021,
+    "who": "Scheel, Schijen and Lakens",
+    "text": "They compared Registered Reports in psychology with ordinary papers: in ordinary papers, 96% found support for their first hypothesis; in Registered Reports, only 44%. The authors argued that Registered Reports blocking publication bias and analytic leeway is a plausible explanation for this large gap.",
+    "src": "Scheel, Schijen & Lakens 2021, Advances in Methods and Practices in Psychological Science 4(2)"
+   }
+  ]
+ },
+ "use": {
+  "uses": [
+   {
+    "use": "explain",
+    "text": "When a field turns out one astonishing finding after another, yet repeats keep failing, the reason is usually not that the people repeating them are clumsy. It's that what got published in the first place was the batch that had been sifted and picked."
+   },
+   {
+    "use": "act",
+    "text": "When you see a news story that says \"a study found,\" check three things first: how big the sample was, whether the plan was registered in advance, and whether anyone else has repeated it. Then decide whether to change what you do."
+   },
+   {
+    "use": "design",
+    "text": "Add a master table to your team's experiment platform where every experiment goes in, win or lose; in reviews, work out the hit rate from the master table, not from the good news in the weekly reports."
+   }
+  ],
+  "examples": [
+   {
+    "field": "Medicine",
+    "title": "Two sets of books on antidepressants",
+    "text": "In 2008, Turner and colleagues got the U.S. Food and Drug Administration's (FDA) reviews of 74 registration trials of antidepressants and checked them one by one against the journals. Of the 38 the FDA judged positive, 37 were published; of the 36 it judged negative or questionable, 22 were never published and 11 were published written up to look positive. Reading the journals, 94% of the trials were positive; in the FDA's full files, only 51% were."
+   },
+   {
+    "field": "Finance",
+    "title": "Stock signals written into papers",
+    "text": "In 2016, McLean and Pontiff looked at 97 measures that academic papers had reported could predict stock returns. Run outside the original papers' sample periods, the same strategies earned 26% less; after the papers were published, 58% less. The first drop is the most that picking through the data could explain, and the second also includes investors reading the papers, trading on them and competing the opportunity away."
+   },
+   {
+    "field": "Online products",
+    "title": "The winners in the weekly report",
+    "text": "You run the experiment platform at an e-commerce company. Over a year the team ran 60 experiments, and the weekly reports showed only the 12 that cleared the significance bar. Their reported conversion gains added up to 30% (a made-up number), yet the site's overall conversion rate rose only 3% that year. You changed the rules: experiments that didn't clear the bar go into the weekly report too, and winners are tested again a month after launching to everyone, with credit given by the retest numbers."
+   }
+  ],
+  "ask": [
+   "Where are the ones that didn't clear the bar and weren't published? How many times in all has this question been tested?",
+   "Was the plan registered in advance? Were the measures, sample size and rules for dropping data set before looking at the data?",
+   "Has another team repeated it with a larger sample? How much of the effect is left in the repeat?"
+  ],
+  "with": [
+   {
+    "id": "multiple-comparisons",
+    "sees": "If one researcher tries twenty analyses on one set of data and reports only the one that cleared the bar, multiple comparisons catches it, and the fix is to discount by the number of tries. If twenty labs each run the test once and only the one that cleared the bar gets published, each paper looks as though it tested just once, and there's nothing to correct. Then you have to treat the whole field as one set of data and get back what's in the drawers: count in the trial registries how many were registered and how many were published."
+   },
+   {
+    "id": "survivorship-bias",
+    "sees": "Both cards are about seeing only what's left after a sieve. The sieve in publication bias is nastier: what it sorts on is the very result you're trying to judge. Significant results stay, and the rest disappear. So it doesn't just make you see fewer papers; it raises the published effects as a whole, and the average is biased from the start."
+   },
+   {
+    "id": "regression-to-mean",
+    "sees": "When a study first finds a large effect, the repeat often shrinks. Regression to the mean explains where the shrinking comes from: the first time it cleared the bar, good luck was mixed in, and in the repeat the luck is gone. Publication bias explains why the shrinking is almost unavoidable: only the lucky run got published. The smaller the original sample and the more narrowly it cleared the bar, the more you should expect the repeat to shrink."
+   }
+  ],
+  "questions": [
+   {
+    "stem": "You want to know whether an eye-care supplement works. You find 8 published small studies, each from a different team, each with a few dozen people, and all report that eye strain clearly eased. There is also a trial with its plan registered in advance and 2,000 participants, which found no difference from a placebo.",
+    "question": "How should this evidence be weighed?",
+    "explain": "Each of the 8 small studies had only a few dozen people, and to find a clear effect it had to get lucky. Studies with a few dozen people are cheap, so many teams run them, and the ones that didn't clear the bar were mostly never published, which is why the published ones are all positive. The 2,000-person trial registered its plan in advance and would be reported whatever it found, so it doesn't pass through this sieve. That's why its \"no difference\" carries more weight.",
+    "options": [
+     {
+      "text": "It's 8 papers to 1; most studies say it works, so lean toward it working.",
+      "correct": false,
+      "feedback": "Voting by number of papers ignores how those papers survived. Among small studies, the ones that weren't significant mostly went unpublished, so behind the 8 positives there may be even more negatives."
+     },
+     {
+      "text": "The preregistered 2,000-person trial is more credible; the 8 small studies may be positives left after a sieve.",
+      "correct": true,
+      "feedback": "A large preregistered trial gets reported whatever the result, while small studies get published easily only if they clear the bar."
+     },
+     {
+      "text": "Combine all 9 studies into an overall effect; if the combined result is significant, it works.",
+      "correct": false,
+      "feedback": "Combining without correcting for publication bias pools only the published studies. The negatives in the drawer aren't counted, so the small studies' bias is carried straight into the overall effect."
+     },
+     {
+      "text": "The large trial had too many people of too many kinds, which diluted the real effect, so go by the small studies.",
+      "correct": false,
+      "feedback": "A large sample only makes the measurement more precise; it doesn't make a real effect vanish. If it really worked, a 2,000-person trial would be more likely to detect it."
+     }
+    ]
+   },
+   {
+    "stem": "A psychology experiment with 40 people found that putting a potted plant on the desk raised students' accuracy on test questions by 15 percentage points, with a p-value of 0.04. Your education organization plans to repeat it with 400 students, and the principal wants you to report an expected improvement first, to budget for buying plants.",
+    "question": "What is the safest number to report?",
+    "explain": "For a 40-person experiment to clear the 5% bar, the improvement it measures has to be large enough, and only the runs that happen to come out high get through. A p-value of 0.04 means it barely cleared the bar, which is the kind with the most luck in it. When it's repeated, the luck is gone and the effect falls back toward the true value; in large-scale repeats, about half the original is left on average. So the budget should use the shrunken number and also allow for the chance of detecting nothing at all.",
+    "options": [
+     {
+      "text": "Report 15 percentage points as is; that's what the original study measured.",
+      "correct": false,
+      "feedback": "A 40-person study that barely cleared the bar overstates the effect. Only the run that got lucky could clear the bar, and in the repeat the luck is gone."
+     },
+     {
+      "text": "Report 0; 40-person studies are basically all false.",
+      "correct": false,
+      "feedback": "\"Basically all false\" goes too far. Small samples inflate effects, but that doesn't mean the effect must be zero, and reporting 0 throws away whatever part is real."
+     },
+     {
+      "text": "Report a number higher than 15, since with more people the effect will be clearer.",
+      "correct": false,
+      "feedback": "A larger sample makes the estimate more precise; it doesn't make the effect bigger. The more precise estimate is usually smaller than the original lucky value."
+     },
+     {
+      "text": "Report a number well below 15, say about half, and be ready for it to show nothing.",
+      "correct": true,
+      "feedback": "When small studies that barely cleared the bar are repeated, the effect shrinks to about half on average, and there's a fair chance it won't be detected at all."
+     }
+    ]
+   },
+   {
+    "stem": "A journal in one field checked itself: of the papers it published over the past five years, 96% announced that their main hypothesis was supported. Most of these hypotheses were new ideas the researchers were proposing for the first time, which no one had tested before.",
+    "question": "What should this figure most bring to mind?",
+    "explain": "A researcher's new idea isn't known to be right or wrong beforehand, so the real hit rate won't be anywhere near 100%. Yet 96% of the published papers say they hit. The big gap in between is the negative results that were sifted out, plus positive results picked out by switching measures or deleting data during analysis. In psychology, among Registered Reports, which commit to publishing before the results are seen, only 44% had their hypothesis supported.",
+    "options": [
+     {
+      "text": "Studies whose hypotheses weren't supported mostly didn't get published, and the published ones were picked over.",
+      "correct": true,
+      "feedback": "New ideas aren't right more than nine times out of ten. The 96% shows the sieve at work: negative results weren't published, and the positives include some picked out by choosing analyses."
+     },
+     {
+      "text": "Researchers in this field are good at choosing hypotheses, so most new ideas are right.",
+      "correct": false,
+      "feedback": "However good their judgment, untested new ideas can't reach a 96% hit rate. In Registered Reports, which commit to publishing in advance, the support rate is only a little over 40%, and the gap comes from sifting."
+     },
+     {
+      "text": "Review is strict and only methodologically sound studies get in, so the conclusions are mostly reliable.",
+      "correct": false,
+      "feedback": "Strict review can't stop sifting by result. When a journal favors positive results, negative studies stay out however sound their methods, and the share of positives stays high."
+     },
+     {
+      "text": "It shows the field is mature and its main questions have been answered.",
+      "correct": false,
+      "feedback": "In a mature field, new hypotheses are still sometimes right and sometimes wrong. The 96% reflects what gets published, not how accurate the hypotheses are."
+     }
+    ]
+   }
+  ]
+ }
+}

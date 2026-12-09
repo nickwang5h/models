@@ -2302,6 +2302,39 @@
    "tier": "adv",
    "year": "1921",
    "story": "1921 年吉列把旧款剃须刀套装从 5 美元降到 1 美元，刀片维持原价"
+  },
+  {
+   "id": "replication-publication-bias",
+   "name": "复现危机与发表偏倚",
+   "en": "Replication Crisis and Publication Bias",
+   "discipline": "math",
+   "one_line": "显著的结果才容易发表，登出来的发现有不少重做一遍就没了。",
+   "rank": 205,
+   "tier": "core",
+   "year": "2011",
+   "story": "2011 年贝姆发表九个「预感未来」实验，三位英国心理学家照做三次都不显著，原期刊以不发重复实验为由拒稿"
+  },
+  {
+   "id": "absolute-vs-relative-risk",
+   "name": "绝对风险与相对风险",
+   "en": "Absolute vs Relative Risk",
+   "discipline": "math",
+   "one_line": "风险翻一倍听着吓人，先问是从一千人里几个变成几个。",
+   "rank": 206,
+   "tier": "core",
+   "year": "1995",
+   "story": "1995 年英国警告第三代避孕药让血栓风险翻倍，实为七千人里从 1 人到 2 人，次年人工流产估计多出约一万三千例"
+  },
+  {
+   "id": "causal-diagrams",
+   "name": "因果图",
+   "en": "Causal Diagrams",
+   "discipline": "math",
+   "one_line": "先画出谁影响谁，再决定控制什么，控制错了反而造出假相关。",
+   "rank": 207,
+   "tier": "adv",
+   "year": "2020",
+   "story": "2020 年巴黎一家医院的新冠病人里吸烟者很少，法国一度限购尼古丁替代品，后来的大样本数据显示吸烟反而让重症更多"
   }
  ]
 }

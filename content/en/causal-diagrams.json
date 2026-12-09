@@ -1,0 +1,187 @@
+{
+ "id": "causal-diagrams",
+ "name": "Causal Diagrams",
+ "en": "因果图",
+ "discipline": "math",
+ "one_line": "Draw what affects what before choosing what to control, or you can create fake links.",
+ "story": "Few smokers turn up among Covid patients at a Paris hospital, France briefly limits sales of nicotine replacements, and later large studies show smoking makes severe illness more likely",
+ "shallow": {
+  "scene": "In April 2020, researchers at the Pitié-Salpêtrière hospital in Paris looked at about 480 people with confirmed Covid. Of the roughly 350 who were in hospital, only 4.4% smoked every day; among those who weren't, only 5.3% did. Yet about a quarter of French adults smoke every day. Some people guessed from this that nicotine could protect against Covid. On April 23, the French health ministry limited pharmacy sales of nicotine replacement products and suspended online sales, to head off panic buying.\n\nLater, data on more than 400,000 people in the UK Biobank showed that smokers who caught Covid were more likely to be hospitalized and to die. The earlier list had very likely been filtered: who got tested and who got admitted depended on how sick people were with Covid, and also on smoking and other health conditions. Compared within a list like that, smoking can end up looking as if it protects people.",
+  "plain": "Suppose you want to know whether exercise helps people sleep better, and you have a survey in hand. Before you calculate anything, draw what affects what. Age affects both whether people exercise and how they sleep. It is a common cause of both ends, so you need to compare people within the same age group, or else young people sleeping well gets credited to exercise. Exercise makes people more tired during the day, and tired people sleep deeply, so fatigue is a link in the middle; if you want the full effect of exercise, don't split people up by fatigue, or you erase the effect itself. People who love exercise and people who sleep well are both more willing to fill out surveys, so filling out the survey is a shared result of both ends; look only at the people who filled it out, and a link appears out of nowhere.\n\nThis diagram of arrows showing what affects what is a causal diagram."
+ },
+ "deep": {
+  "mechanism": "### Three ways to connect, each handled differently\n\nBack to exercise and sleep. Age → exercise and age → sleep is called a fork: the two ends are connected through a common cause, and comparing within age groups breaks this false connection. Exercise → fatigue → sleep is called a chain: fatigue is the road by which exercise works, and splitting people up by fatigue blocks that road, so the effect of exercise looks smaller. Exercise → filling out the survey ← sleep is called a collider: two arrows collide at filling out the survey, and normally this road is closed. Look only at those who filled out the survey, and the road opens, so the two ends become linked out of nowhere.\n\n### Block only the detours, and leave alone what comes later\n\nPearl wrote the rule for choosing control variables as the backdoor criterion. Among all the roads from exercise to sleep, any whose first step goes into exercise against an arrow is a detour, such as exercise ← age → sleep. The control variables you choose must block every detour, and must not be consequences of exercise. In practice: control for common causes that come before the treatment and affect the outcome, and don't control for things that appear only after the treatment.\n\n### The data alone can't tell the three apart\n\nAll three structures make the variable in the middle correlated with both ends, and controlling for it changes the estimate in all three. So statistical rules such as \"the coefficient changed by more than 10% after controlling\" or \"the p-value is very small\" can't answer whether to control for it. The answer lies in which way the arrows point, and that has to be drawn from what you know about the matter: what happened first, and what can affect what.",
+  "origin": "Pearl put forward the backdoor criterion in 1993, and in 1995 he published *Causal Diagrams for Empirical Research* in *Biometrika*, giving a set of rules for reading a diagram to decide whether a causal effect can be worked out from observational data, and which variables to control. In 2000 he wrote this up in the book *Causality*, and in 2011 he won the Turing Award for his work on probabilistic and causal reasoning. Today, papers in epidemiology and the social sciences often include a causal diagram to explain how their control variables were chosen.",
+  "limits": "A causal diagram only puts the assumptions on the table. If the assumptions are wrong, so is the conclusion: leave out a common cause, and no matter how much you control for, confounding remains; draw an arrow backward, and something you should control becomes something you shouldn't. Most of the arrows in a diagram can't be checked from the data alone. Another misuse is drawing a diagram and not reporting it: a 2020 review of 234 health studies that used causal diagrams found that fewer than half wrote out which control variables the diagram implied. When a key common cause wasn't measured, the diagram tells you plainly that this detour can't be blocked, and then you need a different design: run a randomized trial or find a natural experiment."
+ },
+ "later": {
+  "born": 1993,
+  "status": "holds",
+  "now": "Draw what affects what before choosing what to control: control for common causes, leave links in the middle and shared results alone, and put the diagram out where others can find its flaws.",
+  "steps": [
+   {
+    "year": 1999,
+    "who": "Greenland, Pearl and Robins",
+    "text": "They introduced causal diagrams to epidemiologists and used them to check the old rules for judging confounding. When several candidate variables are considered at once, the old rules pick the wrong control variables, and they gave a way to fix this using the diagram. After that, more and more epidemiology papers drew a diagram first when choosing control variables.",
+    "src": "Greenland, Pearl & Robins 1999, Epidemiology 10(1):37–48"
+   },
+   {
+    "year": 2004,
+    "who": "Hernán, Hernández-Díaz and Robins",
+    "text": "They brought the many kinds of selection bias in epidemiology together under one structure: filtering or splitting people by a shared result of both ends. Confounding is when the two ends have a common cause; selection bias is when they have a shared result. On one diagram the two are clearly distinguished, and so are the ways of dealing with them.",
+    "src": "Hernán, Hernández-Díaz & Robins 2004, Epidemiology 15(5):615–625"
+   },
+   {
+    "year": 2009,
+    "who": "Schisterman, Cole and Platt",
+    "text": "They gave the bias from controlling for a link in the middle its own name, overadjustment, used the example of mothers' smoking and newborn deaths to show its structure, and then used simulations to work out how large the bias is. It is a different structure from confounding and selection bias, and no sample is big enough to make it go away.",
+    "src": "Schisterman, Cole & Platt 2009, Epidemiology 20(4):488–495"
+   },
+   {
+    "year": 2020,
+    "who": "Imbens",
+    "text": "The economist Imbens wrote an article comparing two languages, causal diagrams and potential outcomes. He argued that empirical work in economics relies mostly on research designs such as instrumental variables and regression discontinuities, which sit closer to the potential outcomes approach, so the strengths of causal diagrams get little use there. The two camps still disagree about how useful the other is.",
+    "src": "Imbens 2020, Journal of Economic Literature 58(4):1129–1179"
+   }
+  ]
+ },
+ "use": {
+  "uses": [
+   {
+    "use": "reason",
+    "text": "When you read a study \"after controlling for age, income, education and other factors,\" draw on paper the arrows between these variables and the treatment and the outcome, and see whether any controlled variable is actually a consequence of the treatment."
+   },
+   {
+    "use": "design",
+    "text": "Before analyzing data, draw the diagram with people who know the business, settle the variables to control from the diagram, write them into the analysis plan, and only then run the numbers."
+   },
+   {
+    "use": "explain",
+    "text": "When two analyses of the same data reach opposite conclusions, it's usually because one controlled for a variable the other didn't. Look at whether it is a common cause in the diagram, or a link in the middle or a shared result, and you'll know which analysis to trust."
+   }
+  ],
+  "examples": [
+   {
+    "field": "Medicine",
+    "title": "Trust the number without the control",
+    "text": "In 2002, Hernán and colleagues used data from a 1992 to 1997 case-control study of birth defects to ask whether taking folic acid in early pregnancy reduces neural tube defects. Without controls, the odds ratio was 0.65: more than a third fewer defects among women who took folic acid. Three common statistical rules all said another variable should be controlled for, and with it the ratio became 0.80. That variable was whether the pregnancy ended in a stillbirth or a termination, which happens after the defect and is affected by it. Judging by the diagram, the authors concluded that 0.65 was the number to trust."
+   },
+   {
+    "field": "Law enforcement",
+    "title": "Looking only at people who were stopped",
+    "text": "In 2020, Knox, Lowe and Mummolo analyzed police records. The records include only people who were stopped. If police take skin color into account when deciding whom to stop, many of the Black people stopped will be people who weren't really suspicious; comparing the share of them who face force with the share among white people stopped compares two groups who differ in how suspicious they were. The authors worked out that such comparisons can badly underestimate racial bias in policing, or even hide it completely."
+   },
+   {
+    "field": "Workplace",
+    "title": "After controlling for job level",
+    "text": "You do pay analysis at a company and want to know whether men and women get equal pay for equal work. Overall, women's average pay is 12% lower (a made-up number); with job level added as a control, the gap shrinks to 1%, and your manager wants to announce that there's no problem. You draw a diagram: gender may affect promotion, and job level then sets pay, so job level is a link in the middle. Controlling for it only answers how much difference there is within the same job level, and any difference in promotion is erased along with it. You put both numbers in the report and check the promotion rate at each level separately."
+   }
+  ],
+  "ask": [
+   "Which effect am I after? The full effect, or what's left after going around a certain road?",
+   "Does this variable come before the treatment or after it? Is it a common cause, a link in the middle, or a shared result of both ends?",
+   "Is there a common cause that wasn't measured? Which detour can't the diagram block?"
+  ],
+  "with": [
+   {
+    "id": "correlation-causation",
+    "sees": "The correlation and causation card warns that when two things change together, one didn't necessarily cause the other. The causal diagram tells you the next step: draw the possible common causes, control for them as the diagram says, and see how much correlation is left. It also adds the other side that card doesn't cover: control for the wrong variable, and a correlation that wasn't there can appear."
+   },
+   {
+    "id": "simpsons-paradox",
+    "sees": "Simpson's paradox poses a hard question: looked at together and looked at in groups, the conclusions are opposite, so which do you trust? The data alone can't answer; the causal diagram can. If the variable used to split the groups is a common cause, trust the groups; if it's a link in the middle after the treatment or a shared result, trust the total. Same numbers, different arrows, different answers."
+   },
+   {
+    "id": "selection-bias-berkson",
+    "sees": "Berkson's paradox is a special case of a collider: filter people by a shared result of both ends, and a false link appears in the list. The causal diagram puts it in the same frame as control variables in statistical analysis: putting a collider into a regression or splitting by it creates a false link just as studying only hospital patients does."
+   },
+   {
+    "id": "linear-regression",
+    "sees": "Adding one more variable to a regression means controlling for it. Linear regression only makes sure the coefficients are calculated accurately; it doesn't care whether the variable should be in there. That second question belongs to the causal diagram. Choose the variables by the diagram first, then run the regression, and the coefficients can be read as effects."
+   }
+  ],
+  "questions": [
+   {
+    "stem": "An observational study wants to know whether drinking coffee every day increases heart disease. It has three variables: age; whether people smoke, given that smokers like coffee more and smoking also harms the heart; and blood pressure measured five years after people started drinking coffee, given that coffee raises blood pressure and blood pressure affects heart disease.",
+    "question": "To estimate the full effect of coffee on heart disease, which variables should be controlled for?",
+    "explain": "Smokers like coffee more, and smoking harms the heart, so if smoking isn't controlled for, coffee takes the blame for smoking. Age is the same: both are common causes that exist before anyone drinks coffee. Blood pressure five years on is different. It comes after drinking coffee and is one road by which coffee works. Controlling for it means comparing only people with the same blood pressure, which erases the part of coffee's effect that goes through blood pressure. So control for the first two and leave blood pressure alone.",
+    "options": [
+     {
+      "text": "Control for all three; the more you control, the safer.",
+      "correct": false,
+      "feedback": "Controlling for more isn't necessarily safer. Blood pressure five years on is caused by coffee, and controlling for it erases the part of coffee's effect that works through blood pressure."
+     },
+     {
+      "text": "Control for age and smoking, but not blood pressure five years on.",
+      "correct": true,
+      "feedback": "Age and smoking come before coffee and affect both ends, so control for them; blood pressure comes after coffee and is a link in the middle, so don't."
+     },
+     {
+      "text": "Control only for blood pressure; it has the most direct link to heart disease.",
+      "correct": false,
+      "feedback": "Being close to the outcome is no reason to control for something. Blood pressure is a road by which coffee works, and controlling for it wipes out that part of the effect, while the two common causes go uncontrolled."
+     },
+     {
+      "text": "Control for none; controlling for variables distorts how the data really are.",
+      "correct": false,
+      "feedback": "If the common causes aren't controlled, heart disease caused by smoking gets credited to coffee. The two detours through age and smoking need to be blocked."
+     }
+    ]
+   },
+   {
+    "stem": "A factory wants to know whether a new safety training reduced workplace injuries. An analyst puts a year of employee records into statistical software, and by its usual rules the software suggests adding one more variable: whether the employee filed a workers' compensation claim that year. This variable's p-value is below 0.001, and once it's added, the training's effect goes from clear to almost zero.",
+    "question": "Should this variable be added?",
+    "explain": "A claim is something people file only after they're injured, so it's strongly related to injury, and a very small p-value is no surprise. But it comes after the injury: it's a consequence of the injury, not a common cause of training and injury. Splitting people by claims is almost the same as comparing within the injured and within the uninjured separately, so the part of the injuries the training prevented naturally disappears. Whether to control depends on what it comes after and what affects it; the software's rules look only at the numbers and can't answer that.",
+    "options": [
+     {
+      "text": "Yes, its p-value is very small and it's strongly related to injury.",
+      "correct": false,
+      "feedback": "A small p-value only says it's related to injury, not where it sits in the diagram. A claim comes only after an injury, and the strong relationship is exactly because injury causes it."
+     },
+     {
+      "text": "Yes, adding it changes the result a lot, which shows it's an important confounder.",
+      "correct": false,
+      "feedback": "Treating any change in the estimate as confounding can't tell the structures apart. Controlling for a common cause, a link in the middle or a shared result all change the estimate."
+     },
+     {
+      "text": "No, claims come after injuries and are a result of them.",
+      "correct": true,
+      "feedback": "Splitting people by a consequence of the outcome distorts the relationship between training and injury, whether or not it's significant."
+     },
+     {
+      "text": "Yes, the more complete the variables, the closer you get to a randomized trial.",
+      "correct": false,
+      "feedback": "A randomized trial depends on random assignment, not on having many variables. Putting in a consequence of the outcome takes you further from the truth."
+     }
+    ]
+   },
+   {
+    "stem": "A bubble tea shop ran an ad in a subway station for a month. Analysis showed daily sales rose clearly during the ad; but once the number of people walking into the shop each day was also put into the model, the ad's effect on sales almost disappeared. The marketing manager concluded from this that the ad was useless.",
+    "question": "Is this conclusion right?",
+    "explain": "The ad gets passersby to walk into the shop, and only people who come in buy anything. That's a chain: ad → walk-ins → sales. Putting walk-ins into the model is like comparing only days with the same number of walk-ins, which removes the effect the ad has through bringing people in. What's left being close to zero only says the ad has no extra effect beyond bringing people in, such as getting each person who comes in to buy one more cup. To ask whether the ad works, you shouldn't control for walk-ins.",
+    "options": [
+     {
+      "text": "No. The ad sells tea by bringing people in, and controlling for walk-ins blocks that road.",
+      "correct": true,
+      "feedback": "Walk-ins are the link in the middle through which the ad works. What's left after controlling for them is only the ad's extra effect when the same number of people come in."
+     },
+     {
+      "text": "Yes. If no effect shows after controlling for walk-ins, sales must have some other cause.",
+      "correct": false,
+      "feedback": "Walk-ins aren't some other cause; they're exactly what the ad brought. Controlling for them hands the ad's credit to the walk-in count."
+     },
+     {
+      "text": "No. Weather and holidays should also be controlled for, and then the effect will come back.",
+      "correct": false,
+      "feedback": "Weather and holidays should be controlled for, but they aren't why the effect vanished. As long as walk-ins are still controlled for, the ad's effect through them can't come back."
+     },
+     {
+      "text": "Yes. Walk-ins are most strongly related to sales, so they're the cause and the ad is just a coincidence.",
+      "correct": false,
+      "feedback": "On a chain, the link closest to the outcome has the strongest relationship, which doesn't mean the link further back does nothing. The ad works precisely through walk-ins."
+     }
+    ]
+   }
+  ]
+ }
+}
