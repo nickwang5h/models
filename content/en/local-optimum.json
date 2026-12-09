@@ -14,6 +14,31 @@
   "origin": "The fitness landscape picture was put forward by the evolutionary geneticist Sewall Wright at the International Congress of Genetics in 1932. In 1987, Stuart Kauffman and Simon Levin used a mathematical model to show that the more the genes are tied to one another, the more small peaks the landscape has, and the more easily a population that only goes uphill stops halfway.",
   "limits": "Local optima explain one kind of standstill best: every change is small and the yardstick stays the same, like a production line that only fine-tunes its settings year after year. When the environment changes, the whole mountain moves, and the old top is no longer the top. Populations of living things can also cross valleys through genetic drift and recombination, so how long they stay stuck depends on the population itself. Seeing results level off and declaring you're stuck at a local optimum, without checking how big the last few adjustments actually were, is a misuse of this model."
  },
+ "later": {
+  "born": 1932,
+  "status": "refined",
+  "now": "Only climbing uphill really can leave you stuck halfway, but when many things can change at once, there is often a way around the valley. Before you say something is stuck, try several starting points and allow a few steps back before steps forward.",
+  "steps": [
+   {
+    "year": 1997,
+    "who": "Gavrilets",
+    "text": "Wright drew hills and valleys in two or three directions. Gavrilets pointed out that when hundreds or thousands of genes are involved, the working combinations are few, but they often join into one network that spreads across the whole landscape. What lies between them is holes, not deep valleys that cut the hilltops off from each other. A population can move slowly along this network without having to drop down first.",
+    "src": "Gavrilets 1997, Trends in Ecology & Evolution 12(8):307–312"
+   },
+   {
+    "year": 2006,
+    "who": "Weinreich and others",
+    "text": "The resistance-enzyme experiment on the card has another side. Only 18 of the 120 paths were open, and many of those were almost never taken. From this the authors guessed that, since there are so few ways uphill, the evolution of a protein may largely repeat itself, and may even be predictable.",
+    "src": "Weinreich, Delaney, DePristo & Hartl 2006, Science 312(5770):111–114"
+   },
+   {
+    "year": 2016,
+    "who": "Wu and others",
+    "text": "They tried every combination of the 20 amino acids at four positions on one protein and measured 160,000 versions. Many direct routes toward the good versions were blocked, but you could get around them by changing one extra position first and changing it back later. On this protein at least, a dead end that looks real when you consider only two or three positions has a side door once more positions are included.",
+    "src": "Wu, Dai, Olson, Lloyd-Smith & Sun 2016, eLife 5:e16965"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

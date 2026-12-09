@@ -13,6 +13,37 @@
   "origin": "十六世纪，帕拉塞尔苏斯写道：「万物皆有毒，分别只在剂量。」后人把这话缩成「剂量决定毒性」。1943 年，索瑟姆与埃利希在研究真菌时造出 hormesis 一词。1990 年代起，卡拉布雷斯整理了大量文献，主张这类先升后降的曲线遍布生物学；毒理学界对这一主张看法并不一致。",
   "limits": "最稳的是身体对能修复的压力的适应，比如训练和温和的热刺激。换成辐射和致癌物，低剂量是否有益争论很大；监管上通行的做法是假定风险随剂量成比例上升，没有安全线。「每天喝一点酒护心」常被引用，但那是观察研究的结论。批评者指出，不喝酒的对照组里混着因病戒酒的人，他们拉低了这组的健康，少量喝酒才显得有益。"
  },
+ "later": {
+  "born": 1943,
+  "status": "disputed",
+  "now": "能修复的压力适量给会让身体变强，训练和热刺激靠得住。小剂量毒物和辐射有益至今没有共识，辐射和致癌物仍按没有安全线来管。",
+  "steps": [
+   {
+    "year": 2003,
+    "who": "卡拉布雷斯、鲍德温；塞耶等",
+    "text": "卡拉布雷斯和鲍德温从毒理文献里挑出近 1800 个低于「未见有害作用剂量」的组，反应高于对照的 1171 组，低于对照的只有 464 组。他们据此主张，先升后降的曲线比低于某个量就没事的阈值曲线更常见。美国国家环境卫生科学研究所的塞耶等 2005 年反驳，许多非单调的曲线没查清机理就被叫成兴奋效应，就算有的低剂量效应有益，也不该据此放宽有毒物和致癌物的暴露。",
+    "src": "Calabrese & Baldwin 2003, Toxicological Sciences 71(2):246–250; Thayer et al. 2005, Environmental Health Perspectives 113(10):1271–1276"
+   },
+   {
+    "year": 2006,
+    "who": "美国国家研究委员会；法国科学院、法国国家医学院",
+    "text": "美国国家研究委员会的低剂量辐射报告承认，细胞和动物身上能找到零星的刺激或保护作用，但多数实验证据不支持低剂量辐射对人有益。报告于是维持风险随剂量成比例上升、没有安全线的算法，多数辐射防护机构至今照此算。法国科学院和医学院 2005 年的报告持异议，认为低于 20 毫西弗时照比例外推致癌风险没有依据，但它也说实验室外、人身上有没有益处还不知道。",
+    "src": "National Research Council 2006, Health Risks from Exposure to Low Levels of Ionizing Radiation: BEIR VII Phase 2 (National Academies Press); Aurengo et al. 2005, Dose-effect relationships and estimation of the carcinogenic effects of low doses of ionizing radiation (Académie des Sciences & Académie nationale de Médecine)"
+   },
+   {
+    "year": 2009,
+    "who": "里斯托等；伊凡蒂等",
+    "text": "里斯托等让 39 名年轻男性练四周，只有没另吃维生素 C 和 E 的人胰岛素敏感性升高，他们推测运动的轻度氧化压力是适应的信号，抗氧化剂可能把它抹掉。哥本哈根的伊凡蒂等随后做了一项 12 周的双盲试验，吃维生素的一组和安慰剂组练出的耐力、胰岛素敏感性涨得一样多。练了会变强照样成立，抗氧化剂会不会抹掉它，两边结果对不上。",
+    "src": "Ristow et al. 2009, PNAS 106(21):8665–8670; Yfanti et al. 2010, Medicine & Science in Sports & Exercise 42(7):1388–1395; Yfanti et al. 2011, American Journal of Physiology–Endocrinology and Metabolism 300(5):E761–E770"
+   },
+   {
+    "year": 2019,
+    "who": "米尔伍德等",
+    "text": "中国慢性病前瞻性研究追踪 51 万多人约十年，按自报的酒量算，每周喝约 100 克酒精的男性中风和心梗都最少，曲线是 U 形。改用两个决定酒量的基因变异来算，U 形消失，中风风险随酒量一路上升，心梗风险看不出高低。作者据此认为，少量喝酒防中风的好处大体不是酒带来的。",
+    "src": "Millwood et al. 2019, Lancet 393(10183):1831–1842"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

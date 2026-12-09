@@ -14,6 +14,37 @@
   "origin": "Convergent evolution comes out of comparative anatomy, and no one person is credited with proposing it. In 1843 Richard Owen told apart homology and analogy: the first is \"likeness handed down from an ancestor,\" the second is \"likeness each grew on its own.\" Later, with the phylogenetic tree, which is a family tree of living things, researchers could check on the tree whether a feature appeared separately on different branches.",
   "limits": "Convergence is easiest to see where the demand for speed is high and there are few ways out, such as fast swimming in water or flying in the air. When the demand eases, each grows its own way: jellyfish and manatees, which are in no hurry, share no common outline. And however high the demand, it only narrows the shapes; it doesn't pick one for the animal. To fly, birds have their wings, bats have theirs, and insects have wings of their own."
  },
+ "later": {
+  "born": 1843,
+  "status": "refined",
+  "now": "When the demands are the same and the options are narrow, organisms that come from different ancestors grow similar forms, and that holds up. The closer the relatives, the easier it is to repeat. Looking alike does not always mean using the same genes.",
+  "steps": [
+   {
+    "year": 1998,
+    "who": "Losos and others",
+    "text": "The anole lizards on four large Caribbean islands have all split into the same set of types, each living in one kind of spot, and the forms match one to one. The family tree shows that these types grew separately on each island and did not spread from one island to another. What repeats is not just one trait. The whole division of labor can come around again.",
+    "src": "Losos, Jackman, Larson, de Queiroz & Rodríguez-Schettino 1998, Science 279:2115–2118"
+   },
+   {
+    "year": 2013,
+    "who": "Stern",
+    "text": "Stern pooled studies and found that when different species grow the same trait, they often change the same gene, and sometimes even the same mutation. He mentioned a hypothesis that is taking shape. Changing some genes brings a benefit with little effect on other functions, so those genes are picked again and again. If this hypothesis holds, convergence is also more predictable at the gene level than people used to think.",
+    "src": "Stern 2013, Nature Reviews Genetics 14(11):751–764"
+   },
+   {
+    "year": 2015,
+    "who": "Thomas and Hahn; Marcovitz and others",
+    "text": "In 2013, Parker and others reported many identical changes across the whole genome in echolocating bats and dolphins. Thomas and Hahn counted, as a control, the identical changes that every pair of species happens to share. The echolocating pair did not have more than the others, not even in hearing genes. In 2019, Marcovitz and others agreed that the total is not large, but found that these identical changes cluster in 18 genes that govern the development of the cochlear ganglion. How much convergence there is at the gene level is still argued over.",
+    "src": "Thomas & Hahn 2015, Molecular Biology and Evolution 32(5):1232–1236; Marcovitz et al. 2019, PNAS 116(42):21094–21103"
+   },
+   {
+    "year": 2018,
+    "who": "Blount and others",
+    "text": "They pooled experiments that replayed evolution with field comparisons. When populations split from one ancestor are put in the same environment, they often change in the same direction, especially in overall performance. Taken together, evolution between close lineages is surprisingly repeatable, and the more history separates them, the more likely each goes its own way. Whether convergence happens depends on how far apart the starting points are.",
+    "src": "Blount, Lenski & Losos 2018, Science 362(6415):eaam5979"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

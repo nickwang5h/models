@@ -14,6 +14,37 @@
   "origin": "Mutualism comes from ecology and evolutionary biology. In 1867 the Swiss botanist Schwendener proposed that a lichen is made up of a fungus and a partner that photosynthesizes. In 1876 the Belgian zoologist van Beneden used the word mutualism for relationships between species in which both sides benefit. Later, lichens became a classic subject of study; researchers who watched cleaner fish and ran experiments found that the two sides in a mutualism also have conflicting interests.",
   "limits": "The model works best when two sides trade over a long time and each has other options; a one-off deal has no future, so just working out that one deal is enough. If the other side starts charging more, or a cheaper partner comes along, the original exchange can become a burden. In biology, \"symbiosis\" also includes parasitism, where one side gains and the other is harmed. So seeing two species living together and calling it mutualism is a misreading."
  },
+ "later": {
+  "born": 1875,
+  "status": "refined",
+  "now": "Mutualism lasts when both sides watch the accounts and give less to a partner who contributes less. In another environment it may stop being mutual. When partnerships break up, few turn into parasitism, and quite a few go back to living alone.",
+  "steps": [
+   {
+    "year": 1994,
+    "who": "Bronstein",
+    "text": "Bronstein pooled field studies and found that the gains and losses of the same pair of partners swing widely with place and year. Sometimes it is mutual, and sometimes it does nothing for one side or even harms it. These changes follow local conditions and can be predicted. From then on, putting a fixed mutualist label on two species is no longer enough. You have to ask under what conditions it is mutual.",
+    "src": "Bronstein 1994, Trends in Ecology & Evolution 9(6):214–217"
+   },
+   {
+    "year": 2003,
+    "who": "Kiers and others",
+    "text": "They replaced the air around soybean root nodules with a gas that had no nitrogen, so the rhizobia could not fix nitrogen even if they tried. This forced them to slack off. The slacking rhizobia reproduced about half as much, and the measurements suggest that the soybean may have cut the oxygen it sent to those nodules. This is direct experimental evidence that soybeans punish partners that do not do their part.",
+    "src": "Kiers, Rousseau, West & Denison 2003, Nature 425:78–81"
+   },
+   {
+    "year": 2006,
+    "who": "Sachs and Simms",
+    "text": "Models predict that one side of a mutualism may often turn into a parasite. They checked real break-ups against the species' family trees. Turning into a parasite was relatively rare, but cases of one side going back to living alone showed up in many systems. The authors guessed that going their separate ways may be a common but little-studied end of mutualism.",
+    "src": "Sachs & Simms 2006, Trends in Ecology & Evolution 21(10):585–592"
+   },
+   {
+    "year": 2011,
+    "who": "Kiers and others; Walder and others",
+    "text": "A plant's roots are often linked to several kinds of mycorrhizal fungi. In the experiments of Kiers and others, the plant gave more sugar to the fungi that delivered more nutrients, and the fungi sent more nutrients only to roots that gave more sugar. From this the authors argued that rewards in both directions keep either side from enslaving the other. But in 2012, Walder and others had flax and sorghum share one mycorrhizal network. The flax gave very little carbon yet took up to 94% of the nitrogen and phosphorus in the network, so trading in proportion to what each pays does not always hold.",
+    "src": "Kiers et al. 2011, Science 333:880–882; Walder et al. 2012, Plant Physiology 159(2):789–797"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

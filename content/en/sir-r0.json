@@ -14,6 +14,37 @@
   "origin": "In 1927 the Scots William Kermack and Anderson McKendrick published \"A Contribution to the Mathematical Theory of Epidemics\" in a journal of Britain's Royal Society. They split a population into three groups, susceptible, infected and recovered, that is S, I and R, and wrote the rise and fall of the three piles as differential equations. They checked it against data from the plague in Bombay in 1905 and 1906, and also pointed out that an epidemic stops before everyone in the population has been infected.",
   "limits": "A single short outbreak in a closed group, like a boarding school or a cruise ship, fits the SIR model best: everyone mixes evenly, and people who recover don't catch it again. For diseases where immunity fades, like the common cold, or where people fall into several circles that don't mix, the model goes off. R0 is also not a constant that comes with the virus. It depends on how many people a sick person meets each day, so the same disease gives a different number in a packed city district and in a thinly settled village. Apply one city's R0 to another city and you can be far off."
  },
+ "later": {
+  "born": 1927,
+  "status": "refined",
+  "now": "An outbreak fades once a sick person passes it to fewer than one other on average, and that is still the starting point. But R0 has to be worked out for the structure of the population. Mid-outbreak, look at the daily effective reproduction number. When a few people pass it to most others, the average misleads.",
+  "steps": [
+   {
+    "year": 1990,
+    "who": "Diekmann and others",
+    "text": "When a population is split into groups, such as old and young, active and inactive, how many people one sick person infects on average is no longer clear. It depends on which group that person belongs to and which group they infect. They gave one general method. You list, in a table, how many people each group infects in each other group. From the table you work out the factor by which the number of sick people grows each generation. This became the next-generation matrix method in common use, and from then on R0 is worked out for the structure of the population.",
+    "src": "Diekmann, Heesterbeek & Metz 1990, Journal of Mathematical Biology 28(4):365–382"
+   },
+   {
+    "year": 2004,
+    "who": "Wallinga and Teunis",
+    "text": "Using only the curve of new cases each day, they estimated day by day how many people one sick person was passing it to at that time. This is the effective reproduction number, and you can see from the curve whether control measures work. They applied it to SARS in 2003 in Hong Kong, Vietnam, Singapore and Canada, and found that the four places were very close in how strongly it spread and how well it was controlled. They also estimated that if control came a week later, the total number of cases would be close to three times as large and the outbreak would last about four weeks longer.",
+    "src": "Wallinga & Teunis 2004, American Journal of Epidemiology 160(6):509–516"
+   },
+   {
+    "year": 2005,
+    "who": "Lloyd-Smith and others",
+    "text": "Using contact-tracing data on eight directly transmitted diseases, they found that how infectious patients are often differs hugely, with a few people infecting a large crowd at once. Put this difference into a model and the disease is more likely to die out on its own, but once it catches fire, it burns harder. In the model, focusing on the few who pass it to many works better than treating everyone the same, provided you can identify those people beforehand.",
+    "src": "Lloyd-Smith, Schreiber, Kopp & Getz 2005, Nature 438:355–359"
+   },
+   {
+    "year": 2020,
+    "who": "Britton and others",
+    "text": "They added differences in age and in how socially active people are into the model. With R0 at 2.5, the method on the card says immunity must reach 60%, but immunity gained by infection of about 43% may be enough, because people with many contacts are infected first and so become immune first. The authors made clear that 43% only shows how big the difference can be and is not an estimate. Vaccinating people evenly still takes 60%.",
+    "src": "Britton, Ball & Trapman 2020, Science 369(6505):846–849"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

@@ -14,6 +14,25 @@
   "origin": "Tinbergen studied animals' fixed behaviors in the mid-20th century, proposed the idea of sign stimuli, and set out supernormal stimuli systematically in *The Study of Instinct* in 1951. Oystercatchers preferring huge fake eggs are the classic evidence for supernormal stimuli. Carrying these findings over to people is an analogy, not the same kind of experiment: people's experience, learning and situation all change how they react.",
   "limits": "Supernormal stimuli explain the most where the clue is clear and the reaction nearly automatic: animal experiments, over-seasoned snacks, an endless stream of notifications. If a stronger reaction also brings more real benefit, it isn't a supernormal stimulus: turn a fire alarm up louder, people get out faster, and fewer really end up trapped. Using supernormal stimuli to explain everything popular is also wrong: a TV show is often a hit simply because it really is good."
  },
+ "later": {
+  "born": 1951,
+  "status": "refined",
+  "now": "An exaggerated cue can draw a stronger response than the real thing, and in animals this holds. It may come from a response bias in the recognition mechanism itself, not necessarily a flaw in instinct. Applying it to people is still an analogy.",
+  "steps": [
+   {
+    "year": 1975,
+    "who": "Staddon",
+    "text": "In learning experiments there is a phenomenon called peak shift. After an animal learns to respond to one color and not to another beside it, its strongest response moves past the color it learned, a little in the direction away from the color it does not respond to. Staddon proposed that many supernormal responses may arise the same way. Preferring a bigger egg never cost anything, while the egg itself is held back from growing bigger by other costs, so nothing ever selected an upper limit on the response. By this explanation, a supernormal response need not be seen as a flaw in instinct. It is a bias left over from asymmetric selection in evolution.",
+    "src": "Staddon 1975, American Naturalist 109:541–545"
+   },
+   {
+    "year": 1993,
+    "who": "Enquist and Arak",
+    "text": "They used a model to simulate how animals recognize signals and found that a recognition mechanism comes with a bias. It responds more strongly to signals more exaggerated than the usual form. The authors argued that this bias may be enough to make males' colors and ornamental feathers more exaggerated generation after generation, without assuming that females appreciate anything. A supernormal response is thus seen as a possible force that shapes animal signals.",
+    "src": "Enquist & Arak 1993, Nature 361:446–448"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

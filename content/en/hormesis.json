@@ -14,6 +14,37 @@
   "origin": "In the sixteenth century, Paracelsus wrote that all things are poison, and the only difference is the dose. Later this was shortened to \"the dose makes the poison.\" In 1943 Southam and Ehrlich coined the word hormesis while studying fungi. From the 1990s, Edward Calabrese gathered a large body of published studies and argued that curves like this, rising then falling, are found all over biology; toxicologists don't agree on this claim.",
   "limits": "It's on firmest ground with the body adapting to stress it can repair, such as training and mild heat. For radiation and cancer-causing substances, whether low doses help is hotly disputed; the usual practice in regulation is to assume risk rises in proportion to the dose, with no safe level. \"A drink a day protects the heart\" is often quoted, but it's a conclusion from observational studies. Critics point out that the non-drinking group includes people who quit drinking because they were ill; they pull down that group's health, which makes light drinking look good."
  },
+ "later": {
+  "born": 1943,
+  "status": "disputed",
+  "now": "A stress the body can repair makes it stronger in the right dose. This is reliable for training and heat exposure. Whether small doses of poisons and radiation help has no consensus to this day, and radiation and carcinogens are still managed as if there is no safe level.",
+  "steps": [
+   {
+    "year": 2003,
+    "who": "Calabrese and Baldwin; Thayer and others",
+    "text": "Calabrese and Baldwin picked out nearly 1,800 groups from the toxicology literature that were below the no-observed-adverse-effect level. In 1,171 of them the response was above the control, and in only 464 it was below. They argued from this that a curve that rises and then falls is more common than a threshold curve, where below some amount there is no harm. In 2005, Thayer and others at the US National Institute of Environmental Health Sciences answered that many non-monotonic curves were called hormesis before the mechanism was worked out. Even if some low-dose effects are beneficial, they said, this is no reason to relax exposure limits for poisons and carcinogens.",
+    "src": "Calabrese & Baldwin 2003, Toxicological Sciences 71(2):246–250; Thayer et al. 2005, Environmental Health Perspectives 113(10):1271–1276"
+   },
+   {
+    "year": 2006,
+    "who": "US National Research Council; French Academy of Sciences and National Academy of Medicine",
+    "text": "The US National Research Council's report on low-dose radiation admitted that scattered stimulating or protective effects can be found in cells and animals. But most of the experimental evidence does not support low-dose radiation being good for people. So the report kept the calculation in which risk rises in proportion to dose with no safe level, and most radiation protection bodies still use it today. The 2005 report of the French Academy of Sciences and the National Academy of Medicine disagreed. It held that scaling up the cancer risk in proportion below 20 millisieverts has no basis. But it also said that whether there is any benefit in people, outside the laboratory, is not known.",
+    "src": "National Research Council 2006, Health Risks from Exposure to Low Levels of Ionizing Radiation: BEIR VII Phase 2 (National Academies Press); Aurengo et al. 2005, Dose-effect relationships and estimation of the carcinogenic effects of low doses of ionizing radiation (Académie des Sciences & Académie nationale de Médecine)"
+   },
+   {
+    "year": 2009,
+    "who": "Ristow and others; Yfanti and others",
+    "text": "Ristow and others had 39 young men train for four weeks. Only those who did not also take vitamins C and E had higher insulin sensitivity. They guessed that the mild oxidative stress from exercise is a signal for adaptation, and that antioxidants may wipe it out. Yfanti and others in Copenhagen then ran a 12-week double-blind trial. The vitamin group and the placebo group gained just as much in endurance and insulin sensitivity. Training still makes you stronger, but on whether antioxidants wipe that out, the two sets of results do not agree.",
+    "src": "Ristow et al. 2009, PNAS 106(21):8665–8670; Yfanti et al. 2010, Medicine & Science in Sports & Exercise 42(7):1388–1395; Yfanti et al. 2011, American Journal of Physiology–Endocrinology and Metabolism 300(5):E761–E770"
+   },
+   {
+    "year": 2019,
+    "who": "Millwood and others",
+    "text": "The China Kadoorie Biobank followed more than 510,000 people for about ten years. By self-reported drinking, men who drank about 100 grams of alcohol a week had the fewest strokes and heart attacks, and the curve was U-shaped. When they used two gene variants that determine how much people drink instead, the U shape disappeared. Stroke risk rose steadily with drinking, and heart-attack risk showed no clear difference. The authors concluded that the protection against stroke from drinking a little is largely not due to the alcohol.",
+    "src": "Millwood et al. 2019, Lancet 393(10183):1831–1842"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

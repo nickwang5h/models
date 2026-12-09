@@ -14,6 +14,37 @@
   "origin": "This model comes from parasitology and evolutionary biology, and no single person proposed it. From the 1950s, the work by Fenner and others following the myxoma virus in Australia's rabbits provided the classic evidence. In 1982 Roy Anderson and Robert May used mathematical models to study how hosts and parasites evolve together, showing that how much harm a parasite does is limited by the conditions for spreading.",
   "limits": "It applies only when you can point to all three: ongoing attachment, one side gaining, and concrete harm; for example, someone dipping into an emergency fund for a long time. Two situations look similar but don't fit: a supplier that helps a customer raise output, where both sides gain; and a caregiver who chooses to carry an extra load, which comes from their relationship with and responsibility toward the other person. Calling a person a \"parasite\" is also a misuse: this model is for spelling out who lost what, not for labeling people."
  },
+ "later": {
+  "born": 1982,
+  "status": "refined",
+  "now": "How hard a parasite hits is limited by the conditions for spreading. Killing too fast cuts off its own route, and this is still in use. The shape of the trade-off has to be measured disease by disease, and vaccines and stronger hosts can both push it to be more aggressive.",
+  "steps": [
+   {
+    "year": 2008,
+    "who": "de Roode and others",
+    "text": "They studied a protozoan parasite that infects monarch butterflies. The more the parasite reproduces in the butterfly, the more it spreads, and the more the butterfly is hurt. The parasite's payoff is highest at a middle level of reproduction. This trade-off had rarely been measured before, and here it was measured. The parasite's virulence also differed in butterflies from two places.",
+    "src": "de Roode, Yates & Altizer 2008, PNAS 105(21):7489–7494"
+   },
+   {
+    "year": 2015,
+    "who": "Read and others",
+    "text": "The Marek's disease vaccine given to chickens saves the chicken's life, but does not stop infection or spread. In the experiment, vaccinated chickens lived longer and still shed the virus. The most virulent strains therefore had time to spread, though in unvaccinated chickens they killed too fast to be passed on. A vaccine that prevents disease but not transmission takes away the brake of killing too fast and cutting the route.",
+    "src": "Read et al. 2015, PLoS Biology 13(7):e1002198"
+   },
+   {
+    "year": 2017,
+    "who": "Kerr and others",
+    "text": "Wild rabbits in Australia later developed resistance. Kerr and others injected field virus strains from the 1950s and the 1990s into non-resistant lab rabbits. Most of the 1990s strains caused a disease the older strains did not, a fatal immune collapse similar to septic shock. After the host got stronger, the virus took another step toward being more severe. Becoming milder is not the end point.",
+    "src": "Kerr et al. 2017, PNAS 114(35):9397–9402"
+   },
+   {
+    "year": 2019,
+    "who": "Acevedo and others",
+    "text": "They screened more than 6,000 papers down to 29 studies for a meta-analysis. In these studies, the more the parasite reproduced in the host, the more harm and the more spread, and these two relationships were very stable. But whether spread rises more and more slowly as harm gets worse differed too much among studies to settle yet. The trade-off hypothesis is only partly supported, and to use it to predict a given disease you still have to measure it with data.",
+    "src": "Acevedo, Dillemuth, Flick, Faldyn & Elderd 2019, Evolution 73(4):636–647"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

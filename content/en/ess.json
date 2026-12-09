@@ -14,6 +14,31 @@
   "origin": "The evolutionarily stable strategy comes from evolutionary biology. John Maynard Smith defined it publicly in 1972 in *On Evolution*, and stated that the idea owed something to George Price. In 1973 the two wrote \"The Logic of Animal Conflict\" together; the hawk-dove game, which later became the best-known version, was simplified from the fighting strategies in that paper. Why the sex ratio is close to one to one, Fisher had already worked out in 1930.",
   "limits": "This way of judging works best when ways of acting that pay more bring more offspring or more imitators. In a small group of only a few dozen individuals, luck pushes the share away from the theoretical value. Reading \"evolutionarily stable\" as \"best for everyone\" is a mistake: at the stable share of 40% hawks, each individual gets only 1.2 on average, while if everyone backed down, each would get 2."
  },
+ "later": {
+  "born": 1972,
+  "status": "refined",
+  "now": "An evolutionarily stable strategy means a few players who switch their way of playing gain nothing, and what holds can be a proportion. Some games have no point that holds. In those, the proportions go in circles, and in small groups luck can overturn it.",
+  "steps": [
+   {
+    "year": 1996,
+    "who": "Sinervo and Lively",
+    "text": "In a western US lizard, the side-blotched lizard, males have orange, blue or yellow throats. The three ways of playing are like rock-paper-scissors. Orange takes blue's mates, blue guards its mate and blocks yellow, and yellow disguises itself as a female and slips into orange's large territory. They built an evolutionarily stable strategy model from field parameters and predicted that the proportions of the three colors would swing back and forth. Six years of field data did show the swing. When any one type is rare, it can squeeze into another, and when it is common, a third type squeezes it out. In those six years no type held.",
+    "src": "Sinervo & Lively 1996, Nature 380:240–243"
+   },
+   {
+    "year": 1998,
+    "who": "Geritz and others",
+    "text": "The hawk-dove game has only two ways of playing, but real traits are continuous, such as beak length or body size. Analyzing continuous traits, they found that a point that holds cannot always be reached, and a point that can be reached may not hold. A population heads toward it all the way, and once there, it is pulled apart by the extremes on both sides and splits in two. From then on, whether a point holds and whether it can be reached must be asked separately.",
+    "src": "Geritz, Kisdi, Meszéna & Metz 1998, Evolutionary Ecology 12(1):35–57"
+   },
+   {
+    "year": 2004,
+    "who": "Nowak and others",
+    "text": "In an infinitely large population, a state of all defectors generally holds. They worked it out again for finite populations. A single tit-for-tat cooperator can also take hold by luck and then spread through its advantage. Under the right conditions this chance is larger than that of a new variant that is neither good nor bad. Stability judged only for infinite populations does not always hold with a few dozen or a few hundred individuals.",
+    "src": "Nowak, Sasaki, Taylor & Fudenberg 2004, Nature 428:646–650"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

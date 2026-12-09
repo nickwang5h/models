@@ -14,6 +14,31 @@
   "origin": "Charles Darwin and Alfred Russel Wallace each came up with this mechanism on their own, and in 1858 their papers were read together at the Linnean Society in London; in 1859 Darwin set it out fully in *On the Origin of Species*. Starting in 1973, the Grants followed the finches on Daphne Major year after year and measured selection directly as it happened in a wild flock.",
   "limits": "Natural selection happens whenever differences can be inherited and the versions leave different numbers of offspring: bacteria becoming resistant to drugs, pests becoming resistant to pesticides, finches changing beaks. A person improving with practice doesn't count. That comes from learning, and the skill can't be passed on to the next generation. What remains is only the kind that bred more in the environment of the time; that doesn't make it better, and \"the fittest\" doesn't mean \"the strongest.\" Herbert Spencer coined \"survival of the fittest,\" and his social claim that the strong deserve to win was later filed under \"Social Darwinism.\""
  },
+ "later": {
+  "born": 1858,
+  "status": "holds",
+  "now": "If individuals differ, the differences are inherited, and some versions leave more offspring, their share changes. That still holds as it is. In the wild, selection is mostly weak and its direction swings with the seasons, so it predicts only a few generations ahead.",
+  "steps": [
+   {
+    "year": 1968,
+    "who": "Kimura",
+    "text": "Kimura compared how many amino acids several proteins had swapped between species. He found that genes change astonishingly fast, too fast for natural selection to push each change through one by one. His explanation is that most changes at the molecular level are neither good nor bad for survival, and they stay in a population by luck. Since then, to say that a change was caused by selection, you must first rule out luck.",
+    "src": "Kimura 1968, Nature 217:624–626"
+   },
+   {
+    "year": 2001,
+    "who": "Kingsolver and others",
+    "text": "They pooled more than 2,500 estimates from 63 field studies on 62 species. Each one measured how much relative offspring number changes when a trait is one common between-individual gap above average (statistically, one standard deviation). The median was about 16%, and the authors took this to mean that strong selection is rare. Most studies measured fewer than 135 individuals, so even selection of this common size is hard to measure well.",
+    "src": "Kingsolver et al. 2001, American Naturalist 157(3):245–261"
+   },
+   {
+    "year": 2002,
+    "who": "Peter and Rosemary Grant",
+    "text": "They put together thirty years of measurements on two finch species on Daphne Major. Selection happens often. Sometimes it pushes one way for years, sometimes it swings back and forth, and now and then there is hybridization. Knowing that year's selection and the inheritance lets you predict the next generation's beaks in the short run, but nobody could have worked out at the start what the two species would look like thirty years later. The drought year on the card is just one swing in this back-and-forth.",
+    "src": "Grant & Grant 2002, Science 296(5568):707–711"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

@@ -14,6 +14,31 @@
   "origin": "In 1917 Grinnell used the word niche for the environment a species needs. In 1927 Elton stressed the role a species plays in its community. In 1957 Hutchinson treated each condition as one dimension and described the niche as a space of conditions with many dimensions. Gause's 1934 paramecium experiments are the classic evidence for competitive exclusion: two species that need the same conditions cannot live side by side for long. That is why the rule is also called Gause's principle.",
   "limits": "When resources are limited, two species whose niches overlap have the hardest time living side by side. The same goes for businesses in the same trade: if two shops' customers live far apart and buy different things, neither can push the other out. So treating every competitor as having exactly the same niche, and declaring that only one business will be left in the market, is a misuse of the principle: differences in what customers like and where shops are can be enough to keep several of them going."
  },
+ "later": {
+  "born": 1917,
+  "status": "refined",
+  "now": "The more of the same requirements two species share, the harder it is for them to live together, and that still holds. Whether they can coexist also depends on how far apart their strengths are. If they are close, a slight difference in conditions is enough. If they are far apart, even separated niches will see one pushed out.",
+  "steps": [
+   {
+    "year": 2000,
+    "who": "Chesson",
+    "text": "Chesson sorted the reasons for coexistence into two kinds. One kind makes each species crowd its own kind more than its rival, for example by eating different foods, so that when numbers get low they bounce back easily. This is called stabilizing, and splitting the niche belongs here. The other kind is called equalizing, and it only narrows the gap in strength between the two. Lasting coexistence needs the stabilizing kind, but if the strengths are too far apart, even stabilizing cannot pull them back.",
+    "src": "Chesson 2000, Annual Review of Ecology and Systematics 31:343–366"
+   },
+   {
+    "year": 2001,
+    "who": "Hubbell",
+    "text": "Hubbell assumed that every species in a community is equally capable. With only the luck of birth, death and dispersal, plus the odd new species appearing, he could draw the proportion of common and rare species seen in many communities. This turns the question around. A large number of species does not by itself show that each holds its own niche. You must first beat this version that runs on pure luck.",
+    "src": "Hubbell 2001, The Unified Neutral Theory of Biodiversity and Biogeography (Princeton University Press)"
+   },
+   {
+    "year": 2009,
+    "who": "Levine and HilleRisLambers",
+    "text": "First they built a model from parameters measured in the field. It showed that, without niche differences, the growth rates of the annual plants on California serpentine grassland would differ by several orders of magnitude, and a batch of species would soon be lost. Then, in field plots, they changed some communities to grow at the rates this model gave. After two generations, communities that kept their niche differences had a diversity index more than 50% higher. In a separate experiment, growth rates rose when a species became rarer, which is the sign that niche differences are at work.",
+    "src": "Levine & HilleRisLambers 2009, Nature 461:254–257"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {
