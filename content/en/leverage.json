@@ -14,6 +14,12 @@
   "origin": "The lever is one of humanity's earliest machines. In the 3rd century BC, Archimedes derived the proportion that balances a lever geometrically in *On the Equilibrium of Planes*. The saying \"Give me a place to stand, and I will move the Earth\" comes from later writers retelling it, not from his own works.",
   "limits": "The bar has to be stiff enough, the pivot steady, and your hand able to push down that far; without any one of these, it doesn't matter how far your hand is from the pivot, nothing moves. Things you set up once and use many times have their conditions too: the more a template, program or explanation gets reused, the more it needs trying out on a small scale first. Roll it out everywhere without trying it, and any mistake in it reaches everyone at once."
  },
+ "later": {
+  "born": -250,
+  "status": "holds",
+  "now": "Force times distance is equal on both sides. That accounting hasn't changed in more than two thousand years, and saving force always means moving farther. Anything you set up once and use many times multiplies its errors by the same factor, so test it on a small scale before rolling it out.",
+  "steps": []
+ },
  "use": {
   "uses": [
    {

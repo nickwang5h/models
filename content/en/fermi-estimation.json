@@ -14,6 +14,25 @@
   "origin": "It's named after the physicist Enrico Fermi, who was famous for estimating orders of magnitude from very few clues. Fermi estimation is a kind of method; it doesn't come from a paper in any particular year. At the Trinity test he estimated 10,000 tons; later measurements put it at around 20,000 tons, off by a factor of two but still the same order of magnitude. How many piano tuners a city has is a classic teaching problem that spread later.",
   "limits": "When a decision only needs to know whether it's dozens or thousands, Fermi estimation can rule out options not worth a closer look in a few minutes. Drug doses, how much load a structure can carry, and settling a contract need exact figures, and a rough estimate won't help. When you can't guess even the order of magnitude of one factor, breaking it down is no use. The Drake equation estimates the number of civilizations in the Milky Way, but nobody has ever measured the share of planets where life arises; fill in a big or a small number, and the results differ by several orders of magnitude. However neatly that string of multiplications is written, it's only the opinion of whoever filled in the numbers."
  },
+ "later": {
+  "born": 1945,
+  "status": "refined",
+  "now": "A big, unfamiliar number is better estimated in pieces than guessed whole. For numbers close to everyday experience, a direct guess is often enough, and splitting can even make it worse. After splitting, look hardest at the factor you are least sure of.",
+  "steps": [
+   {
+    "year": 1975,
+    "who": "Armstrong and others",
+    "text": "They randomly split 151 people into two groups to estimate the same quantities. One group gave a direct answer. The other estimated each of several preset steps and multiplied them. The group that split the problem was more accurate, and the less familiar the question, the bigger the gain from splitting. Fermi-style splitting now had evidence from a randomized controlled experiment.",
+    "src": "Armstrong, Denniston & Gordon 1975, Organizational Behavior and Human Performance 14(2):257–263"
+   },
+   {
+    "year": 1994,
+    "who": "MacGregor and Armstrong",
+    "text": "First they re-analyzed two older studies. On 9 questions with extreme, uncertain targets, splitting was more accurate. On 6 other questions with targets that were not extreme, splitting was no more accurate. Then 280 people answered 10 questions, giving 1,078 estimates, with the same result: when the target is not extreme, splitting is often worse. Splitting is a tool for unfamiliar big numbers, not something to apply to every estimate.",
+    "src": "MacGregor & Armstrong 1994, International Journal of Forecasting 10(4):495–506"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

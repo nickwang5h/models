@@ -14,6 +14,37 @@
   "origin": "The study of equilibrium goes back to the statics of ancient Greece and has no single founder. In 1687 Newton published his laws of motion, which tie the total force to the change in motion; in 1788 Lagrange treated equilibrium problems systematically in *Analytical Mechanics*. In chemistry, Guldberg and Waage put forward the law of mass action in 1864, which explained how a reaction going in both directions reaches equilibrium.",
   "limits": "This way of looking at things is most reliable in systems where you can see clearly how things act on each other and the rules don't change while you're watching: a reservoir, an animal population or a market whose rules haven't changed in years. Once the rules change, where it settles and whether it is stable both have to be worked out again. Years of calm don't mean a system is solid; they only show that nobody pushed it in those years. Stable doesn't mean good either: an inefficient arrangement can be held in place by everyone's behavior just as well."
  },
+ "later": {
+  "born": -250,
+  "status": "refined",
+  "now": "Finding where the forces cancel is only the first step. What matters more is how far you are from the tipping point. If a push takes longer and longer to die away, the tipping point is often close.",
+  "steps": [
+   {
+    "year": 1892,
+    "who": "Lyapunov",
+    "text": "To judge stability, people used to approximate the system near its equilibrium as a straight-line relationship and then calculate. That only works for very small disturbances. In his doctoral thesis, Lyapunov gave another way. Find a quantity that, like height, only goes down and never up. If it keeps falling, the system must come back. You no longer have to solve the whole motion, and you can prove directly whether a system returns, even when it is pushed far off or its relationships are curved.",
+    "src": "Lyapunov 1892, The General Problem of the Stability of Motion (doctoral thesis, Kharkov); English trans. Taylor & Francis 1992"
+   },
+   {
+    "year": 1950,
+    "who": "Nash",
+    "text": "Nash moved equilibrium into games with many players. When nobody wants to change their own strategy as long as the others keep theirs, the situation stops moving. He proved that such a point always exists in a finite game. There is often more than one, and none is necessarily best for everyone. The prisoner's dilemma, where both players betray, is a stable bad outcome. The equilibrium used in talk of markets and competition now had a strict definition.",
+    "src": "Nash 1950, PNAS 36(1):48–49"
+   },
+   {
+    "year": 1973,
+    "who": "Holling",
+    "text": "Holling separated two things: how fast a system returns to its place after being pushed away, and how big a push it can take and still stay as it is, without flipping into another state. He pointed out that ecosystems often have more than one state in which they can rest, and that a system that bounces back fast may not survive a big shock. Judging stability now also meant asking how far you are from the threshold of another state.",
+    "src": "Holling 1973, Annual Review of Ecology and Systematics 4:1–23"
+   },
+   {
+    "year": 2012,
+    "who": "Veraart and others",
+    "text": "Theory predicts that the closer a system is to the tipping point, the more slowly it recovers from a push. Veraart and others grew cyanobacteria in bottles. Above a certain light level the population collapses. They gave the population small pushes at different light levels, and the closer to the threshold, the slower the recovery. So how far a system is from the tipping point can be roughly measured before it tips. Exactly when it will tip is still hard to say.",
+    "src": "Veraart et al. 2012, Nature 481:357–359"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

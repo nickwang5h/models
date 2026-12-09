@@ -14,6 +14,31 @@
   "origin": "\"Friction\" comes from mechanics. Leonardo da Vinci left records of experiments around 1493. Amontons published the rules of thumb for dry friction in 1699. Coulomb's paper, submitted in 1781 and published in 1785, separated the friction on something standing still from the friction on something sliding. Using the word for the steps of getting things done is a later borrowing: friction in physics has coefficients you can look up, and friction in a process doesn't.",
   "limits": "Friction is easiest to fix when people already want to do something and are only tripped up by the procedure: merge four pages into one, and more people place orders. If customers don't trust the store, or don't have the money on hand, what's stopping them isn't the steps, and however short the page, nobody orders. If you aim only for smoothness and delete the checks and the way out along with everything else, more people finish, and more people make mistakes too."
  },
+ "later": {
+  "born": 1699,
+  "status": "holds",
+  "now": "Each extra step in a process loses a batch of people. This has been measured again and again in large experiments on retirement savings and student aid applications. First confirm that paperwork is what stops people. Then merge steps, prefill them, or help people fill them in.",
+  "steps": [
+   {
+    "year": 1950,
+    "who": "Bowden and Tabor",
+    "text": "They found that two surfaces that look pressed tightly together actually touch only at the tips of some bumps, a very small part of the apparent area. The harder you press, the more tips touch. Friction follows the real contact area. That is why it is proportional to the pressure and has nothing to do with how big a patch looks like it is touching. Amontons's two empirical laws finally had an explanation.",
+    "src": "Bowden & Tabor 1950, The Friction and Lubrication of Solids, Clarendon Press"
+   },
+   {
+    "year": 2001,
+    "who": "Madrian and Shea",
+    "text": "A US company changed its 401(k) retirement savings plan from opt-in to automatic enrollment, where employees can opt out if they don't want to take part. Participation among new employees rose clearly. But many people also stayed at the contribution rate and the fund the company had picked for them, a combination few people had chosen on their own before the change. Removing a step can help people do what they wanted to do. It can also leave them in an option they never really chose.",
+    "src": "Madrian & Shea 2001, Quarterly Journal of Economics 116(4):1149–1187"
+   },
+   {
+    "year": 2012,
+    "who": "Bettinger and others",
+    "text": "When low-income families came to have their taxes done, researchers randomly picked some of them and filled in their federal student aid application on the spot, with the process simplified. Over three years, the share of these families' high school seniors who completed two years of college rose from 28% to 36%. The group that was only told how much aid they could get, without help filling in the form, saw no change. What stopped people was not a lack of knowledge. It was the form.",
+    "src": "Bettinger, Long, Oreopoulos & Sanbonmatsu 2012, Quarterly Journal of Economics 127(3):1205–1242"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

@@ -14,6 +14,25 @@
   "origin": "In 1889 the Swedish chemist Svante Arrhenius studied how the rate at which sucrose breaks down in acid changes with temperature. He wrote down a quantitative relation between the rate constant and temperature, and proposed that only \"activated\" molecules react. That is where the name activation energy comes from, and it later came to be used widely in chemistry and engineering.",
   "limits": "Things whose difficulty is all at the start and which get easy once you're past it, like setting up a tool for the first time or walking into an unfamiliar place for the first time, are exactly where this model is useful. It doesn't touch costs you pay every time: an hour's commute each day doesn't get shorter because the first day went smoothly. And the second confirmation before a large bank transfer is a threshold put there on purpose; take it away and mistakes only go through more smoothly."
  },
+ "later": {
+  "born": 1889,
+  "status": "refined",
+  "now": "Activation energy is still the first yardstick for how much a reaction dislikes the cold. It is a number fitted to a whole batch of reactions, not one hill every molecule has to climb, and in multistep reactions it can even be negative.",
+  "steps": [
+   {
+    "year": 1935,
+    "who": "Eyring and others",
+    "text": "Eyring, and Evans and Polanyi, proposed this independently in the same year. The top of the hill corresponds to one particular arrangement of the molecules halfway through the reaction, called the transition state. The rate can then be worked out from that arrangement's energy and how hard it is to get into. The A in Arrhenius's formula, once just a fitted number, now had an origin: it holds the difficulty of getting the molecules lined up the right way. Activation energy went from a parameter fitted to experiments to something you can estimate from molecular structure.",
+    "src": "Eyring 1935, Journal of Chemical Physics 3(2):107–115; Evans & Polanyi 1935, Transactions of the Faraday Society 31:875"
+   },
+   {
+    "year": 1984,
+    "who": "Mozurkewich and Benson",
+    "text": "They showed in theory that some reactions first let two molecules stick loosely into a clump, and then slowly turn into products from that clump. Raising the temperature makes the clump fall apart more easily, so the overall rate actually drops. The measured activation energy comes out negative, and the plot of rate against temperature bends. \"Heating always speeds things up\" holds only for reactions that cross one hill in one step. For reactions that clump first and react second, the measured activation energy is the combined result of several steps.",
+    "src": "Mozurkewich & Benson 1984, Journal of Physical Chemistry 88(25):6429–6435"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

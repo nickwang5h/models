@@ -14,6 +14,25 @@
   "origin": "In 1835 the Swedish chemist Berzelius grouped a kind of event together: some substances, just by being there, help a reaction happen, yet in the end not a bit of them is used up. He gave this the name catalysis. Platinum making hydrogen react with oxygen is the classic evidence. Later the Haber–Bosch ammonia process showed what catalysis is worth on an industrial scale.",
   "limits": "A catalyst shows its value most in the same production run going round thousands upon thousands of times. It can also stop working: sulfur compounds in the feed gas take up the spots on the iron surface and poison the iron, so the gas has to be cleaned first. When analysts call a piece of good news a \"catalyst\" for a stock, they are borrowing only the sense of speeding things up. Once the announcement is out it's spent, and there's no next round in which it can work again."
  },
+ "later": {
+  "born": 1835,
+  "status": "holds",
+  "now": "A catalyst only gets a reaction to its end point faster and does not move the end point. That is still the textbook statement. When the same raw materials have several possible routes, the catalyst also decides which one is taken first.",
+  "steps": [
+   {
+    "year": 1982,
+    "who": "Cech and Altman",
+    "text": "People used to think that every catalyst in a living thing was an enzyme made of protein. In 1982, Cech's laboratory found that a piece of RNA from Tetrahymena, a pond organism, could cut itself out and join its two ends without any protein. The next year, Altman's group showed that the RNA part of an enzyme in bacteria could, on its own, cut other RNA again and again. The two shared the 1989 Nobel Prize in Chemistry.",
+    "src": "Kruger et al. 1982, Cell 31(1):147–157; Guerrier-Takada et al. 1983, Cell 35(3):849–857"
+   },
+   {
+    "year": 2000,
+    "who": "List and MacMillan",
+    "text": "Many drug molecules come in two forms, left-handed and right-handed. They have the same ingredients and are mirror images, yet they can act completely differently in the body. In 2000, the two each independently used small organic molecules with no metal as catalysts, so that a reaction mainly produced one of the two hands. The approach soon spread to many reactions and won the 2021 Nobel Prize in Chemistry. The two hands have the same energy, so at equilibrium they should be half and half. The catalyst doesn't change that balance. It only makes the road to one of them much faster, so the product is mostly that one.",
+    "src": "List, Lerner & Barbas 2000, JACS 122(10):2395–2396; Ahrendt, Borths & MacMillan 2000, JACS 122(17):4243–4244"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

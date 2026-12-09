@@ -14,6 +14,31 @@
   "origin": "In 1865 Rudolf Clausius, studying heat engines and the direction heat flows, gave this quantity the name entropy, taking the root from the Greek word for \"transformation\". In 1877 Ludwig Boltzmann tied entropy to the number of microscopic arrangements, and his formula was later carved on his gravestone.",
   "limits": "Entropy gets it right about which way heat flows, whether a gas will gather itself into one place, and the most work a heat engine can do. But things that are neatly arranged don't always need someone to feed them energy. A salt crystal sealed in a dry jar, with nothing stirring it, stays as it is for centuries. Only things that keep getting stirred up need constant effort to keep in order. Calling a messy office or a company falling apart \"entropy increasing\", without saying what kind of wear and tear is at work, is as empty as just saying \"things got worse\"."
  },
+ "later": {
+  "born": 1865,
+  "status": "holds",
+  "now": "The way entropy is calculated is still used as it was. It counts how many arrangements lie behind the same look. Tidying up information also has a price: erasing one bit must give off at least a small amount of heat.",
+  "steps": [
+   {
+    "year": 1948,
+    "who": "Shannon",
+    "text": "Shannon studied how many bits it takes, on average, to send a message. The formula he wrote for uncertainty has the same form as the entropy formula in statistical mechanics, so he called it entropy too. Entropy now measures both heat and information, and it sets the lower limit on how small a file can be compressed.",
+    "src": "Shannon 1948, Bell System Technical Journal 27(3):379–423, 27(4):623–656"
+   },
+   {
+    "year": 2002,
+    "who": "Wang and others",
+    "text": "In 1993, Evans and others calculated in theory how likely it is for entropy to decrease in a very small system over a very short time. The larger the system and the longer the time, the faster that chance drops. In 2002, Wang and others held a tiny particle in water with optical tweezers and dragged it along, and measured entropy decreasing along part of the trajectories. The second law still holds for big things. At the scale of molecular machines, it says that running backward is unlikely, not that it is impossible.",
+    "src": "Wang, Sevick, Mittag, Searles & Evans 2002, Physical Review Letters 89:050601; Evans, Cohen & Morriss 1993, Physical Review Letters 71:2401–2404"
+   },
+   {
+    "year": 2012,
+    "who": "Bérut and others",
+    "text": "In 1961, Landauer calculated that erasing one bit must give off at least a certain amount of heat, about 3×10⁻²¹ joules at room temperature. This is the price a Maxwell's demon pays when it clears its notebook. Bérut and others let a particle choose between two dimples, counting left as 0 and right as 1, and erased and rewrote it again and again. The slower the erasing, the closer the average heat given off came to this lower limit. The accounting now had a measurement behind it.",
+    "src": "Bérut et al. 2012, Nature 483:187–189"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

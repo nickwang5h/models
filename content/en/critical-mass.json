@@ -14,6 +14,37 @@
   "origin": "In 1933 Szilard came up with the idea of a nuclear chain reaction. After nuclear fission was discovered, scientists began working out how much material it would take to keep the reaction going. In 1942 Fermi's Chicago Pile-1 made the reaction keep itself going for the first time. On the phase-transition side, in 1869 Andrews found the critical point between liquid and gas in experiments with carbon dioxide: above the critical temperature, no amount of pressure will squeeze the gas into a liquid. What the social sciences later borrowed was the idea that past a threshold, things switch to a different state.",
   "limits": "It works best for systems where you can count how many next-round cases each round leads to, such as a message, an epidemic, or the number of active people in a group chat. Society has no formula like the one for uranium: the threshold shifts with the people, the rules and the season, and a group that kept itself going last month may not next month. A number that shoots up or crashes overnight may also just be a one-off shock from outside; drawing a line at the steep part after the fact, and assuming things will switch gear at the same place next time, is pushing the idea of a phase transition too far."
  },
+ "later": {
+  "born": 1933,
+  "status": "refined",
+  "now": "It catches fire only if each one sets off more than one other on average, and that test still holds. The average alone is not enough. When individuals differ widely, the fire often fails to start, and when it does start, it burns especially fiercely.",
+  "steps": [
+   {
+    "year": 1978,
+    "who": "Granovetter",
+    "text": "Granovetter imagined a crowd in which each person has a threshold: how many others must already have joined before they will join too, in a riot, a strike or a rumor. How many end up involved depends on how the thresholds are spread across the crowd. Two crowds with almost the same average preference can end up very differently. The tipping point in a society is no longer one shared number. It is the result of many different personal thresholds added together.",
+    "src": "Granovetter 1978, American Journal of Sociology 83(6):1420–1443"
+   },
+   {
+    "year": 2002,
+    "who": "Watts",
+    "text": "Watts put thresholds on a random network. Each person looks only at their neighbors, and joins once the share of neighbors who have joined passes their threshold. A tiny starting push occasionally triggers a cascade that sweeps the whole network, but such cascades are rare, and when the network is densely connected the outcome is polarized: either nothing happens or everything flips at once. The more people's thresholds differ, the easier the system is to ignite. The more the number of connections differs, the harder it is.",
+    "src": "Watts 2002, PNAS 99(9):5766–5771"
+   },
+   {
+    "year": 2005,
+    "who": "Lloyd-Smith and others",
+    "text": "They analyzed contact-tracing data for eight directly transmitted diseases and found that patients differ enormously in how many people they infect. A few pass it on to a long chain of people, and many infect no one. With this difference counted in, an outbreak with the same average more often dies out on its own, but when it does take off, it is fiercer. So focusing on the individuals who may spread it widely works better than a blanket measure for everyone.",
+    "src": "Lloyd-Smith, Schreiber, Kopp & Getz 2005, Nature 438:355–359"
+   },
+   {
+    "year": 2018,
+    "who": "Centola and others",
+    "text": "They had groups of people play repeated pairwise coordination games online. First a convention that everyone used formed on its own, and then they added a small group committed to a new convention. Once that group reached a critical size, it could reliably flip the old convention. So tipping points do exist in social norms, but how many people are needed changes with the setting, and there is no universal share.",
+    "src": "Centola, Becker, Brackbill & Baronchelli 2018, Science 360(6393):1116–1119"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {

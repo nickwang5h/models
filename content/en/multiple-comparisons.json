@@ -14,6 +14,37 @@
   "origin": "In 1953 Tukey wrote The Problem of Multiple Comparisons, a systematic look at how a set of comparisons shares the risk of false alarms. In 1995, Benjamini and Hochberg proposed a way to control \"the share of false alarms in the list of discoveries\": instead of demanding not a single false alarm, it only limits what share of the list is false, which suits screening a large batch of candidates at once. Bennett's dead salmon later became the best-known demonstration.",
   "limits": "Try as much as you like while exploring. Multiple comparisons is about what you announce after the trying: a comparison decided in advance, and the only one run, needs no correction. When tests are closely linked, they tend to clear the bar together or miss it together, so multiplying the chances overstates the false alarms; the Bonferroni correction still works, it's just on the strict side. The other way around, deciding that results must all be false because many things were tried, or holding all exploring to the strictest threshold, throws out real leads along with the false ones."
  },
+ "later": {
+  "born": 1953,
+  "status": "refined",
+  "now": "Discount your results by the number of things you tried. When screening in bulk, control the share of fakes on your list. Test a winner you picked after the fact on new data, and count any analysis you chose after seeing the data as another try.",
+  "steps": [
+   {
+    "year": 1995,
+    "who": "Benjamini and Hochberg",
+    "text": "Say you check 10,000 genes at once. The Bonferroni correction forces each gene's threshold down to 0.000005, and even real signals struggle to pass. They changed the goal. Instead of allowing no false alarms at all, they cap the average share of fakes on the list of findings, say at 5%. The list can be long, with a few fakes mixed in. Studies that screen thousands of items at once, such as genetics and brain imaging, finally had a threshold they could use.",
+    "src": "Benjamini & Hochberg 1995, Journal of the Royal Statistical Society B 57(1):289–300"
+   },
+   {
+    "year": 2011,
+    "who": "Simmons and others",
+    "text": "Using simulations and two real experiments, they showed that a few choices left open while collecting data, analyzing it and writing it up push a nominal 5% false-positive rate up sharply. In many setups, you are more likely to report a false effect than to honestly report no effect. Choices a researcher tried in private count as tries too. Their six rules for authors come down to one thing: report everything you tried.",
+    "src": "Simmons, Nelson & Simonsohn 2011, Psychological Science 22(11):1359–1366"
+   },
+   {
+    "year": 2014,
+    "who": "Gelman and Loken",
+    "text": "They pointed out that even when a researcher ran only one test, with the hypothesis fixed in advance, the analysis can still branch. Which data to drop and which two groups to compare were decided after seeing the data, and a different data set would have led down a different path. The number of paths available equals the number of comparisons made in secret. \"I only ran one test\" is no longer enough. The question now is whether you would have analyzed it differently had the data come out differently.",
+    "src": "Gelman & Loken 2014, American Scientist 102(6):460"
+   },
+   {
+    "year": 2016,
+    "who": "Eklund and others",
+    "text": "They took brain scans of people at rest, doing no task, as data with no real effect. Then they ran three million fake group analyses and counted the false discoveries from the three most widely used software packages. The cluster-based method, which judges bright patches that stick together, gave clearly more false alarms than the nominal 5%. The software assumed a pattern of spatial clustering that real brains don't have. A permutation test, which sets the threshold by randomly shuffling the data, held at 5%. So a correction formula has assumptions too, and when they are wrong it still gives false alarms.",
+    "src": "Eklund, Nichols & Knutsson 2016, PNAS 113(28):7900–7905"
+   }
+  ]
+ },
  "use": {
   "uses": [
    {
