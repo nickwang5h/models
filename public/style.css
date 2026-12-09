@@ -53,12 +53,15 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);
   -webkit-font-smoothing:antialiased;overflow-x:hidden}
 /* English pages: the tracking suits Chinese; Latin text reads better closer */
 html[lang="en"] body{letter-spacing:.005em}
-/* English names of the disciplines and uses are longer: on wide screens the row wraps to two lines, on phones the grid
-   takes them a size smaller */
+/* Windows has no PingFang, and Microsoft YaHei has only regular and bold, so 500 and 600 came out as a heavy bold:
+   there the page loads Noto Sans SC (the class and stylesheet are added in the page head) */
+html.win{--font:"Inter","Noto Sans SC Variable","Microsoft YaHei",sans-serif}
+/* On wide screens the row wraps to a second line when the names don't fit (English names are longer, and wider
+   fonts on Windows push Chinese over too): a mouse can't scroll a row sideways. On phones the grid takes English a size smaller */
 @media (min-width:721px){
-  html[lang="en"] .sieve .wrap{height:auto;padding-top:10px;padding-bottom:10px}
-  html[lang="en"] .sieve .tg{flex-wrap:wrap;row-gap:4px;overflow:visible}
-  html[lang="en"] .sieve button[data-d][aria-pressed="true"]::after{bottom:-3px}
+  .sieve .wrap{height:auto;padding-top:10px;padding-bottom:10px}
+  .sieve .tg{flex-wrap:wrap;row-gap:4px;overflow:visible}
+  .sieve button[data-d][aria-pressed="true"]::after{bottom:-3px}
 }
 @media (max-width:720px){
   html[lang="en"] .sieve .tg button[data-d]{font-size:var(--fs-14);letter-spacing:0}
