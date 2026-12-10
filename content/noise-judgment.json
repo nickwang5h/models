@@ -170,5 +170,80 @@
     ]
    }
   ]
+ },
+ "figure": {
+  "kind": "demo",
+  "title": "平均判对了，每个被告还是各错各的",
+  "caption": "五十位法官判同一类案子，合理的刑期是五年。偏差是 0，点照样散着；把噪声拖到 0，点才收到一条线上。",
+  "x": {
+   "label": "第几位法官"
+  },
+  "y": {
+   "label": "比合理的刑期重几年",
+   "min": -10,
+   "max": 10
+  },
+  "params": [
+   {
+    "id": "b",
+    "label": "偏差",
+    "min": 0,
+    "max": 3,
+    "step": 0.5,
+    "value": 0,
+    "unit": " 年"
+   },
+   {
+    "id": "s",
+    "label": "噪声",
+    "min": 0,
+    "max": 4,
+    "step": 0.5,
+    "value": 3,
+    "unit": " 年"
+   }
+  ],
+  "model": {
+   "steps": 50,
+   "init": {
+    "d": 0
+   },
+   "next": {
+    "d": "b+s*randn()"
+   }
+  },
+  "series": [
+   {
+    "name": "",
+    "expr": "d",
+    "line": false,
+    "dots": "small",
+    "tone": "accent",
+    "from": 1
+   }
+  ],
+  "marks": [
+   {
+    "y": 0,
+    "text": "合理"
+   }
+  ],
+  "readouts": [
+   {
+    "label": "偏差的平方",
+    "expr": "b^2",
+    "digits": 1
+   },
+   {
+    "label": "噪声的平方",
+    "expr": "s^2",
+    "digits": 1
+   },
+   {
+    "label": "均方误差",
+    "expr": "b^2+s^2",
+    "digits": 1
+   }
+  ]
  }
 }

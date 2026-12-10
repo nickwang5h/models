@@ -171,5 +171,80 @@
     ]
    }
   ]
+ },
+ "figure": {
+  "kind": "demo",
+  "title": "Right on average, wrong for each defendant",
+  "caption": "Fifty judges sentence the same kind of case; the fair sentence is five years. With zero bias the dots still scatter. Only at zero noise do they fall on one line.",
+  "x": {
+   "label": "Judge"
+  },
+  "y": {
+   "label": "Years above the fair sentence",
+   "min": -10,
+   "max": 10
+  },
+  "params": [
+   {
+    "id": "b",
+    "label": "Bias",
+    "min": 0,
+    "max": 3,
+    "step": 0.5,
+    "value": 0,
+    "unit": " yr"
+   },
+   {
+    "id": "s",
+    "label": "Noise",
+    "min": 0,
+    "max": 4,
+    "step": 0.5,
+    "value": 3,
+    "unit": " yr"
+   }
+  ],
+  "model": {
+   "steps": 50,
+   "init": {
+    "d": 0
+   },
+   "next": {
+    "d": "b+s*randn()"
+   }
+  },
+  "series": [
+   {
+    "name": "",
+    "expr": "d",
+    "line": false,
+    "dots": "small",
+    "tone": "accent",
+    "from": 1
+   }
+  ],
+  "marks": [
+   {
+    "y": 0,
+    "text": "Fair"
+   }
+  ],
+  "readouts": [
+   {
+    "label": "Bias squared",
+    "expr": "b^2",
+    "digits": 1
+   },
+   {
+    "label": "Noise squared",
+    "expr": "s^2",
+    "digits": 1
+   },
+   {
+    "label": "Mean squared error",
+    "expr": "b^2+s^2",
+    "digits": 1
+   }
+  ]
  }
 }
