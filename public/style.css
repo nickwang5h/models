@@ -96,6 +96,18 @@ main:focus{outline:none}
 .theme:hover{background:var(--hover);color:var(--ink)}
 .theme svg{width:18px;height:18px}
 
+/* between phone width and a full desk the bar stays on one line: nothing in it wraps, and the count of cards and
+   disciplines beside the name, which the home page says again, steps aside */
+.mark,.bar nav a{white-space:nowrap}
+@media (min-width:721px) and (max-width:960px){
+  .mark small{display:none}
+  .bar nav{gap:16px}
+  .bar .tip.hd{margin:0 4px 0 6px}
+}
+@media (min-width:721px) and (max-width:800px){
+  html[lang="en"] .bar nav .count{display:none}
+}
+
 /* support: the one filled pill in the top bar, and the line at the end of a card */
 .tip{display:inline-flex;align-items:center;gap:7px;min-height:34px;padding:0 15px 0 12px;border-radius:999px;flex:none;white-space:nowrap;
   background:var(--accent);color:var(--paper);font-weight:600;font-size:var(--fs-14);line-height:1;letter-spacing:.01em;
@@ -266,7 +278,8 @@ a.e:hover .n{color:var(--accent)}
 
 /* 第一档：三栏，卡名大字，一句话全文，擅长的用途 */
 .b1{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;row-gap:12px;padding-bottom:44px}
-.b1 a.e{padding:18px 20px 20px;margin:0 -20px}
+/* the hover and focus box stops 4px short of the next card's (the columns are 24px apart) */
+.b1 a.e{padding:18px 10px 20px;margin:0 -10px}
 .b1 .m{font-size:var(--fs-13);color:var(--ink3);letter-spacing:.01em}
 .b1 .m .r{font-size:var(--fs-15);font-weight:600;color:var(--ink);margin-right:8px}
 .b1 .n{font-size:var(--fs-32);line-height:1.25;letter-spacing:-.01em;margin-top:6px}
@@ -276,7 +289,7 @@ a.e:hover .n{color:var(--accent)}
 
 /* 第二档：四栏，卡名中字，一句话最多三行 */
 .b2{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:24px;row-gap:4px;padding:32px 0 36px}
-.b2 a.e{padding:14px 14px 16px;margin:0 -14px}
+.b2 a.e{padding:14px 10px 16px;margin:0 -10px}
 .b2 .m{font-size:var(--fs-12);color:var(--ink3)}
 .b2 .m .r{font-size:var(--fs-13);font-weight:600;color:var(--ink2);margin-right:6px}
 .b2 .n{font-size:var(--fs-21);line-height:1.35;margin-top:4px}
@@ -802,7 +815,83 @@ h3{scroll-margin-top:24px}
 .page .pn .pv{flex-direction:row;align-items:baseline;gap:8px;max-width:none}
 .page .pn .pv b{font-size:var(--fs-15);font-weight:500}
 
-@media (max-width:1180px){
+/* ---- a card on a desk: one reading column ----
+   Above phone width the card reads as an article. Every block of prose starts at the same left edge and runs the
+   same measure, 35 Chinese characters at 18px, in the same ink; what is wider than the measure (figures, the
+   questions) still starts at that edge. Grey blocks hang 28px into the margin so the text inside them stays on the
+   edge. Phones keep their own layout below. */
+@media (min-width:721px){
+  .page{--measure:39.5rem;--hang:28px;grid-template-columns:188px minmax(0,1fr);column-gap:56px}
+  .page .col,.page .head .one,.page .fig .fcap,.page .later .now,.page .later .steps,.page .ua,.page .ex3,.page .with{max-width:var(--measure)}
+  /* the prose itself: one size, one colour */
+  .page .scene p,.page .plain p,.page .why .main p,.page .uses dd,.page .ask li,.page .ex3 p:not(.f),.page .with .ws{font-size:var(--fs-18);line-height:1.8;color:var(--ink)}
+  .page .scene p+p,.page .plain p+p{margin-top:1em}
+  .page .why .main p{margin-bottom:1em}
+  .page .why .main p:last-child{margin-bottom:0}
+  /* why it works: the text on the column's edge, the origin a note in the margin beside it */
+  .page .why{margin-left:calc(-1 * var(--hang));padding:40px var(--hang) 44px;max-width:none;
+    grid-template-columns:minmax(0,var(--measure)) minmax(0,1fr);column-gap:36px}
+  .page .why .main{max-width:none}
+  .page .why h3{font-size:var(--fs-21);line-height:1.45;margin:2.4em 0 .6em;text-wrap:balance}
+  .page .why h3:first-child,.page .why .limits h3{margin-top:0}
+  .page .why .limits{margin-top:40px}
+  /* later: no indent of its own; years on the edge */
+  .page .later{padding:0}
+  .page .later .steps li{grid-template-columns:44px minmax(0,1fr);column-gap:20px}
+  .page .later .steps li::before,.page .later .steps li::after{left:56px}
+  .page .later .steps li::before{top:11px}
+  .page .later .steps li::after{top:24px}
+  .page .later .steps .y{text-align:left;padding-right:0;font-size:var(--fs-16)}
+  .page .later .steps .d{font-size:var(--fs-17);color:var(--ink)}
+  .page .later .steps li.born .d{font-size:var(--fs-14);color:var(--ink3)}
+  /* using it: the uses, the questions to ask, the examples and the pairs one under another */
+  .page .ua{grid-template-columns:minmax(0,1fr);gap:36px}
+  .page .ask{margin:0 calc(-1 * var(--hang));padding:6px var(--hang)}
+  .page .ex3{grid-template-columns:minmax(0,1fr);gap:0}
+  .page .ex3 article{padding:16px 0 26px}
+  .page .ex3 article+article{border-top:1px solid var(--rule)}
+  .page .ex3 article:last-child{padding-bottom:0}
+  .page .ex3 h4{font-size:var(--fs-21);line-height:1.45;margin:2px 0 8px}
+  /* with scripts (app.js examples()): the three fields and titles side by side, the picked one's text under them
+     across the whole column; without, the three stay open one under another, as above */
+  .page .ex3.tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .page .ex3.tabs article,.page .ex3.tabs article+article{padding:12px 16px 0 0;border-top:2px solid var(--rule)}
+  .page .ex3.tabs article.on{border-top-color:var(--ink)}
+  .page .ex3.tabs h4{font-size:var(--fs-19);margin:2px 0 0}
+  .page .ex3.tabs h4 button{font:inherit;color:var(--ink2);background:none;border:0;padding:0;text-align:left;cursor:pointer}
+  .page .ex3.tabs h4 button:hover,.page .ex3.tabs .on h4 button{color:var(--ink)}
+  .page .ex3.tabs article:not(.on) p:not(.f){display:none}
+  .page .ex3.tabs article.on p:not(.f){width:calc(300% + 48px);margin-top:20px}
+  .page .ex3.tabs article.on:nth-child(2) p:not(.f){margin-left:calc(-100% - 16px)}
+  .page .ex3.tabs article.on:nth-child(3) p:not(.f){margin-left:calc(-200% - 32px)}
+  .page .with a.w{grid-template-columns:minmax(0,1fr);gap:10px}
+  .page .stem{color:var(--ink)}
+  .page .fig .fcap{color:var(--ink2)}
+}
+/* narrower than the full page: the origin goes under the text, and the grey block is no wider than its text */
+@media (min-width:721px) and (max-width:1227px){
+  .page .why{grid-template-columns:minmax(0,1fr);max-width:calc(var(--measure) + 2 * var(--hang))}
+}
+/* the same reading column on the other pages: the day's page, the home page's lead, a row's detail on the timeline */
+@media (min-width:721px){
+  .day .dpart p,.lead .today .ex,.lead .today .one,.plainpage>.one,.tr p.dt,.dt .nw{max-width:39.5rem}
+  .day .dpart p,.lead .today .ex{font-size:var(--fs-18);line-height:1.8;color:var(--ink)}
+  .day .dpart h2{font-size:var(--fs-21);line-height:1.45;margin-bottom:.5em}
+  .day .dpart{margin-top:40px}
+  .dt .nw{font-size:var(--fs-17);line-height:1.8}
+  .tr p.dt{font-size:var(--fs-15);line-height:1.75}
+  .qs .stem{color:var(--ink)}
+  /* a question's box on /today and /review: its text runs the same measure */
+  .plainpage .qs .q{max-width:calc(39.5rem + 58px)}
+  html:not([lang="en"]) .day .dpart p{text-align:justify}
+}
+/* Chinese prose is set flush on both edges, as in print: the characters are square, and a ragged edge comes only
+   from where punctuation and Latin happen to fall. An opening bracket at the start of a line gives up its blank half. */
+@media (min-width:721px){
+  html:not([lang="en"]) :is(.scene,.plain,.why .main,.ex3,.later .d) p:not(.src,.who,.f),html:not([lang="en"]) :is(.uses dd,.ask li span,.with .ws,.later .now){text-align:justify}
+}
+.scene,.plain,.why,.later,.tools,.head .one,.day .dpart,.today .ex,.today .one,.qs{text-spacing-trim:trim-start;text-autospace:normal}
+@media (max-width:1227px){
   .ua{grid-template-columns:1fr}
   .why{grid-template-columns:1fr}
   .origin{position:static;margin-top:40px;border-top:1px solid var(--rule);padding-top:24px}
