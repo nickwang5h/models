@@ -33,6 +33,7 @@ export const SIMS = {
   'backward-induction': { zh: '和页面玩一局抢 30，再标出必争的数', en: "Play Race to 30 against the page, then mark the stops to reach" },
   'schelling-segregation': { zh: '挑一个门槛，按「搬到底」，看混住的两类人分成块', en: "Pick a threshold, run to the end, and watch the mix sort into blocks" },
   'path-dependence': { zh: '让人一个个走过草坪，再换一片草地重来', en: "Send walkers across the lawn, then start over on a fresh one" },
+  'mechanism-design': { zh: '拖动你的报价，试试能不能比照实报赚得多', en: "Drag your bid and try to beat bidding the truth" },
 };
 
 export const TRY = { zh: '动手试试', en: 'Try it' };

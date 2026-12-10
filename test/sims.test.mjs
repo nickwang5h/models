@@ -36,12 +36,13 @@ import { averageWait, stretch, mean, emptyWindow, BUSY, SPAN } from '../public/s
 import * as induction from '../public/sims/backward-induction.mjs';
 import * as schelling from '../public/sims/schelling-segregation.mjs';
 import * as path from '../public/sims/path-dependence.mjs';
+import * as auction from '../public/sims/mechanism-design.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('thirty-one cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 31);
+test('thirty-two cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 32);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -1027,4 +1028,41 @@ test('path dependence: the lawns the page opens with show both outcomes', () => 
   assert.ok(end(2) > 0.8, 'the first lawn goes left, as on the card');
   assert.ok(end(5) < 0.2 && end(9) < 0.2 && end(3) > 0.8);
   assert.equal(path.leftOf(path.walk(2), 0, 10), 6, 'six of its first ten went left');
+});
+
+test('机制设计: the second-price auction gives the six cells on the card', () => {
+  const o = (bid, rival) => auction.outcome(bid, rival, 'second');
+  assert.equal(auction.VALUE, 100);
+  assert.deepEqual(auction.RIVALS, [80, 110]);
+  assert.deepEqual(o(100, 80), { win: true, pay: 80, gain: 20, tie: false });    // 照实报 100，赢下，付 80，赚 20
+  assert.deepEqual(o(70, 80), { win: false, pay: 0, gain: 0, tie: false });      // 压到 70，就输给 80
+  assert.equal(auction.versusTruth(70, 80, 'second'), -20);                      // 白丢这 20
+  assert.deepEqual(o(120, 80), { win: true, pay: 80, gain: 20, tie: false });    // 虚报到 120，结果不变
+  assert.deepEqual(o(120, 110), { win: true, pay: 110, gain: -10, tie: false }); // 别人若报 110，赢下来付 110，亏 10
+  assert.equal(o(100, 110).win, false);                                          // 照实报却只是没买到
+  assert.equal(o(100, 110).gain, 0);
+  assert.equal(o(70, 110).gain, 0);
+});
+test('机制设计: paying the second-highest bid, no bid ever beats the truth', () => {
+  assert.ok(auction.BIDS.includes(auction.VALUE) && auction.BIDS.includes(70) && auction.BIDS.includes(85) && auction.BIDS.includes(120));
+  for (const rival of auction.BIDS) {   // every rival bid on the grid, not only the card's two
+    for (const bid of auction.BIDS) {
+      assert.ok(auction.gain(auction.VALUE, rival, 'second') >= auction.gain(bid, rival, 'second'), `bid ${bid} against ${rival}`);
+      assert.ok(auction.versusTruth(bid, rival, 'second') <= 0);
+    }
+    assert.ok(auction.best(rival, 'second').bids.includes(auction.VALUE));
+  }
+  // the winner's payment never depends on their own bid
+  assert.deepEqual(new Set(auction.BIDS.filter((b) => b > 80).map((b) => auction.outcome(b, 80, 'second').pay)), new Set([80]));
+});
+test('机制设计: paying your own bid, the truth earns 0 and 85 earns 15', () => {
+  assert.equal(auction.gain(100, 80, 'first'), 0);
+  assert.equal(auction.gain(85, 80, 'first'), 15);
+  assert.equal(auction.versusTruth(85, 80, 'first'), 15);
+  assert.deepEqual(auction.best(80, 'first'), { gain: 15, bids: [85] });
+  assert.equal(auction.gain(70, 80, 'first'), 0);
+  assert.equal(auction.outcome(80, 80, 'first').tie, true);
+  assert.equal(auction.outcome(80, 80, 'first').win, false);
+  // against 110 nothing wins at a profit under either rule
+  for (const bid of auction.BIDS) assert.ok(auction.gain(bid, 110, 'first') <= 0);
 });
