@@ -833,7 +833,7 @@ h3{scroll-margin-top:24px}
    edge. Phones keep their own layout below. */
 @media (min-width:721px){
   .page{--measure:39.5rem;--hang:28px;grid-template-columns:188px minmax(0,1fr);column-gap:56px}
-  .page .col,.page .head .one,.page .fig .fcap,.page .later .now,.page .later .steps,.page .ua,.page .ex3,.page .with{max-width:var(--measure)}
+  .page .col,.page .sim,.page .head .one,.page .fig .fcap,.page .later .now,.page .later .steps,.page .ua,.page .ex3,.page .with{max-width:var(--measure)}
   /* the prose itself: one size, one colour */
   .page .scene p,.page .plain p,.page .why .main p,.page .uses dd,.page .ask li,.page .ex3 p:not(.f),.page .with .ws{font-size:var(--fs-18);line-height:1.8;color:var(--ink)}
   .page .scene p+p,.page .plain p+p{margin-top:1em}
