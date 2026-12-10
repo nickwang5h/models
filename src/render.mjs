@@ -219,7 +219,7 @@ ${heads.map((t, n) => toc(`m${n}`, md0(t))).join('\n')}
 <li class="gap" aria-hidden="true"></li>
 ${card.later ? toc('s-later', `<span class="tl tl-${escape(card.later.status)}">${t.later}</span> ${escape(t.laterStatus[card.later.status])}`) + '\n' : ''}${toc('s-uses', use.uses.map((u) => USE_NAME[u.use]).join(' · '))}
 ${use.examples.map((e, n) => toc(`s-ex${n}`, escape(e.title))).join('\n')}
-${use.with.map((w, n) => toc(`s-w${n}`, `<span class="tx">×</span>${escape(cards[w.id].name)}`)).join('\n')}
+${use.with.map((w, n) => toc(`s-w${n}`, `<span class="tx">+</span>${escape(cards[w.id].name)}`)).join('\n')}
 ${toc('s-quiz', `<span class="tq" aria-label="${t.questionsCount(use.questions.length)}">${use.questions.map(() => '<i></i>').join('')}</span>`)}
 <span class="ind"></span></ol></nav>
 <div class="body">
