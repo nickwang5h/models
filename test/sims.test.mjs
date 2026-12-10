@@ -45,12 +45,13 @@ import * as large from '../public/sims/law-of-large-numbers.mjs';
 import * as hill from '../public/sims/local-optimum.mjs';
 import * as kelly from '../public/sims/kelly-criterion.mjs';
 import * as hotelling from '../public/sims/hotelling-competition.mjs';
+import * as delay from '../public/sims/time-delays.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('forty cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 40);
+test('forty-one cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 41);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -1425,4 +1426,35 @@ test('hotelling: a step toward the rival always pays until they touch, and both 
   assert.deepEqual(path.at(-1), [500, 500]);
   // wherever they start, taking turns ends with both in the middle
   for (const [a, b] of [[0, 1000], [100, 300], [900, 50], [500, 0]]) assert.deepEqual(settle(a, b).at(-1), [500, 500], `${a} ${b}`);
+});
+
+test('time delays: filling the gap you see gives the card’s weeks, with orders swinging between 0 and 16', () => {
+  assert.deepEqual(delay.start(), { week: 1, stock: 8, next: 4 });
+  const run = delay.play(delay.byGap);
+  // the card: week 1 stock 8 order 12; week 2 stock 4 order 16; week 3 stock 8 order 12; week 4 stock 16 order 4; week 5 stock 20 order 0
+  assert.deepEqual(run.slice(0, 5).map((r) => [r.stock, r.order]), [[8, 12], [4, 16], [8, 12], [16, 4], [20, 0]]);
+  assert.equal(run.length, delay.WEEKS);
+  assert.equal(run[11].order, null);
+  const s = delay.swing(run);
+  assert.deepEqual(s.order, [0, 16]);
+  assert.deepEqual(s.stock, [4, 20]);       // the card's chart reads a peak of 20
+  // six weeks a round
+  for (let k = 0; k + 6 < 11; k++) assert.equal(run[k].order, run[k + 6].order);
+});
+
+test('time delays: counting what is on the way orders 16 once, then 8, and the stock stops at 12', () => {
+  const run = delay.play(delay.byTransit);
+  assert.deepEqual(run.filter((r) => r.order != null).map((r) => r.order), [16, ...Array(10).fill(8)]);
+  assert.deepEqual(run.map((r) => r.stock), [8, 4, ...Array(10).fill(12)]);
+});
+
+test('time delays: an order arrives two weeks on, and an empty shelf sells only what it has', () => {
+  let st = delay.step(delay.start(), 10);            // week 2: the old 4 arrive, 8 sold
+  assert.deepEqual(st, { week: 2, stock: 4, next: 10, sold: 8 });
+  st = delay.step(st, 0);                            // week 3: the 10 ordered in week 1 arrive
+  assert.deepEqual(st, { week: 3, stock: 6, next: 0, sold: 8 });
+  st = delay.step(st, 0);                            // week 4: nothing arrives, only 6 to sell
+  assert.deepEqual(st, { week: 4, stock: 0, next: 0, sold: 6 });
+  assert.equal(delay.byGap({ stock: 40, next: 0 }), 0);
+  assert.deepEqual(delay.span([]), null);
 });
