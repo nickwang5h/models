@@ -4,6 +4,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { bigrams, overlap, sharedPhrase, quizProblems } from '../src/quizcheck.mjs';
 
 const option = (text, correct = false, feedback = '这样想漏了关键的一步。') => ({ text, correct, feedback });
@@ -79,7 +80,7 @@ test('a right option much longer than the rest, and a one-sentence explanation, 
 });
 
 test('no card in content/ has a question the script calls a problem', async () => {
-  const dir = new URL('../content/', import.meta.url).pathname;
+  const dir = fileURLToPath(new URL('../content/', import.meta.url));
   const problems = [];
   for (const name of await readdir(dir)) {
     if (!name.endsWith('.json') || name === 'index.json') continue;
