@@ -48,12 +48,13 @@ export function mount(root, lang) {
 
   const read = h('div', { class: 'rd' });
   const say = live();
-  const many = chips(w.many, [[2, '2'], [4, '4'], [9, '9'], [20, '20']], n, (v) => { n = v; past = []; sum = 0; count = 0; now.replaceChildren(); draw(); });
+  const many = chips(w.many, [[2, '2'], [4, '4'], [9, '9'], [20, '20']], n, (v) => { n = v; past = []; sum = 0; count = 0; run(1, true); });
   const once = button(w.one, () => run(1), 'go');
   const fifty = button(w.fifty, () => run(50));
   root.append(svg, h('div', { class: 'sc' }, once, fifty, many), read, say);
 
-  function run(times) {
+  // still: put the dots straight on the line, for the opening state
+  function run(times, still = false) {
     stop();
     let a;
     for (let k = 0; k < times; k++) {
@@ -66,7 +67,8 @@ export function mount(root, lang) {
     const dots = a.bids.map((b) => s('circle', { cx: x(b), r: b === a.win ? 6 : 4.5, class: b === a.win ? 'f-warn' : 'f-mut' }));
     now.replaceChildren(...dots,
       s('text', { x: x(a.win), y: LINE - 24, class: `mid t-warn`, text: w.over(one(a.win - VALUE)) }));
-    stop = tween(300, (t) => dots.forEach((d, i) => d.setAttribute('cy', (LINE - 60 * (1 - t)).toFixed(1))));
+    if (still) dots.forEach((d) => d.setAttribute('cy', LINE));
+    else stop = tween(300, (t) => dots.forEach((d, i) => d.setAttribute('cy', (LINE - 60 * (1 - t)).toFixed(1))));
     draw();
   }
   function draw() {
@@ -93,5 +95,5 @@ export function mount(root, lang) {
     );
     if (past.length) say.say(w.say(past.length, one(est), one(win)));
   }
-  draw();
+  run(1, true);   // open on one auction already held, not on an empty line
 }

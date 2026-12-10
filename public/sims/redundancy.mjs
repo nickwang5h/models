@@ -29,11 +29,11 @@ export function count(list, p, n, line = 0) {
 
 const W = {
   zh: { pumps: '几台泵', pump: (n) => `${n} 台泵`, each: '每台坏的概率', same: '接在同一条电线上', again: '再来一千个时段',
-    title: (n, dry) => `${n} 台泵 · 一千个时段里停水 ${dry} 个`, dry: '泵都坏了', fail: (v) => `每台坏 ${v}`, line: '线断了', sum: '按算式', floor: '线自己就占', note: '（假设这条线 5% 的时段断电）',
+    title: (n, dry) => `${n} 台泵 · 一千个时段里停水 ${dry} 个`, dry: '泵都坏了', fail: (v) => `每台坏 ${v}`, line: '线断了', sum: '按算式', floor: '线自己就占', note: '（演示假设：这条线 5% 的时段断电，卡上没有这个数）',
     label: '一千个时段，一格一个；红格是几台泵一起坏而停水，黑格是电线断了而停水',
     say: (n, dry, f) => `${n} 台泵，一千个时段里停水 ${dry} 个，按算式是 ${f}` },
   en: { pumps: 'Pumps', pump: (n) => (n === 1 ? '1 pump' : `${n} pumps`), each: 'Chance each breaks', same: 'On one power line', again: 'Another 1,000 periods',
-    title: (n, dry) => `${n === 1 ? '1 pump' : `${n} pumps`} · no water in ${dry} of 1,000 periods`, dry: 'All pumps down', fail: (v) => `Each fails ${v}`, line: 'Line down', sum: 'The sum says', floor: 'The line alone', note: '(assuming the line is down 5% of the time)',
+    title: (n, dry) => `${n === 1 ? '1 pump' : `${n} pumps`} · no water in ${dry} of 1,000 periods`, dry: 'All pumps down', fail: (v) => `Each fails ${v}`, line: 'Line down', sum: 'The sum says', floor: 'The line alone', note: '(an assumption of this demo, not a number from the card: the line is down 5% of the time)',
     label: 'A thousand periods, one square each; red: every pump is down, so no water; black: the power line is down, so no water',
     say: (n, dry, f) => `${n === 1 ? '1 pump' : `${n} pumps`}: no water in ${dry} of 1,000 periods; the sum says ${f}` },
 };

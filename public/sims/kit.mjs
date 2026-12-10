@@ -172,6 +172,7 @@ export function knob(el, label, { min, max, step = 1, get, set, text = String })
     const to = e.key === 'Home' ? min : e.key === 'End' ? max : by == null ? null : clamp(get() + by, min, max);
     if (to == null) return;
     e.preventDefault();
+    e.stopPropagation();   // the page turns cards on the arrow keys; a handle keeps them for itself
     set(Math.round(to / step) * step);
     sync();
   });

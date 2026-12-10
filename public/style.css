@@ -589,6 +589,8 @@ h3{scroll-margin-top:24px}
 .sim .ease{transition:opacity var(--dur-2),transform var(--dur-2)}
 .sim .handle{fill:var(--paper);stroke:var(--accent);stroke-width:2}
 .sim .handle:focus{outline:none}
+.sim svg [role=button]{cursor:pointer}
+.sim svg [role=button]:focus{outline:none}
 .sim .handle:focus-visible{stroke-width:4;stroke:var(--ink)}
 @media (max-width:720px){
   .sim{margin:0 0 48px}

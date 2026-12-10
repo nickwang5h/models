@@ -95,7 +95,9 @@ export function mount(root, lang) {
   };
   const tick = ticker(10, step);
   let seen = false;
-  whenSeen(svg, () => { seen = true; if (!reduced()) tick.start(); }, () => { seen = false; tick.stop(); });
+  let played = false;
+  // the stage opens on a finished run, so it is never blank; the first time it scrolls into view the run plays from the start
+  whenSeen(svg, () => { seen = true; if (reduced()) return; if (!played) { played = true; trace = []; level = VOICE; } tick.start(); }, () => { seen = false; tick.stop(); });
   // without motion, a change shows its whole run at once
   function kick() {
     if (reduced()) { for (let k = 0; k < KEEP; k++) step(); return; }
@@ -145,5 +147,6 @@ export function mount(root, lang) {
       say.say(w.level(water));
     }
   }
+  for (let k = 0; k < KEEP; k++) step();
   kick();
 }

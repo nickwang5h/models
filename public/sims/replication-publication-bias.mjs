@@ -33,16 +33,18 @@ export function positives(ideas = 1000, trueShare = 0.1, power = 0.5, alpha = AL
 const W = {
   zh: { many: '几家实验室', n: (v) => `${v} 家`, truth: '真实效应', none: '没有效应', small: '效应很小', again: '再做一批', open: '打开抽屉',
     zero: '真实效应', bar: '过线', axis: '每个点是一家测出的效应，一次实验的误差算 1', journal: '期刊上', papers: (v) => `${v} 篇`, pubMean: '发表的平均效应', allMean: '全部实验平均',
+    note: '演示假设（卡上没有这两个数）：过线按单侧 5% 算，要高出 1.64 个误差；「效应很小」取 0.5 个误差',
     drawer: '抽屉里', shut: (v) => `${v} 份没人看到`, shown: (v) => `${v} 份`, real: '真实效应', nothing: '这批没有一家过线',
     label: '一条数轴：每个点是一家实验室测出的效应，过线的发表，其余进抽屉',
     say: (n, p, pm, am, open) => `${n} 家实验室，${p} 家过线发表${pm == null ? '' : `，发表的平均效应 ${pm}`}${open ? `，全部实验平均 ${am}` : ''}` },
   en: { many: 'Labs', n: (v) => `${v}`, truth: 'True effect', none: 'No real effect', small: 'A small real effect', again: 'Run a new batch', open: 'Open the drawer',
     zero: 'true effect', bar: 'the bar', axis: 'Each dot: the effect one lab measured, in standard errors', journal: 'In the journal', papers: (v) => `${v} paper${v === 1 ? '' : 's'}`, pubMean: 'Published effect, average', allMean: 'All studies, average',
+    note: 'Assumptions of this demo, not numbers from the card: the bar is a one-sided 5% test, 1.64 standard errors up; the “small” effect is 0.5 standard errors',
     drawer: 'In the drawer', shut: (v) => `${v} unseen`, shown: (v) => `${v}`, real: 'True effect', nothing: 'No lab cleared the bar this time',
     label: 'A number line: each dot is the effect one lab measured; those past the bar are published, the rest go in the drawer',
     say: (n, p, pm, am, open) => `${n} labs, ${p} published${pm == null ? '' : `; published effects average ${pm}`}${open ? `; all studies average ${am}` : ''}` },
 };
-const two = (v) => (Math.abs(v) < 0.005 ? '0.00' : v.toFixed(2));
+const two = (v) => (Math.abs(v) < 0.005 ? '0.00' : v.toFixed(2).replace('-', '−'));
 
 export function mount(root, lang) {
   const w = W[lang];
@@ -100,6 +102,7 @@ export function mount(root, lang) {
       open ? h('span', {}, h('i', { class: 'sw f-ink', 'aria-hidden': 'true' }), w.allMean, h('b', { text: two(sum.allMean) })) : null,
       open ? h('span', {}, w.real, h('b', { text: String(effect) })) : null,
       sum.published === 0 ? h('span', { class: 'warn' }, w.nothing) : null,
+      h('span', {}, w.note),
     );
     say.say(w.say(n, sum.published, sum.pubMean == null ? null : two(sum.pubMean), two(sum.allMean), open));
   }

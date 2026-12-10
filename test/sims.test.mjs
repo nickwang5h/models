@@ -28,12 +28,31 @@ import * as redundancy from '../public/sims/redundancy.mjs';
 import * as advantage from '../public/sims/comparative-advantage.mjs';
 import * as bottlenecks from '../public/sims/bottlenecks.mjs';
 import * as replication from '../public/sims/replication-publication-bias.mjs';
+import * as clt from '../public/sims/central-limit-theorem.mjs';
+import * as liquidity from '../public/sims/liquidity.mjs';
+import * as stopping from '../public/sims/optimal-stopping.mjs';
+import * as pareto from '../public/sims/pareto-efficiency.mjs';
+import { averageWait, stretch, mean, emptyWindow, BUSY, SPAN } from '../public/sims/queueing-theory.mjs';
+import * as induction from '../public/sims/backward-induction.mjs';
+import * as schelling from '../public/sims/schelling-segregation.mjs';
+import * as path from '../public/sims/path-dependence.mjs';
+import * as auction from '../public/sims/mechanism-design.mjs';
+import * as nash from '../public/sims/nash-equilibrium.mjs';
+import * as berkson from '../public/sims/selection-bias-berkson.mjs';
+import * as pricing from '../public/sims/price-discrimination.mjs';
+import * as supply from '../public/sims/supply-demand.mjs';
+import * as large from '../public/sims/law-of-large-numbers.mjs';
+import * as hill from '../public/sims/local-optimum.mjs';
+import * as kelly from '../public/sims/kelly-criterion.mjs';
+import * as hotelling from '../public/sims/hotelling-competition.mjs';
+import * as delay from '../public/sims/time-delays.mjs';
+import * as explore from '../public/sims/explore-exploit.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('twenty-three cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 23);
+test('forty-two cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 42);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -702,4 +721,797 @@ test('publication bias: the card\'s 1,000 ideas give 50 true positives and 45 fa
   const p = replication.positives();
   assert.ok(Math.abs(p.real - 50) < 1e-9 && Math.abs(p.fake - 45) < 1e-9 && Math.abs(p.all - 95) < 1e-9);
   assert.ok(Math.abs(p.fakeShare - 45 / 95) < 1e-12 && p.fakeShare > 0.47 && p.fakeShare < 0.5);   // nearly half
+});
+
+test('central limit theorem: one die is flat, two peak at 7, ten pile up at 35', async () => {
+  // one die: every face one way, one time in six
+  assert.deepEqual(clt.ways(1).slice(1), [1, 1, 1, 1, 1, 1]);
+  near(clt.chances(1)[4], 1 / 6, 1e-12);
+  // two dice: one way to make 2, six ways to make 7, and 7 is the most common
+  const two = clt.ways(2);
+  assert.equal(two[2], 1);
+  assert.equal(two[7], 6);
+  assert.equal(two.indexOf(Math.max(...two)), 7);
+  // ten dice: one way each to make 10 or 60; 35 is the most common
+  const ten = clt.ways(10);
+  assert.equal(ten[10], 1);
+  assert.equal(ten[60], 1);
+  assert.equal(ten.indexOf(Math.max(...ten)), 35);
+  for (const n of [1, 2, 5, 10]) {
+    assert.equal(clt.ways(n).reduce((t, v) => t + v, 0), 6 ** n, `${n} dice`);
+    near(clt.chances(n).reduce((t, v) => t + v, 0), 1, 1e-9);
+    assert.equal(clt.centre(n), 3.5 * n);
+  }
+  // the card's own chart draws the same shapes (each total's chance, the commonest as 100)
+  const { figure } = JSON.parse(await readFile('content/central-limit-theorem.json', 'utf8'));
+  for (const [k, n] of [[0, 1], [1, 2], [2, 10]]) {
+    const w = clt.ways(n); const top = Math.max(...w);
+    for (const [avg, v] of figure.series[k].points) near((100 * w[Math.round(avg * n)]) / top, v, 0.06, `${n} dice at ${avg}`);
+  }
+});
+
+test('central limit theorem: the total gets wider with the square root of the count', () => {
+  // the card: the total of 100 independent things is 10 times as wide as one, not 100; four times as many doubles it
+  near(clt.spread(100) / clt.spread(1), 10, 1e-9);
+  near(clt.spread(4) / clt.spread(1), 2, 1e-9);
+  // the exact spread of the totals agrees with the ways of making them
+  for (const n of [1, 2, 5, 10]) {
+    const p = clt.chances(n);
+    const variance = p.reduce((t, v, total) => t + v * (total - clt.centre(n)) ** 2, 0);
+    near(Math.sqrt(variance), clt.spread(n), 1e-9, `${n} dice`);
+  }
+  // thrown dice come out the same way: every face from 1 to 6, the totals centred on 3.5 a die and √n as wide
+  const rand = rng(3);
+  const faces = clt.roll(6000, rand);
+  assert.ok(faces.every((f) => Number.isInteger(f) && f >= 1 && f <= 6));
+  for (let f = 1; f <= 6; f++) near(faces.filter((v) => v === f).length / 6000, 1 / 6, 0.02, `face ${f}`);
+  for (const n of [1, 2, 10]) {
+    const m = clt.measure(clt.throws(n, 20000, rng(n)));
+    near(m.mean, 3.5 * n, 0.08, `${n} dice`);
+    near(m.sd / clt.SD_ONE, Math.sqrt(n), 0.05, `${n} dice`);
+  }
+  assert.deepEqual(clt.measure([]), { mean: null, sd: null });
+  assert.deepEqual(clt.measure([7, 7]), { mean: 7, sd: 0 });
+  // the piles every reader sees first: a hundred throws each, two dice already commonest at 7, each about √n wide
+  for (const n of [1, 2, 5, 10]) {
+    const first = clt.throws(n, 100, rng(clt.SEED + n));
+    near(clt.measure(first).sd / clt.SD_ONE, Math.sqrt(n), 0.06 * Math.sqrt(n), `${n} dice`);
+    if (n === 2) assert.equal(first.filter((v) => v === 7).length, Math.max(...[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map((s) => first.filter((v) => v === s).length)));
+  }
+  // the same seed throws the same dice
+  assert.deepEqual(clt.throws(2, 100, rng(13)), clt.throws(2, 100, rng(13)));
+});
+
+test('liquidity: selling eats the card\'s buy orders from the highest bid down', () => {
+  assert.deepEqual(liquidity.BOOK, [[99, 50], [95, 50], [90, 100]]);
+  const fifty = liquidity.sell(50);
+  assert.equal(fifty.avg, 99);                       // 只卖 50 股，每股拿 99 元
+  assert.equal(fifty.short, 0);
+  const hundred = liquidity.sell(100);
+  assert.equal(hundred.avg, 97);                     // 卖 100 股，均价 97 元
+  assert.equal(hundred.last, 95);
+  const all = liquidity.sell(200);
+  assert.equal(all.cash, 18700);                     // 共拿到 18700 元
+  assert.equal(all.avg, 93.5);                       // 均价 93.5 元
+  assert.equal(all.short, 1100);                     // 少拿 1100 元
+  assert.equal(all.shortEach, 5.5);                  // 每股少 5.5 元
+  assert.equal(all.last, 90);
+  assert.deepEqual(all.fills.map((f) => f.taken), [50, 50, 100]);
+  assert.equal(all.unsold, 0);
+  assert.ok(Math.abs(liquidity.sell(150).avg - 94.67) < 0.005);   // the card's chart point
+  let last = Infinity;
+  for (let n = liquidity.STEP; n <= liquidity.MAX; n += liquidity.STEP) {
+    const r = liquidity.sell(n);
+    assert.ok(r.avg <= last, 'the average never rises as more is sold');
+    assert.equal(r.fills.reduce((sum, f) => sum + f.taken, 0), n);
+    last = r.avg;
+  }
+});
+
+test('liquidity: fifty a day all go at 99; after other sellers only the 90 orders are left', () => {
+  const slow = liquidity.overDays(200);
+  assert.equal(slow.days, 4);                        // 分四天卖
+  assert.equal(slow.cash, 19800);                    // 全按 99 元成交
+  assert.equal(slow.short, 0);
+  assert.equal(liquidity.overDays(120).days, 3);
+  assert.deepEqual(liquidity.overDays(120).fills.map((f) => f.taken), [50, 50, 20, 0]);
+  assert.deepEqual(liquidity.CROWD, [[90, 100]]);    // 轮到你时只剩 90 元
+  const late = liquidity.crowd(200);
+  assert.equal(late.sold, 100);
+  assert.equal(late.unsold, 100);
+  assert.equal(late.avg, 90);
+  assert.equal(late.shortEach, 9);
+  assert.equal(liquidity.crowd(60).unsold, 0);
+});
+
+test('optimal stopping: the exact chance matches the card (10 → 23%, 37 → 37%, 70 → 25%) and peaks at 37', () => {
+  assert.equal(Math.round(stopping.exact(100, 10) * 100), 23);
+  assert.equal(Math.round(stopping.exact(100, 37) * 100), 37);
+  assert.equal(Math.round(stopping.exact(100, 70) * 100), 25);
+  assert.equal(stopping.bestCut(100), 37);
+  assert.equal(stopping.exact(100, 0), 0.01);                       // hire the first: one in a hundred
+  assert.equal(Math.round(stopping.exact(10, 3) * 10), 4);          // ten flats, pass three: about four in ten
+  assert.equal(Math.round(stopping.exact(1000, 368) * 100), 37);    // a thousand people, let 368 go
+});
+
+test('optimal stopping: the rule hires the first to beat the batch, else the last', () => {
+  assert.deepEqual(stopping.hire([2, 1, 3, 5, 4], 2), { at: 2, place: 3, top: 3, how: 'early' });
+  assert.deepEqual(stopping.hire([2, 1, 5, 3, 4], 2), { at: 2, place: 1, top: 2, how: 'best' });
+  assert.deepEqual(stopping.hire([5, 1, 2, 3, 4], 2), { at: 4, place: 2, top: 0, how: 'gone' });
+  assert.equal(stopping.hire([3, 5, 1, 2, 4], 0).at, 0);
+  const line = stopping.lineup(100, rng(4));
+  assert.deepEqual([...line].sort((a, b) => a - b), Array.from({ length: 100 }, (_, i) => i + 1));
+});
+
+test('optimal stopping: a thousand line-ups land near the exact chance, and 37 beats 10 and 70', () => {
+  const at = (r) => stopping.wins(100, r, 1000, rng(4000 + r));
+  assert.ok(Math.abs(at(37) / 1000 - stopping.exact(100, 37)) < 0.05);
+  assert.ok(at(37) > at(10) && at(37) > at(70));
+});
+
+test('pareto efficiency: three one-for-one swaps pay both, the fourth costs the neighbor', async () => {
+  // the prices are the ones drawn on the card's own chart
+  const card = JSON.parse(await readFile(new URL('../content/pareto-efficiency.json', import.meta.url), 'utf8'));
+  const ys = (i) => card.figure.series[i].points.map((p) => p[1]);
+  assert.deepEqual(pareto.GIVE, ys(0));
+  assert.deepEqual(pareto.ASK, ys(1));
+  assert.deepEqual(pareto.gain(0), { you: 2, him: 0.6 }); // worth 3 to you, 0.4 to him, swapped for 1 apple
+  assert.ok(pareto.paysBoth(0) && pareto.paysBoth(1) && pareto.paysBoth(2));
+  assert.equal(pareto.paysBoth(3), false);
+  assert.deepEqual(pareto.gain(3), { you: 0.1, him: -0.4 }); // you'd give 1.1, he wants 1.4
+  assert.equal(pareto.willing(), 3);
+  // the card: you end with 1 apple and 3 oranges, he with 3 apples and 1 orange
+  assert.deepEqual(pareto.holdings(3), { you: { apples: 1, oranges: 3 }, him: { apples: 3, oranges: 1 } });
+  assert.deepEqual(pareto.holdings(0), { you: { apples: 4, oranges: 0 }, him: { apples: 0, oranges: 4 } });
+  assert.deepEqual(pareto.totals(3), { you: 3.8, him: 1.2 });
+  assert.deepEqual(pareto.totals(4), { you: 3.9, him: 0.8 }); // forcing the fourth takes 0.4 from him
+  assert.deepEqual(pareto.totals(0), { you: 0, him: 0 });
+});
+
+test('queueing: the formula gives the card’s waits', () => {
+  near(averageWait(0.5), 1, 1e-9);
+  near(averageWait(0.8), 4, 1e-9);
+  near(averageWait(0.9), 9, 1e-9);
+  near(averageWait(0.95), 19, 1e-9);
+  near(averageWait(0.99), 99, 1e-9);
+  near(averageWait(0.9, true), 4.5, 1e-9); // everyone takes exactly a minute: half
+  assert.deepEqual(BUSY, [0.5, 0.8, 0.9, 0.95]);
+  assert.equal(SPAN, 480);
+});
+
+test('queueing: a long run of the window comes out at the formula', () => {
+  for (const [u, exact, tol] of [[0.5, false, 0.1], [0.8, false, 0.4], [0.9, false, 1], [0.9, true, 0.5], [0.5, true, 0.05]]) {
+    const { waits } = stretch(u, 400000, rng(3), { exact });
+    near(mean(waits), averageWait(u, exact), tol);
+    near(waits.length / 400000, u, 0.01); // u people a minute arrive
+  }
+});
+
+test('queueing: the count at the window is consistent and carries over', () => {
+  const rand = rng(11);
+  let state = emptyWindow();
+  let prev = 0;
+  for (let k = 0; k < 20; k++) {
+    const r = stretch(0.9, SPAN, rand, { from: state });
+    assert.equal(r.line.length, SPAN + 1);
+    assert.ok(r.line.every((n) => Number.isInteger(n) && n >= 0));
+    assert.equal(r.line[0], prev);                 // starts where the last stretch ended
+    assert.equal(r.line[SPAN], r.state.inside.length);
+    assert.ok(r.waits.every((v) => v >= 0));
+    prev = r.line[SPAN];
+    state = r.state;
+  }
+  // the same seed draws the same day
+  assert.deepEqual(stretch(0.9, SPAN, rng(11)).line, stretch(0.9, SPAN, rng(11)).line);
+});
+
+test('queueing: half busy is mostly an empty window, 90% is not', () => {
+  const idle = (u) => { const { line } = stretch(u, 100000, rng(7)); return line.filter((n) => n === 0).length / line.length; };
+  near(idle(0.5), 0.5, 0.02);
+  near(idle(0.9), 0.1, 0.02);
+});
+
+test('backward induction: Race to 30 worked back from the end, as on the card', () => {
+  // the card's stops: 27, 24, 21, 18 … back to 3; ten of them, each a multiple of 3
+  assert.deepEqual(induction.stops(), [3, 6, 9, 12, 15, 18, 21, 24, 27, 30]);
+  const win = induction.winning();
+  assert.equal(win[27], true);
+  assert.equal(win[28], false);
+  assert.equal(win[29], false);
+  // at the start the first to count can only reach 1 or 2: the second to count wins
+  assert.equal(win[0], true);
+  // "if they count some numbers, you count 3 minus that many"
+  assert.equal(induction.best(1), 2);
+  assert.equal(induction.best(2), 1);
+  assert.equal(induction.best(28), 2);
+  assert.equal(induction.best(29), 1);
+  // no stop within reach: the demo's page counts one
+  assert.equal(induction.best(0), 1);
+  assert.equal(induction.best(27), 1);
+  // trying forward: "more than 1.3 million" ways to count from 0 to 30
+  assert.equal(induction.ways(), 1346269);
+  assert.equal(induction.ways(3), 3);
+});
+
+test('backward induction: whoever counts first against the page loses; letting it start wins', () => {
+  // every fixed habit and a mixed one, reader first: the page always says 30, and is on a multiple of 3 after each turn
+  for (const you of [() => 1, () => 2, (n) => (n % 2) + 1, (n) => ((n * 7) % 5 < 2 ? 1 : 2)]) {
+    const g = induction.play('you', you);
+    assert.equal(g.winner, 'page');
+    assert.equal(g.moves.at(-1).to, 30);
+    for (const m of g.moves) if (m.who === 'page') assert.equal(m.to % 3, 0);
+  }
+  // page first, reader plays the card's rule: reader wins, stopping on 3, 6 … 30
+  const g = induction.play('page', (n) => induction.best(n));
+  assert.equal(g.winner, 'you');
+  assert.deepEqual(g.moves.filter((m) => m.who === 'you').map((m) => m.to), [3, 6, 9, 12, 15, 18, 21, 24, 27, 30]);
+  // one slip is enough: the reader counts 1 from 1 (to 2) and the page takes the stops from there
+  const slip = induction.play('page', (n) => (n === 1 ? 1 : induction.best(n)));
+  assert.equal(slip.winner, 'page');
+  // moves never count more than two numbers nor pass 30
+  for (const m of slip.moves) assert.ok(m.to - m.from >= 1 && m.to - m.from <= 2 && m.to <= 30);
+});
+
+test('schelling-segregation: the card\'s board (30×30, half and half, nine in ten occupied) and its eight-neighbour rule', () => {
+  assert.equal(schelling.SIDE, 30);
+  assert.deepEqual(schelling.THRESHOLDS, [0, 20, 30, 60, 70]);
+  const cells = schelling.board(schelling.SIDE, schelling.FULL, rng(11));
+  assert.equal(cells.length, 900);
+  assert.equal(cells.filter((v) => v === 1).length, 405);
+  assert.equal(cells.filter((v) => v === 2).length, 405);
+  // a 3×3 block: the middle household has 2 of its own kind among 6 neighbours (two squares are empty)
+  const small = [1, 2, 2, 0, 1, 2, 1, 0, 2];
+  assert.deepEqual(schelling.around(small, 3, 4, 1), { like: 2, all: 6 });
+  assert.deepEqual(schelling.around(small, 3, 0, 1), { like: 1, all: 2 });
+  assert.equal(schelling.content({ like: 2, all: 6 }, 30), true); // a third is enough for 30%
+  assert.equal(schelling.content({ like: 2, all: 7 }, 30), false);
+  assert.equal(schelling.content({ like: 3, all: 10 }, 30), true); // exactly on the threshold counts as satisfied
+  assert.equal(schelling.content({ like: 0, all: 0 }, 70), true);
+});
+
+test('schelling-segregation: moves keep every household, and the end states match the card\'s figures', () => {
+  const end = (percent, seed) => {
+    const rand = rng(seed);
+    const cells = schelling.board(schelling.SIDE, schelling.FULL, rand);
+    const before = schelling.likeShare(cells, schelling.SIDE);
+    schelling.settle(cells, schelling.SIDE, percent, rand);
+    assert.equal(cells.filter((v) => v === 1).length, 405);
+    assert.equal(cells.filter((v) => v === 2).length, 405);
+    return { before, after: schelling.likeShare(cells, schelling.SIDE), sad: schelling.unhappy(cells, schelling.SIDE, percent).length };
+  };
+  const mean = (percent, pick) => [7, 8, 9, 10, 11].reduce((sum, seed) => sum + end(percent, seed)[pick], 0) / 5;
+  const near = (got, want, tol) => assert.ok(Math.abs(got - want) <= tol, `${got} is not within ${tol} of ${want}`);
+  near(mean(0, 'after'), 0.5, 0.02); // threshold zero: nobody moves, about half, which is random mixing
+  assert.equal(end(0, 11).before, end(0, 11).after);
+  near(mean(20, 'after'), 0.57, 0.03); // 两成 → 约五成七
+  near(mean(30, 'after'), 0.75, 0.03); // 三成 → 约七成五
+  near(mean(60, 'after'), 0.96, 0.03); // 六成 → 约九成六
+  near(mean(70, 'after'), 0.54, 0.03); // 七成 → 约五成四, stuck near random mixing
+  const stuck = mean(70, 'sad');
+  assert.ok(stuck >= 500 && stuck <= 650, `${stuck} households left unhappy at 70%`); // 五六百户
+  // the default view: seed 11 at 30% starts at about half and ends with nobody unhappy at about three quarters
+  const first = end(30, 11);
+  near(first.before, 0.5, 0.02);
+  near(first.after, 0.75, 0.02);
+  assert.equal(first.sad, 0);
+});
+
+test('path dependence: two untrodden routes are a coin flip, and each walker makes their route likelier', () => {
+  assert.equal(path.chanceLeft(0, 0), 0.5);
+  assert.equal(path.chanceLeft(7, 7), 0.5);
+  assert.ok(path.chanceLeft(1, 0) > 0.5 && path.chanceLeft(0, 1) < 0.5);
+  assert.ok(Math.abs(path.chanceLeft(4, 9) + path.chanceLeft(9, 4) - 1) < 1e-12, 'neither side is favoured');
+  for (let k = 0; k < 50; k++) assert.ok(path.chanceLeft(k + 1, 5) > path.chanceLeft(k, 5));
+  assert.ok(path.chanceLeft(100, 5) > 0.99, 'once one route is bare, hardly anyone takes the other');
+});
+
+test('path dependence: the same lawn replays the same; shares stay between 0 and 1', () => {
+  assert.deepEqual(path.walk(2), path.walk(2));
+  assert.equal(path.walk(2).length, path.MAX);
+  for (let seed = 1; seed <= 40; seed++) {
+    const sh = path.shares(path.walk(seed));
+    assert.ok(sh.every((v) => v >= 0 && v <= 1));
+  }
+  assert.deepEqual(path.shares([true, false, true, true]), [1, 0.5, 2 / 3, 0.75]);
+  assert.equal(path.leftOf([true, false, true, true], 1, 4), 2);
+});
+
+test('path dependence: identical lawns end on different sides, and the start decides more than the rest', () => {
+  let leftWins = 0; let rightWins = 0; let early = 0; let late = 0;
+  const N = 200;
+  for (let seed = 1; seed <= N; seed++) {
+    const went = path.walk(seed);
+    const sh = path.shares(went);
+    const last = sh[sh.length - 1];
+    if (last > 0.8) leftWins += 1;
+    if (last < 0.2) rightWins += 1;
+    early += Math.abs(sh[29] - 0.5);
+    late += Math.abs(sh[299] - sh[199]);
+  }
+  assert.ok(leftWins > N / 4 && rightWins > N / 4, `left ${leftWins}, right ${rightWins}`);
+  assert.ok(leftWins + rightWins > 0.8 * N, 'most lawns end with one bare path');
+  assert.ok(late < early / 4, 'the share moves far less between walkers 200 and 300 than in the first 30');
+});
+
+test('path dependence: the lawns the page opens with show both outcomes', () => {
+  const end = (seed) => path.shares(path.walk(seed)).at(-1);
+  assert.ok(end(2) > 0.8, 'the first lawn goes left, as on the card');
+  assert.ok(end(5) < 0.2 && end(9) < 0.2 && end(3) > 0.8);
+  assert.equal(path.leftOf(path.walk(2), 0, 10), 6, 'six of its first ten went left');
+});
+
+test('机制设计: the second-price auction gives the six cells on the card', () => {
+  const o = (bid, rival) => auction.outcome(bid, rival, 'second');
+  assert.equal(auction.VALUE, 100);
+  assert.deepEqual(auction.RIVALS, [80, 110]);
+  assert.deepEqual(o(100, 80), { win: true, pay: 80, gain: 20, tie: false });    // 照实报 100，赢下，付 80，赚 20
+  assert.deepEqual(o(70, 80), { win: false, pay: 0, gain: 0, tie: false });      // 压到 70，就输给 80
+  assert.equal(auction.versusTruth(70, 80, 'second'), -20);                      // 白丢这 20
+  assert.deepEqual(o(120, 80), { win: true, pay: 80, gain: 20, tie: false });    // 虚报到 120，结果不变
+  assert.deepEqual(o(120, 110), { win: true, pay: 110, gain: -10, tie: false }); // 别人若报 110，赢下来付 110，亏 10
+  assert.equal(o(100, 110).win, false);                                          // 照实报却只是没买到
+  assert.equal(o(100, 110).gain, 0);
+  assert.equal(o(70, 110).gain, 0);
+});
+test('机制设计: paying the second-highest bid, no bid ever beats the truth', () => {
+  assert.ok(auction.BIDS.includes(auction.VALUE) && auction.BIDS.includes(70) && auction.BIDS.includes(85) && auction.BIDS.includes(120));
+  for (const rival of auction.BIDS) {   // every rival bid on the grid, not only the card's two
+    for (const bid of auction.BIDS) {
+      assert.ok(auction.gain(auction.VALUE, rival, 'second') >= auction.gain(bid, rival, 'second'), `bid ${bid} against ${rival}`);
+      assert.ok(auction.versusTruth(bid, rival, 'second') <= 0);
+    }
+    assert.ok(auction.best(rival, 'second').bids.includes(auction.VALUE));
+  }
+  // the winner's payment never depends on their own bid
+  assert.deepEqual(new Set(auction.BIDS.filter((b) => b > 80).map((b) => auction.outcome(b, 80, 'second').pay)), new Set([80]));
+});
+test('机制设计: paying your own bid, the truth earns 0 and 85 earns 15', () => {
+  assert.equal(auction.gain(100, 80, 'first'), 0);
+  assert.equal(auction.gain(85, 80, 'first'), 15);
+  assert.equal(auction.versusTruth(85, 80, 'first'), 15);
+  assert.deepEqual(auction.best(80, 'first'), { gain: 15, bids: [85] });
+  assert.equal(auction.gain(70, 80, 'first'), 0);
+  assert.equal(auction.outcome(80, 80, 'first').tie, true);
+  assert.equal(auction.outcome(80, 80, 'first').win, false);
+  // against 110 nothing wins at a profit under either rule
+  for (const bid of auction.BIDS) assert.ok(auction.gain(bid, 110, 'first') <= 0);
+});
+
+test('nash equilibrium: the card’s three tables and where play stays', () => {
+  const { GAMES, gain, stable, equilibria, mover, path, other } = nash;
+  // badminton: both going or both backing off scores 0, either one switching alone gets the point
+  assert.deepEqual(equilibria(GAMES.shuttle), [[0, 1], [1, 0]]);
+  assert.equal(gain(GAMES.shuttle, 0, 0, 0), 1);
+  assert.equal(gain(GAMES.shuttle, 0, 0, 1), 1);
+  assert.equal(gain(GAMES.shuttle, 0, 1, 0), -1);   // you switch to backing off: the shuttle hits the floor
+  assert.equal(gain(GAMES.shuttle, 0, 1, 1), -1);   // partner switches to going: you crash
+  // where it lands depends on where it starts (the row player switches first when both would)
+  assert.deepEqual(path(GAMES.shuttle, 0, 0), [[0, 0], [1, 0]]);
+  assert.deepEqual(path(GAMES.shuttle, 1, 1), [[1, 1], [0, 1]]);
+  assert.deepEqual(path(GAMES.shuttle, 0, 1), [[0, 1]]);
+  // the two repair shops, checked cell by cell as on the card
+  assert.deepEqual(equilibria(GAMES.shops), [[0, 0]]);
+  assert.equal(gain(GAMES.shops, 0, 0, 0), 3 - 5);
+  assert.equal(gain(GAMES.shops, 0, 0, 1), 4 - 5);
+  assert.equal(gain(GAMES.shops, 0, 1, 1), 5 - 4);  // B goes from 4 to 5
+  assert.equal(gain(GAMES.shops, 1, 0, 0), 5 - 3);  // A goes from 3 to 5
+  assert.equal(gain(GAMES.shops, 1, 1, 0), 8 - 4);  // A goes from 4 to 8
+  assert.equal(mover(GAMES.shops, 0, 1), 1);
+  assert.equal(mover(GAMES.shops, 0, 0), null);
+  for (const r of [0, 1]) for (const c of [0, 1]) assert.deepEqual(path(GAMES.shops, r, c).at(-1), [0, 0]);
+  assert.deepEqual(path(GAMES.shops, 1, 1), [[1, 1], [0, 1], [0, 0]]);
+  // one number changed (A earns 2, not 5, when both make house calls): the stable cell moves to (3, 6)
+  assert.deepEqual(GAMES.shops2[0][0], [2, 5]);
+  assert.deepEqual(equilibria(GAMES.shops2), [[1, 0]]);
+  assert.deepEqual(GAMES.shops2[1][0], [3, 6]);
+  assert.equal(gain(GAMES.shops2, 0, 0, 0), 3 - 2);
+  assert.equal(gain(GAMES.shops2, 1, 0, 0), 2 - 3);
+  assert.equal(gain(GAMES.shops2, 1, 0, 1), 4 - 6);
+  for (const r of [0, 1]) for (const c of [0, 1]) assert.deepEqual(path(GAMES.shops2, r, c).at(-1), [1, 0]);
+  // a path ends exactly in a stable cell, and a lone switch changes one player's move only
+  for (const pay of Object.values(GAMES)) for (const r of [0, 1]) for (const c of [0, 1]) assert.ok(stable(pay, ...path(pay, r, c).at(-1)));
+  assert.deepEqual(other(0, 1, 0), [1, 1]);
+  assert.deepEqual(other(0, 1, 1), [0, 0]);
+});
+
+test('nash: the arrow keys walk the four cells and stop at the edges', () => {
+  assert.deepEqual(nash.step(0, 0, 'ArrowRight'), [0, 1]);
+  assert.deepEqual(nash.step(0, 1, 'ArrowDown'), [1, 1]);
+  assert.deepEqual(nash.step(1, 1, 'ArrowLeft'), [1, 0]);
+  assert.deepEqual(nash.step(1, 0, 'ArrowUp'), [0, 0]);
+  assert.deepEqual(nash.step(0, 0, 'ArrowLeft'), [0, 0]);
+  assert.deepEqual(nash.step(1, 1, 'ArrowDown'), [1, 1]);
+  assert.equal(nash.step(0, 0, 'Enter'), null);
+});
+
+test('a handle keeps the arrow keys to itself, so the page does not also turn the card', async () => {
+  const { knob } = await import('../public/sims/kit.mjs');
+  const fake = () => { const on = {}; return { on, setAttribute() {}, addEventListener: (type, fn) => { on[type] = fn; } }; };
+  const press = (el, key) => { const seen = { stopped: 0, prevented: 0 }; el.on.keydown({ key, preventDefault: () => { seen.prevented += 1; }, stopPropagation: () => { seen.stopped += 1; } }); return seen; };
+  let value = 50;
+  const el = knob(fake(), 'x', { min: 0, max: 100, step: 5, get: () => value, set: (v) => { value = v; } });
+  for (const key of ['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', 'Home', 'End', 'PageUp', 'PageDown']) {
+    assert.deepEqual(press(el, key), { stopped: 1, prevented: 1 }, key);
+  }
+  value = 50;
+  press(el, 'ArrowRight');
+  assert.equal(value, 55);
+  // keys the handle has no use for go on to the page untouched
+  for (const key of ['r', 'Tab', 'Enter', 'Escape']) assert.deepEqual(press(el, key), { stopped: 0, prevented: 0 }, key);
+});
+
+test('berkson: among all hundred the two are unrelated, and the card’s filter makes a link', () => {
+  assert.equal(berkson.EACH * berkson.KINDS.length, 100);
+  const all = berkson.shares(berkson.ALL);
+  assert.equal(all.met, 100);
+  assert.deepEqual([all.looks.nice, all.looks.all, all.looks.share], [25, 50, 0.5]);
+  assert.deepEqual([all.plain.nice, all.plain.all, all.plain.share], [25, 50, 0.5]);
+  assert.equal(berkson.verdict(berkson.ALL), 'same');
+  // the card: of the 75 you meet, half of the 50 good-looking are easygoing, all 25 of the others are
+  const bar = berkson.shares(berkson.BAR);
+  assert.equal(bar.met, 75);
+  assert.deepEqual([bar.looks.nice, bar.looks.all, bar.looks.share], [25, 50, 0.5]);
+  assert.deepEqual([bar.plain.nice, bar.plain.all, bar.plain.share], [25, 25, 1]);
+  assert.equal(berkson.verdict(berkson.BAR), 'harder');
+  assert.equal(berkson.preset(berkson.BAR), 'bar');
+  assert.equal(berkson.preset(['neither', 'nice', 'looks', 'both']), 'all');
+  assert.equal(berkson.preset(['both']), null);
+});
+
+test('berkson: which missing box makes which link', () => {
+  const without = (k) => berkson.KINDS.filter((v) => v !== k);
+  assert.equal(berkson.verdict(without('neither')), 'harder');
+  assert.equal(berkson.verdict(without('both')), 'harder');     // 0% against 50%
+  assert.equal(berkson.verdict(without('looks')), 'easier');    // 100% against 50%
+  assert.equal(berkson.verdict(without('nice')), 'easier');     // 50% against 0%
+  // a whole row or a whole column missing: nothing to compare, or no link
+  assert.equal(berkson.verdict(['both', 'looks']), null);
+  assert.equal(berkson.verdict(['both', 'nice']), 'same');
+  assert.equal(berkson.verdict([]), null);
+  assert.equal(berkson.shares([]).met, 0);
+  for (let m = 0; m < 16; m++) {
+    const seen = berkson.KINDS.filter((_, n) => m & (1 << n));
+    const v = berkson.shares(seen);
+    assert.equal(v.met, seen.length * 25);
+    for (const g of [v.looks, v.plain]) assert.ok(g.share == null || (g.share >= 0 && g.share <= 1));
+  }
+});
+
+test('price discrimination: one price takes 200 at best, the card’s two single prices', () => {
+  assert.deepEqual(pricing.BUYERS.map((b) => b.most), [100, 100, 30]);
+  assert.equal(pricing.worth(), 230);
+  const dear = pricing.single(100);
+  assert.deepEqual([dear.total, dear.out, dear.left], [200, 1, 30]);
+  const cheap = pricing.single(30);
+  assert.deepEqual([cheap.total, cheap.out], [90, 0]);
+  assert.deepEqual(pricing.bestSingle(), { price: 100, total: 200 });
+  for (let p = pricing.MIN; p <= pricing.MAX; p += pricing.STEP) assert.ok(pricing.single(p).total <= 200, `${p}`);
+  assert.equal(pricing.single(110).total, 0);
+});
+
+test('price discrimination: two tiers take 230, and each friend through the student door costs 70', () => {
+  const kept = pricing.tiers();
+  assert.deepEqual(kept.paid, [100, 100, 30]);
+  assert.deepEqual([kept.total, kept.out, kept.left], [230, 0, 0]);
+  assert.equal(pricing.tiers(100, 30, 1).total, 160);
+  assert.deepEqual(pricing.tiers(100, 30, 1).door, ['posing', 'full', 'low']);
+  assert.equal(pricing.tiers(100, 30, 2).total, 90);
+  assert.equal(pricing.tiers(100, 30, 0).total - pricing.tiers(100, 30, 1).total, 70);
+  assert.ok(pricing.tiers(100, 30, 1).total < pricing.bestSingle().total);          // worse than one price of 100
+  assert.equal(pricing.tiers(100, 30, 2).total, pricing.single(30).total);          // down to one price of 30
+});
+
+test('price discrimination: no pair of prices on the scale beats the card’s 100 and 30', () => {
+  for (let f = pricing.MIN; f <= pricing.MAX; f += pricing.STEP) {
+    for (let l = pricing.MIN; l <= pricing.MAX; l += pricing.STEP) {
+      for (const k of [0, 1, 2]) {
+        const r = pricing.tiers(f, l, k);
+        assert.ok(r.total <= 230, `${f} ${l} ${k}`);
+        if (r.total === 230) assert.deepEqual([f, l, k], [100, 30, 0]);
+        assert.equal(r.total + r.left, 230);
+      }
+    }
+  }
+  assert.equal(pricing.tiers(100, 40, 0).total, 200);   // a student price above 30 loses the student
+  assert.equal(pricing.tiers(110, 30, 0).total, 30);    // a full price above 100 loses both friends
+  assert.equal(pricing.tiers(20, 30, 0).total, 60);     // whoever may use both doors takes the cheaper
+});
+
+test('supply and demand: the stall’s schedules are the card’s table', () => {
+  // 8 yuan: 140 wanted, 100 made, 40 short; 10: 120 and 120; 12: 100 wanted, 140 made, 40 left
+  assert.deepEqual(supply.night(8), { want: 140, make: 100, sold: 100, short: 40, left: 0 });
+  assert.deepEqual(supply.night(10), { want: 120, make: 120, sold: 120, short: 0, left: 0 });
+  assert.deepEqual(supply.night(12), { want: 100, make: 140, sold: 100, short: 0, left: 40 });
+  assert.equal(supply.START, 8);
+  // the same lines as the card's own figure: 220 − 10x + a and 10x − 10c + 20
+  for (let p = supply.LO; p <= supply.HI; p++) {
+    assert.equal(supply.want(p, 40), 220 - 10 * p + 40);
+    assert.equal(supply.make(p, 4), 10 * p - 40 + 20);
+  }
+});
+
+test('supply and demand: a queue pushes the sign up, leftovers pull it down, and it rests where the card says', () => {
+  assert.equal(supply.next(8), 9);
+  assert.equal(supply.next(12), 11);
+  assert.equal(supply.next(10), 10);
+  assert.deepEqual(supply.walk(8), [8, 9, 10]);
+  assert.deepEqual(supply.walk(14), [14, 13, 12, 11, 10]);
+  for (let p = supply.LO; p <= supply.HI; p++) {
+    assert.equal(supply.walk(p).pop(), 10, `as usual from ${p}`);
+    assert.equal(supply.walk(p, supply.CASES.school).pop(), 12, `school from ${p}`);
+    assert.equal(supply.walk(p, supply.CASES.sheets).pop(), 12, `sheets from ${p}`);
+  }
+});
+
+test('supply and demand: both shocks end at 12 yuan, one selling 140 and the other 100', () => {
+  // 40 more customers: at 12 yuan 140 wanted, exactly what the stall will make
+  assert.deepEqual(supply.night(12, supply.CASES.school), { want: 140, make: 140, sold: 140, short: 0, left: 0 });
+  // each serving costs 4 yuan more: it takes 12 yuan to make the original 100, and customers buy exactly 100
+  assert.deepEqual(supply.night(12, supply.CASES.sheets), { want: 100, make: 100, sold: 100, short: 0, left: 0 });
+  // at the old 10 yuan both leave people without
+  assert.equal(supply.night(10, supply.CASES.school).short, 40);
+  assert.equal(supply.night(10, supply.CASES.sheets).short, 40);
+  // nothing is ever both short and left over, and what sells is the smaller side
+  for (const c of Object.values(supply.CASES)) for (let p = supply.LO; p <= supply.HI; p++) {
+    const n = supply.night(p, c);
+    assert.ok(n.short === 0 || n.left === 0);
+    assert.equal(n.sold + n.short, n.want);
+    assert.equal(n.sold + n.left, n.make);
+  }
+});
+
+test('large numbers: the card’s shooter, game and season', () => {
+  assert.equal(large.RATE, 0.7);
+  assert.equal(large.GAME, 4);
+  assert.equal(large.SEASON, 600);
+  // the card's formula: a fair coin is off by about five points after 100 tosses and half a point after 10,000
+  assert.ok(Math.abs(large.typical(100, 0.5) - 0.05) < 1e-12);
+  assert.ok(Math.abs(large.typical(10000, 0.5) - 0.005) < 1e-12);
+  // four times the tries halve the error
+  assert.ok(Math.abs(large.typical(400) * 2 - large.typical(100)) < 1e-12);
+  // a 1% event over 100 tries swings by about a point, over 10,000 by a tenth of one
+  assert.ok(Math.abs(large.typical(100, 0.01) - 0.01) < 0.0006);
+  assert.ok(Math.abs(large.typical(10000, 0.01) - 0.001) < 0.00006);
+});
+
+test('large numbers: the first shooter opens one of four and ends the season within a few points of 70%', () => {
+  const list = large.throws(large.SEED);
+  assert.equal(list.length, 600);
+  assert.ok(list.every((v) => v === 0 || v === 1));
+  assert.deepEqual(large.throws(large.SEED), list);
+  const makes = large.made(list);
+  const run = large.shares(list);
+  assert.equal(makes[3], 1);                 // the card's game: one of four, 25%
+  assert.equal(run[3], 0.25);
+  assert.equal(makes[599], 410);
+  assert.ok(Math.abs(run[599] - 0.7) < 0.03);
+  // the share closes in while the count drifts further from 70% of the throws: nothing is paid back
+  assert.ok(Math.abs(run[599] - 0.7) < Math.abs(run[99] - 0.7) && Math.abs(run[99] - 0.7) < Math.abs(run[3] - 0.7));
+  assert.ok(Math.abs(large.gap(makes[599], 600)) > Math.abs(large.gap(makes[3], 4)));
+  assert.ok(Math.abs(large.gap(makes[599], 600) + 10) < 1e-9);
+  assert.equal(large.gap(7, 10), 0);
+});
+
+test('large numbers: over many shooters the early shares scatter and the season’s do not', () => {
+  const seeds = Array.from({ length: 200 }, (_, k) => 1000 + k);
+  const at = (n) => seeds.map((seed) => large.shares(large.throws(seed))[n - 1]);
+  const spread = (list) => { const m = list.reduce((a, b) => a + b, 0) / list.length; return Math.sqrt(list.reduce((a, b) => a + (b - m) ** 2, 0) / list.length); };
+  for (const n of [10, 100, 600]) assert.ok(Math.abs(spread(at(n)) - large.typical(n)) < 0.3 * large.typical(n), `${n}`);
+  assert.ok(at(4).some((v) => v <= 0.25) && at(4).some((v) => v === 1));
+  assert.ok(at(600).every((v) => Math.abs(v - 0.7) < 0.07));
+  for (const seed of large.OTHERS) assert.ok(Math.abs(large.shares(large.throws(seed))[599] - 0.7) < 0.06);
+});
+
+test('local optimum: the ground is the card’s 30-metre mound, 20-metre dip and 80-metre mountain', () => {
+  assert.equal(Math.round(hill.height(hill.MOUND)), 30);
+  assert.equal(Math.round(hill.height(hill.MOUNTAIN)), 80);
+  assert.equal(Math.round(hill.dip()), 20);
+  // nowhere is higher than the mountain top, and the mound is a top of its own
+  for (let k = 0; k <= hill.LAST; k++) assert.ok(hill.height(k) <= hill.height(hill.MOUNTAIN), `${k}`);
+  assert.ok(hill.height(hill.MOUND - 1) < hill.height(hill.MOUND) && hill.height(hill.MOUND + 1) < hill.height(hill.MOUND));
+});
+
+test('local optimum: stepping only uphill stops on the mound; past the valley it reaches the mountain', () => {
+  assert.deepEqual(hill.greedy(0), [0, 1, 2, 3]);
+  assert.equal(hill.stops(0), hill.MOUND);
+  assert.equal(hill.uphill(hill.MOUND), null);
+  assert.equal(hill.uphill(hill.MOUNTAIN), null);
+  // every step of an uphill walk is higher than the last
+  for (let start = 0; start <= hill.LAST; start++) {
+    const path = hill.greedy(start);
+    for (let i = 1; i < path.length; i++) assert.ok(hill.height(path[i]) > hill.height(path[i - 1]), `${start}`);
+    assert.ok([hill.MOUND, hill.MOUNTAIN].includes(path.at(-1)), `${start} ends on a top`);
+  }
+  // which top you reach depends on where you set out: the mound from this side of the valley, the mountain from the other
+  assert.equal(hill.stops(8), hill.MOUND);
+  assert.equal(hill.stops(11), hill.MOUNTAIN);
+  assert.equal(hill.stops(hill.LAST), hill.MOUNTAIN);
+  // the way from the mound to the mountain goes down before it goes up
+  assert.ok(hill.height(hill.MOUND + 1) < hill.height(hill.MOUND));
+  assert.equal(Math.round(hill.dip(hill.MOUNTAIN, hill.MOUND)), 70);
+});
+
+test('kelly: the fastest share and the card’s sums', () => {
+  const near = (a, b, tol) => assert.ok(Math.abs(a - b) <= tol, `${a} vs ${b}`);
+  // win rate minus loss rate; the card's other games
+  near(kelly.kelly(0.6), 0.2, 1e-9);
+  near(kelly.kelly(0.55), 0.1, 1e-9);
+  near(kelly.kelly(0.4, 4), 0.25, 1e-9);
+  near(kelly.kelly(0.5, 3), 1 / 3, 1e-9);
+  near(kelly.kelly(0.95, 0.1), 0.45, 1e-9);
+  // ten rounds, six wins: 1000 becomes about 1162 at a tenth and about 712 at half
+  assert.equal(Math.round(1000 * kelly.after(0.1, 6, 10)), 1162);
+  assert.equal(Math.round(1000 * kelly.after(0.5, 6, 10)), 712);
+  // a hundred rounds, sixty wins at 40%: about 0.78; fifty-five wins: 0.99 at 20%, 1.65 at 10%
+  near(kelly.after(0.4, 60), 0.78, 0.005);
+  near(kelly.after(0.2, 55), 0.99, 0.005);
+  near(kelly.after(0.1, 55), 1.65, 0.005);
+  // 20% grows fastest of the shares on offer, 40% shrinks, and nothing between beats 20%
+  for (const f of kelly.STAKES) assert.ok(kelly.growth(f) <= kelly.growth(0.2), `${f}`);
+  for (let f = 0.01; f < 1; f += 0.01) assert.ok(kelly.growth(f) <= kelly.growth(0.2) + 1e-12, `${f}`);
+  assert.ok(kelly.growth(0.4) < 1 && kelly.growth(0.2) > 1);
+  near(kelly.growth(0.2) ** 100, kelly.after(0.2, 60), 1e-9);
+});
+
+test('kelly: a hundred real flips each, the same luck at every stake', () => {
+  const luck = kelly.luckOf(3);
+  assert.equal(luck.length, kelly.ROUNDS);
+  assert.deepEqual(luck, kelly.luckOf(3));
+  assert.notDeepEqual(luck, kelly.luckOf(4));
+  // the path ends where the count of wins says, whatever the order
+  for (const f of [0.1, 0.2, 0.4, 0.5]) {
+    const path = kelly.run(f, luck);
+    assert.equal(path.length, kelly.ROUNDS + 1);
+    assert.equal(path[0], 1);
+    assert.ok(Math.abs(path[kelly.ROUNDS] / kelly.after(f, kelly.wins(luck)) - 1) < 1e-9);
+  }
+  // all in: gone at the first tails and never back
+  const all = kelly.run(1, luck);
+  const first = luck.indexOf(false);
+  assert.ok(first >= 0);
+  assert.equal(all[first], 2 ** first);
+  assert.ok(all.slice(first + 1).every((v) => v === 0));
+  // the coin is the card's: about 60 heads in a hundred over many gamblers
+  const many = Array.from({ length: 400 }, (_, k) => kelly.luckOf(k));
+  const heads = many.reduce((t, l) => t + kelly.wins(l), 0) / 400;
+  assert.ok(Math.abs(heads - 60) < 1, `${heads}`);
+  // at 20% most end above where they started and the middle one is well up; at 40% most end below
+  const ends = (f) => many.map((l) => kelly.run(f, l)[kelly.ROUNDS]);
+  const above = (f) => ends(f).filter((v) => v > 1).length / 400;
+  assert.ok(above(0.2) > 0.75, `${above(0.2)}`);
+  assert.ok(kelly.median(ends(0.2)) > 3);
+  assert.ok(above(0.4) < 0.5, `${above(0.4)}`);
+  assert.ok(kelly.median(ends(0.4)) < 1);
+  assert.ok(above(0.5) < 0.3 && above(1) === 0);
+  // the gamblers on the opening screen at 20%: most are up
+  const open = Array.from({ length: kelly.OPEN }, (_, k) => kelly.run(0.2, kelly.luckOf(k))[kelly.ROUNDS]);
+  assert.ok(open.filter((v) => v > 1).length > kelly.OPEN / 2);
+  assert.equal(kelly.median([3, 1, 2]), 2);
+  assert.equal(kelly.median([4, 1, 2, 3]), 2.5);
+});
+
+test('hotelling: the card’s beach — half each at the quarters, 100 m toward the rival gains 50 m, the walk doubles', () => {
+  const { share, walk, START, LENGTH } = hotelling;
+  assert.deepEqual(START, [250, 750]);
+  assert.equal(LENGTH, 1000);
+  assert.equal(share(250, 750), 0.5);
+  assert.equal(share(750, 250), 0.5);
+  assert.equal(walk(250, 750), 125);
+  // A moves 100 m toward the middle: the halfway point moves 50 m, and those 50 m of beach change hands
+  assert.equal(share(350, 750) * LENGTH, 550);
+  assert.equal(share(750, 350) * LENGTH, 450);
+  // back to back in the middle: half each again, twice the walk
+  assert.equal(share(500, 500), 0.5);
+  assert.equal(walk(500, 500), 250);
+  // the two shares always make the whole beach, whichever side A is on
+  for (let a = 0; a <= 1000; a += 50) for (let b = 0; b <= 1000; b += 50) assert.ok(Math.abs(share(a, b) + share(b, a) - 1) < 1e-12, `${a} ${b}`);
+  // with the rival in the middle, retreating to one side only keeps a short stretch
+  assert.ok(share(100, 500) < share(450, 500));
+});
+
+test('hotelling: a step toward the rival always pays until they touch, and both end in the middle', () => {
+  const { reply, share, settle, REACH, GRID } = hotelling;
+  assert.equal(reply(750, 250), 650);                 // B’s first answer: as far toward A as it reaches
+  assert.equal(share(650, 250), 0.55);
+  assert.equal(reply(500, 500), 500);                 // together in the middle, a step aside hands beach to the other
+  assert.equal(reply(350, 300), 350);                 // already beside A on the long side: stays
+  assert.equal(reply(250, 300), 350);                 // on the short side: hops over to the long one
+  for (let a = 0; a <= 1000; a += GRID) for (let b = 0; b <= 1000; b += GRID) {
+    const to = reply(b, a);
+    assert.ok(Math.abs(to - b) <= REACH && to >= 0 && to <= 1000, `${a} ${b}`);
+    assert.ok(share(to, a) >= share(b, a), `${a} ${b}`);
+    assert.equal(to === b || share(to, a) > share(b, a), true, `${a} ${b}`);
+  }
+  const path = settle();
+  assert.deepEqual(path[0], [250, 750]);
+  assert.deepEqual(path.at(-1), [500, 500]);
+  // wherever they start, taking turns ends with both in the middle
+  for (const [a, b] of [[0, 1000], [100, 300], [900, 50], [500, 0]]) assert.deepEqual(settle(a, b).at(-1), [500, 500], `${a} ${b}`);
+});
+
+test('time delays: filling the gap you see gives the card’s weeks, with orders swinging between 0 and 16', () => {
+  assert.deepEqual(delay.start(), { week: 1, stock: 8, next: 4 });
+  const run = delay.play(delay.byGap);
+  // the card: week 1 stock 8 order 12; week 2 stock 4 order 16; week 3 stock 8 order 12; week 4 stock 16 order 4; week 5 stock 20 order 0
+  assert.deepEqual(run.slice(0, 5).map((r) => [r.stock, r.order]), [[8, 12], [4, 16], [8, 12], [16, 4], [20, 0]]);
+  assert.equal(run.length, delay.WEEKS);
+  assert.equal(run[11].order, null);
+  const s = delay.swing(run);
+  assert.deepEqual(s.order, [0, 16]);
+  assert.deepEqual(s.stock, [4, 20]);       // the card's chart reads a peak of 20
+  // six weeks a round
+  for (let k = 0; k + 6 < 11; k++) assert.equal(run[k].order, run[k + 6].order);
+});
+
+test('time delays: counting what is on the way orders 16 once, then 8, and the stock stops at 12', () => {
+  const run = delay.play(delay.byTransit);
+  assert.deepEqual(run.filter((r) => r.order != null).map((r) => r.order), [16, ...Array(10).fill(8)]);
+  assert.deepEqual(run.map((r) => r.stock), [8, 4, ...Array(10).fill(12)]);
+});
+
+test('time delays: an order arrives two weeks on, and an empty shelf sells only what it has', () => {
+  let st = delay.step(delay.start(), 10);            // week 2: the old 4 arrive, 8 sold
+  assert.deepEqual(st, { week: 2, stock: 4, next: 10, sold: 8 });
+  st = delay.step(st, 0);                            // week 3: the 10 ordered in week 1 arrive
+  assert.deepEqual(st, { week: 3, stock: 6, next: 0, sold: 8 });
+  st = delay.step(st, 0);                            // week 4: nothing arrives, only 6 to sell
+  assert.deepEqual(st, { week: 4, stock: 0, next: 0, sold: 6 });
+  assert.equal(delay.byGap({ stock: 40, next: 0 }), 0);
+  assert.deepEqual(delay.span([]), null);
+});
+
+test('explore-exploit: the card’s numbers for one try', () => {
+  assert.equal(explore.COST, 10);
+  assert.equal(explore.CHANCE, 0.2);
+  assert.equal(explore.GAIN, 1);
+  assert.equal(explore.expectedGain(100), 20);   // 剩 100 顿，期望多得 20 元
+  assert.equal(explore.expectedGain(30), 6);     // 剩 30 顿只多得 6 元
+  assert.equal(explore.breakEven(), 50);         // 打平：10 / 0.2 = 50 顿
+  assert.ok(explore.net(100) > 0 && explore.net(30) < 0);
+  assert.equal(explore.net(50), 0);
+  assert.deepEqual(explore.MEALS, [100, 30]);
+});
+
+test('explore-exploit: the rule tries early and stops at break-even', () => {
+  const long = explore.rule(100);
+  assert.equal(long.length, 100);
+  assert.equal(long.filter(Boolean).length, 49);          // meals 1 to 49 leave more than 50 after them
+  assert.ok(long.slice(0, 49).every(Boolean) && long.slice(49).every((t) => !t));
+  assert.ok(explore.rule(30).every((t) => !t));           // 30 meals: never worth a try
+});
+
+test('explore-exploit: a round is counted against always going to the favorite', () => {
+  const never = explore.play(new Array(100).fill(false), explore.luck(1, 100));
+  assert.equal(never.total, 0);
+  // one find at the first meal: −10, then +1 at each of the 99 meals after
+  const first = explore.play([true, ...new Array(99).fill(false)], [true, ...new Array(99).fill(false)]);
+  assert.equal(first.total, 89);
+  assert.deepEqual(first.kinds.slice(0, 2), ['find', 'old']);
+  // the same find at the last meal is wasted: only the cost is left
+  const last = explore.play([...new Array(99).fill(false), true], new Array(100).fill(true));
+  assert.equal(last.total, -10);
+  // a dud costs 10 and changes nothing after
+  const dud = explore.play([true, false, false], [false, true, true]);
+  assert.deepEqual(dud.totals, [-10, -10, -10]);
+  // finds stack
+  assert.deepEqual(explore.play([true, true, false, false], [true, true, false, false]).totals, [-10, -19, -17, -15]);
+});
+
+test('explore-exploit: same seed, same luck; the rule pays on average over 100 meals and trying late does not', () => {
+  assert.deepEqual(explore.luck(7, 100), explore.luck(7, 100));
+  let ruleSum = 0; let lateSum = 0; let finds = 0;
+  const late = [...new Array(80).fill(false), ...new Array(20).fill(true)];
+  for (let seed = 1; seed <= 400; seed++) {
+    const lucky = explore.luck(seed, 100);
+    finds += lucky.filter(Boolean).length;
+    ruleSum += explore.play(explore.rule(100), lucky).total;
+    lateSum += explore.play(late, lucky).total;
+  }
+  assert.ok(Math.abs(finds / 40000 - 0.2) < 0.01);
+  // expected: the sum over meals 1..49 of 0.2 × (meals after) − 10 = 245
+  assert.ok(Math.abs(ruleSum / 400 - 245) < 30, `${ruleSum / 400}`);
+  assert.ok(lateSum / 400 < -100);
+  // the opening round shown on the page
+  const open = explore.play(explore.rule(100), explore.luck(explore.SEED, 100));
+  assert.ok(open.total > 0);
 });

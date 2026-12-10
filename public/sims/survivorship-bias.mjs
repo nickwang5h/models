@@ -53,7 +53,9 @@ export function mount(root, lang) {
   const start = s('line', { x1: X0, x2: X1, y1: y(1), y2: y(1), class: 'k-mut thin' });
   const cutText = s('text', { x: X1, y: y(CUT) + 13, class: 'end t-warn', text: w.cut });
   const title = s('text', { x: X0, y: 14, class: 'big' });
-  svg.append(start, cut, cutText, lines, title);
+  // where all hundred start, so year 0 is not an empty stage
+  const origin = s('circle', { cx: X0, cy: y(1), r: 3.5, class: 'f-acc' });
+  svg.append(start, cut, cutText, lines, origin, title);
 
   const read = h('div', { class: 'rd' });
   const say = live();

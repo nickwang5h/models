@@ -24,7 +24,7 @@ const W = {
     label: '一根柱子一户，柱高是这户一年净得多少元；柱子下面的点是多养的牛',
     say: (m, a, o, t) => `你合计 ${m} 元，其余每户 ${o} 元，全体合计 ${t} 元；再添一头你净得 ${a} 元` },
   en: { share: 'Families sharing', n: (v) => `${v} families`, me: 'You add a cow', rest: 'The others add one each', again: 'Start over', you: 'You', others: 'Each other family',
-    axis: 'Net for the year (yuan)', cows: 'Extra cows', next: 'One more cow nets you', mine: 'You so far', each: 'Each other family', all: 'All together', unit: '',
+    axis: 'Net for the year (yuan)', cows: 'Extra cows', next: 'One more cow nets you', mine: 'You so far', each: 'Each other family', all: 'All together', unit: ' yuan',
     label: 'One bar per family: its net yuan for the year. The dots under a bar are its extra cows',
     say: (m, a, o, t) => `You so far ${m} yuan, each other family ${o}, all together ${t}; one more cow nets you ${a}` },
 };
