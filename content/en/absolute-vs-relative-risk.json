@@ -173,5 +173,44 @@
     ]
    }
   ]
+ },
+ "figure": {
+  "kind": "grid",
+  "title": "Both 50% lower, a thousand times apart",
+  "caption": "Report only \"50% lower\" and the two drugs sound equally good. Subtract instead: one takes off 10 percentage points, the other 0.01.",
+  "rowLabel": "Drug",
+  "colLabel": "Risk of the illness",
+  "rows": [
+   "First drug",
+   "Second drug"
+  ],
+  "cols": [
+   "Without it",
+   "With it",
+   "Relative cut",
+   "Absolute cut"
+  ],
+  "cells": [
+   [
+    "20%",
+    "10%",
+    "50%",
+    {
+     "text": "10 points",
+     "sub": "100 fewer per 1,000",
+     "tone": "accent"
+    }
+   ],
+   [
+    "2 in 10,000",
+    "1 in 10,000",
+    "50%",
+    {
+     "text": "0.01 points",
+     "sub": "1 fewer per 10,000",
+     "tone": "warn"
+    }
+   ]
+  ]
  }
 }
