@@ -175,5 +175,77 @@
     ]
    }
   ]
+ },
+ "figure": {
+  "kind": "flow",
+  "layout": "right",
+  "title": "开头两条错消息，就能带走整条队伍",
+  "caption": "店其实不好，每条消息说对的概率是三分之二。看头两个人：打平就从头再来，这样算到底，整条队伍跟错的机会是五分之一。",
+  "nodes": [
+   {
+    "id": "s",
+    "label": "头两个人的消息",
+    "sub": "店其实不好"
+   },
+   {
+    "id": "w",
+    "label": "两条都说好",
+    "sub": "九分之一",
+    "tone": "warn"
+   },
+   {
+    "id": "r",
+    "label": "两条都说不好",
+    "sub": "九分之四",
+    "tone": "accent"
+   },
+   {
+    "id": "t",
+    "label": "一对一错",
+    "sub": "九分之四",
+    "tone": "muted"
+   },
+   {
+    "id": "in",
+    "label": "一路进店",
+    "sub": "后面的消息全被埋住",
+    "tone": "warn"
+   },
+   {
+    "id": "out",
+    "label": "一路不进",
+    "sub": "跟对了",
+    "tone": "accent"
+   }
+  ],
+  "edges": [
+   {
+    "from": "s",
+    "to": "w"
+   },
+   {
+    "from": "s",
+    "to": "t"
+   },
+   {
+    "from": "s",
+    "to": "r"
+   },
+   {
+    "from": "w",
+    "to": "in",
+    "tone": "warn"
+   },
+   {
+    "from": "r",
+    "to": "out"
+   },
+   {
+    "from": "t",
+    "to": "s",
+    "label": "从头再来",
+    "dashed": true
+   }
+  ]
  }
 }
