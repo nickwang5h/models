@@ -37,12 +37,13 @@ import * as induction from '../public/sims/backward-induction.mjs';
 import * as schelling from '../public/sims/schelling-segregation.mjs';
 import * as path from '../public/sims/path-dependence.mjs';
 import * as auction from '../public/sims/mechanism-design.mjs';
+import * as nash from '../public/sims/nash-equilibrium.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('thirty-two cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 32);
+test('thirty-three cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 33);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -1065,4 +1066,41 @@ test('机制设计: paying your own bid, the truth earns 0 and 85 earns 15', () 
   assert.equal(auction.outcome(80, 80, 'first').win, false);
   // against 110 nothing wins at a profit under either rule
   for (const bid of auction.BIDS) assert.ok(auction.gain(bid, 110, 'first') <= 0);
+});
+
+test('nash equilibrium: the card’s three tables and where play stays', () => {
+  const { GAMES, gain, stable, equilibria, mover, path, other } = nash;
+  // badminton: both going or both backing off scores 0, either one switching alone gets the point
+  assert.deepEqual(equilibria(GAMES.shuttle), [[0, 1], [1, 0]]);
+  assert.equal(gain(GAMES.shuttle, 0, 0, 0), 1);
+  assert.equal(gain(GAMES.shuttle, 0, 0, 1), 1);
+  assert.equal(gain(GAMES.shuttle, 0, 1, 0), -1);   // you switch to backing off: the shuttle hits the floor
+  assert.equal(gain(GAMES.shuttle, 0, 1, 1), -1);   // partner switches to going: you crash
+  // where it lands depends on where it starts (the row player switches first when both would)
+  assert.deepEqual(path(GAMES.shuttle, 0, 0), [[0, 0], [1, 0]]);
+  assert.deepEqual(path(GAMES.shuttle, 1, 1), [[1, 1], [0, 1]]);
+  assert.deepEqual(path(GAMES.shuttle, 0, 1), [[0, 1]]);
+  // the two repair shops, checked cell by cell as on the card
+  assert.deepEqual(equilibria(GAMES.shops), [[0, 0]]);
+  assert.equal(gain(GAMES.shops, 0, 0, 0), 3 - 5);
+  assert.equal(gain(GAMES.shops, 0, 0, 1), 4 - 5);
+  assert.equal(gain(GAMES.shops, 0, 1, 1), 5 - 4);  // B goes from 4 to 5
+  assert.equal(gain(GAMES.shops, 1, 0, 0), 5 - 3);  // A goes from 3 to 5
+  assert.equal(gain(GAMES.shops, 1, 1, 0), 8 - 4);  // A goes from 4 to 8
+  assert.equal(mover(GAMES.shops, 0, 1), 1);
+  assert.equal(mover(GAMES.shops, 0, 0), null);
+  for (const r of [0, 1]) for (const c of [0, 1]) assert.deepEqual(path(GAMES.shops, r, c).at(-1), [0, 0]);
+  assert.deepEqual(path(GAMES.shops, 1, 1), [[1, 1], [0, 1], [0, 0]]);
+  // one number changed (A earns 2, not 5, when both make house calls): the stable cell moves to (3, 6)
+  assert.deepEqual(GAMES.shops2[0][0], [2, 5]);
+  assert.deepEqual(equilibria(GAMES.shops2), [[1, 0]]);
+  assert.deepEqual(GAMES.shops2[1][0], [3, 6]);
+  assert.equal(gain(GAMES.shops2, 0, 0, 0), 3 - 2);
+  assert.equal(gain(GAMES.shops2, 1, 0, 0), 2 - 3);
+  assert.equal(gain(GAMES.shops2, 1, 0, 1), 4 - 6);
+  for (const r of [0, 1]) for (const c of [0, 1]) assert.deepEqual(path(GAMES.shops2, r, c).at(-1), [1, 0]);
+  // a path ends exactly in a stable cell, and a lone switch changes one player's move only
+  for (const pay of Object.values(GAMES)) for (const r of [0, 1]) for (const c of [0, 1]) assert.ok(stable(pay, ...path(pay, r, c).at(-1)));
+  assert.deepEqual(other(0, 1, 0), [1, 1]);
+  assert.deepEqual(other(0, 1, 1), [0, 0]);
 });
