@@ -1095,6 +1095,38 @@ html.rvwait .foot,html.rvwait #review .empty{visibility:hidden}
 .lreads .hl b{color:var(--accent)}
 .lchart+.ltab{margin-top:12px}
 /* fill: a small table with blanks the reader fills in */
+/* matrix: a payoff table, one cell per pair of choices; each cell says what either player gets */
+.lmx{width:100%;margin-bottom:18px;border-collapse:separate;border-spacing:6px;font-size:var(--fs-14);line-height:1.5;font-variant-numeric:tabular-nums;table-layout:fixed}
+.lmx thead td{color:var(--ink3);font-size:var(--fs-12);vertical-align:bottom;white-space:nowrap}
+.lmx th{font-weight:600;color:var(--ink2);text-align:center;padding:4px}
+.lmx tbody th{text-align:left;width:22%}
+.lmx td[data-cell]{padding:10px 8px;border:1px solid var(--rule);border-radius:10px;text-align:center;transition:opacity var(--dur-2),border-color var(--dur-2),background-color var(--dur-2)}
+.lmx td span{display:block;white-space:nowrap;color:var(--ink2)}
+.lmx td .p0{color:var(--accent)}
+.lmx td b{font-size:var(--fs-17);font-weight:650;color:var(--ink)}
+.lmx td .p0 b{color:var(--accent)}
+.lmx.marking td[data-cell]:not(.lit){opacity:.38}
+.lmx td.lit{border-color:var(--accent);background:var(--accent-soft)}
+/* loop: quantities in a ring; the node the reader is on and the arrow that led there are lit */
+.lloop{display:block;width:100%;max-width:440px;height:auto;margin:0 auto;overflow:visible}
+.lloop .ln rect{fill:var(--paper);stroke:var(--rule);stroke-width:1.2;transition:fill var(--dur-2),stroke var(--dur-2)}
+.lloop .ln text{font-size:13px;fill:var(--ink);font-weight:500}
+.lloop .le line{stroke:var(--ink3);stroke-width:1.4;transition:stroke var(--dur-2)}
+.lloop .le polygon{fill:var(--ink3);transition:fill var(--dur-2)}
+.lloop .le text{font-size:11.5px;fill:var(--ink3)}
+.lloop .le.warn line{stroke:var(--wrong);stroke-dasharray:4 3}
+.lloop .le.warn polygon,.lloop .le.warn text{fill:var(--wrong)}
+.lloop .le.warn text{font-weight:600}
+.lloop .lc{font-size:12.5px;fill:var(--ink2);font-weight:600}
+.lloop .ln.on rect{fill:var(--accent);stroke:var(--accent)}
+.lloop .ln.on text{fill:var(--paper);font-weight:650}
+.lloop .le.on line{stroke:var(--accent);stroke-width:2.4}
+.lloop .le.on polygon{fill:var(--accent)}
+.lloop .le.on text{fill:var(--accent);font-weight:650}
+.lloop .le.warn.on line{stroke:var(--wrong)}
+.lloop .le.warn.on polygon,.lloop .le.warn.on text{fill:var(--wrong)}
+.lcaps b{font-weight:600;color:var(--ink)}
+@media (prefers-reduced-motion:reduce){.lmx td[data-cell],.lloop *{transition:none}}
 .lfill{margin-bottom:18px;font-size:var(--fs-15)}
 .lfill td,.lfill th{padding:10px 0 10px 12px}
 .lfill tbody th{color:var(--ink2)}

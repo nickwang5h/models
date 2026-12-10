@@ -55,7 +55,12 @@ const date = utcDate();
 const today = { id: dailyPick(order, date).id, date };
 for (const id of order) await writeFile(join(DIST, 'm', `${id}.html`), cardPage(cards[id], { cards, index, lesson: lessonOf(id) }));
 await mkdir(join(DIST, 'learn'), { recursive: true });
-for (const id of Object.keys(lessons)) await writeFile(join(DIST, 'learn', `${id}.html`), lessonPage(lessons[id], cards[id], { index }));
+// English lessons (lessons/en/<id>.json) are read here so a Chinese page knows whether it has an English half.
+const enLessons = {};
+if (existsSync(join(LESSONS, 'en'))) for (const name of await readdir(join(LESSONS, 'en'))) {
+  if (name.endsWith('.json')) enLessons[name.slice(0, -5)] = JSON.parse(await readFile(join(LESSONS, 'en', name), 'utf8'));
+}
+for (const id of Object.keys(lessons)) await writeFile(join(DIST, 'learn', `${id}.html`), lessonPage(lessons[id], cards[id], { index, both: Boolean(enLessons[id]) }));
 // Each figure on its own, for the home page when the reader's day has a different card than the build's.
 for (const id of order) if (cards[id].figure) await writeFile(join(DIST, 'fig', `${id}.json`), JSON.stringify(cards[id].figure));
 const figure = cards[today.id].figure ?? null;
@@ -115,9 +120,19 @@ if (existsSync(join(EN, 'index.json'))) {
   }
   const OUT = join(DIST, 'en');
   for (const dir of ['m', 'd', 'fig']) await mkdir(join(OUT, dir), { recursive: true });
-  const enList = listData(enIndex, en, 'en');
+  for (const [id, lesson] of Object.entries(enLessons)) {
+    if (lesson.id !== id || !en[id] || !lessons[id]) problems.push(`lesson en/${id}.json：要和文件名一致，并且有对应的卡和中文课`);
+    else problems.push(...lessonProblems(lesson, en[id], 'en'));
+  }
+  if (problems.length) {
+    console.error(problems.join('\n'));
+    process.exit(1);
+  }
+  await mkdir(join(OUT, 'learn'), { recursive: true });
+  for (const [id, lesson] of Object.entries(enLessons)) await writeFile(join(OUT, 'learn', `${id}.html`), lessonPage(lesson, en[id], { index: enIndex, lang: 'en', both: true }));
+  const enList = listData(enIndex, en, 'en', enLessons);
   const zhEntry = Object.fromEntries(index.cards.map((e) => [e.id, e]));
-  for (const id of order) await writeFile(join(OUT, 'm', `${id}.html`), cardPage(en[id], { cards: en, index: enIndex, lang: 'en', zh: { card: cards[id], entry: zhEntry[id] } }));
+  for (const id of order) await writeFile(join(OUT, 'm', `${id}.html`), cardPage(en[id], { cards: en, index: enIndex, lang: 'en', zh: { card: cards[id], entry: zhEntry[id] }, lesson: enLessons[id] ? lessonLink(enLessons[id]) : null }));
   for (const id of order) if (en[id].figure) await writeFile(join(OUT, 'fig', `${id}.json`), JSON.stringify(en[id].figure));
   const enFigure = en[today.id].figure ?? null;
   for (const d of enIndex.disciplines) await writeFile(join(OUT, 'd', `${d.id}.html`), homePage(enIndex, enList, { discipline: d.id, today, figure: enFigure, lang: 'en' }));
@@ -130,6 +145,6 @@ if (existsSync(join(EN, 'index.json'))) {
   await writeFile(join(OUT, 'questions.json'), JSON.stringify(Object.fromEntries(order.map((id) => [id, { name: en[id].name, en: en[id].en, discipline: en[id].discipline, one_line: en[id].one_line, questions: en[id].use.questions }]))));
   await writeFile(join(OUT, 'days.json'), daysJson(en));
   // Listed only once the English half exists, since every entry names both.
-  if (!partial) await writeFile(join(DIST, 'sitemap.xml'), sitemapXml(order, index.disciplines.map((d) => d.id)));
+  if (!partial) await writeFile(join(DIST, 'sitemap.xml'), sitemapXml(order, index.disciplines.map((d) => d.id), { zh: Object.keys(lessons), en: Object.keys(enLessons) }));
   console.log(`English: ${total - stand} cards${stand ? ` (${stand} still in Chinese)` : ''} to ${OUT}/`);
 }

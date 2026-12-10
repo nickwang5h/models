@@ -222,7 +222,7 @@ ${toc('s-quiz', `<span class="tq" aria-label="${t.questionsCount(use.questions.l
 <span class="ind"></span></ol></nav>
 <div class="body">
 <header class="head"><h1>${escape(card.name)}</h1><p class="en">${escape(card.en)}</p><p class="one">${escape(card.one_line)}</p>
-${lesson ? `<p class="tolearn"><a href="/learn/${escape(card.id)}"><b>${t.learn}</b><span>${t.learnNote(lesson.steps)}</span><i aria-hidden="true">→</i></a></p>\n` : ''}<a class="hq" href="#s-quiz" aria-label="${t.toQuestions}"><span class="tq" aria-hidden="true">${use.questions.map(() => '<i></i>').join('')}</span></a></header>
+${lesson ? `<p class="tolearn"><a href="${href(lang, `/learn/${escape(card.id)}`)}"><b>${t.learn}</b><span>${t.learnNote(lesson.steps)}</span><i aria-hidden="true">→</i></a></p>\n` : ''}<a class="hq" href="#s-quiz" aria-label="${t.toQuestions}"><span class="tq" aria-hidden="true">${use.questions.map(() => '<i></i>').join('')}</span></a></header>
 
 <section class="story" id="s-scene">
 <div class="col scene">${markdown(shallow.scene)}</div>
@@ -363,11 +363,12 @@ export function robotsTxt() {
   return `User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: ${SITE}/sitemap.xml\n`;
 }
 
-export function sitemapXml(ids, disciplines) {
+// `lessons` lists the cards with a 一步步学 lesson, per language; a lesson in one language only names no other half.
+export function sitemapXml(ids, disciplines, lessons = { zh: [], en: [] }) {
   const paths = ['/', '/timeline', ...disciplines.map((d) => `/d/${d}`), ...ids.map((id) => `/m/${id}`)];
   const entry = (path, lang) => `<url><loc>${SITE}${href(lang, path)}</loc>`
     + `<xhtml:link rel="alternate" hreflang="zh" href="${SITE}${href('zh', path)}"/><xhtml:link rel="alternate" hreflang="en" href="${SITE}${href('en', path)}"/>`
     + `<xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${href('en', path)}"/></url>`;
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n`
-    + `${paths.flatMap((path) => [entry(path, 'zh'), entry(path, 'en')]).join('\n')}\n<url><loc>${SITE}/subscribe</loc></url>\n</urlset>\n`;
+    + `${paths.flatMap((path) => [entry(path, 'zh'), entry(path, 'en')]).join('\n')}\n${['zh', 'en'].flatMap((lang) => lessons[lang].map((id) => (lessons.zh.includes(id) && lessons.en.includes(id) ? entry(`/learn/${id}`, lang) : `<url><loc>${SITE}${href(lang, `/learn/${id}`)}</loc></url>`))).map((line) => `${line}\n`).join('')}<url><loc>${SITE}/subscribe</loc></url>\n</urlset>\n`;
 }

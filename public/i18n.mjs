@@ -122,7 +122,7 @@ export const T = {
     noPageLine: 'The address may be mistyped, or the card has been merged into another.',
     noPageHome: 'Back to all the cards',
     cardTitle: (name) => `${name} · Mental Models`,
-    learnMark: 'lesson', learn: 'Step by step (in Chinese)', learnNote: (n) => `${n} short steps, one thing to do in each`,
+    learnMark: 'lesson', learn: 'Step by step', learnNote: (n) => `${n} short steps, one thing to do in each`,
     disciplineTitle: (title) => `${title} · Mental Models`,
     reviewTitle: 'Review · Mental Models',
     reviewDescription: 'Go over the cards you have read',

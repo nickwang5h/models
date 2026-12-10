@@ -5,11 +5,14 @@ import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
 import { KEY, complete, curveSpec, dotGroups, finish, fresh, goTo, goalsOf, load, markDone, save, show, stepAt, tuneAt, value, verdict } from '../public/lesson.mjs';
 import { runDemo } from '../public/figure.mjs';
-import { itemsOf, lessonLink, lessonPage, lessonProblems } from '../src/lesson.mjs';
+import { itemsOf, lessonLink, lessonPage, lessonProblems, loopSvg } from '../src/lesson.mjs';
 import { cardPage, homePage, listData } from '../src/render.mjs';
 
 const read = async (path) => JSON.parse(await readFile(new URL(`../${path}`, import.meta.url), 'utf8'));
 const lessons = async () => Promise.all((await readdir(new URL('../lessons/', import.meta.url))).filter((n) => n.endsWith('.json')).map((n) => read(`lessons/${n}`)));
+// The English lessons (lessons/en/) go with the English cards (content/en/).
+const lessonsIn = async (lang) => { const dir = lang === 'en' ? 'lessons/en' : 'lessons'; return Promise.all((await readdir(new URL(`../${dir}/`, import.meta.url))).filter((n) => n.endsWith('.json')).map((n) => read(`${dir}/${n}`))); };
+const cardIn = (lang, id) => read(`content/${lang === 'en' ? 'en/' : ''}${id}.json`);
 const bayes = async () => ({ lesson: await read('lessons/bayesian-updating.json'), card: await read('content/bayesian-updating.json'), index: await read('content/index.json') });
 const near = (a, b, tol = 0.05) => assert.ok(Math.abs(a - b) <= tol, `${a} is not within ${tol} of ${b}`);
 const memory = (init = {}) => {
@@ -21,6 +24,11 @@ test('every lesson in lessons/ meets the format and belongs to a card', async ()
   const all = await lessons();
   assert.ok(all.length > 0);
   for (const lesson of all) assert.deepEqual(lessonProblems(lesson, await read(`content/${lesson.id}.json`)), [], lesson.id);
+  const zh = all.map((l) => l.id);
+  for (const lesson of await lessonsIn('en')) {
+    assert.deepEqual(lessonProblems(lesson, await cardIn('en', lesson.id), 'en'), [], `en/${lesson.id}`);
+    assert.ok(zh.includes(lesson.id), `en/${lesson.id} has a Chinese lesson`);
+  }
 });
 
 test('the format check names what is wrong', async () => {
@@ -40,8 +48,8 @@ test('the format check names what is wrong', async () => {
 // The digits a lesson shows the reader must already be on its card: a lesson retells the card, it adds no facts.
 // Wrong options are the one exception, since a wrong answer has to be a number the card does not arrive at.
 test('every number in a lesson is on its card', async () => {
-  for (const lesson of await lessons()) {
-    const card = await read(`content/${lesson.id}.json`);
+  for (const lang of ['zh', 'en']) for (const lesson of await lessonsIn(lang)) {
+    const card = await cardIn(lang, lesson.id);
     const known = new Set(JSON.stringify(card).match(/\d+/g));
     const texts = [];
     for (const step of lesson.steps) {
@@ -50,10 +58,13 @@ test('every number in a lesson is on its card', async () => {
       for (const g of step.dots?.groups ?? []) texts.push(g.label);
       for (const row of step.table?.rows ?? []) texts.push(row.label, ...row.cells);
       for (const f of step.frames ?? []) texts.push(f.caption, ...(f.legend ?? []).map((l) => l.text));
+      for (const row of step.cells ?? []) texts.push(...row.flat());
+      for (const x of [...(step.nodes ?? []), ...(step.edges ?? [])]) texts.push(x.label);
+      texts.push(step.center ?? '', step.label ?? '', step.param?.label ?? '', step.headline?.label ?? '', ...(step.parts ?? []).map((x) => x.label));
     }
     // 1000 is the card's 一千个晚上, written in figures on the picture's legend.
     const unknown = [...new Set(texts.join(' ').match(/\d+/g))].filter((n) => !known.has(n) && n !== '1000');
-    assert.deepEqual(unknown, [], `${lesson.id}: numbers not on the card`);
+    assert.deepEqual(unknown, [], `${lang} ${lesson.id}: numbers not on the card`);
   }
 });
 
@@ -224,9 +235,11 @@ test('every lesson page reads without scripts: steps, answers, pictures and tabl
     lesson.steps.forEach((step, n) => {
       const from = article.indexOf(`id="s${n + 1}"`);
       const part = article.slice(from, n + 1 < lesson.steps.length ? article.indexOf(`id="s${n + 2}"`) : undefined);
-      assert.ok(from > 0 && part.includes('data-reveal') === (step.kind !== 'frames'), `${lesson.id} step ${n + 1}`);
-      if (step.kind === 'curve') assert.ok(/<svg class="fc"/.test(part) && /<table class="ltab">/.test(part), `${lesson.id} step ${n + 1}: chart and table`);
-      if (step.kind === 'fill') assert.ok(/<td data-cell="0-1" class="blank">\?<\/td>/.test(part), `${lesson.id} step ${n + 1}: the blanks stay blank`);
+      assert.ok(from > 0 && part.includes('data-reveal') === (step.kind !== 'frames' && !(step.kind === 'loop' && !step.reveal)), `${lesson.id} step ${n + 1}`);
+      if (step.kind === 'curve') assert.ok(/<svg class="fc"/.test(part) && (/<table class="ltab">/.test(part) || !(curveSpec(step, card).readouts ?? []).length), `${lesson.id} step ${n + 1}: chart and table`);
+      if (step.kind === 'fill') assert.equal((part.match(/<td data-cell="\d-\d" class="blank">\?<\/td>/g) ?? []).length, step.items.length, `${lesson.id} step ${n + 1}: the blanks stay blank`);
+      if (step.kind === 'matrix') assert.ok(/<table class="lmx" data-matrix>/.test(part), `${lesson.id} step ${n + 1}: the payoff table`);
+      if (step.kind === 'loop') assert.ok(/<svg class="lloop"/.test(part) && (part.match(/<li><b>/g) ?? []).length === step.frames.length, `${lesson.id} step ${n + 1}: the loop and every caption`);
       if (step.kind === 'tune') assert.ok(/<table class="ltab">/.test(part), `${lesson.id} step ${n + 1}: table`);
     });
   }
@@ -245,4 +258,53 @@ test('the home page marks the cards that have a lesson', async () => {
   assert.equal((home.match(/<i class="lm"/g) ?? []).length, 1);
   assert.ok(/贝叶斯更新<i class="lm" title="一步步学" aria-label="一步步学">课<\/i>/.test(home));
   assert.ok(!homePage(index, plain, { today }).includes('class="lm"'));
+});
+
+test('an English lesson is a page of its own under /en, linked from the English card, and the sitemap lists both', async () => {
+  const { sitemapXml } = await import('../src/render.mjs');
+  const map = sitemapXml(['a'], ['math'], { zh: ['a', 'b'], en: ['a'] });
+  assert.ok(map.includes('<url><loc>https://models.wuhua.app/learn/a</loc><xhtml:link rel="alternate" hreflang="zh" href="https://models.wuhua.app/learn/a"/><xhtml:link rel="alternate" hreflang="en" href="https://models.wuhua.app/en/learn/a"/>'));
+  assert.ok(map.includes('<url><loc>https://models.wuhua.app/en/learn/a</loc><xhtml:link'));
+  assert.ok(map.includes('<url><loc>https://models.wuhua.app/learn/b</loc></url>'));
+  assert.ok(!map.includes('/en/learn/b'));
+  assert.equal(sitemapXml(['a'], ['math']), sitemapXml(['a'], ['math'], { zh: [], en: [] }));
+  const enIndex = await read('content/en/index.json');
+  const zhIndex = await read('content/index.json');
+  for (const lesson of await lessonsIn('en')) {
+    const card = await cardIn('en', lesson.id);
+    const html = lessonPage(lesson, card, { index: { ...zhIndex, ...enIndex }, lang: 'en', both: true });
+    assert.ok(html.includes('<html lang="en"'), lesson.id);
+    assert.ok(html.includes(`<link rel="canonical" href="https://models.wuhua.app/en/learn/${lesson.id}">`), lesson.id);
+    assert.ok(html.includes(`hreflang="zh" href="https://models.wuhua.app/learn/${lesson.id}"`), lesson.id);
+    assert.ok(!/[\u4e00-\u9fff]/.test(html.slice(html.indexOf('<div class="learn'), html.indexOf('<script type="application/json" id="lesson">'))), `${lesson.id}: no Chinese in the English article`);
+    const cards = { [card.id]: card };
+    for (const w of card.use.with) cards[w.id] = await cardIn('en', w.id);
+    const page = cardPage(card, { cards, index: { ...zhIndex, ...enIndex }, lang: 'en', lesson: lessonLink(lesson) });
+    assert.ok(page.includes(`<a href="/en/learn/${lesson.id}"><b>Step by step</b>`), lesson.id);
+  }
+});
+
+test('a matrix step needs a full payoff table and a loop step a ring to walk', async () => {
+  const pd = await read('lessons/prisoners-dilemma.json');
+  const pdCard = await read('content/prisoners-dilemma.json');
+  const at = pd.steps.findIndex((s) => s.kind === 'matrix');
+  const broken = (lesson, card, change) => { const copy = structuredClone(lesson); change(copy); return lessonProblems(copy, card).join('\n'); };
+  assert.match(broken(pd, pdCard, (l) => { l.steps[at].cells[0].pop(); }), /cells 要每行每列一格/);
+  assert.match(broken(pd, pdCard, (l) => { l.steps[at].players = ['你']; }), /要 players/);
+  assert.match(broken(pd, pdCard, (l) => { l.steps[at].items[0].mark = [[5, 5]]; }), /mark 要是格子/);
+  // the table's numbers are the card's: every cell is one of the payoffs the card states
+  const known = new Set(JSON.stringify(pdCard).match(/\d+/g));
+  for (const v of pd.steps[at].cells.flat(2)) assert.ok(known.has(String(v)), `payoff ${v}`);
+  const fb = await read('lessons/feedback-loops.json');
+  const fbCard = await read('content/feedback-loops.json');
+  const k = fb.steps.findIndex((s) => s.kind === 'loop');
+  assert.match(broken(fb, fbCard, (l) => { l.steps[k].edges.pop(); }), /edges 要和 nodes 一样多/);
+  assert.match(broken(fb, fbCard, (l) => { l.steps[k].frames[0].at = 9; }), /帧要 caption 和 at/);
+  // the balancing loop in the lesson is the card's own figure
+  const tank = fb.steps.find((s) => s.kind === 'loop' && s.nodes.some((n) => n.label === '水位'));
+  assert.deepEqual(tank.nodes.map((n) => n.label), fbCard.figure.nodes.map((n) => n.label));
+  assert.deepEqual(tank.edges.map((e) => [e.label, e.tone ?? null]), fbCard.figure.edges.map((e) => [e.label, e.tone ?? null]));
+  const svg = loopSvg(tank);
+  assert.equal((svg.match(/<g class="ln"/g) ?? []).length, 3);
+  assert.equal((svg.match(/<g class="le warn"/g) ?? []).length, 1);
 });

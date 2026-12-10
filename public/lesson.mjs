@@ -3,7 +3,7 @@
 import { compile } from './figure.mjs';
 
 export const KEY = 'models-lesson-v1';
-export const KINDS = ['choose', 'fill', 'predict', 'frames', 'tune', 'curve'];
+export const KINDS = ['choose', 'fill', 'matrix', 'predict', 'frames', 'loop', 'tune', 'curve'];
 // How a dot of a frames step can look: the site's colours, faded, barely there (ghost), or gone.
 export const DOT_TONES = ['accent', 'ink', 'mute', 'accent-faint', 'faint', 'ghost', 'none'];
 

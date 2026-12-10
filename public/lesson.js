@@ -14,7 +14,7 @@ const WORDS = {
   },
   en: {
     prev: 'Back', next: (title) => `Next: ${title}`, last: 'Finish', count: (n, total) => `${n} / ${total}`,
-    reveal: 'Show the answer', guess: 'Your guess', close: 'Close.', high: (d) => `${d} points too high.`, low: (d) => `${d} points too low.`, about: 'about ',
+    reveal: 'Show the answer', guess: 'Your guess', close: 'Close.', high: () => 'Too high. ', low: () => 'Too low. ', about: 'about ',
     more: 'Next', restart: 'Start over', frame: (n, total) => `${n} / ${total}`, goalWord: 'Drag to: ', and: ' and ',
     start: 'start',
   },
@@ -81,7 +81,7 @@ function start() {
       progress.save(localStorage, progress.record(progress.markRead(progress.load(localStorage), data.id, day), `${data.id}-${step.question}`, ok, Date.now()));
     };
     const ctx = { step, vars: data.vars, t, was, val: state.vals[n], done: (val) => done(n, val), stage: section.querySelector('[data-stage]'), answered };
-    ({ choose, fill: choose, predict, frames, tune, curve })[step.kind](ctx);
+    ({ choose, fill: choose, matrix: choose, predict, frames, loop, tune, curve })[step.kind](ctx);
     if (was) openReveal(section);
   };
 
@@ -154,7 +154,15 @@ function choose({ stage, done, was, answered }) {
   const items = [...stage.querySelectorAll('.lq')];
   // fill: each item asks for one blank cell of the table; the cell being asked is marked, a right pick writes it in.
   const cellOf = (item) => (item?.dataset.cell ? stage.querySelector(`td[data-cell="${item.dataset.cell}"]`) : null);
-  const open = (k) => { if (items[k]) { items[k].hidden = false; cellOf(items[k])?.classList.add('asking'); } };
+  // matrix: the cells an item is about stand out while it is asked.
+  const grid = stage.querySelector('[data-matrix]');
+  const mark = (item) => {
+    if (!grid) return;
+    const on = item?.dataset.mark?.split(' ') ?? [];
+    grid.classList.toggle('marking', on.length > 0);
+    for (const td of grid.querySelectorAll('td[data-cell]')) td.classList.toggle('lit', on.includes(td.dataset.cell));
+  };
+  const open = (k) => { mark(items[k]); if (items[k]) { items[k].hidden = false; cellOf(items[k])?.classList.add('asking'); } };
   let tried = was;
   items.forEach((item, k) => {
     const fb = item.querySelector('[data-fb]');
@@ -190,7 +198,7 @@ function choose({ stage, done, was, answered }) {
     }));
     if (was) settle();
   });
-  if (!was) open(0);
+  if (was) mark(null); else open(0);
 }
 
 // predict: the reader commits to a number, then sees the answer beside their guess.
@@ -254,6 +262,33 @@ function frames({ stage, step, t, done, was }) {
     dots.forEach((dot, n) => dot.setAttribute('class', `d-${frame.show[of[n]]}`));
     legend.replaceChildren(...(frame.legend ?? []).map((l) => h('span', {}, h('i', { class: `d-${l.tone}` }), l.text)));
     caption.textContent = frame.caption;
+    count.textContent = t.frame(at + 1, total);
+    more.disabled = at === total - 1;
+    back.hidden = at === 0;
+  };
+  more.addEventListener('click', () => { at = Math.min(total - 1, at + 1); draw(); if (at === total - 1) { done(); back.focus({ preventScroll: true }); } });
+  back.addEventListener('click', () => { at = 0; draw(); more.focus({ preventScroll: true }); });
+  stage.append(caption, h('div', { class: 'lrow' }, more, back, count));
+  draw();
+}
+
+// loop: a ring of quantities, each pushing the next. The reader walks it one node at a time; the node they are on and
+// the arrow that led there stand out, and the caption says what happened.
+function loop({ stage, step, t, done, was }) {
+  const nodes = [...stage.querySelectorAll('.lloop .ln')];
+  const edges = [...stage.querySelectorAll('.lloop .le')];
+  stage.querySelector('.lcaps').hidden = true;
+  const total = step.frames.length;
+  let at = was ? total - 1 : 0;
+  const caption = h('p', { class: 'lcap', 'aria-live': 'polite' });
+  const count = h('span', { class: 'lfc' });
+  const back = h('button', { type: 'button', class: 'lquiet', text: t.restart });
+  const more = h('button', { type: 'button', class: 'lgo', text: step.more ?? t.more });
+  const draw = () => {
+    const here = step.frames[at].at;
+    nodes.forEach((node, k) => node.classList.toggle('on', k === here));
+    edges.forEach((edge, k) => edge.classList.toggle('on', at > 0 && (k + 1) % nodes.length === here && step.frames[at - 1].at === k));
+    caption.textContent = step.frames[at].caption;
     count.textContent = t.frame(at + 1, total);
     more.disabled = at === total - 1;
     back.hidden = at === 0;
