@@ -86,7 +86,7 @@
   ],
   "questions": [
    {
-    "stem": "You are looking at a monthly ranking of return rates for 40 community pharmacies across the province. In fact, every pharmacy's true return rate is 5%; the only difference is monthly sales. The smallest shop has about twenty orders a month, the biggest around two thousand.",
+    "stem": "You are looking at a monthly ranking of return rates for 40 community pharmacies in one region. In fact, every pharmacy's true return rate is 5%; the only difference is monthly sales. The smallest shop has about twenty orders a month, the biggest around two thousand.",
     "question": "What kind of pharmacy is most likely to be at the top and at the bottom of the ranking?",
     "explain": "All forty shops have the same true return rate, 5%, so any difference in rank can only come from luck. A small shop with about twenty orders a month should average 1 return; two extra returns make it 15%, and none at all makes it 0, so its share jumps to either end. A big shop with two thousand orders should average 100 returns; a dozen extra moves its share by less than one percentage point. So the top and bottom of the table are both small shops, and the big ones crowd the middle around 5%.",
     "options": [
