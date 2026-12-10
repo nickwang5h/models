@@ -321,7 +321,9 @@ function tune({ stage, step, vars, t, done, was }) {
     out.textContent = `${v}${unit}`;
     segs.forEach((seg, k) => { seg.style.flexGrow = String(Math.max(now.shares[k], 0.0001)); });
     keys.forEach((key, k) => { key.querySelector('b').textContent = `${Number.isInteger(now.parts[k]) ? '' : t.about}${fmt(now.parts[k])} ${step.parts[k].unit ?? ''}`; });
-    const head = turned(step.headline.label, step.headline.negLabel, Math.round(now.headline));
+    // whole numbers, except right around zero: 「多 0.3 局」 or 「少 0.2 局」, not a 「多 0」 that hides which side it is on
+    const whole = Math.round(now.headline);
+    const head = turned(step.headline.label, step.headline.negLabel, whole === 0 && Math.abs(now.headline) >= 0.05 ? Number(now.headline.toFixed(1)) : whole);
     bigLabel.textContent = head.label;
     big.textContent = `${head.value}${step.headline.unit ?? ''}`;
     if (goals.includes(v)) hit.add(v);
