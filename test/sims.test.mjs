@@ -43,12 +43,13 @@ import * as pricing from '../public/sims/price-discrimination.mjs';
 import * as supply from '../public/sims/supply-demand.mjs';
 import * as large from '../public/sims/law-of-large-numbers.mjs';
 import * as hill from '../public/sims/local-optimum.mjs';
+import * as kelly from '../public/sims/kelly-criterion.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('thirty-eight cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 38);
+test('thirty-nine cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 39);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -1325,4 +1326,63 @@ test('local optimum: stepping only uphill stops on the mound; past the valley it
   // the way from the mound to the mountain goes down before it goes up
   assert.ok(hill.height(hill.MOUND + 1) < hill.height(hill.MOUND));
   assert.equal(Math.round(hill.dip(hill.MOUNTAIN, hill.MOUND)), 70);
+});
+
+test('kelly: the fastest share and the card’s sums', () => {
+  const near = (a, b, tol) => assert.ok(Math.abs(a - b) <= tol, `${a} vs ${b}`);
+  // win rate minus loss rate; the card's other games
+  near(kelly.kelly(0.6), 0.2, 1e-9);
+  near(kelly.kelly(0.55), 0.1, 1e-9);
+  near(kelly.kelly(0.4, 4), 0.25, 1e-9);
+  near(kelly.kelly(0.5, 3), 1 / 3, 1e-9);
+  near(kelly.kelly(0.95, 0.1), 0.45, 1e-9);
+  // ten rounds, six wins: 1000 becomes about 1162 at a tenth and about 712 at half
+  assert.equal(Math.round(1000 * kelly.after(0.1, 6, 10)), 1162);
+  assert.equal(Math.round(1000 * kelly.after(0.5, 6, 10)), 712);
+  // a hundred rounds, sixty wins at 40%: about 0.78; fifty-five wins: 0.99 at 20%, 1.65 at 10%
+  near(kelly.after(0.4, 60), 0.78, 0.005);
+  near(kelly.after(0.2, 55), 0.99, 0.005);
+  near(kelly.after(0.1, 55), 1.65, 0.005);
+  // 20% grows fastest of the shares on offer, 40% shrinks, and nothing between beats 20%
+  for (const f of kelly.STAKES) assert.ok(kelly.growth(f) <= kelly.growth(0.2), `${f}`);
+  for (let f = 0.01; f < 1; f += 0.01) assert.ok(kelly.growth(f) <= kelly.growth(0.2) + 1e-12, `${f}`);
+  assert.ok(kelly.growth(0.4) < 1 && kelly.growth(0.2) > 1);
+  near(kelly.growth(0.2) ** 100, kelly.after(0.2, 60), 1e-9);
+});
+
+test('kelly: a hundred real flips each, the same luck at every stake', () => {
+  const luck = kelly.luckOf(3);
+  assert.equal(luck.length, kelly.ROUNDS);
+  assert.deepEqual(luck, kelly.luckOf(3));
+  assert.notDeepEqual(luck, kelly.luckOf(4));
+  // the path ends where the count of wins says, whatever the order
+  for (const f of [0.1, 0.2, 0.4, 0.5]) {
+    const path = kelly.run(f, luck);
+    assert.equal(path.length, kelly.ROUNDS + 1);
+    assert.equal(path[0], 1);
+    assert.ok(Math.abs(path[kelly.ROUNDS] / kelly.after(f, kelly.wins(luck)) - 1) < 1e-9);
+  }
+  // all in: gone at the first tails and never back
+  const all = kelly.run(1, luck);
+  const first = luck.indexOf(false);
+  assert.ok(first >= 0);
+  assert.equal(all[first], 2 ** first);
+  assert.ok(all.slice(first + 1).every((v) => v === 0));
+  // the coin is the card's: about 60 heads in a hundred over many gamblers
+  const many = Array.from({ length: 400 }, (_, k) => kelly.luckOf(k));
+  const heads = many.reduce((t, l) => t + kelly.wins(l), 0) / 400;
+  assert.ok(Math.abs(heads - 60) < 1, `${heads}`);
+  // at 20% most end above where they started and the middle one is well up; at 40% most end below
+  const ends = (f) => many.map((l) => kelly.run(f, l)[kelly.ROUNDS]);
+  const above = (f) => ends(f).filter((v) => v > 1).length / 400;
+  assert.ok(above(0.2) > 0.75, `${above(0.2)}`);
+  assert.ok(kelly.median(ends(0.2)) > 3);
+  assert.ok(above(0.4) < 0.5, `${above(0.4)}`);
+  assert.ok(kelly.median(ends(0.4)) < 1);
+  assert.ok(above(0.5) < 0.3 && above(1) === 0);
+  // the gamblers on the opening screen at 20%: most are up
+  const open = Array.from({ length: kelly.OPEN }, (_, k) => kelly.run(0.2, kelly.luckOf(k))[kelly.ROUNDS]);
+  assert.ok(open.filter((v) => v > 1).length > kelly.OPEN / 2);
+  assert.equal(kelly.median([3, 1, 2]), 2);
+  assert.equal(kelly.median([4, 1, 2, 3]), 2.5);
 });
