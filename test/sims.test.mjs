@@ -31,12 +31,13 @@ import * as replication from '../public/sims/replication-publication-bias.mjs';
 import * as clt from '../public/sims/central-limit-theorem.mjs';
 import * as liquidity from '../public/sims/liquidity.mjs';
 import * as stopping from '../public/sims/optimal-stopping.mjs';
+import * as pareto from '../public/sims/pareto-efficiency.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
 test('undefined cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 26);
+  assert.equal(Object.keys(SIMS).length, 27);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -831,4 +832,23 @@ test('optimal stopping: a thousand line-ups land near the exact chance, and 37 b
   const at = (r) => stopping.wins(100, r, 1000, rng(4000 + r));
   assert.ok(Math.abs(at(37) / 1000 - stopping.exact(100, 37)) < 0.05);
   assert.ok(at(37) > at(10) && at(37) > at(70));
+});
+
+test('pareto efficiency: three one-for-one swaps pay both, the fourth costs the neighbor', async () => {
+  // the prices are the ones drawn on the card's own chart
+  const card = JSON.parse(await readFile(new URL('../content/pareto-efficiency.json', import.meta.url), 'utf8'));
+  const ys = (i) => card.figure.series[i].points.map((p) => p[1]);
+  assert.deepEqual(pareto.GIVE, ys(0));
+  assert.deepEqual(pareto.ASK, ys(1));
+  assert.deepEqual(pareto.gain(0), { you: 2, him: 0.6 }); // worth 3 to you, 0.4 to him, swapped for 1 apple
+  assert.ok(pareto.paysBoth(0) && pareto.paysBoth(1) && pareto.paysBoth(2));
+  assert.equal(pareto.paysBoth(3), false);
+  assert.deepEqual(pareto.gain(3), { you: 0.1, him: -0.4 }); // you'd give 1.1, he wants 1.4
+  assert.equal(pareto.willing(), 3);
+  // the card: you end with 1 apple and 3 oranges, he with 3 apples and 1 orange
+  assert.deepEqual(pareto.holdings(3), { you: { apples: 1, oranges: 3 }, him: { apples: 3, oranges: 1 } });
+  assert.deepEqual(pareto.holdings(0), { you: { apples: 4, oranges: 0 }, him: { apples: 0, oranges: 4 } });
+  assert.deepEqual(pareto.totals(3), { you: 3.8, him: 1.2 });
+  assert.deepEqual(pareto.totals(4), { you: 3.9, him: 0.8 }); // forcing the fourth takes 0.4 from him
+  assert.deepEqual(pareto.totals(0), { you: 0, him: 0 });
 });
