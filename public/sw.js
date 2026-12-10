@@ -4,7 +4,7 @@ const CACHE = 'models-v12';
 const SHELL = ['/', '/style.css', '/app.js', '/progress.mjs', '/quiz.mjs', '/display.mjs', '/keys.mjs', '/list.mjs', '/daily.mjs', '/figure.mjs', '/figs.js', '/i18n.mjs', '/questions.json', '/qn.json', '/ids.json', '/review', '/icon.svg', '/timeline', '/timeline.js', '/timeline.mjs',
   // the cards' hands-on simulations (public/sims/list.mjs), so they play offline too
   '/sims.js', '/sims/kit.mjs', ...['compounding', 'survivorship-bias', 'repeated-games', 'network-effects', 'feedback-loops', 'regression-to-mean', 'base-rate', 'entropy', 'half-life',
-    'simpsons-paradox', 'winners-curse', 'lindy-effect', 'braess-paradox', 'absolute-vs-relative-risk', 'information-cascades', 'stable-matching', 'redundancy', 'median-vs-mean', 'luck-and-skill', 'tragedy-of-commons'].map((id) => `/sims/${id}.mjs`),
+    'simpsons-paradox', 'winners-curse', 'lindy-effect', 'braess-paradox', 'absolute-vs-relative-risk', 'information-cascades', 'stable-matching', 'comparative-advantage', 'redundancy', 'median-vs-mean', 'luck-and-skill', 'tragedy-of-commons'].map((id) => `/sims/${id}.mjs`),
   '/fonts/inter-latin.woff2',
   '/icons/icon-192.png', '/manifest.webmanifest'];
 const WAIT = 3000;   // after this long without the network, the kept copy is shown

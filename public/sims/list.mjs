@@ -22,6 +22,7 @@ export const SIMS = {
   'luck-and-skill': { zh: '换每局的优势和局数，看一百场里弱的一方赢几场', en: "Change the edge and the games, then count the weaker side's wins" },
   'median-vs-mean': { zh: '拖最高那一条，看平均数跟着跑、中位数不动', en: "Drag the longest bar and watch the mean follow while the median stays" },
   'redundancy': { zh: '加一台泵，再加一台；然后把它们接到同一条电线上', en: "Add a pump, then another; then put them all on one power line" },
+  'comparative-advantage': { zh: '拖你付他的价钱，再把他在别处的时薪调高', en: "Drag the price you pay him, then raise what he earns elsewhere" },
 };
 
 export const TRY = { zh: '动手试试', en: 'Try it' };

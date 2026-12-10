@@ -25,12 +25,13 @@ import * as commons from '../public/sims/tragedy-of-commons.mjs';
 import * as luck from '../public/sims/luck-and-skill.mjs';
 import * as middle from '../public/sims/median-vs-mean.mjs';
 import * as redundancy from '../public/sims/redundancy.mjs';
+import * as advantage from '../public/sims/comparative-advantage.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('twenty cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 20);
+test('twenty-one cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 21);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -602,4 +603,39 @@ test('redundancy: the thousand periods follow the sums, and a pump only ever tak
   assert.ok(redundancy.count(list, 0.1, 3).pumps <= 5);
   // the first picture: one pump, about a hundred red squares
   near(redundancy.count(list, 0.1, 1).pumps, 100, 20);
+});
+
+test('comparative advantage: the faster one gives up three times as much, so the slower one cleans', () => {
+  // you: 3 hours at 200 yuan is 600; the cleaner: 4 hours at 50 is 200
+  assert.equal(advantage.cost(advantage.YOU), 600);
+  assert.equal(advantage.cost(advantage.CLEANER), 200);
+  assert.ok(advantage.YOU.hours < advantage.CLEANER.hours);
+  assert.equal(advantage.cleans(advantage.YOU, advantage.CLEANER), 'b');
+  // illustration is the other way round: an hour is worth 4 times as much in your hands
+  assert.equal(advantage.YOU.rate / advantage.CLEANER.rate, 4);
+});
+
+test('comparative advantage: a price between the two costs leaves both better off', () => {
+  // pay 320: you save 280, he earns 120 more, and the two add up to the 400 between the costs
+  const d = advantage.deal(advantage.PRICE);
+  assert.deepEqual([d.you, d.he, d.room, d.ok], [280, 120, 400, true]);
+  // wherever the price sits in between, the two gains share the same 400
+  for (let p = 200; p <= 600; p += 20) {
+    const at = advantage.deal(p);
+    assert.ok(at.ok, `${p}`);
+    assert.equal(at.you + at.he, 400, `${p}`);
+  }
+  // 700 is more than doing it yourself costs: you pick up the rag; under 200 he does other work
+  assert.deepEqual([advantage.deal(700).ok, advantage.deal(700).quits], [false, 'you']);
+  assert.deepEqual([advantage.deal(180).ok, advantage.deal(180).quits], [false, 'he']);
+});
+
+test('comparative advantage: when he earns 150 elsewhere the room to share is gone', () => {
+  const d = advantage.deal(600, 150);
+  assert.equal(d.his, 600);
+  assert.equal(d.room, 0);
+  assert.deepEqual([d.you, d.he], [0, 0]);
+  assert.equal(advantage.cleans(advantage.YOU, { hours: 4, rate: 150 }), null);
+  // past that he gives up more than you do, and no price suits both
+  for (let p = 0; p <= advantage.MAX; p += 20) assert.equal(advantage.deal(p, 200).ok, false, `${p}`);
 });
