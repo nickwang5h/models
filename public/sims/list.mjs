@@ -36,6 +36,7 @@ export const SIMS = {
   'mechanism-design': { zh: '拖动你的报价，试试能不能比照实报赚得多', en: "Drag your bid and try to beat bidding the truth" },
   'nash-equilibrium': { zh: '点一格站进去，让一个人单独换，看他赚不赚', en: "Tap a cell, let one player switch alone, and see whether it pays" },
   'selection-bias-berkson': { zh: '换你见得到哪几格的人，看好看和好相处怎么绑到一起', en: "Change which boxes of people you get to meet and watch a link appear" },
+  'price-discrimination': { zh: '先拖一个价，看最多收多少；再分两档，放一位朋友冒充学生', en: "Drag one price and see the most it takes, then try two tiers and let a friend pose as a student" },
 };
 
 export const TRY = { zh: '动手试试', en: 'Try it' };

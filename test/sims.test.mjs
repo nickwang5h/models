@@ -39,12 +39,13 @@ import * as path from '../public/sims/path-dependence.mjs';
 import * as auction from '../public/sims/mechanism-design.mjs';
 import * as nash from '../public/sims/nash-equilibrium.mjs';
 import * as berkson from '../public/sims/selection-bias-berkson.mjs';
+import * as pricing from '../public/sims/price-discrimination.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('thirty-four cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 34);
+test('thirty-five cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 35);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -1167,4 +1168,44 @@ test('berkson: which missing box makes which link', () => {
     assert.equal(v.met, seen.length * 25);
     for (const g of [v.looks, v.plain]) assert.ok(g.share == null || (g.share >= 0 && g.share <= 1));
   }
+});
+
+test('price discrimination: one price takes 200 at best, the card’s two single prices', () => {
+  assert.deepEqual(pricing.BUYERS.map((b) => b.most), [100, 100, 30]);
+  assert.equal(pricing.worth(), 230);
+  const dear = pricing.single(100);
+  assert.deepEqual([dear.total, dear.out, dear.left], [200, 1, 30]);
+  const cheap = pricing.single(30);
+  assert.deepEqual([cheap.total, cheap.out], [90, 0]);
+  assert.deepEqual(pricing.bestSingle(), { price: 100, total: 200 });
+  for (let p = pricing.MIN; p <= pricing.MAX; p += pricing.STEP) assert.ok(pricing.single(p).total <= 200, `${p}`);
+  assert.equal(pricing.single(110).total, 0);
+});
+
+test('price discrimination: two tiers take 230, and each friend through the student door costs 70', () => {
+  const kept = pricing.tiers();
+  assert.deepEqual(kept.paid, [100, 100, 30]);
+  assert.deepEqual([kept.total, kept.out, kept.left], [230, 0, 0]);
+  assert.equal(pricing.tiers(100, 30, 1).total, 160);
+  assert.deepEqual(pricing.tiers(100, 30, 1).door, ['posing', 'full', 'low']);
+  assert.equal(pricing.tiers(100, 30, 2).total, 90);
+  assert.equal(pricing.tiers(100, 30, 0).total - pricing.tiers(100, 30, 1).total, 70);
+  assert.ok(pricing.tiers(100, 30, 1).total < pricing.bestSingle().total);          // worse than one price of 100
+  assert.equal(pricing.tiers(100, 30, 2).total, pricing.single(30).total);          // down to one price of 30
+});
+
+test('price discrimination: no pair of prices on the scale beats the card’s 100 and 30', () => {
+  for (let f = pricing.MIN; f <= pricing.MAX; f += pricing.STEP) {
+    for (let l = pricing.MIN; l <= pricing.MAX; l += pricing.STEP) {
+      for (const k of [0, 1, 2]) {
+        const r = pricing.tiers(f, l, k);
+        assert.ok(r.total <= 230, `${f} ${l} ${k}`);
+        if (r.total === 230) assert.deepEqual([f, l, k], [100, 30, 0]);
+        assert.equal(r.total + r.left, 230);
+      }
+    }
+  }
+  assert.equal(pricing.tiers(100, 40, 0).total, 200);   // a student price above 30 loses the student
+  assert.equal(pricing.tiers(110, 30, 0).total, 30);    // a full price above 100 loses both friends
+  assert.equal(pricing.tiers(20, 30, 0).total, 60);     // whoever may use both doors takes the cheaper
 });
