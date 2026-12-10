@@ -190,7 +190,7 @@
   "params": [
    {
     "id": "d",
-    "label": "Doubling time",
+    "label": "Doubles in",
     "min": 12,
     "max": 48,
     "step": 6,
