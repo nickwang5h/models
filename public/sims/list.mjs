@@ -25,6 +25,7 @@ export const SIMS = {
   'comparative-advantage': { zh: '拖你付他的价钱，再把他在别处的时薪调高', en: "Drag the price you pay him, then raise what he earns elsewhere" },
   'bottlenecks': { zh: '把哪一道调快都行，看产量动不动、活堆在谁手边', en: "Speed up any step and see whether output moves and where the work piles up" },
   'replication-publication-bias': { zh: '先只看期刊上发表的，再打开抽屉', en: "Read only what got published, then open the drawer" },
+  'central-limit-theorem': { zh: '先掷一颗，再加到两颗、十颗，看格子堆成什么形状', en: "Throw one die, then add up two, then ten, and watch the shape of the pile" },
 };
 
 export const TRY = { zh: '动手试试', en: 'Try it' };

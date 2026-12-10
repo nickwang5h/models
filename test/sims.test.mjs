@@ -28,12 +28,13 @@ import * as redundancy from '../public/sims/redundancy.mjs';
 import * as advantage from '../public/sims/comparative-advantage.mjs';
 import * as bottlenecks from '../public/sims/bottlenecks.mjs';
 import * as replication from '../public/sims/replication-publication-bias.mjs';
+import * as clt from '../public/sims/central-limit-theorem.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('twenty-three cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 23);
+test('twenty-four cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 24);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -702,4 +703,63 @@ test('publication bias: the card\'s 1,000 ideas give 50 true positives and 45 fa
   const p = replication.positives();
   assert.ok(Math.abs(p.real - 50) < 1e-9 && Math.abs(p.fake - 45) < 1e-9 && Math.abs(p.all - 95) < 1e-9);
   assert.ok(Math.abs(p.fakeShare - 45 / 95) < 1e-12 && p.fakeShare > 0.47 && p.fakeShare < 0.5);   // nearly half
+});
+
+test('central limit theorem: one die is flat, two peak at 7, ten pile up at 35', async () => {
+  // one die: every face one way, one time in six
+  assert.deepEqual(clt.ways(1).slice(1), [1, 1, 1, 1, 1, 1]);
+  near(clt.chances(1)[4], 1 / 6, 1e-12);
+  // two dice: one way to make 2, six ways to make 7, and 7 is the most common
+  const two = clt.ways(2);
+  assert.equal(two[2], 1);
+  assert.equal(two[7], 6);
+  assert.equal(two.indexOf(Math.max(...two)), 7);
+  // ten dice: one way each to make 10 or 60; 35 is the most common
+  const ten = clt.ways(10);
+  assert.equal(ten[10], 1);
+  assert.equal(ten[60], 1);
+  assert.equal(ten.indexOf(Math.max(...ten)), 35);
+  for (const n of [1, 2, 5, 10]) {
+    assert.equal(clt.ways(n).reduce((t, v) => t + v, 0), 6 ** n, `${n} dice`);
+    near(clt.chances(n).reduce((t, v) => t + v, 0), 1, 1e-9);
+    assert.equal(clt.centre(n), 3.5 * n);
+  }
+  // the card's own chart draws the same shapes (each total's chance, the commonest as 100)
+  const { figure } = JSON.parse(await readFile('content/central-limit-theorem.json', 'utf8'));
+  for (const [k, n] of [[0, 1], [1, 2], [2, 10]]) {
+    const w = clt.ways(n); const top = Math.max(...w);
+    for (const [avg, v] of figure.series[k].points) near((100 * w[Math.round(avg * n)]) / top, v, 0.06, `${n} dice at ${avg}`);
+  }
+});
+
+test('central limit theorem: the total gets wider with the square root of the count', () => {
+  // the card: the total of 100 independent things is 10 times as wide as one, not 100; four times as many doubles it
+  near(clt.spread(100) / clt.spread(1), 10, 1e-9);
+  near(clt.spread(4) / clt.spread(1), 2, 1e-9);
+  // the exact spread of the totals agrees with the ways of making them
+  for (const n of [1, 2, 5, 10]) {
+    const p = clt.chances(n);
+    const variance = p.reduce((t, v, total) => t + v * (total - clt.centre(n)) ** 2, 0);
+    near(Math.sqrt(variance), clt.spread(n), 1e-9, `${n} dice`);
+  }
+  // thrown dice come out the same way: every face from 1 to 6, the totals centred on 3.5 a die and √n as wide
+  const rand = rng(3);
+  const faces = clt.roll(6000, rand);
+  assert.ok(faces.every((f) => Number.isInteger(f) && f >= 1 && f <= 6));
+  for (let f = 1; f <= 6; f++) near(faces.filter((v) => v === f).length / 6000, 1 / 6, 0.02, `face ${f}`);
+  for (const n of [1, 2, 10]) {
+    const m = clt.measure(clt.throws(n, 20000, rng(n)));
+    near(m.mean, 3.5 * n, 0.08, `${n} dice`);
+    near(m.sd / clt.SD_ONE, Math.sqrt(n), 0.05, `${n} dice`);
+  }
+  assert.deepEqual(clt.measure([]), { mean: null, sd: null });
+  assert.deepEqual(clt.measure([7, 7]), { mean: 7, sd: 0 });
+  // the piles every reader sees first: a hundred throws each, two dice already commonest at 7, each about √n wide
+  for (const n of [1, 2, 5, 10]) {
+    const first = clt.throws(n, 100, rng(clt.SEED + n));
+    near(clt.measure(first).sd / clt.SD_ONE, Math.sqrt(n), 0.06 * Math.sqrt(n), `${n} dice`);
+    if (n === 2) assert.equal(first.filter((v) => v === 7).length, Math.max(...[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map((s) => first.filter((v) => v === s).length)));
+  }
+  // the same seed throws the same dice
+  assert.deepEqual(clt.throws(2, 100, rng(13)), clt.throws(2, 100, rng(13)));
 });
