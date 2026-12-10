@@ -890,6 +890,13 @@ h3{scroll-margin-top:24px}
 @media (min-width:721px){
   html:not([lang="en"]) :is(.scene,.plain,.why .main,.ex3,.later .d) p:not(.src,.who,.f),html:not([lang="en"]) :is(.uses dd,.ask li span,.with .ws,.later .now){text-align:justify}
 }
+/* 人名里的间隔号（查尔斯·基廷）: Inter comes first in --font and its U+00B7 is a narrow Latin dot, 0.29em wide, which
+   reads as a missing space between Chinese characters. In Chinese prose the dot comes from the system's Chinese font
+   instead, half an em wide in PingFang and YaHei (local() wants a face's full or PostScript name, not its family);
+   this face holds that one character and is put first only on the reading text, so the 「 · 」 with spaces
+   around it in the bar, the outline and figure labels stays Inter's. */
+@font-face{font-family:"CJK Dot";src:local("PingFangSC-Regular"),local("PingFang SC Regular"),local("Microsoft YaHei"),local("Noto Sans CJK SC Regular"),local("NotoSansCJKsc-Regular"),local("Source Han Sans SC Regular"),local("Noto Sans SC Regular"),local("NotoSansSC-Regular");unicode-range:U+00B7}
+html:not([lang="en"]) :is(.page .body,.day .dpart,.qs,.lead .today .ex){font-family:"CJK Dot",var(--font)}
 .scene,.plain,.why,.later,.tools,.head .one,.day .dpart,.today .ex,.today .one,.qs{text-spacing-trim:trim-start;text-autospace:normal}
 @media (max-width:1227px){
   .ua{grid-template-columns:1fr}
