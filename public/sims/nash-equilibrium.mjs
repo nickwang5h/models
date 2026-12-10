@@ -88,6 +88,12 @@ const W = {
 
 const X = [70, 226]; const Y = [40, 144]; const CW = 128; const CH = 70;
 
+// Where an arrow key takes the keyboard's place in the table: one cell over, stopping at the edges; null for other keys.
+export function step(r, c, key) {
+  const by = { ArrowUp: [-1, 0], ArrowDown: [1, 0], ArrowLeft: [0, -1], ArrowRight: [0, 1] }[key];
+  return by ? [Math.min(1, Math.max(0, r + by[0])), Math.min(1, Math.max(0, c + by[1]))] : null;
+}
+
 export function mount(root, lang) {
   const w = W[lang];
   let id = 'shuttle';
@@ -104,13 +110,32 @@ export function mount(root, lang) {
     const out = s('text', { x: X[j] + CW / 2, y: Y[i] + 45, class: 'mid' });
     const mark = s('text', { x: X[j] + CW / 2, y: Y[i] + 61, class: 'mid t-acc', text: w.stays });
     const ring = s('rect', { x: X[j] + 1, y: Y[i] + 1, width: CW - 2, height: CH - 2, rx: 5, class: 'ln k-ink' });
-    g.append(box, num, out, mark, ring);
+    const focus = s('rect', { x: X[j] + 4, y: Y[i] + 4, width: CW - 8, height: CH - 8, rx: 3, class: 'ln k-acc thin dash' });
+    focus.style.display = 'none';
+    g.append(box, num, out, mark, ring, focus);
+    // a cell is a button: Tab reaches the table, the arrow keys walk it, Enter or Space stands the players there
+    g.setAttribute('role', 'button');
+    g.setAttribute('tabindex', i === 0 && j === 0 ? '0' : '-1');
     g.addEventListener('click', () => { r = i; c = j; draw(); });
+    g.addEventListener('focus', () => { focus.style.display = ''; });
+    g.addEventListener('blur', () => { focus.style.display = 'none'; });
+    g.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); r = i; c = j; draw(); return; }
+      const to = step(i, j, e.key);
+      if (!to) return;
+      e.preventDefault();
+      e.stopPropagation();   // the page turns cards on the arrow keys; the table keeps them for itself
+      for (const row of cells) for (const k of row) k.g.setAttribute('tabindex', '-1');
+      const next = cells[to[0]][to[1]].g;
+      next.setAttribute('tabindex', '0');
+      next.focus();
+    });
     return { g, box, num, out, mark, ring };
   }));
   // one arrow in each of the four gaps: across (the column player switching) for each row, down (the row player) for each column
   const arrow = () => { const g = s('g'); const line = s('line', { class: 'ln k-acc' }); const tip = s('polygon', { class: 'f-acc' }); g.append(line, tip); return { g, line, tip }; };
   const across = [0, 1].map(arrow); const down = [0, 1].map(arrow);
+  svg.setAttribute('role', 'group');   // a picture's parts are hidden from assistive technology; a group's are not
   svg.append(head, ...colHead, ...rowHead, ...cells.flat().map((k) => k.g), ...across.map((a) => a.g), ...down.map((a) => a.g), legend);
 
   const say = live();
@@ -145,6 +170,8 @@ export function mount(root, lang) {
       k.out.textContent = w.out[id]?.[i][j] ?? '';
       k.mark.style.display = rest ? '' : 'none';
       k.ring.style.display = i === r && j === c ? '' : 'none';
+      k.g.setAttribute('aria-pressed', String(i === r && j === c));
+      k.g.setAttribute('aria-label', `${w.cell(a, mv[i], b, mv[j])} ${w.pair(pay[i][j][0], pay[i][j][1])}`);
     }
     for (const i of [0, 1]) point(across[i], X[0] + CW + 5, Y[i] + CH / 2, X[1] - 5, Y[i] + CH / 2, Math.sign(gain(pay, i, 0, 1)));
     for (const j of [0, 1]) point(down[j], X[j] + CW / 2, Y[0] + CH + 5, X[j] + CW / 2, Y[1] - 5, Math.sign(gain(pay, 0, j, 0)));

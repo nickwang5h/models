@@ -1104,3 +1104,29 @@ test('nash equilibrium: the card’s three tables and where play stays', () => {
   assert.deepEqual(other(0, 1, 0), [1, 1]);
   assert.deepEqual(other(0, 1, 1), [0, 0]);
 });
+
+test('nash: the arrow keys walk the four cells and stop at the edges', () => {
+  assert.deepEqual(nash.step(0, 0, 'ArrowRight'), [0, 1]);
+  assert.deepEqual(nash.step(0, 1, 'ArrowDown'), [1, 1]);
+  assert.deepEqual(nash.step(1, 1, 'ArrowLeft'), [1, 0]);
+  assert.deepEqual(nash.step(1, 0, 'ArrowUp'), [0, 0]);
+  assert.deepEqual(nash.step(0, 0, 'ArrowLeft'), [0, 0]);
+  assert.deepEqual(nash.step(1, 1, 'ArrowDown'), [1, 1]);
+  assert.equal(nash.step(0, 0, 'Enter'), null);
+});
+
+test('a handle keeps the arrow keys to itself, so the page does not also turn the card', async () => {
+  const { knob } = await import('../public/sims/kit.mjs');
+  const fake = () => { const on = {}; return { on, setAttribute() {}, addEventListener: (type, fn) => { on[type] = fn; } }; };
+  const press = (el, key) => { const seen = { stopped: 0, prevented: 0 }; el.on.keydown({ key, preventDefault: () => { seen.prevented += 1; }, stopPropagation: () => { seen.stopped += 1; } }); return seen; };
+  let value = 50;
+  const el = knob(fake(), 'x', { min: 0, max: 100, step: 5, get: () => value, set: (v) => { value = v; } });
+  for (const key of ['ArrowLeft', 'ArrowRight', 'ArrowUp', 'ArrowDown', 'Home', 'End', 'PageUp', 'PageDown']) {
+    assert.deepEqual(press(el, key), { stopped: 1, prevented: 1 }, key);
+  }
+  value = 50;
+  press(el, 'ArrowRight');
+  assert.equal(value, 55);
+  // keys the handle has no use for go on to the page untouched
+  for (const key of ['r', 'Tab', 'Enter', 'Escape']) assert.deepEqual(press(el, key), { stopped: 0, prevented: 0 }, key);
+});
