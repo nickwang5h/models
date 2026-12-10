@@ -179,5 +179,73 @@
     ]
    }
   ]
+ },
+ "figure": {
+  "kind": "flow",
+  "layout": "right",
+  "title": "Of the 95 positives, nearly half are false",
+  "caption": "Only 100 of the 1,000 ideas are true, and small samples detect half of them. The 900 false ones clear the bar 5% of the time, which adds almost as many positives.",
+  "nodes": [
+   {
+    "id": "a",
+    "label": "1,000 ideas",
+    "sub": "tested"
+   },
+   {
+    "id": "t",
+    "label": "100 true"
+   },
+   {
+    "id": "f",
+    "label": "900 false"
+   },
+   {
+    "id": "tp",
+    "label": "50 positives",
+    "sub": "real effects",
+    "tone": "accent"
+   },
+   {
+    "id": "fp",
+    "label": "45 positives",
+    "sub": "no real effect",
+    "tone": "warn"
+   },
+   {
+    "id": "o",
+    "label": "95 positives",
+    "sub": "published"
+   }
+  ],
+  "edges": [
+   {
+    "from": "a",
+    "to": "t"
+   },
+   {
+    "from": "a",
+    "to": "f"
+   },
+   {
+    "from": "t",
+    "to": "tp",
+    "label": "half detected"
+   },
+   {
+    "from": "f",
+    "to": "fp",
+    "label": "5% false alarms",
+    "tone": "warn"
+   },
+   {
+    "from": "tp",
+    "to": "o"
+   },
+   {
+    "from": "fp",
+    "to": "o",
+    "tone": "warn"
+   }
+  ]
  }
 }
