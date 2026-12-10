@@ -23,12 +23,13 @@ import * as cascades from '../public/sims/information-cascades.mjs';
 import * as matching from '../public/sims/stable-matching.mjs';
 import * as commons from '../public/sims/tragedy-of-commons.mjs';
 import * as luck from '../public/sims/luck-and-skill.mjs';
+import * as middle from '../public/sims/median-vs-mean.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('eighteen cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 18);
+test('nineteen cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 19);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -531,4 +532,31 @@ test('luck and skill: matches stop when one side has more than half, and their s
   }
   // the same seed plays the same matches
   assert.deepEqual(luck.matches(rng(luck.SEED), 0.55, 7), luck.matches(rng(luck.SEED), 0.55, 7));
+});
+
+test('median vs mean: the top earner moves the mean and never the median', () => {
+  // 5000, 6000, 7000, 8000, 24000: the sum is 50,000, the mean 10,000, the median 7,000; four of five are under the mean
+  assert.equal(middle.PAY.reduce((t, v) => t + v, 0), 50000);
+  assert.equal(middle.mean(middle.PAY), 10000);
+  assert.equal(middle.median(middle.PAY), 7000);
+  assert.equal(middle.below(middle.PAY), 4);
+  assert.equal(middle.PAY.filter((v) => v > 10000).length, 1);
+  // a 50,000 raise for the one on 24,000: the mean goes up 10,000, the median stays
+  const raised = middle.team(middle.PAY[4] + middle.RAISE);
+  assert.equal(middle.mean(raised), 20000);
+  assert.equal(middle.median(raised), 7000);
+  assert.equal(middle.TOP_MAX, 74000);
+  // wherever the handle goes, the third person is still in the middle
+  for (let top = middle.TOP_MIN; top <= middle.TOP_MAX; top += 1000) {
+    assert.equal(middle.median(middle.team(top)), 7000, `${top}`);
+    assert.equal(middle.mean(middle.team(top)), (26000 + top) / 5, `${top}`);
+  }
+  assert.equal(middle.below(middle.team(8000)), 2);   // mean 6,800: only 5,000 and 6,000 are under it
+  // the third person going from 7,000 to 9,000 moves to fourth: the median is 8,000, the mean up only 400
+  const third = [5000, 6000, 9000, 8000, 24000];
+  assert.equal(middle.median(third), 8000);
+  assert.equal(middle.mean(third) - middle.mean(middle.PAY), 400);
+  // the median times five does not give the total back
+  assert.equal(middle.median(middle.PAY) * 5, 35000);
+  assert.equal(middle.median([1, 2, 3, 4]), 2.5);
 });

@@ -20,6 +20,7 @@ export const SIMS = {
   'stable-matching': { zh: '一轮一轮走，看谁被留下、谁被退回；再换医院先开口', en: 'Step through the rounds, then let the hospitals move first' },
   'tragedy-of-commons': { zh: '给自己添一头牛，再让别家也照样算', en: "Add a cow for yourself, then let the others do the same sum" },
   'luck-and-skill': { zh: '换每局的优势和局数，看一百场里弱的一方赢几场', en: "Change the edge and the games, then count the weaker side's wins" },
+  'median-vs-mean': { zh: '拖最高那一条，看平均数跟着跑、中位数不动', en: "Drag the longest bar and watch the mean follow while the median stays" },
 };
 
 export const TRY = { zh: '动手试试', en: 'Try it' };
