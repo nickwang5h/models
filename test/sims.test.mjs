@@ -40,12 +40,13 @@ import * as auction from '../public/sims/mechanism-design.mjs';
 import * as nash from '../public/sims/nash-equilibrium.mjs';
 import * as berkson from '../public/sims/selection-bias-berkson.mjs';
 import * as pricing from '../public/sims/price-discrimination.mjs';
+import * as supply from '../public/sims/supply-demand.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('thirty-five cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 35);
+test('thirty-six cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 36);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -1208,4 +1209,47 @@ test('price discrimination: no pair of prices on the scale beats the card’s 10
   assert.equal(pricing.tiers(100, 40, 0).total, 200);   // a student price above 30 loses the student
   assert.equal(pricing.tiers(110, 30, 0).total, 30);    // a full price above 100 loses both friends
   assert.equal(pricing.tiers(20, 30, 0).total, 60);     // whoever may use both doors takes the cheaper
+});
+
+test('supply and demand: the stall’s schedules are the card’s table', () => {
+  // 8 yuan: 140 wanted, 100 made, 40 short; 10: 120 and 120; 12: 100 wanted, 140 made, 40 left
+  assert.deepEqual(supply.night(8), { want: 140, make: 100, sold: 100, short: 40, left: 0 });
+  assert.deepEqual(supply.night(10), { want: 120, make: 120, sold: 120, short: 0, left: 0 });
+  assert.deepEqual(supply.night(12), { want: 100, make: 140, sold: 100, short: 0, left: 40 });
+  assert.equal(supply.START, 8);
+  // the same lines as the card's own figure: 220 − 10x + a and 10x − 10c + 20
+  for (let p = supply.LO; p <= supply.HI; p++) {
+    assert.equal(supply.want(p, 40), 220 - 10 * p + 40);
+    assert.equal(supply.make(p, 4), 10 * p - 40 + 20);
+  }
+});
+
+test('supply and demand: a queue pushes the sign up, leftovers pull it down, and it rests where the card says', () => {
+  assert.equal(supply.next(8), 9);
+  assert.equal(supply.next(12), 11);
+  assert.equal(supply.next(10), 10);
+  assert.deepEqual(supply.walk(8), [8, 9, 10]);
+  assert.deepEqual(supply.walk(14), [14, 13, 12, 11, 10]);
+  for (let p = supply.LO; p <= supply.HI; p++) {
+    assert.equal(supply.walk(p).pop(), 10, `as usual from ${p}`);
+    assert.equal(supply.walk(p, supply.CASES.school).pop(), 12, `school from ${p}`);
+    assert.equal(supply.walk(p, supply.CASES.sheets).pop(), 12, `sheets from ${p}`);
+  }
+});
+
+test('supply and demand: both shocks end at 12 yuan, one selling 140 and the other 100', () => {
+  // 40 more customers: at 12 yuan 140 wanted, exactly what the stall will make
+  assert.deepEqual(supply.night(12, supply.CASES.school), { want: 140, make: 140, sold: 140, short: 0, left: 0 });
+  // each serving costs 4 yuan more: it takes 12 yuan to make the original 100, and customers buy exactly 100
+  assert.deepEqual(supply.night(12, supply.CASES.sheets), { want: 100, make: 100, sold: 100, short: 0, left: 0 });
+  // at the old 10 yuan both leave people without
+  assert.equal(supply.night(10, supply.CASES.school).short, 40);
+  assert.equal(supply.night(10, supply.CASES.sheets).short, 40);
+  // nothing is ever both short and left over, and what sells is the smaller side
+  for (const c of Object.values(supply.CASES)) for (let p = supply.LO; p <= supply.HI; p++) {
+    const n = supply.night(p, c);
+    assert.ok(n.short === 0 || n.left === 0);
+    assert.equal(n.sold + n.short, n.want);
+    assert.equal(n.sold + n.left, n.make);
+  }
 });
