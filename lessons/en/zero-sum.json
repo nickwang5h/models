@@ -44,12 +44,11 @@
   {
    "kind": "matrix",
    "title": "The price changes. Does the total?",
-   "text": "A seller spends 60 yuan making a table, and a buyer will pay at most 100 yuan for it. At a price of 80 yuan, the seller gets 20 more than his cost and the buyer pays 20 less than his limit. In each cell, the first number is what the seller gains and the second is what the buyer gains.",
+   "text": "A seller spends 60 yuan making a table, and a buyer will pay at most 100 yuan for it. At a price of 80 yuan, the seller gets 20 more than his cost and the buyer pays 20 less than his limit. In each cell, the first number is what the seller gains and the second is what the buyer gains, in yuan.",
    "ask": "Add up the two numbers in each cell and see whether the total changes.",
    "players": ["Seller", "Buyer"],
    "rows": ["Asks 80 yuan", "Asks 90 yuan"],
    "cols": ["Buys", "Doesn't buy"],
-   "unit": "yuan",
    "cells": [[[20, 20], [0, 0]], [[30, 10], [0, 0]]],
    "items": [
     {

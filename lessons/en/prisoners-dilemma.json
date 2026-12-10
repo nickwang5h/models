@@ -29,12 +29,11 @@
   {
    "kind": "matrix",
    "title": "Your best move for each colleague choice",
-   "text": "A new example. You and a colleague are writing a report together. Each of you can either do your part properly or slack off and hand in the minimum. In each cell, the first number is what you get and the second is what your colleague gets.",
+   "text": "A new example. You and a colleague are writing a report together. Each of you can either do your part properly or slack off and hand in the minimum. In each cell, the first number is the points you get and the second is the points your colleague gets.",
    "ask": "First look at the column where your colleague tries, then the one where your colleague slacks.",
    "players": ["You", "Colleague"],
    "rows": ["Try", "Slack"],
    "cols": ["Try", "Slack"],
-   "unit": "points",
    "cells": [[[3, 3], [0, 5]], [[5, 0], [1, 1]]],
    "items": [
     {
@@ -64,7 +63,6 @@
    "players": ["You", "Colleague"],
    "rows": ["Try", "Slack"],
    "cols": ["Try", "Slack"],
-   "unit": "points",
    "cells": [[[3, 3], [0, 5]], [[5, 0], [1, 1]]],
    "items": [
     {
