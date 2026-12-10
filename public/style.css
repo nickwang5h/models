@@ -893,11 +893,14 @@ h3{scroll-margin-top:24px}
 }
 /* 人名里的间隔号（查尔斯·基廷）: Inter comes first in --font and its U+00B7 is a narrow Latin dot, 0.29em wide, which
    reads as a missing space between Chinese characters. In Chinese prose the dot comes from the system's Chinese font
-   instead, half an em wide in PingFang and YaHei (local() wants a face's full or PostScript name, not its family);
+   instead: half an em wide in PingFang (local() wants a face's full or PostScript name, not its family), a full em in
+   Noto Sans SC everywhere else. Not YaHei: measured in Chrome on Windows its U+00B7 is 0.25em, narrower than Inter's,
+   and so are DengXian's and Segoe UI's. The Noto slice named here is the one the reading text already loads;
    this face holds that one character and is put first only on the reading text, so the 「 · 」 with spaces
    around it in the bar, the outline and figure labels stays Inter's. */
-@font-face{font-family:"CJK Dot";src:local("PingFangSC-Regular"),local("PingFang SC Regular"),local("Microsoft YaHei"),local("Noto Sans CJK SC Regular"),local("NotoSansCJKsc-Regular"),local("Source Han Sans SC Regular"),local("Noto Sans SC Regular"),local("NotoSansSC-Regular");unicode-range:U+00B7}
+@font-face{font-family:"CJK Dot";font-weight:100 900;src:local("PingFangSC-Regular"),local("PingFang SC Regular"),url(/fonts/noto-sc/noto-sans-sc-119-wght-normal.woff2) format("woff2-variations");unicode-range:U+00B7}
 html:not([lang="en"]) :is(.page .body,.day .dpart,.qs,.lead .today .ex){font-family:"CJK Dot",var(--font)}
+html:not([lang="en"]) :is(.day .dpart h2,.page .pn){font-family:var(--font)} /* 「举一反三 · 医疗」「经济学 · 下一张」: a separator with spaces, Inter's */
 .scene,.plain,.why,.later,.tools,.head .one,.day .dpart,.today .ex,.today .one,.qs{text-spacing-trim:trim-start;text-autospace:normal}
 @media (max-width:1227px){
   .ua{grid-template-columns:1fr}
