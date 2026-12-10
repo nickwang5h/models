@@ -369,7 +369,15 @@ test('absolute vs relative risk: the same relative change is one person in a tho
       assert.ok(q.moved >= 0 && Math.abs(q.moved - Math.abs(risk.change(base, rel).diff)) <= 1, `${base} ${rel}`);
     }
   }
-  assert.equal(risk.num(66.08), '66.08');
+  // the readout counts whole people, like the squares: about 66, ten more; and says so when a change rounds to nothing
+  assert.deepEqual(risk.shown(56, 0.18), { after: 66, diff: 10, approx: true });
+  assert.deepEqual(risk.shown(2, -0.5), { after: 1, diff: -1, approx: false });
+  assert.deepEqual(risk.shown(2, -0.25), { after: 2, diff: 0, approx: true });
+  for (let base = 1; base <= 200; base++) for (const rel of risk.CHANGES) {
+    const v = risk.shown(base, rel); const q = risk.squares(base, rel);
+    assert.equal(Math.abs(v.diff), q.moved, `${base} ${rel}`);
+    assert.equal(Math.min(base, v.after), q.both, `${base} ${rel}`);
+  }
   assert.equal(risk.num(1), '1');
   assert.equal(risk.num(0.75), '0.75');
 });

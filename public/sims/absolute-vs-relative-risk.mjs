@@ -21,21 +21,28 @@ export function squares(base, rel, n = PEOPLE) {
   const both = Math.min(a, b);
   return { both, moved: Math.max(a, b) - both, rest: n - Math.max(a, b) };
 }
-// At most two decimals, and none when it is a whole number: 1, 0.75, 66.08.
+// What the readout says, in whole people like the squares: 56 up 18% is "about 66", ten more. `approx` when the
+// exact number isn't whole; a difference that rounds to nothing (2 down a quarter) is "less than 1".
+export function shown(base, rel) {
+  const exact = base * (1 + rel);
+  const after = Math.round(exact);
+  return { after, diff: after - Math.round(base), approx: Math.abs(exact - after) > 1e-9 };
+}
+// At most two decimals, and none when it is a whole number: 1, 0.75.
 export const num = (v) => String(Number(v.toFixed(2)));
 
 const sign = (r) => `${r < 0 ? '−' : '+'}${Math.round(Math.abs(r) * 100)}%`;
 const W = {
   zh: { base: '一千人里原来几个得病', unit: (n) => `${n} 个`, rel: '风险变化', label: '一千个人，一格一人',
-    both: '照样得病', was: '原来就得病的', spared: '因此躲过', added: '多出来的', line: '一千人里', to: (a, b) => `${a} 个 → ${b} 个`,
-    relWord: '相对', abs: '绝对', absVal: (d) => `${d < 0 ? '少' : '多'} ${num(Math.abs(d))} 个`, pts: (p) => `${p} 个百分点`,
+    both: '照样得病', was: '原来就得病的', spared: '因此躲过', added: '多出来的', line: '一千人里', to: (a, b, ap) => `${a} 个 → ${ap ? '约 ' : ''}${b} 个`, about: '约 ',
+    relWord: '相对', abs: '绝对', absVal: (d, down, ap) => (d === 0 ? `${down ? '少' : '多'}不到 1 个` : `${down ? '少' : '多'}${ap ? '约' : ''} ${Math.abs(d)} 个`), pts: (p) => `${p} 个百分点`,
     nnt: '多少人里才少 1 个', nntVal: (v) => `${v} 人`,
-    say: (a, b, r, d, p) => `一千人里从 ${a} 个变成 ${b} 个，相对${r}，绝对${d < 0 ? '少' : '多'} ${num(Math.abs(d))} 个，${p} 个百分点` },
+    say: (a, b, r, d, p) => `一千人里从 ${a} 个变成 ${b} 个，相对${r}，绝对${d}，${p} 个百分点` },
   en: { base: 'Ill to begin with, per 1,000', unit: (n) => `${n}`, rel: 'Change in risk', label: 'A thousand people, one square each',
-    both: 'Ill either way', was: 'Ill before', spared: 'Spared', added: 'Added', line: 'Per 1,000', to: (a, b) => `${a} → ${b}`,
-    relWord: 'Relative', abs: 'Absolute', absVal: (d) => `${num(Math.abs(d))} ${d < 0 ? 'fewer' : 'more'}`, pts: (p) => `${p} points`,
+    both: 'Ill either way', was: 'Ill before', spared: 'Spared', added: 'Added', line: 'Per 1,000', to: (a, b, ap) => `${a} → ${ap ? 'about ' : ''}${b}`, about: 'about ',
+    relWord: 'Relative', abs: 'Absolute', absVal: (d, down, ap) => (d === 0 ? `less than 1 ${down ? 'fewer' : 'more'}` : `${ap ? 'about ' : ''}${Math.abs(d)} ${down ? 'fewer' : 'more'}`), pts: (p) => `${p} points`,
     nnt: 'People per one spared', nntVal: (v) => `${v}`,
-    say: (a, b, r, d, p) => `From ${a} to ${b} in 1,000: ${r} in relative terms, ${num(Math.abs(d))} ${d < 0 ? 'fewer' : 'more'} people, ${p} percentage points` },
+    say: (a, b, r, d, p) => `From ${a} to ${b} in 1,000: ${r} in relative terms, ${d}, ${p} percentage points` },
 };
 
 export function mount(root, lang) {
@@ -62,15 +69,19 @@ export function mount(root, lang) {
     const down = rel < 0;
     // from the top left: those ill either way, then those the change moved, then everyone else
     cells.forEach((r, k) => r.setAttribute('class', k < q.both ? 'f-ink' : k < q.both + q.moved ? (down ? 'f-acc' : 'f-warn') : 'f-rule'));
-    const points = String(Number(Math.abs(c.points).toFixed(3)));
+    const v = shown(base, rel);
+    // whole people when the difference is at least one; the exact fraction of a point when it rounds to nothing
+    const points = (v.approx && v.diff !== 0 ? w.about : '') + num(Math.abs(v.diff !== 0 ? v.diff / 10 : c.points));
+    const abs = w.absVal(v.diff, down, v.approx);
+    const nnt = c.nnt == null ? null : (Number.isInteger(c.nnt) ? '' : w.about) + Math.round(c.nnt).toLocaleString('en-US');
     put(read,
-      h('span', {}, w.line, h('b', { text: w.to(num(c.before), num(c.after)) })),
+      h('span', {}, w.line, h('b', { text: w.to(base, v.after, v.approx) })),
       h('span', {}, w.relWord, h('b', { text: sign(rel) })),
-      key(down ? 'f-acc' : 'f-warn', w.abs, `${w.absVal(c.diff)} · ${w.pts(points)}`, down ? 'acc' : 'warn'),
-      c.nnt == null ? null : h('span', {}, w.nnt, h('b', { text: w.nntVal(Math.round(c.nnt).toLocaleString('en-US')) })),
-      key('f-ink', down ? w.both : w.was, num(Math.min(c.before, c.after))),
+      key(down ? 'f-acc' : 'f-warn', w.abs, `${abs} · ${w.pts(points)}`, down ? 'acc' : 'warn'),
+      nnt == null ? null : h('span', {}, w.nnt, h('b', { text: w.nntVal(nnt) })),
+      key('f-ink', down ? w.both : w.was, String(q.both)),
     );
-    say.say(w.say(num(c.before), num(c.after), sign(rel), c.diff, points));
+    say.say(w.say(base, (v.approx ? w.about : '') + v.after, sign(rel), abs, points));
   }
   draw();
 }
