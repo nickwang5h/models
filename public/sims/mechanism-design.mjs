@@ -27,12 +27,12 @@ export function best(rival, rule) {
 const W = {
   zh: { label: '一条价格线：你的估值、别人的最高报价和你的报价', rule: '怎么付钱', second: '付第二高价', first: '付自己的报价', rival: '别人最高报', bid: '你的报价',
     value: `你最多愿付 ${VALUE} 元`, other: (v) => `别人最高报 ${v}`, you: (v) => `你报 ${v}`, yuan: (v) => `${v} 元`,
-    won: (p) => `赢，付 ${p}`, lost: '没买到', tie: '报得一样高，这里算没买到（演示假设）',
+    won: (p) => `赢，付 ${p}`, lost: '没买到', tie: '报得一样高，这里算没买到（演示假设）', scale: '演示设定：价格线从 50 到 140，每步 5 元，卡上没有这个刻度',
     earn: (g) => (g > 0 ? `赚 ${g}` : g < 0 ? `亏 ${-g}` : '不赚不亏'), missed: (g) => `白丢 ${g}`, bar: (p, t) => `付 ${p}，${t}`,
     now: (v) => `你报 ${v}`, truth: `照实报 ${VALUE}`, cmp: (d) => (d > 0 ? `比照实报多 ${d}` : d < 0 ? `比照实报少 ${-d}` : '和照实报一样'), versus: '这个报价' },
   en: { label: 'A price line: your valuation, the highest other bid and your bid', rule: 'How the winner pays', second: 'Pay second-highest bid', first: 'Pay your own bid', rival: 'Highest other bid', bid: 'Your bid',
     value: `The most you'd pay: ${VALUE} yuan`, other: (v) => `Top other bid ${v}`, you: (v) => `You bid ${v}`, yuan: (v) => `${v} yuan`,
-    won: (p) => `Win, pay ${p}`, lost: 'Lose', tie: 'An equal bid counts as losing here (an assumption of this demo)',
+    won: (p) => `Win, pay ${p}`, lost: 'Lose', tie: 'An equal bid counts as losing here (an assumption of this demo)', scale: 'Settings of this demo, not from the card: the price line runs from 50 to 140 in steps of 5',
     earn: (g) => (g > 0 ? `Gain ${g}` : g < 0 ? `Lose ${-g}` : 'Break even'), missed: (g) => `Miss out on ${g}`, bar: (p, t) => `Pay ${p}: ${t.toLowerCase()}`,
     now: (v) => `You bid ${v}`, truth: `Bid the truth, ${VALUE}`, cmp: (d) => (d > 0 ? `${d} better than the truth` : d < 0 ? `${-d} worse than the truth` : 'Same as the truth'), versus: 'This bid' },
 };
@@ -91,7 +91,8 @@ export function mount(root, lang) {
       h('span', { class: o.gain < 0 ? 'warn' : o.gain > 0 ? 'acc' : null }, w.now(bid), h('b', { text: o.win ? `${w.won(o.pay)} · ${w.earn(o.gain)}` : `${w.lost} · ${w.earn(0)}` })),
       h('span', {}, w.truth, h('b', { text: t.win ? `${w.won(t.pay)} · ${w.earn(t.gain)}` : `${w.lost} · ${w.earn(0)}` })),
       h('span', { class: d < 0 ? 'warn' : d > 0 ? 'acc' : null }, w.versus, h('b', { text: w.cmp(d) })),
-      o.tie ? h('span', { text: w.tie }) : null);
+      o.tie ? h('span', { text: w.tie }) : null,
+      h('span', { text: w.scale }));
     say.say(`${w.now(bid)}: ${o.win ? w.won(o.pay) : w.lost}, ${w.earn(o.gain)}. ${w.cmp(d)}`);
   }
   draw();
