@@ -22,12 +22,13 @@ import * as risk from '../public/sims/absolute-vs-relative-risk.mjs';
 import * as cascades from '../public/sims/information-cascades.mjs';
 import * as matching from '../public/sims/stable-matching.mjs';
 import * as commons from '../public/sims/tragedy-of-commons.mjs';
+import * as luck from '../public/sims/luck-and-skill.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('seventeen cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 17);
+test('eighteen cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 18);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -505,4 +506,29 @@ test('tragedy of the commons: each cow pays its owner while all the families los
     const more = cows.slice(); more[0] += 1;
     assert.ok(Math.abs(commons.nets(more)[0] - commons.nets(cows)[0] - commons.marginal(n)) < 1e-9);
   }
+});
+
+test('luck and skill: the card\'s chances of taking a match', () => {
+  // 每局 60%: 一局 60%，三局两胜 65%，五局三胜 68%，七局四胜 71%
+  assert.deepEqual([1, 3, 5, 7].map((n) => Math.round(luck.winChance(0.6, n) * 100)), [60, 65, 68, 71]);
+  // 每局 55% (the card's chart): 55、57、59、61; the weaker side keeps nearly four chances in ten over seven games
+  assert.deepEqual([1, 3, 5, 7].map((n) => Math.round(luck.winChance(0.55, n) * 100)), [55, 57, 59, 61]);
+  assert.ok(Math.abs(1 - luck.winChance(0.55, 7) - 0.39) < 0.005);
+  // best of three by hand: win both of the first two, or split them and win the third
+  assert.ok(Math.abs(luck.winChance(0.6, 3) - (0.36 + 2 * 0.6 * 0.4 * 0.6)) < 1e-12);
+  // an even game stays even however long the match; more games always help the stronger side
+  for (const n of luck.FORMATS) assert.ok(Math.abs(luck.winChance(0.5, n) - 0.5) < 1e-12, `${n}`);
+  for (const p of luck.EDGES) luck.FORMATS.slice(1).forEach((n, i) => assert.ok(luck.winChance(p, n) > luck.winChance(p, luck.FORMATS[i]), `${p} ${n}`));
+});
+
+test('luck and skill: matches stop when one side has more than half, and their share follows the chance', () => {
+  for (const p of luck.EDGES) for (const n of luck.FORMATS) {
+    const list = luck.matches(rng(11), p, n, 20000);
+    const need = (n + 1) / 2;
+    assert.ok(list.every((m) => Math.max(m.a, m.b) === need && Math.min(m.a, m.b) < need), `${p} ${n}`);
+    const share = luck.strongWins(list) / list.length;
+    assert.ok(Math.abs(share - luck.winChance(p, n)) < 0.012, `${p} ${n}: ${share}`);
+  }
+  // the same seed plays the same matches
+  assert.deepEqual(luck.matches(rng(luck.SEED), 0.55, 7), luck.matches(rng(luck.SEED), 0.55, 7));
 });
