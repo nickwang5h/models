@@ -158,10 +158,11 @@ export function lede(scene, lang = 'zh') {
 export const firstSentence = (text, lang = 'zh') => (lang === 'en' ? (text.match(/^.*?[.!?](?=\s|$)/) ?? [text])[0].replace(/[.!?]$/, '') : (text.match(/^[^。！？]+/) ?? [text])[0]);
 
 // What the browser needs for the list, search and today's card: one entry per card, in rank order.
-export function listData(index, cards, lang = 'zh') {
+// `lessons` holds the ids of cards with a 一步步学 lesson (docs/lessons.md); their entries carry `lesson: true`.
+export function listData(index, cards, lang = 'zh', lessons = {}) {
   return [...index.cards].sort((a, b) => a.rank - b.rank).map((e) => ({
     id: e.id, name: e.name, en: e.en, discipline: e.discipline, one_line: e.one_line, rank: e.rank, story: e.story ?? '',
-    uses: cards[e.id].use.uses.map((u) => u.use), lede: lede(cards[e.id].shallow.scene, lang), fig: cards[e.id].figure != null,
+    uses: cards[e.id].use.uses.map((u) => u.use), lede: lede(cards[e.id].shallow.scene, lang), fig: cards[e.id].figure != null, ...(lessons[e.id] ? { lesson: true } : {}),
   }));
 }
 
@@ -221,7 +222,7 @@ ${toc('s-quiz', `<span class="tq" aria-label="${t.questionsCount(use.questions.l
 <span class="ind"></span></ol></nav>
 <div class="body">
 <header class="head"><h1>${escape(card.name)}</h1><p class="en">${escape(card.en)}</p><p class="one">${escape(card.one_line)}</p>
-${lesson ? `<p class="tolearn"><a href="/learn/${escape(card.id)}"><b>${t.learn}</b><span>${t.learnNote(lesson.steps)}</span><i aria-hidden="true">→</i></a></p>\n` : ''}<a class="hq" href="#s-quiz" aria-label="${t.toQuestions}"><span class="tq" aria-hidden="true">${use.questions.map(() => '<i></i>').join('')}</span></a></header>
+${lesson ? `<p class="tolearn"><a href="${href(lang, `/learn/${escape(card.id)}`)}"><b>${t.learn}</b><span>${t.learnNote(lesson.steps)}</span><i aria-hidden="true">→</i></a></p>\n` : ''}<a class="hq" href="#s-quiz" aria-label="${t.toQuestions}"><span class="tq" aria-hidden="true">${use.questions.map(() => '<i></i>').join('')}</span></a></header>
 
 <section class="story" id="s-scene">
 <div class="col scene">${markdown(shallow.scene)}</div>
@@ -362,11 +363,12 @@ export function robotsTxt() {
   return `User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: ${SITE}/sitemap.xml\n`;
 }
 
-export function sitemapXml(ids, disciplines) {
+// `lessons` lists the cards with a 一步步学 lesson, per language; a lesson in one language only names no other half.
+export function sitemapXml(ids, disciplines, lessons = { zh: [], en: [] }) {
   const paths = ['/', '/timeline', ...disciplines.map((d) => `/d/${d}`), ...ids.map((id) => `/m/${id}`)];
   const entry = (path, lang) => `<url><loc>${SITE}${href(lang, path)}</loc>`
     + `<xhtml:link rel="alternate" hreflang="zh" href="${SITE}${href('zh', path)}"/><xhtml:link rel="alternate" hreflang="en" href="${SITE}${href('en', path)}"/>`
     + `<xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${href('en', path)}"/></url>`;
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n`
-    + `${paths.flatMap((path) => [entry(path, 'zh'), entry(path, 'en')]).join('\n')}\n<url><loc>${SITE}/subscribe</loc></url>\n</urlset>\n`;
+    + `${paths.flatMap((path) => [entry(path, 'zh'), entry(path, 'en')]).join('\n')}\n${(lessons.zh.length ? [lessons.en.length ? [entry('/learn', 'zh'), entry('/learn', 'en')].join('\n') : `<url><loc>${SITE}/learn</loc></url>`] : []).map((line) => `${line}\n`).join('')}${['zh', 'en'].flatMap((lang) => lessons[lang].map((id) => (lessons.zh.includes(id) && lessons.en.includes(id) ? entry(`/learn/${id}`, lang) : `<url><loc>${SITE}${href(lang, `/learn/${id}`)}</loc></url>`))).map((line) => `${line}\n`).join('')}<url><loc>${SITE}/subscribe</loc></url>\n</urlset>\n`;
 }

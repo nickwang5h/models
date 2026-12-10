@@ -1,0 +1,131 @@
+{
+ "id": "expected-value",
+ "vars": {},
+ "steps": [
+  {
+   "kind": "choose",
+   "title": "What does the weather job pay on average?",
+   "text": "There are two jobs for the weekend. One pays a fixed 200 yuan. The other depends on the weather: 500 yuan if it's sunny, nothing if it rains, with an even chance of each.",
+   "ask": "If you could work many weekends, how much would the weather job pay a week on average?",
+   "items": [{
+    "options": [
+     {"text": "500 yuan", "feedback": "500 yuan counts only the sunny weekends. The rainy weekends pay nothing, and they go into the sum too."},
+     {"text": "250 yuan", "correct": true, "feedback": "Multiply each outcome by its chance and add them all up: 0.5×500 + 0.5×0 comes to 250."},
+     {"text": "200 yuan", "feedback": "200 yuan is what the fixed job pays. For the weather job, multiply the sunny pay and the rainy pay by their chances, then add them up."}
+    ]
+   }],
+   "reveal": "Multiply each outcome by its chance and add them all up, and you get the **expected value**. The weather job pays 250 yuan a week on average, more than the fixed 200."
+  },
+  {
+   "kind": "choose",
+   "title": "What if you work just this one weekend?",
+   "text": "Now you're only working this one weekend. The weather job's expected value is still 250 yuan.",
+   "ask": "How much do you get this weekend?",
+   "items": [{
+    "options": [
+     {"text": "250 yuan", "feedback": "250 yuan is the average over many weekends. This one weekend will be either sunny or rainy."},
+     {"text": "500 yuan or 0", "correct": true, "feedback": "If it's sunny you get 500 yuan; if it rains you get nothing. What you get is not 250."},
+     {"text": "About 200 yuan", "feedback": "The weather job has no outcome near 200 yuan. Sun pays 500 yuan, and rain pays nothing."}
+    ]
+   }],
+   "reveal": "Expected value can compare how much the two jobs are worth, but it can't predict what you'll get this one weekend. Work the weather job for ten weekends, and there will be about five sunny ones and five rainy ones, around 2,500 yuan in all. Extra sunny weekends and extra rainy ones cancel each other out, and the longer you work, the closer the total gets to 250 times the number of weeks. The average predicts what many tries add up to."
+  },
+  {
+   "kind": "curve",
+   "title": "Change the sunny pay: where is break even?",
+   "text": "Across is the chance of sun. The solid line \"Weather job\" is the weather job's average per weekend, and the dashed line is the fixed job's 200 yuan. Where the lines cross, the better job switches. With 500 yuan of sunny-day pay, the weather job wins only past a 40% chance of sun.",
+   "ask": "Drag the sunny-day pay from 500 to 1000, then to 200.",
+   "figure": "card", "param": "w", "start": 500, "goal": [1000, 200], "table": [200, 500, 1000],
+   "reveal": "With 1000 yuan of sunny-day pay, the weather job wins past a 20% chance of sun. With only 200 yuan, it breaks even only at 100% sun: even sun every weekend just ties. Expected value counts the money and the chance together. Change either one, and the better job can change with it."
+  },
+  {
+   "kind": "fill",
+   "title": "The losing half goes into the sum too",
+   "text": "Outcomes can be negative. Take a different deal: an even chance of making 100 yuan and an even chance of losing 60. Multiply each outcome by its chance and fill in the table.",
+   "ask": "Fill in the three blanks in the table.",
+   "table": {"cols": ["Chance", "You get", "Chance × you get"], "rows": [
+    {"label": "Gain", "cells": ["0.5", "100 yuan", "?"]},
+    {"label": "Loss", "cells": ["0.5", "-60 yuan", "?"]},
+    {"label": "Total", "cells": ["1", "", "?"]}
+   ]},
+   "items": [
+    {
+     "cell": [0, 2],
+     "prompt": "An even chance of making 100 yuan. What goes in this cell?",
+     "options": [
+      {"text": "50 yuan", "correct": true, "feedback": "0.5×100 is 50 yuan."},
+      {"text": "100 yuan", "feedback": "100 yuan is what you get when you gain, before it is multiplied by the even chance."},
+      {"text": "200 yuan", "feedback": "The chance is one half, so the 100 yuan is halved, not doubled."}
+     ]
+    },
+    {
+     "cell": [1, 2],
+     "prompt": "An even chance of losing 60 yuan. What goes in this cell?",
+     "options": [
+      {"text": "30 yuan", "feedback": "A loss has to be written as a negative number. This cell pulls the average down."},
+      {"text": "-30 yuan", "correct": true, "feedback": "0.5×(-60) is -30 yuan. A loss is written as a negative number."},
+      {"text": "0 yuan", "feedback": "A loss can't be counted as 0. It really happens, so it goes into the sum."}
+     ]
+    },
+    {
+     "cell": [2, 2],
+     "prompt": "Add the two cells. What do you get per try on average?",
+     "options": [
+      {"text": "80 yuan", "feedback": "80 yuan counts the 30 yuan loss as a gain and adds it in."},
+      {"text": "50 yuan", "feedback": "50 yuan leaves out the losing half."},
+      {"text": "20 yuan", "correct": true, "feedback": "50 plus -30 is an average gain of 20 yuan."}
+     ]
+    }
+   ],
+   "reveal": "An average gain of 20 yuan. Each outcome must first have its costs taken out. The chances of all the outcomes must add up to 1. If they don't, you have left one out, and the one left out is often the worst, so the average comes out too high."
+  },
+  {
+   "kind": "predict",
+   "title": "Pass first: how likely is a touchdown?",
+   "text": "In the Super Bowl of February 2015, there was only half a minute left. The Seattle Seahawks were 4 points behind, and the ball was just one yard from the other team's goal line. Carrying the ball over that line is called a touchdown; one more touchdown and the Seahawks would win the title. The coach called a pass. A New England Patriots defender cut in and caught it, and that ended the game.\n\nFrom that spot, a run scored a touchdown about 54% of the time, a pass about 50%, and a pass was intercepted about 2% of the time. There was only time for three more plays, and one of them had to be a pass to stop the clock. So whether they passed first or ran first, they had two runs and one pass.",
+   "ask": "Pass first, then run twice. Over the three plays, how likely is a touchdown? Drag to your guess first, then see the answer.",
+   "label": "Your guess for passing first",
+   "unit": "%", "min": 0, "max": 100, "start": 50, "tolerance": 3,
+   "answer": "100*(0.50+0.48*(1-0.46*0.46))",
+   "answerLabel": "Worked out",
+   "high": "Any of the three plays can fail. And about 2% of passes are intercepted, which ends the game on the spot.",
+   "low": "The pass has an even chance of scoring outright. If it neither scores nor is intercepted, there are still two runs, and each run scores about 54% of the time.",
+   "reveal": "About 88%. The pass has an even chance of scoring outright. The 0.48 where it neither scores nor is intercepted still gets two runs. Each run has a 0.46 chance of failing, and both fail only 0.46×0.46 of the time. Run, then pass, then run gives about 89%. The two orders are less than two percentage points apart."
+  },
+  {
+   "kind": "choose",
+   "title": "Was that pass a mistake in the sums?",
+   "text": "The next day's commentary asked almost only one question: why didn't they run? Yet passing first gave about 88% and running first about 89%. The only extra risk in passing first was that 2% interception. This pass fell right into that 2%.",
+   "ask": "Looking back at this pass, what should you check?",
+   "items": [{
+    "options": [
+     {"text": "The score: the pass was intercepted, so it was wrong", "feedback": "That's grading by the score. An interception was only about 2%, and before the throw the other outcomes were just as possible."},
+     {"text": "The sums before the throw: were the chances estimated well, was anything left out?", "correct": true, "feedback": "A choice only ever lands on one outcome. The sums are done before you act, and the final score doesn't change them."},
+     {"text": "Just one play: which call has the bigger chance", "feedback": "That compares only one play, where a run is four percentage points better. The three plays have to be chained together, and then the two orders are less than two percentage points apart."}
+    ]
+   }],
+   "reveal": "That pass wasn't a mistake in the sums; it just fell into the 2% that gets intercepted. A choice only ever lands on one outcome, but the other outcomes were just as possible at the time. So looking back means checking the sums made before acting, and the final score doesn't change them."
+  },
+  {
+   "kind": "choose",
+   "title": "When can you bet on a high average?",
+   "text": "An investment has a 90% chance of doubling and a 10% chance of losing everything, and the average looks good. But if the 10% lands, the money is gone, and there is never a next time.",
+   "ask": "When can you bet by the average?",
+   "items": [{
+    "options": [
+     {"text": "When the average is above what you put in", "feedback": "A high average doesn't stop the 10% from landing. When one try could wipe you out, no average, however high, is a reason."},
+     {"text": "When the amount is so small that losing it doesn't matter", "correct": true, "feedback": "When the amount is so small that losing it doesn't matter, listen to expected value. When one try could wipe you out, first ask whether you can afford to lose."},
+     {"text": "When the chance of winning is over half", "feedback": "This only compares the size of the chances and leaves out what losing means. If the 10% lands, there is never a next time."}
+    ]
+   }],
+   "reveal": "When the options can be measured with the same ruler, such as money or time, and you can afford to lose on every outcome, the average is the best ruler. Choices where one try could knock you out of the game are not among them, and no average, however high, is a reason to take them. When the chances themselves are guesses, precision after the decimal point is just decoration."
+  },
+  {
+   "kind": "choose",
+   "title": "Now judge a logistics company's call",
+   "text": "The last question is not about American football. It looks at the same thing: the sums before acting. Multiply each outcome by its chance, add them up, then compare.",
+   "ask": "Pick an answer. You can pick again if it is wrong.",
+   "question": 2
+  }
+ ]
+}

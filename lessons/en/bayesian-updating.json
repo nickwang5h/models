@@ -1,0 +1,144 @@
+{
+ "id": "bayesian-updating",
+ "vars": {"p": 5, "r": 20},
+ "steps": [
+  {
+   "kind": "choose",
+   "title": "Door ajar: start from the usual counts",
+   "text": "You come home from work and find your front door slightly open. Out of 100 times like this, 95 times a family member didn't close it properly, and 5 times a burglar got in.\n\nThere are no other clues yet. All you have are these two counts.",
+   "ask": "Burglar against family: what is the ratio?",
+   "dots": {"cols": 20, "groups": [{"n": 5, "tone": "accent", "label": "Burglar, 5 times"}, {"n": 95, "tone": "mute", "label": "Family didn't close it, 95 times"}]},
+   "items": [{
+    "options": [
+     {"text": "5 to 100", "feedback": "100 is the count for both cases together, not for the family. Compare the burglar's 5 times with the family's 95 times."},
+     {"text": "5 to 95, which is 1 to 19", "correct": true, "feedback": "The ratio of how often each happens is called the odds. Divide both sides of 5 to 95 by 5, and you get 1 to 19."},
+     {"text": "95 to 5, which is 19 to 1", "feedback": "The two sides are swapped. The 95 times are the family; a burglar is only 5."}
+    ]
+   }],
+   "reveal": "The ratio of how often each happens is called the **odds**. The odds of a burglar are 5 to 95, which is 1 to 19. This is your starting point."
+  },
+  {
+   "kind": "predict",
+   "title": "How far can one scratch push 5%?",
+   "text": "Then you notice a fresh scratch beside the keyhole. When family members open the door with a key, they leave a scratch 4 times in 100; someone picking the lock leaves one 80 times in 100.",
+   "ask": "After seeing the scratch, how likely is a burglar? Drag to your guess first, then see the answer.",
+   "label": "Your guess for a burglar",
+   "unit": "%", "min": 0, "max": 100, "start": 5, "tolerance": 5,
+   "answer": "100*p*r/(p*r+100-p)",
+   "answerLabel": "Worked out",
+   "high": "A scratch is far more common when the lock is picked, but that is only the strength of the evidence. How likely a burglar is after the scratch also depends on a burglar starting at only 5%.",
+   "low": "A scratch is far more common when the lock is picked, and this evidence can move the starting point a long way.",
+   "reveal": "About half. 80 divided by 4: a scratch is 20 times as common when the lock is picked. But a burglar starts at only 5%. Put the two together, and a burglar and the family come out about even. You don't push the door open; first you call your family."
+  },
+  {
+   "kind": "frames",
+   "title": "Only 78 nights have a scratch",
+   "text": "Where does about half come from? Collect a thousand nights when the door was left open, and count. Each dot is one night.",
+   "ask": "Tap \"Keep counting\" and count step by step to the end.",
+   "more": "Keep counting",
+   "cols": 50,
+   "groups": [40, 10, 38, 912],
+   "frames": [
+    {"caption": "A thousand nights with the door left open, not yet split up.", "show": ["mute", "mute", "mute", "mute"], "legend": [{"tone": "mute", "text": "Nights the door was open, 1,000"}]},
+    {"caption": "On 950 nights, family members didn't close it properly. On 50 nights, a burglar got in.", "show": ["accent", "accent", "mute", "mute"], "legend": [{"tone": "accent", "text": "Burglar, 50"}, {"tone": "mute", "text": "Family didn't close it, 950"}]},
+    {"caption": "On 4% of the family's 950 nights, that is 38 nights, there was a scratch by the keyhole. On 80% of the burglar's 50 nights, that is 40 nights, there was a scratch.", "show": ["accent", "faint", "ink", "faint"], "legend": [{"tone": "accent", "text": "Burglar, with a scratch, 40"}, {"tone": "ink", "text": "Family, with a scratch, 38"}, {"tone": "faint", "text": "No scratch"}]},
+    {"caption": "The scratch in front of you can only be from one of these 38 plus 40, 78 nights in all. 40 of them were burglaries, about half.", "show": ["accent", "ghost", "ink", "ghost"], "legend": [{"tone": "accent", "text": "Burglar, 40"}, {"tone": "ink", "text": "Family, 38"}]}
+   ]
+  },
+  {
+   "kind": "choose",
+   "title": "Counting nights means odds times 20",
+   "text": "In 40 to 38, the burglar side is 50 times 80%, and the family side is 950 times 4%. Comparing the two sides is the same as taking the starting ratio, 50 to 950, and multiplying it by the ratio of how common the scratch is on each side. That second ratio is called the likelihood ratio.",
+   "ask": "Two numbers. Pick one for each.",
+   "items": [
+    {
+     "prompt": "Someone picking the lock leaves a scratch 80 times in 100; family members leave one 4 times in 100. What is the likelihood ratio?",
+     "options": [
+      {"text": "4", "feedback": "4 is only how often family members leave a scratch. The likelihood ratio divides the lock-picker's 80 by it."},
+      {"text": "76", "feedback": "The likelihood ratio divides one side by the other, it doesn't subtract. The 76 you get by subtracting doesn't say how many times as common the scratch is."},
+      {"text": "20", "correct": true, "feedback": "80 divided by 4: a scratch is 20 times as common when the lock is picked."}
+     ]
+    },
+    {
+     "prompt": "The starting odds are 1 to 19. Multiply the burglar side by 20. What are the new odds?",
+     "options": [
+      {"text": "20 to 19", "correct": true, "feedback": "1 to 19 becomes 20 to 19, the same ratio as the 40 to 38 you counted."},
+      {"text": "21 to 19", "feedback": "That adds 20 to the burglar side instead of multiplying it by 20."},
+      {"text": "1 to 39", "feedback": "That adds 20 to the family side. It is the burglar side that is multiplied by 20; the family's 19 stays as it is."}
+     ]
+    }
+   ],
+   "reveal": "Write the starting odds as $O$ and the likelihood ratio as $L$. The odds after seeing the evidence are $O'=O\\times L$. In plain words: the starting odds, times how many times more common the evidence is on one side than the other, give the new odds. Put in the numbers from the front door: $\\frac{1}{19}\\times20=\\frac{20}{19}$. Out of 39 parts, a burglar accounts for 20."
+  },
+  {
+   "kind": "tune",
+   "title": "Start low, and the scratch can't push far",
+   "text": "A scratch is still 20 times as common when the lock is picked. This time, change only a burglar's starting point. The bar shows the nights in a thousand that have a scratch; the green part is the scratches a burglar left.",
+   "ask": "Drag the starting point to 1%.",
+   "param": {"id": "p", "label": "Starting point", "min": 1, "max": 50, "step": 1, "unit": "%"},
+   "parts": [
+    {"label": "Burglar's scratches", "expr": "8*p", "tone": "accent", "unit": " per 1,000"},
+    {"label": "Family's scratches", "expr": "8*(100-p)/r", "tone": "mute", "unit": " per 1,000"}
+   ],
+   "headline": {"label": "Chance of a burglar after the scratch", "expr": "100*p*r/(p*r+100-p)", "unit": "%"},
+   "goal": 1,
+   "table": [1, 5, 50],
+   "reveal": "When a burglary starts at only 1%, in a thousand nights a burglar comes only 10 times and leaves 8 scratches; family come 990 times and leave about 40. Most nights with a scratch still belong to the family, and a burglar accounts for only about 17%."
+  },
+  {
+   "kind": "tune",
+   "title": "Evidence common to both sides moves nothing",
+   "text": "This time the starting point stays at 5%. Change only how many times as common a scratch is when the lock is picked: the likelihood ratio.",
+   "ask": "Drag \"Times as common\" to 1: picking the lock and a family member's key are equally likely to leave a scratch.",
+   "param": {"id": "r", "label": "Times as common", "min": 1, "max": 50, "step": 1, "unit": "×"},
+   "parts": [
+    {"label": "Burglar's scratches", "expr": "8*p", "tone": "accent", "unit": " per 1,000"},
+    {"label": "Family's scratches", "expr": "8*(100-p)/r", "tone": "mute", "unit": " per 1,000"}
+   ],
+   "headline": {"label": "Chance of a burglar after the scratch", "expr": "100*p*r/(p*r+100-p)", "unit": "%"},
+   "goal": 1,
+   "table": [1, 20, 50],
+   "reveal": "With a likelihood ratio of one, the odds times one are still 1 to 19, and the chance of a burglar stays at 5%. When two explanations predict the same result, the evidence can't move the starting point. Only data that tells two explanations apart counts as new evidence."
+  },
+  {
+   "kind": "choose",
+   "title": "A startling reading loses to a common cause",
+   "text": "In September 2011, the OPERA team measured neutrinos arriving about 60 nanoseconds earlier than light. There are two explanations: faster-than-light is real, or something was wrong with the equipment.\n\nAll of the following numbers are assumptions: the starting odds of faster-than-light against a mistake are $\\frac{1}{500}$.",
+   "ask": "The evidence comes in one piece at a time. For each piece, decide how the odds for faster-than-light move.",
+   "items": [
+    {
+     "prompt": "The reading arrived early. If faster-than-light is true, the \"early arrival\" is bound to appear; if there's a mistake, only one time in ten.",
+     "options": [
+      {"text": "Pushes up", "correct": true, "feedback": "The likelihood ratio is 10. $\\frac{1}{500}$ times 10 gives $\\frac{1}{50}$: the chance that faster-than-light is true is about 2%."},
+      {"text": "Barely moves", "feedback": "The odds do move: an early arrival is 10 times as common if faster-than-light is true, so the odds are multiplied by 10."},
+      {"text": "Pushes down", "feedback": "That is the wrong direction: an early arrival is more common if faster-than-light is true, so this evidence leans toward faster-than-light."}
+     ]
+    },
+    {
+     "prompt": "The team measured again with shorter neutrino pulses, and the reading was the same as before. But if the same timing equipment had a mistake hidden in it, the new measurement would arrive early too.",
+     "options": [
+      {"text": "Pushes up", "feedback": "It doesn't push up: the same reading shows up under both explanations, so it can't tell them apart."},
+      {"text": "Barely moves", "correct": true, "feedback": "The two explanations predict the same result, so the likelihood ratio is close to one, and the odds barely move."},
+      {"text": "Pushes down", "feedback": "It doesn't push down: with a mistake, the new measurement would read the same too, so this evidence leans neither way."}
+     ]
+    },
+    {
+     "prompt": "In February 2012, they found that a fiber-optic cable connector hadn't been plugged in tightly. After fixing it and measuring again, the neutrinos' speed matched the speed of light.",
+     "options": [
+      {"text": "Pushes up", "feedback": "It points the other way: a loose connector only turns up if there's a mistake, so this evidence leans toward a mistake."},
+      {"text": "Barely moves", "feedback": "It moves the odds a lot, because this finding tells the two sides apart. It only turns up if there's a mistake, and there'd be no reason for it if faster-than-light were true."},
+      {"text": "Pushes down", "correct": true, "feedback": "A finding like that only turns up if there's a mistake, and there'd be no reason for it if faster-than-light were true. The odds for faster-than-light fell to nearly zero."}
+     ]
+    }
+   ],
+   "reveal": "A piece of data that seemed about to rewrite physics in the end could not beat a far more common explanation: something was wrong with the equipment."
+  },
+  {
+   "kind": "choose",
+   "title": "Now in the garden: work it out yourself",
+   "text": "The last question isn't at the front door. The method is the same: find the starting odds, then see how many times more common each piece of evidence is on one side than the other.",
+   "ask": "Pick an answer. You can pick again if it is wrong.",
+   "question": 0
+  }
+ ]
+}

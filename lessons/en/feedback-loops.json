@@ -1,0 +1,185 @@
+{
+ "id": "feedback-loops",
+ "vars": {},
+ "steps": [
+  {
+   "kind": "loop",
+   "title": "People who see the queue withdraw too",
+   "text": "In September 2007, word spread that the British bank Northern Rock had asked the Bank of England for help, and savers lined up outside its branches across the country. Each arrow on the loop says whether the next thing goes up or down when the one before it goes up.",
+   "ask": "Tap \"Keep going\" and follow the loop around once.",
+   "more": "Keep going",
+   "center": "Cash drains away",
+   "nodes": [{"label": "People in line"}, {"label": "Money taken out"}, {"label": "Bank's cash"}],
+   "edges": [{"label": "Up"}, {"label": "Down", "tone": "warn"}, {"label": "Down", "tone": "warn"}],
+   "frames": [
+    {"at": 0, "caption": "Word spreads, and savers line up outside branches across the country. People who see the queues hurry to take out their money too."},
+    {"at": 1, "caption": "The more people in line, the more money gets taken out."},
+    {"at": 2, "caption": "Withdrawals leave the bank with less cash on hand."},
+    {"at": 0, "caption": "Less cash makes more people decide to withdraw, and the queue gets longer."},
+    {"at": 1, "caption": "A longer queue takes out even more money. After one trip around, the first change has been pushed further."}
+   ]
+  },
+  {
+   "kind": "choose",
+   "title": "The sound gets louder around the loop",
+   "text": "You walk toward a speaker holding a microphone. Sound goes into the microphone, out of the speaker and back into the microphone, around and around. Suppose each trip around the loop makes the sound twice as loud.",
+   "ask": "After three trips, how many times as loud is the sound?",
+   "items": [{
+    "options": [
+     {"text": "Three times", "feedback": "Three times treats the number of trips as the multiple. Each trip doubles the sound, so you multiply by two three times in a row."},
+     {"text": "Six times", "feedback": "Six times is two times three. Each trip doubles the sound, so it is two times two times two."},
+     {"text": "Eight times", "correct": true, "feedback": "Each trip doubles the sound: two times two times two, so three trips make it eight times as loud, and a piercing howl appears in an instant."}
+    ]
+   }],
+   "reveal": "When the result comes back to the starting point and changes it, that is a **feedback loop**. The microphone's howl and the Northern Rock queues are both loops that push a change further. That kind is called a reinforcing loop."
+  },
+  {
+   "kind": "loop",
+   "title": "The tank's water stops at the line",
+   "text": "A toilet tank has a loop too, and it runs the other way from the howl. The float sits on the water and is connected to the inlet valve.",
+   "ask": "Tap \"Keep going\" and follow the loop around once.",
+   "more": "Keep going",
+   "center": "Balancing",
+   "nodes": [{"label": "Water level"}, {"label": "Float height"}, {"label": "Inflow"}],
+   "edges": [{"label": "Up"}, {"label": "Down", "tone": "warn"}, {"label": "Up"}],
+   "frames": [
+    {"at": 0, "caption": "Water flows into the tank, and the water level rises."},
+    {"at": 1, "caption": "The higher the water, the higher the float rises."},
+    {"at": 2, "caption": "The higher the float, the further it closes the inlet valve, and the inflow gets smaller."},
+    {"at": 0, "caption": "With less inflow, the water rises more and more slowly, and it stops when it reaches the line."},
+    {"at": 0, "caption": "This loop pulls a departure back and is called a balancing loop. The howl loop pushes a change further and is called a reinforcing loop."}
+   ]
+  },
+  {
+   "kind": "choose",
+   "title": "Count the reversing arrows in the loop",
+   "text": "Each step counts as one arrow. If the first thing goes up and so does the next, the arrow goes the same way. If the first thing goes up and the next goes down, the arrow reverses. Each reversing arrow flips the direction once.",
+   "ask": "Count your way around the body temperature loop.",
+   "items": [
+    {
+     "prompt": "Your body temperature rises, so you sweat more; sweating more gives off more heat; giving off more heat brings your temperature back down. How many reversing arrows does this loop have?",
+     "options": [
+      {"text": "None", "feedback": "More heat given off bringing the temperature down is a reversing arrow: the first thing goes up and the next goes down."},
+      {"text": "One", "correct": true, "feedback": "The first two arrows go the same way, and the last one reverses: more heat given off brings the temperature back down."},
+      {"text": "Two", "feedback": "Temperature rising and sweating more go the same way, and so do sweating more and giving off more heat. Only the last arrow reverses."}
+     ]
+    },
+    {
+     "prompt": "The direction flipped once. After one trip around, which way does your temperature go?",
+     "options": [
+      {"text": "It keeps rising", "feedback": "To keep rising, it would need two flips or none. This loop flips only once."},
+      {"text": "It comes back down", "correct": true, "feedback": "One flip makes the direction the opposite of the original change, so the temperature gets pushed back. This is a balancing loop."},
+      {"text": "It stays where it is", "feedback": "One flip does not make the change disappear; it only turns it around."}
+     ]
+    },
+    {
+     "prompt": "The Northern Rock loop has two reversing arrows. More money taken out means less cash; less cash means more people in line. Which kind of loop is it?",
+     "options": [
+      {"text": "A reinforcing loop", "correct": true, "feedback": "Two flips are the same as no flip, so the direction coming back is unchanged and the queue keeps getting longer."},
+      {"text": "A balancing loop", "feedback": "A balancing loop needs an odd number of reversing arrows. This loop has two, and two flips are the same as no flip."}
+     ]
+    }
+   ],
+   "reveal": "With an odd number of reversing arrows, the direction after one trip around is the opposite of the original change: that is a balancing loop. With two reversing arrows, or none, two flips are the same as no flip, and that is a reinforcing loop. In the tank loop only the arrow from float to inflow reverses, so the water stops when it reaches the line."
+  },
+  {
+   "kind": "fill",
+   "title": "One gully, two factors",
+   "text": "On the hill behind the house there is a slope with only 10 centimeters of topsoil. The first rain cuts a gully 4 centimeters deep. The deeper the gully, the more water from the next rain runs into it, and the deeper it gets cut. Every arrow in this loop goes the same way. How many times as much each rain washes away as the one before is the loop's factor.",
+   "ask": "Fill in the four blanks in the table.",
+   "table": {"cols": ["Factor 1.5", "Factor 0.5"], "rows": [
+    {"label": "First rain", "cells": ["4 centimeters", "4 centimeters"]},
+    {"label": "Second rain", "cells": ["?", "?"]},
+    {"label": "Third rain", "cells": ["?", "?"]}
+   ]},
+   "items": [
+    {
+     "cell": [1, 0],
+     "prompt": "With a factor of 1.5, how much does the second rain cut?",
+     "options": [
+      {"text": "5.5 centimeters", "feedback": "5.5 is 4 plus 1.5. The factor multiplies; it does not add."},
+      {"text": "6 centimeters", "correct": true, "feedback": "4 centimeters times 1.5: the second rain cuts 6 centimeters. The two together make 10, and the topsoil is already cut through."},
+      {"text": "8 centimeters", "feedback": "8 centimeters is doubling. The factor is 1.5, not 2."}
+     ]
+    },
+    {
+     "cell": [1, 1],
+     "prompt": "With a factor of 0.5, how much does the second rain cut?",
+     "options": [
+      {"text": "2 centimeters", "correct": true, "feedback": "4 centimeters times 0.5: the second rain cuts 2 centimeters."},
+      {"text": "3.5 centimeters", "feedback": "3.5 is 4 minus 0.5. The factor multiplies; it does not subtract."},
+      {"text": "4.5 centimeters", "feedback": "4.5 is 4 plus 0.5. The factor multiplies; it does not add."}
+     ]
+    },
+    {
+     "cell": [2, 0],
+     "prompt": "With a factor of 1.5, how much does the third rain cut?",
+     "options": [
+      {"text": "6 centimeters", "feedback": "6 centimeters is the second rain. The third rain multiplies that by 1.5 again."},
+      {"text": "7.5 centimeters", "feedback": "7.5 is 6 plus 1.5. The factor multiplies; it does not add."},
+      {"text": "9 centimeters", "correct": true, "feedback": "6 centimeters times 1.5: the third rain cuts another 9 centimeters, more each time."}
+     ]
+    },
+    {
+     "cell": [2, 1],
+     "prompt": "With a factor of 0.5, how much does the third rain cut?",
+     "options": [
+      {"text": "0 centimeters", "feedback": "The gully does not stop all at once. The third rain still cuts half of what the second one did."},
+      {"text": "1 centimeter", "correct": true, "feedback": "2 centimeters times 0.5: the third rain cuts 1 centimeter, less each time."},
+      {"text": "2 centimeters", "feedback": "2 centimeters is the second rain. The third rain multiplies that by 0.5 again."}
+     ]
+    }
+   ],
+   "reveal": "With a factor of 1.5, each rain washes away more than the last, and the sum has no ceiling. With a factor of 0.5, each rain washes away less, the total can never go past $4\\div(1-0.5)=8$ centimeters, and the gully settles down by itself. The arrows are the same on both sides, so both are reinforcing loops; when the factor each trip is more than 1, the change keeps climbing."
+  },
+  {
+   "kind": "choose",
+   "title": "Half a meter away, the howl stops",
+   "text": "Back to the microphone and the speaker. The howl is going, you move the microphone half a meter away, and the howl stops at once.",
+   "ask": "When you move the microphone, what changes in the loop?",
+   "items": [{
+    "options": [
+     {"text": "One of the arrows starts to reverse", "feedback": "Not one arrow changes. The louder the sound from the speaker, the more gets back into the microphone, just as before."},
+     {"text": "The factor each trip falls below 1", "correct": true, "feedback": "Less sound gets back into the microphone, each trip no longer makes it louder, and so the howl stops."},
+     {"text": "The sound no longer gets back to the microphone", "feedback": "Sound still gets back to the microphone; there is just less of it."}
+    ]
+   }],
+   "reveal": "The arrows' directions decide only whether the change comes back strengthened or canceled; how big the change ends up depends on the factor each trip. Move the microphone half a meter away, and not one arrow changes, but the factor each trip falls below 1, so the howl stops."
+  },
+  {
+   "kind": "choose",
+   "title": "Told the bank is solvent, savers still queue",
+   "text": "On the day the Bank of England announced its support for Northern Rock, Britain's Financial Services Authority said in a joint statement that the bank was still solvent, meaning it could still pay what it owed. Savers queued anyway.",
+   "ask": "Why did savers still queue?",
+   "items": [{
+    "options": [
+     {"text": "The regulator said the bank could no longer pay what it owed", "feedback": "The regulator said the opposite: Northern Rock was still solvent and could still pay what it owed."},
+     {"text": "They were afraid others would take all the money out first", "correct": true, "feedback": "Savers were afraid others would take all the money out first; the more people withdrew, the more real that fear looked."},
+     {"text": "The Bank of England would not step in", "feedback": "The Bank of England announced its support that same day."}
+    ]
+   }],
+   "reveal": "Water level and body temperature have to actually change before they move the next thing; people only need to believe something will change, and they act first. House prices work the same way: people believe prices will rise, rush to buy, and prices rise, which confirms what everyone believed. Once the belief turns around, the same loop runs in reverse."
+  },
+  {
+   "kind": "choose",
+   "title": "Drawn as a circle, is it a loop?",
+   "text": "When it gets colder outside, people use more electricity for heating. Someone draws outdoor temperature and electricity use as a circle, with an arrow from temperature to electricity and another from electricity back to temperature.",
+   "ask": "Is this a feedback loop?",
+   "items": [{
+    "options": [
+     {"text": "It is a reinforcing loop", "feedback": "The electricity doesn't change the outdoor temperature, so the change never comes back to the start and can't be pushed further."},
+     {"text": "It is a balancing loop", "feedback": "The electricity doesn't change the outdoor temperature, so the change never comes back to the start and can't be pulled back."},
+     {"text": "It is not a loop", "correct": true, "feedback": "The temperature drives electricity use, but the electricity doesn't change the outdoor temperature; that is influence in one direction only."}
+    ]
+   }],
+   "reveal": "The model only helps when the result really does come back to the starting point. Drawing two curves that move together as a circle does not prove that they push each other."
+  },
+  {
+   "kind": "choose",
+   "title": "Why customer service calls keep rising",
+   "text": "The last question moves to a customer service center. First follow the loop around once, then find the link to cut so it stops turning.",
+   "ask": "Pick an answer. You can pick again if it is wrong.",
+   "question": 0
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "id": "compounding",
+ "vars": {},
+ "steps": [
+  {
+   "kind": "choose",
+   "title": "The second year earns more than the first",
+   "text": "Put 10,000 yuan in an account at 10% a year. Compounding means adding the interest back to the principal. The first year earns 1,000 yuan, and the account becomes 11,000.",
+   "ask": "How much does the second year earn?",
+   "items": [{
+    "options": [
+     {"text": "1,000 yuan", "feedback": "1,000 yuan is what you get only if you take the interest out every year. Then the principal stays at 10,000 and earns 1,000 a year. Here the interest goes back into the principal."},
+     {"text": "1,100 yuan", "correct": true, "feedback": "The second year's interest is worked out on 11,000, so it earns 1,100. The extra 100 is interest earned by interest."},
+     {"text": "2,000 yuan", "feedback": "2,000 yuan is two years of interest added together, both worked out on 10,000. The second year on its own is worked out on 11,000."}
+    ]
+   }],
+   "reveal": "The extra 100 is interest earned by interest. If you take the interest out every year instead, the principal stays at 10,000 and you earn 1,000 a year."
+  },
+  {
+   "kind": "predict",
+   "title": "Interest kept in for thirty years: how much?",
+   "text": "Two accounts both start with 10,000 yuan at 10% a year. One takes the interest out every year; after thirty years it has 40,000, principal and interest together. The other adds the interest back to the principal.",
+   "ask": "How much does the account that kept its interest hold after thirty years? Drag to your guess first, then see the answer.",
+   "label": "Your guess for the account that kept its interest",
+   "unit": ",000 yuan", "min": 0, "max": 400, "start": 40, "tolerance": 20,
+   "answer": "round(1.1^30*10)",
+   "answerLabel": "Worked out",
+   "high": "Each year multiplies the money by only 1.1. Thirty years is not enough to get that far.",
+   "low": "Each year the whole amount is multiplied by 1.1. Earlier interest is part of what gets multiplied, so the money grows faster and faster.",
+   "reveal": "The account that kept its interest holds 174,000 yuan. The one that paid it out has 40,000, principal and interest together."
+  },
+  {
+   "kind": "curve",
+   "title": "The gap shows up in the later years",
+   "text": "Still 10,000 yuan at 10% a year. The solid line is the account that keeps its interest in; the dashed line is the account that takes its interest out every year.",
+   "ask": "Drag the years from 5 to 30 and watch how the gap between the two lines changes.",
+   "figure": "card", "param": "yrs", "fixed": {"r": 10}, "start": 5, "goal": 30, "table": [5, 30],
+   "reveal": "Early on the two lines almost overlap, and the gap grows wider each year after that. Each year the whole amount is multiplied by 1.1. Earlier interest is part of what gets multiplied, so the amount being multiplied keeps getting bigger, and each year adds more money than the one before."
+  },
+  {
+   "kind": "curve",
+   "title": "Double the rate, more than double the money",
+   "text": "This time the years stay at twenty, and only the rate changes. 10,000 yuan left for twenty years at 5% a year becomes about 26,500.",
+   "ask": "Drag the rate per year from 5% to 10%.",
+   "figure": "card", "param": "r", "fixed": {"yrs": 20}, "start": 5, "goal": 10, "table": [5, 10],
+   "reveal": "At 10% a year, 10,000 yuan left for twenty years becomes about 67,300. The rate only doubled, but the money you end up with is 2.5 times as much."
+  },
+  {
+   "kind": "choose",
+   "title": "The next twenty years add far more",
+   "text": "Keep the rate at 5%. 10,000 yuan becomes about 26,500 after twenty years and about 70,400 after forty. The first twenty years add 16,500.",
+   "ask": "How much do the next twenty years add?",
+   "items": [{
+    "options": [
+     {"text": "16,500", "feedback": "The two stretches would add the same only if the interest were taken out every year. The next twenty years start from about 26,500 yuan, not 10,000."},
+     {"text": "33,000", "feedback": "33,000 just doubles what the first twenty years added. The next twenty years start from about 26,500 yuan, so take about 26,500 from about 70,400."},
+     {"text": "43,900", "correct": true, "feedback": "About 70,400 minus about 26,500: the next twenty years add 43,900."}
+    ]
+   }],
+   "reveal": "The first twenty years add 16,500; the next twenty add 43,900. The next twenty years start from about 26,500 yuan, so the same number of years adds much more money."
+  },
+  {
+   "kind": "choose",
+   "title": "Losses multiply through too",
+   "text": "Each period's factors multiply together, and losses work the same way. A sum of money goes up 50% and then down 50%.",
+   "ask": "After the two periods, what has happened to the money?",
+   "items": [{
+    "options": [
+     {"text": "Back where it was", "feedback": "The rise and the fall do not cancel out. The 50% fall is taken from the amount after the rise."},
+     {"text": "A quarter gone", "correct": true, "feedback": "$1.5\\times0.5=0.75$, a quarter gone."},
+     {"text": "Half gone", "feedback": "Half gone leaves out the 50% rise that came before the fall. The two factors multiply together."}
+    ]
+   }],
+   "reveal": "Up 50% and then down 50% is $1.5\\times0.5=0.75$. Fees, losses and withdrawals work the same way: they all shrink the base for the next round."
+  },
+  {
+   "kind": "choose",
+   "title": "Money not lent out again stops growing",
+   "text": "Benjamin Franklin died in 1790. In his will he left 1,000 pounds each to Boston and Philadelphia. It was to be lent at 5% a year to young tradesmen, and whatever came back, principal and interest, was to be lent out again. He had done the sums for both cities. After a hundred years each fund would have grown to about 131,000 pounds. They would take out 100,000 pounds for public works and let the remaining 31,000 roll on for another century. By the end of the second hundred years, his figure was about 4,061,000 pounds.\n\nWhen the two hundred years ran out in 1990, Boston's fund held a little over 4.6 million dollars and Philadelphia's about 2.3 million. Those were dollars, so in pounds it was even less, and neither came near his figure.",
+   "ask": "Why did the money not grow to his figure?",
+   "items": [{
+    "options": [
+     {"text": "5% a year was too low", "feedback": "The rate was not the problem: his sums were done at 5%. 1,000 pounds at 5% for a hundred years gives his 131,000."},
+     {"text": "Some money was not lent out again", "correct": true, "feedback": "The books showed loans never repaid, money left sitting idle, and old debts the people handling it never got round to chasing. Once the money stopped being lent out again, it stopped growing."},
+     {"text": "Two hundred years was too short", "feedback": "The length was not the problem: his sums covered these same two hundred years. What fell short was how much money was really lent out each round."}
+    ]
+   }],
+   "reveal": "Once the money stopped being lent out again, it stopped growing. What you can't keep can't compound."
+  },
+  {
+   "kind": "choose",
+   "title": "On a rooftop, judge it once more",
+   "text": "The last question is not about saving money. It looks at the same thing: whether the gains stay and become the stake for the next round.",
+   "ask": "Pick an answer. You can pick again if it is wrong.",
+   "question": 2
+  }
+ ]
+}

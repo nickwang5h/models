@@ -153,7 +153,7 @@
      {
       "text": "7, 8, 3, 0",
       "correct": false,
-      "feedback": "When the other doesn't open extra, opening gets you 7 and not opening gets 8, so not opening is better. Neither opening gets each 8, and they never get to both opening."
+      "feedback": "When the other doesn't open extra, opening gets you 7 and not opening gets 8, so not opening is better. Neither opening gets each 8 and neither wants to change alone, so they need not end up both opening."
      },
      {
       "text": "10, 8, 3, 0",

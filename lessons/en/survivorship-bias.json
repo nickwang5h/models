@@ -1,0 +1,113 @@
+{
+ "id": "survivorship-bias",
+ "vars": {"n": 20, "m": 320},
+ "steps": [
+  {
+   "kind": "choose",
+   "title": "Every mug on the stall is solid",
+   "text": "You go through a box of old enamel mugs at a flea market stall. Every one is solid and none has rusted through, and you can't help saying they really made things well back then.",
+   "ask": "Does this box show that the mugs made back then were all solid?",
+   "items": [{
+    "options": [
+     {"text": "Yes, not one in the whole box has rusted through", "feedback": "This box is what was left after the sifting. The ones that leaked or chipped were thrown out long ago, so they are not in the box."},
+     {"text": "No, the mugs that reached the stall were the solid ones to begin with", "correct": true, "feedback": "The ones that leaked or chipped were thrown out long ago. Suppose 10,000 mugs left the factory back then and only 50 are on the stall today. You are praising those 50; the 9,950 that were thrown away are not in your count."},
+     {"text": "Yes, old things were made with better materials", "feedback": "This box can't tell you whether the materials were better. The mugs that weren't solid are long gone."}
+    ]
+   }],
+   "reveal": "You mostly see what made it through, and the failures vanished long ago. This is called **survivorship bias**."
+  },
+  {
+   "kind": "predict",
+   "title": "Ask current users and you get 80%",
+   "text": "Suppose 1,000 people start learning with a language app. Three months in, 100 are still using it. Ask those 100, and 80 can hold a conversation easily, which is 80%. Most who didn't learn left, so you can't ask them.",
+   "ask": "Of the 1,000 who started, what share end up able to hold a conversation easily? Drag to your guess first, then see the answer.",
+   "label": "Your guess for everyone",
+   "unit": "%", "min": 0, "max": 100, "start": 80, "tolerance": 5,
+   "answer": "40",
+   "answerLabel": "Actual",
+   "high": "Asking current users gives 80% only because most who didn't learn left, and you can't ask them.",
+   "low": "The 80 who stayed are not the only ones who learned. Some of the people who left learned too.",
+   "reveal": "40%. Of the 1,000, 400 end up able to hold a conversation easily. Ask current users and you get 80%; the true share for everyone is 40%."
+  },
+  {
+   "kind": "frames",
+   "title": "Most who didn't learn left",
+   "text": "Where does the gap between 80% and 40% come from? Lay out the 1,000 who started and count them. Each square in the picture is one person.",
+   "ask": "Tap \"Keep counting\" and count step by step to the end.",
+   "more": "Keep counting",
+   "cols": 50,
+   "groups": [80, 320, 20, 580],
+   "frames": [
+    {"caption": "1,000 people start learning.", "show": ["mute", "mute", "mute", "mute"], "legend": [{"tone": "mute", "text": "1,000 who started"}]},
+    {"caption": "400 of them end up able to hold a conversation easily, and 600 don't learn.", "show": ["accent", "accent", "mute", "mute"], "legend": [{"tone": "accent", "text": "Learned, 400"}, {"tone": "mute", "text": "Didn't learn, 600"}]},
+    {"caption": "Three months in, 100 are still using it: 80 of the 400 who learned, and only 20 of the 600 who didn't.", "show": ["accent", "accent-faint", "ink", "faint"], "legend": [{"tone": "accent", "text": "Learned, stayed: 80"}, {"tone": "ink", "text": "Didn't learn, stayed: 20"}, {"tone": "accent-faint", "text": "Learned, left"}, {"tone": "faint", "text": "Didn't learn, left"}]},
+    {"caption": "Ask those 100, and you get 80%; the true share for everyone is 40%. More of the people who learned stay, so the number leans high.", "show": ["accent", "ghost", "ink", "ghost"], "legend": [{"tone": "accent", "text": "Learned, 80"}, {"tone": "ink", "text": "Didn't learn, 20"}]}
+   ]
+  },
+  {
+   "kind": "tune",
+   "title": "Both groups keep one in five: no bias",
+   "text": "Of the 400 who learned, 80 still stay. This time let the 600 who didn't learn leave more slowly. The bar is the people still using the app; the green part can hold a conversation.",
+   "ask": "Drag the number who stay among those who didn't learn from 20 to 120.",
+   "param": {"id": "n", "label": "Didn't learn, stayed", "min": 20, "max": 300, "step": 20, "unit": " people"},
+   "parts": [
+    {"label": "Learned, stayed", "expr": "80", "tone": "accent", "unit": " people"},
+    {"label": "Didn't learn, stayed", "expr": "n", "tone": "mute", "unit": " people"}
+   ],
+   "headline": {"label": "Can converse, among current users", "expr": "100*80/(80+n)", "unit": "%"},
+   "goal": 120,
+   "table": [20, 120],
+   "reveal": "When 120 of those who didn't learn stay, 80 of the 200 still using the app can still hold a conversation, and the share falls back to 40%, because both groups kept one in five. The less staying has to do with the result, the smaller the bias."
+  },
+  {
+   "kind": "tune",
+   "title": "Those who left have no record: give a range",
+   "text": "Now pretend you know only one thing: 80 of the 100 who stayed can hold a conversation. The 900 who left have no record. The bar is the 1,000 who started; the green part can hold a conversation.",
+   "ask": "Drag the number who learned among those who left to both ends: none of them learned, and all of them learned.",
+   "param": {"id": "m", "label": "Learned, among those who left", "min": 0, "max": 900, "step": 20, "unit": " people"},
+   "parts": [
+    {"label": "Can converse", "expr": "80+m", "tone": "accent", "unit": " people"},
+    {"label": "Can't converse", "expr": "920-m", "tone": "mute", "unit": " people"}
+   ],
+   "headline": {"label": "Can converse, among everyone", "expr": "(80+m)/10", "unit": "%"},
+   "goal": [0, 900],
+   "table": [0, 900],
+   "reveal": "If none of the 900 who left learned, then 80 of all 1,000 can hold a conversation, which is 8%; if all of them learned, it is 980, which is 98%. If you can't find the people who left, count them all as good and then all as bad, and report only a range."
+  },
+  {
+   "kind": "choose",
+   "title": "The drowned hang no paintings",
+   "text": "Around 45 BC, the Roman writer Cicero told a story in *On the Nature of the Gods*. Diagoras, a man famous for not believing in the gods, came to the island of Samothrace. A friend pointed to the many votive paintings in the temple and asked him: these all show people who made a vow to the gods and were saved from shipwreck, so do you still say the gods take no interest in human affairs?",
+   "ask": "Among the people who made a vow, whose paintings are not in the temple?",
+   "items": [{
+    "options": [
+     {"text": "People who don't believe in the gods", "feedback": "People who don't believe would not come to hang a painting anyway. The missing ones made a vow and never came back."},
+     {"text": "People who made a vow and drowned anyway", "correct": true, "feedback": "Diagoras answered: the people who made a vow and drowned anyway had no chance to hang up a painting."},
+     {"text": "People saved without making a vow", "feedback": "The friend was counting people who made a vow. Among them, the paintings show only the ones who were saved."}
+    ]
+   }],
+   "reveal": "The paintings in the temple are what was left after the sifting: the people who made a vow and drowned anyway had no chance to hang up a painting."
+  },
+  {
+   "kind": "choose",
+   "title": "A success list can't prove it works",
+   "text": "Once you know this bias, it is easy to go to the other extreme: see a list of only successful people and decide that what they did must be useless.",
+   "ask": "What can a list of only successful people tell you about what they did?",
+   "items": [{
+    "options": [
+     {"text": "It works: every successful person did it", "feedback": "That doesn't follow. The people who failed may have done the same thing; they just aren't on the list."},
+     {"text": "It's useless: the list was sifted", "feedback": "That goes too far. Reading about the bias and deciding that what successful people did must be useless is also wrong."},
+     {"text": "The list alone can't prove it works", "correct": true, "feedback": "A list of successful people just can't prove that it works. To know whether it works, find the list from the start."}
+    ]
+   }],
+   "reveal": "A list of successful people just can't prove that it works. If the people who left are not much different from the ones who stayed, the sample you have is fine to use as it is."
+  },
+  {
+   "kind": "choose",
+   "title": "On e-bike batteries, judge it once more",
+   "text": "The last question is about batteries. First ask: how many were the ones you checked sifted from, and could the ones you can't find be different from them?",
+   "ask": "Pick an answer. You can pick again if it is wrong.",
+   "question": 1
+  }
+ ]
+}

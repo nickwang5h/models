@@ -1,0 +1,136 @@
+{
+ "id": "sunk-cost",
+ "vars": {},
+ "steps": [
+  {
+   "kind": "choose",
+   "title": "Half an hour in, the film is terrible",
+   "text": "You pay 80 yuan for a movie ticket, and half an hour in, you can tell the film is terrible. The ticket can't be refunded or exchanged, so you won't get the 80 yuan back whether you leave or not.",
+   "ask": "To decide whether to leave or stay, what should you compare?",
+   "items": [{
+    "options": [
+     {"text": "The 80 yuan ticket", "feedback": "The ticket money is not what to compare: you won't get the 80 yuan back whether you leave or not, and staying won't win it back."},
+     {"text": "The hour and a half still to come", "correct": true, "feedback": "If you stay, you put in another hour and a half and get a terrible film for it. If you leave, that hour and a half is yours to do something else with."},
+     {"text": "The half hour already watched", "feedback": "The half hour already watched won't come back either, whether you leave or not."}
+    ]
+   }],
+   "reveal": "The 80 yuan is already spent on both paths, so it cancels out and shouldn't go into your sums. Money like this is called a **sunk cost**. Yet plenty of people sit through to the end anyway, saying \"I've already paid for it.\""
+  },
+  {
+   "kind": "fill",
+   "title": "Repair or replace: which money differs?",
+   "text": "You had the screen of an old laptop replaced for 900 yuan, and you can't get that back. Now the motherboard has broken too. Repairing it costs 1,500 yuan; a used laptop that works just as well costs 1,000.",
+   "ask": "Fill in the three blanks in the table.",
+   "table": {"cols": ["Old screen bill", "Still to pay from today"], "rows": [{"label": "Repair board", "cells": ["900 yuan", "1,500 yuan"]}, {"label": "Buy used", "cells": ["?", "1,000 yuan"]}, {"label": "Repair costs more by", "cells": ["?", "?"]}]},
+   "items": [
+    {
+     "cell": [1, 0],
+     "prompt": "On the buy-used path, what is the old screen bill?",
+     "options": [
+      {"text": "0 yuan", "feedback": "It is not 0: buying a used laptop won't get the 900 yuan back either, so on this path it is already spent too."},
+      {"text": "900 yuan", "correct": true, "feedback": "The 900 yuan for the screen can't be refunded, so on the buy-used path it is already paid too."},
+      {"text": "1,900 yuan", "feedback": "1,900 yuan adds the screen bill and the used price together. This column records only the old screen bill."}
+     ]
+    },
+    {
+     "cell": [2, 0],
+     "prompt": "In the old-bill column, how much more does repair cost?",
+     "options": [
+      {"text": "900 yuan", "feedback": "900 yuan is the old bill on just one path. Both paths carry this 900 yuan, so subtracting removes it."},
+      {"text": "0 yuan", "correct": true, "feedback": "Both sides are 900 yuan, and subtracting gives 0. The old bill cancels out."},
+      {"text": "1,800 yuan", "feedback": "1,800 yuan adds the two old bills together. To compare two paths, subtract."}
+     ]
+    },
+    {
+     "cell": [2, 1],
+     "prompt": "From today on, how much more does repair cost?",
+     "options": [
+      {"text": "1,500 yuan", "feedback": "1,500 yuan is the whole cost of repair. You still have to take away the 1,000 yuan for the used laptop."},
+      {"text": "1,400 yuan", "feedback": "1,400 yuan counts the 900 yuan old bill on the repair side only. Buying used won't get that 900 back either."},
+      {"text": "500 yuan", "correct": true, "feedback": "Repairing costs another 1,500 yuan and replacing another 1,000, so repairing costs 500 more."}
+     ]
+    }
+   ],
+   "reveal": "Repairing costs 500 yuan more than replacing. The 900 yuan has already been paid on both sides, so subtracting gives 0, and it stays out of the sums when you compare the two paths."
+  },
+  {
+   "kind": "predict",
+   "title": "What if the old bill were 9,000 yuan?",
+   "text": "Same laptop: repairing the motherboard costs 1,500 yuan, and a used laptop costs 1,000. Suppose the screen had cost 9,000 yuan.",
+   "ask": "How many yuan more does repairing cost now? Drag to your guess first, then see the answer.",
+   "label": "Your guess: repair costs more by",
+   "unit": " yuan", "min": 0, "max": 10000, "start": 5000, "tolerance": 100,
+   "answer": "500",
+   "answerLabel": "Worked out",
+   "high": "The old bill went up, but both paths carry it, so subtracting cancels it out.",
+   "low": "The old bill cancels out, but today's prices are still there: repairing costs 1,500 yuan, replacing 1,000.",
+   "reveal": "Still 500 yuan. Make the old bill 9,000 yuan or 0, and repairing still costs 500 more."
+  },
+  {
+   "kind": "curve",
+   "title": "What could make repair the better deal?",
+   "text": "Across the figure runs the old bill for the screen, from 0 to 9,000. The two lines are what repair and replace still cost from today. The further right, the bigger the old bill, yet both lines stay flat.",
+   "ask": "Drag the used laptop price from 1,000 yuan to 1,800 yuan and see which line is on top.",
+   "figure": "card", "param": "p", "start": 1000, "goal": 1800, "table": [1000, 1800], "negative": {"Repair costs more by": "Repair costs less by"},
+   "reveal": "The buy-used line is now on top. With used laptops at 1,800 yuan, repairing costs 300 yuan less than replacing. Only past 1,500 yuan do the two lines swap. Only prices from today on can flip the answer; pulling the old bill from 0 to 9,000 can't move it."
+  },
+  {
+   "kind": "choose",
+   "title": "On the day you sell, what changes?",
+   "text": "A stock has fallen by half, and you still won't sell it. As long as you keep holding, the loss is still an unsettled number on paper.",
+   "ask": "On the day you sell, what changes?",
+   "items": [{
+    "options": [
+     {"text": "What the stock is worth", "feedback": "Selling doesn't change what the stock is worth. Sell or not, it has the same price."},
+     {"text": "The loss becomes a settled number", "correct": true, "feedback": "On the day you sell, the loss on paper becomes a loss on the record. The hard part is admitting that number."},
+     {"text": "More money has been lost", "feedback": "Selling loses no more money: the money was lost whether you sell or not. The day you sell only puts it on the record."}
+    ]
+   }],
+   "reveal": "The moment you stop, the old bill turns from \"maybe I'll win it back\" into \"definitely lost.\" The more you've put in, the bigger that number, and the harder it is to call a halt. So people would rather pay a little more to avoid admitting the loss for a few more months, but next time the number to admit has grown bigger."
+  },
+  {
+   "kind": "choose",
+   "title": "Should Concorde get more money?",
+   "text": "In 1962 the British and French governments signed an agreement to build a supersonic airliner together, later named Concorde. Over the next ten-plus years, the development cost rose from an original estimate of 70 million pounds to between 1.5 billion and 2.1 billion pounds, and the 70-odd provisional orders were canceled one after another. The two governments still added money again and again, and the reason often quoted was that so much had already been put in.",
+   "ask": "When deciding whether to add more money, which account should be compared?",
+   "items": [{
+    "options": [
+     {"text": "The development cost already spent", "feedback": "The money already spent is not what to compare: it can't be recovered whether more is added or not, so it sits on both paths, carrying on and stopping."},
+     {"text": "The original estimate of 70 million pounds", "feedback": "The original estimate only shows how far over budget it went. Adding more money can't change it."},
+     {"text": "How much more it would cost, and what that would bring back", "correct": true, "feedback": "What was already spent can't be recovered on either path, carrying on or stopping. What to compare is how much more each path costs from today on, and what each brings back."}
+    ]
+   }],
+   "reveal": "The two governments kept adding money. In the end only British Airways and Air France bought any, 7 each, and 20 were built in all. This way of thinking later got another name: the Concorde fallacy."
+  },
+  {
+   "kind": "choose",
+   "title": "Which money is not sunk?",
+   "text": "Back to 1964. Britain's newly elected Labour government wanted to pull out of Concorde, but the treaty imposed heavy penalties for pulling out, so it stayed in.",
+   "ask": "First judge the penalty, then a project that is losing money.",
+   "items": [
+    {
+     "prompt": "Should the penalty for pulling out count when deciding whether to pull out?",
+     "options": [
+      {"text": "No, it is a sunk cost too", "feedback": "The penalty is not sunk: it hasn't been paid, and carrying on means never paying it. It appears only on the pull-out path, so it doesn't cancel out."},
+      {"text": "Yes, it changes with today's choice", "correct": true, "feedback": "Stopping means paying a penalty, so this money changes with today's choice and has to be counted."}
+     ]
+    },
+    {
+     "prompt": "Another project keeps losing money. By the logic of sunk cost, should it stop?",
+     "options": [
+      {"text": "Yes, losing money is throwing it away", "feedback": "That uses sunk cost as a slogan for quitting. The money lost can't come back either; whether to stop depends on the account from today on."},
+      {"text": "Not necessarily: look at the account from today on", "correct": true, "feedback": "A project losing money doesn't mean it should stop. What you look at is still the account from today on."}
+     ]
+    }
+   ],
+   "reveal": "Of the old bill, only the part that truly can't come back is sunk. If the money can still be refunded or resold, or stopping means paying a penalty, those amounts change with today's choice and have to be counted."
+  },
+  {
+   "kind": "choose",
+   "title": "Two clinics with different deposits",
+   "text": "The last question moves to two clinics. The method is the same: cross out the money that can't come back, then compare the account from today on.",
+   "ask": "Pick an answer. You can pick again if it is wrong.",
+   "question": 2
+  }
+ ]
+}

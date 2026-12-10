@@ -1,0 +1,134 @@
+{
+ "id": "base-rate",
+ "vars": {"r": 20},
+ "steps": [
+  {
+   "kind": "choose",
+   "title": "Of ten alarms, nine are false",
+   "text": "In the middle of the night, a car alarm in the parking lot starts wailing, and almost nobody gets up to look. The alarm isn't bad: if someone really is breaking into the car, it will most likely go off.",
+   "ask": "So why does nobody trust it?",
+   "items": [{
+    "options": [
+     {"text": "The alarm doesn't go off when it should", "feedback": "That isn't the problem: the alarm isn't bad. If someone really is breaking into the car, it will most likely go off."},
+     {"text": "Quiet nights are so many that false alarms drown out the real ones", "correct": true, "feedback": "A night when the car really is broken into doesn't come even once a year, while nights when a cat jumps on the hood, thunder rolls, or a big truck drives past are too many to count."},
+     {"text": "The neighbors sleep too deeply", "feedback": "Sleep isn't the reason: people hear it and don't believe it. Of ten times it goes off, nine are false alarms."}
+    ]
+   }],
+   "reveal": "The quiet nights are a huge crowd, and if just a small share of them set off the alarm, that's enough to drown out the one or two real break-ins. How often a given outcome happens among things of the same kind is called the **base rate**. It is where judgment starts: the lower the starting point, the less you can trust the same signal."
+  },
+  {
+   "kind": "predict",
+   "title": "An alarming fridge: how likely a real leak?",
+   "text": "Now fixing fridges. Suppose a repairman has a tester that sounds an alarm for 90% of fridges that leak refrigerant, and falsely alarms on 10% of fridges that don't. 100 fridges come in, and 20 of them leak.",
+   "ask": "The tester alarms on a fridge. How likely is it that this fridge really leaks? Drag to your guess first, then see the answer.",
+   "label": "Your guess that it really leaks",
+   "unit": "%", "min": 0, "max": 100, "start": 50, "tolerance": 5,
+   "answer": "100*0.9*r/(0.9*r+0.1*(100-r))",
+   "answerLabel": "Worked out",
+   "high": "90% is the chance that a leaking fridge sets off the alarm. How many of the alarming fridges really leak also depends on the fridges that don't leak but alarm anyway.",
+   "low": "20 of the 100 fridges leak, and 90% of them set off the alarm, so real leaks that alarm are not few.",
+   "reveal": "About 70%. The fridges that set off the alarm fall into two groups: those that really leak and set it off, and those that don't leak but set it off anyway."
+  },
+  {
+   "kind": "fill",
+   "title": "Split the alarming fridges into two groups",
+   "text": "The same 100 fridges: 20 leak, 80 don't. The tester alarms on 90% of leaking fridges and falsely on 10% of the rest.",
+   "ask": "Fill in the three blanks in the table.",
+   "table": {"cols": ["Fridges", "Alarming"], "rows": [{"label": "Leaking", "cells": ["20", "?"]}, {"label": "Not leaking", "cells": ["80", "?"]}, {"label": "Total", "cells": ["100", "?"]}]},
+   "items": [
+    {
+     "cell": [0, 1],
+     "prompt": "20 fridges leak, and 90% of them set off the alarm. How many alarm?",
+     "options": [
+      {"text": "9 fridges", "feedback": "9 is not 90% of 20: 90% means nine tenths of the 20 leaking fridges."},
+      {"text": "18 fridges", "correct": true, "feedback": "90% of 20: 18 of the leaking fridges set off the alarm."},
+      {"text": "20 fridges", "feedback": "Not every leaking fridge alarms: the tester catches only 90% of them."}
+     ]
+    },
+    {
+     "cell": [1, 1],
+     "prompt": "80 fridges don't leak, and 10% of them alarm falsely. How many false alarms?",
+     "options": [
+      {"text": "8 fridges", "correct": true, "feedback": "10% of 80: 8 of the fridges that don't leak set it off falsely."},
+      {"text": "10 fridges", "feedback": "That takes 10% of all 100 fridges. The false alarms come only from the 80 that don't leak."},
+      {"text": "2 fridges", "feedback": "That is too few. The false alarms come from the 80 fridges that don't leak, and 10% of 80 is more than that."}
+     ]
+    },
+    {
+     "cell": [2, 1],
+     "prompt": "Put the two groups together. How many fridges alarm in all?",
+     "options": [
+      {"text": "18 fridges", "feedback": "That counts only the real leaks that alarm. The 8 false alarms from fridges that don't leak went off too."},
+      {"text": "26 fridges", "correct": true, "feedback": "18 plus 8: 26 fridges set off the alarm."},
+      {"text": "100 fridges", "feedback": "100 is every fridge that came in, and most of them did not alarm."}
+     ]
+    }
+   ],
+   "reveal": "Of the 26 alarms, about 70% are real leaks. The other 8 are false alarms, and they come out of the 80 fridges that don't leak: the more non-leaking fridges there are, the more false alarms."
+  },
+  {
+   "kind": "tune",
+   "title": "Lower the start, and trust the alarm less",
+   "text": "Keep the same tester. Change only how many of the 100 fridges leak. The bar shows the fridges that set off the alarm; the green part is the ones that really leak.",
+   "ask": "Drag the number of leaking fridges from 20 down to 2.",
+   "param": {"id": "r", "label": "Leaking, of 100", "min": 1, "max": 50, "step": 1, "unit": " fridges"},
+   "parts": [
+    {"label": "Leak, alarm", "expr": "0.9*r", "tone": "accent", "unit": " fridges"},
+    {"label": "No leak, alarm", "expr": "0.1*(100-r)", "tone": "mute", "unit": " fridges"}
+   ],
+   "headline": {"label": "Alarms that are real", "expr": "100*0.9*r/(0.9*r+0.1*(100-r))", "unit": "%"},
+   "goal": 2,
+   "table": [2, 20],
+   "reveal": "When 2 of 100 fridges leak, about 2 of the leaking ones set off the alarm, and about 10 of the 98 that don't leak set it off falsely. Of the roughly 12 alarms, only about one in six is a real leak. Same tester, same alarm: lower the starting point, and how far you can trust it falls from about 70% to about one in six."
+  },
+  {
+   "kind": "choose",
+   "title": "If both groups alarm alike, it says nothing",
+   "text": "Now a different tester: leaking and non-leaking fridges both set it off half the time. Still 20 of the 100 fridges leak.",
+   "ask": "It alarms. How likely is it that this fridge really leaks?",
+   "items": [{
+    "options": [
+     {"text": "Half", "feedback": "Half is the chance it alarms, not the chance of a leak. Both groups alarm half the time, so their shares among the alarms stay as they were."},
+     {"text": "About 70%", "feedback": "About 70% belongs to the other tester, the one alarming on 90% and 10%. This one alarms just as often for both groups, so it can't tell them apart."},
+     {"text": "20%", "correct": true, "feedback": "Among the fridges that alarm, the share that really leak is the same as before: 20 of 100. The alarm tells you nothing."}
+    ]
+   }],
+   "reveal": "If a signal is just as common across all the possible outcomes, it shouldn't change your judgment."
+  },
+  {
+   "kind": "choose",
+   "title": "A tiny number for one side misleads",
+   "text": "The British lawyer Sally Clark lost both her sons as babies, and she was charged with murdering them. At her trial in 1999, the pediatrician Roy Meadow testified that the chance of a family like hers having two sudden infant deaths in a row was 1 in 73 million. Clark was found guilty.\n\n\"Two babies dying one after the other\" was the alarm, and sudden death and murder were the two possible causes.",
+   "ask": "What must 1 in 73 million be set beside to mean anything?",
+   "items": [{
+    "options": [
+     {"text": "The chance of one sudden infant death", "feedback": "That compares nothing: how rare one sudden death is can't say whether sudden death or murder is more likely. The children were already dead, so the two explanations must be compared."},
+     {"text": "How rare two murders are", "correct": true, "feedback": "The children were already dead, so the question was which explanation was rarer, sudden death or murder. A mother killing two babies one after the other is extremely rare too. The statistician Ray Hill estimated that two sudden deaths were several times more common than two murders."},
+     {"text": "The number of babies born each year", "feedback": "That doesn't help: however many babies are born, it can't say whether this family's case was sudden death or murder."}
+    ]
+   }],
+   "reveal": "Report the tiny number for only one side, and listeners will assume the other side is more likely. The number itself was worked out wrong too: Meadow simply multiplied the chance of one sudden death by itself, but the two children were brothers who shared many of their genes and grew up in the same home, so their risks were linked. In 2003 the Court of Appeal overturned the conviction."
+  },
+  {
+   "kind": "choose",
+   "title": "Count the start from the right group",
+   "text": "Back to fridges. A fridge comes in that isn't cooling. To work out its starting rate of leaks, first draw the line around fridges of the same kind, then count what share of them leak.",
+   "ask": "Which group should you count?",
+   "items": [{
+    "options": [
+     {"text": "All household appliances brought in for repair", "feedback": "That casts the net too wide."},
+     {"text": "Fridges with a confirmed leak", "feedback": "That misses some of the group: it leaves out the fridges that weren't cooling because of some other fault."},
+     {"text": "Fridges that weren't cooling when they came in, fixed or not", "correct": true, "feedback": "Use only what you know at the moment of judging, and count both the ones that got fixed and the ones that didn't."}
+    ]
+   }],
+   "reveal": "When you draw the line around \"the same kind,\" use only what you know at the moment of judging, such as \"wasn't cooling when it came in.\" The count must include both the ones that got fixed and the ones that didn't."
+  },
+  {
+   "kind": "choose",
+   "title": "Now for logins: work it out yourself",
+   "text": "The last question isn't about fridges. The method is the same: first see how common stolen logins are to begin with, then split the alarms into two groups.",
+   "ask": "Pick an answer. You can pick again if it is wrong.",
+   "question": 0
+  }
+ ]
+}

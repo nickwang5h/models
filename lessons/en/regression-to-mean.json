@@ -1,0 +1,119 @@
+{
+ "id": "regression-to-mean",
+ "vars": {"p": 50},
+ "steps": [
+  {
+   "kind": "choose",
+   "title": "Where do the extra 30 points come from?",
+   "text": "You and a dozen or so coworkers play darts every Friday night. Everyone averages around 60 points; some have steady hands, some shaky ones. One night you throw 90, which is 30 points above the group's average.",
+   "ask": "What is in those extra 30 points?",
+   "items": [{
+    "options": [
+     {"text": "All skill", "feedback": "This counts all 30 points as skill. The luck of a few darts happening to land in high-scoring spots is in there too."},
+     {"text": "Some skill, some luck", "correct": true, "feedback": "Part of those 30 points is that you really are better than the others, and part is luck: a few darts happened to land in high-scoring spots."},
+     {"text": "All luck", "feedback": "This counts all 30 points as luck. Some have steady hands and some shaky ones, so you may really be better than the others."}
+    ]
+   }],
+   "reveal": "Part is that you really are better than the others, and part is luck: a few darts happened to land in high-scoring spots. Next Friday your skill comes with you, but the luck is drawn fresh."
+  },
+  {
+   "kind": "predict",
+   "title": "What will you throw next Friday?",
+   "text": "Suppose skill and luck each account for half of how scores vary across the group.",
+   "ask": "What will you most likely throw next Friday? Drag to your guess first, then see the answer.",
+   "label": "Your guess for next Friday",
+   "unit": " points", "min": 40, "max": 100, "start": 90, "tolerance": 3,
+   "answer": "60+0.5*(90-60)",
+   "answerLabel": "Worked out",
+   "high": "The luck is drawn fresh. Of the extra 30 points, only the half that is skill comes with you.",
+   "low": "You really are better than the others. The half of the extra 30 points that is skill is still there next Friday.",
+   "reveal": "Around 75. The extra 30 points are 15 from skill and 15 from luck, so your skill is worth about 75. Your skill comes with you, but the luck is drawn fresh, so you will most likely throw somewhere around 75."
+  },
+  {
+   "kind": "curve",
+   "title": "Picking high scores picks the luck too",
+   "text": "Say 1,000 people throw on two nights. The group averages 60 points, and skill varies. Pick those who threw 85 or more the first night. One line is their average that night; the other is the same people's average the next night.\n\n\"Share of luck\" is how much of the variation in scores comes from luck. The darts night assumed half.",
+   "ask": "Drag the share of luck from 50% to 0, then to 100%.",
+   "figure": "card", "param": "p", "start": 50, "goal": [0, 100], "table": [0, 50, 100],
+   "reveal": "At 0, the two lines lie on top of each other: the picks score just as high the next night. With all luck, the next night falls the most, to only a few points from the group average of 60. Picking people by one extreme result also picks the luck that went into it. So the more luck counts, the more the picks fall back the next night."
+  },
+  {
+   "kind": "tune",
+   "title": "How much of the extra 20 is left?",
+   "text": "How far they fall back depends on the correlation coefficient $\\rho$ between the two results. The only thing the two results share is skill; each draws its own luck. So $\\rho$ is exactly the share that comes from skill. The more luck counts, the smaller $\\rho$ is.\n\nTry other numbers. The whole group averages 100, and one batch averages 120 this time, 20 above. Next time this batch averages about $100+\\rho\\times20$: only $\\rho$ times the extra is left. The bar is the extra 20; the green part is what is still left next time.",
+   "ask": "Drag the share of luck from 50% to 10%, then to 100%.",
+   "param": {"id": "p", "label": "Share of luck", "min": 0, "max": 100, "step": 10, "unit": "%"},
+   "parts": [
+    {"label": "Left next time", "expr": "20*(100-p)/100", "tone": "accent"},
+    {"label": "Taken back next time", "expr": "20*p/100", "tone": "mute"}
+   ],
+   "headline": {"label": "This batch's average next time, about", "expr": "100+20*(100-p)/100"},
+   "goal": [10, 100],
+   "table": [10, 50, 100],
+   "reveal": "With luck at half, $\\rho$ is 0.5, and $100+0.5\\times20=110$. With luck at only 10%, skill is 90%, so $\\rho$ is 0.9: about 118. With all luck, $\\rho$ is 0; it goes back to 100, and none of the extra 20 is left. The darts night worked the same way: with $\\rho=0.5$, 15 of the extra 30 points remain. These are all averages for the whole batch; within it, each person may come out higher or lower."
+  },
+  {
+   "kind": "choose",
+   "title": "Pick backward: what about the parents?",
+   "text": "In 1885 Francis Galton reported on the height records he had collected from more than two hundred families. This time the picking is done by the second result: pick tall children, then look back at their parents.",
+   "ask": "On average, how tall are the parents of tall children, compared with the children?",
+   "items": [{
+    "options": [
+     {"text": "Taller than the children", "feedback": "That is the wrong direction. Picking by the children takes in the children's share of luck, and that luck is not in the parents."},
+     {"text": "As tall as the children", "feedback": "This counts all of the children's height as coming from the parents. The children's share of luck is not in the parents."},
+     {"text": "Shorter than the children", "correct": true, "feedback": "The parents of tall children were on average shorter than their children; the parents of short children were on average taller."}
+    ]
+   }],
+   "reveal": "Picking by the children's height takes in the children's share of luck as well. That luck is not in the parents, so the parents are on average closer to the middle. It works looking backward too; the order in time doesn't matter."
+  },
+  {
+   "kind": "choose",
+   "title": "Does yelling at cadets work?",
+   "text": "In the mid-1960s, Daniel Kahneman was teaching flight instructors in the Israeli Air Force, telling them that rewards do more for learning than punishment. A senior instructor pushed back. When a cadet flew a maneuver beautifully, he praised him, and the next attempt was usually worse; when a cadet botched it, he yelled at him, and the next attempt was usually better.",
+   "ask": "Worse after praise, better after yelling: what is the most likely reason?",
+   "items": [{
+    "options": [
+     {"text": "Yelling works better than praise", "feedback": "This credits the yelling with the rise and blames the praise for the fall. The instructor spoke up only after extreme attempts, and those move back toward the middle next time anyway."},
+     {"text": "He spoke up only after extreme attempts", "correct": true, "feedback": "The instructor only spoke up after an unusually good or unusually bad attempt, and either kind of attempt would tend to move back toward the middle next time anyway."},
+     {"text": "Praise made the cadets cocky", "feedback": "This blames the fall on the praise. The cadets who got yelled at did better next time, which is also a move back toward the middle and has nothing to do with being cocky."}
+    ]
+   }],
+   "reveal": "Kahneman saw on the spot what was going on. The instructor only spoke up after an unusually good or unusually bad attempt, and either kind of attempt would tend to move back toward the middle next time anyway. He was picking exactly the attempts that had luck mixed in."
+  },
+  {
+   "kind": "choose",
+   "title": "After six months of practice, back to what?",
+   "text": "Back to darts. This time you have practiced for six months, and this Friday you throw 90.",
+   "ask": "For next Friday, do you still estimate back toward the usual 60?",
+   "items": [{
+    "options": [
+     {"text": "Still toward 60: the 90 has luck in it too", "feedback": "The place to fall back to has changed. The luck is still drawn fresh, but after six months of practice your steady level itself has moved."},
+     {"text": "Not toward the old average: your level has moved", "correct": true, "feedback": "After six months of practice, your steady level itself has moved, and the old average is no longer where things should fall back to."},
+     {"text": "No falling back: practice took the luck away", "feedback": "The luck is still there: a few darts can still happen to land in high-scoring spots. What changed is your steady level."}
+    ]
+   }],
+   "reveal": "Regression to the mean shows up most in numbers that have luck mixed in and are measured again and again: monthly sales, readings from a health checkup, crop yields from a field. If the process has been changed, or someone has practiced for six months, the steady level itself has moved, and the old average is no longer where things should fall back to."
+  },
+  {
+   "kind": "choose",
+   "title": "After a run of black, bet on red?",
+   "text": "In 1913 the roulette wheel at the Monte Carlo casino came up black twenty-six times in a row. More and more people bet on red.",
+   "ask": "Compared with usual, what is the chance of red on the next spin?",
+   "items": [{
+    "options": [
+     {"text": "Higher than usual", "feedback": "This treats regression as payback. Next time, luck only goes back to ordinary; it does not swing the other way to settle a debt."},
+     {"text": "Same as usual", "correct": true, "feedback": "Every spin is a new one. Next time, luck only goes back to ordinary; it does not swing the other way to settle a debt."},
+     {"text": "Lower than usual", "feedback": "This treats the run of black as a streak that will keep going. Every spin is a new one, and what came up before does not change the next spin."}
+    ]
+   }],
+   "reveal": "Regression is not payback either. Next time, luck only goes back to ordinary; it does not swing the other way to settle a debt. Every spin of the wheel is a new one."
+  },
+  {
+   "kind": "choose",
+   "title": "At the pool, judge it once more",
+   "text": "The last question moves to swimming. First think about how the eight swimmers were picked, which part is still there two weeks later, and which part gets drawn again.",
+   "ask": "Pick an answer. You can pick again if it is wrong.",
+   "question": 0
+  }
+ ]
+}
