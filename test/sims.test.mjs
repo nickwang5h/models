@@ -20,12 +20,13 @@ import * as braess from '../public/sims/braess-paradox.mjs';
 import * as network from '../public/sims/network-effects.mjs';
 import * as risk from '../public/sims/absolute-vs-relative-risk.mjs';
 import * as cascades from '../public/sims/information-cascades.mjs';
+import * as matching from '../public/sims/stable-matching.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('fifteen cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 15);
+test('sixteen cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 16);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -425,4 +426,49 @@ test('information cascades: one queue in five goes wrong; the first queue is one
   assert.ok(first.people.every((p) => p.enter));
   assert.equal(first.people.filter((p) => !p.tip).length, 14);
   assert.equal(cascades.vote(first.people), -1);
+});
+
+test('stable matching: three students applying takes the card\'s four rounds', () => {
+  const { students, hospitals } = matching.EXAMPLES.three;
+  const all = matching.rounds(students, hospitals);
+  assert.equal(all.length, 4);
+  // round 1: 甲、乙 apply to 东院, which keeps 乙; 丙 applies to 西院 and is held
+  assert.deepEqual(all[0].applied, [['a', 'e'], ['b', 'e'], ['c', 'w']]);
+  assert.deepEqual(all[0].back, [['a', 'e']]);
+  assert.deepEqual(all[0].held, { e: 'b', w: 'c' });
+  // round 2: 甲 moves on to 西院, which sends 丙 back
+  assert.deepEqual(all[1].applied, [['a', 'w']]);
+  assert.deepEqual(all[1].back, [['c', 'w']]);
+  // round 3: 丙 moves on to 东院, which sends 乙 back
+  assert.deepEqual(all[2].applied, [['c', 'e']]);
+  assert.deepEqual(all[2].back, [['b', 'e']]);
+  // round 4: 乙 applies to 南院 and is held; no one is sent back
+  assert.deepEqual(all[3].applied, [['b', 'so']]);
+  assert.deepEqual(all[3].back, []);
+  assert.deepEqual(matching.match('three'), { a: 'w', b: 'so', c: 'e' });
+});
+
+test('stable matching: the card\'s first list falls apart, the algorithm\'s lists do not', () => {
+  const { students, hospitals } = matching.EXAMPLES.three;
+  // 甲去东院、乙去西院、丙去南院: 丙 and 西院 would rather have each other
+  const blocks = matching.blocking({ a: 'e', b: 'w', c: 'so' }, students, hospitals);
+  assert.ok(blocks.some(([st, ho]) => st === 'c' && ho === 'w'));
+  for (const example of ['three', 'two']) {
+    for (const by of ['students', 'hospitals']) {
+      const ex = matching.EXAMPLES[example];
+      assert.deepEqual(matching.blocking(matching.match(example, by), ex.students, ex.hospitals), [], `${example} ${by}`);
+    }
+  }
+});
+
+test('stable matching: with two each, whoever applies gets a first choice', () => {
+  const { students, hospitals } = matching.EXAMPLES.two;
+  const byStudents = matching.match('two', 'students');
+  assert.deepEqual(byStudents, { a: 'e', b: 'w' });
+  assert.deepEqual(matching.ranks(byStudents, students, hospitals), { students: { a: 1, b: 1 }, hospitals: { e: 2, w: 2 } });
+  const byHospitals = matching.match('two', 'hospitals');
+  assert.deepEqual(byHospitals, { a: 'w', b: 'e' });
+  assert.deepEqual(matching.ranks(byHospitals, students, hospitals), { students: { a: 2, b: 2 }, hospitals: { e: 1, w: 1 } });
+  // with three each there is only one stable list, so both orders end in the same place
+  assert.deepEqual(matching.match('three', 'hospitals'), matching.match('three', 'students'));
 });

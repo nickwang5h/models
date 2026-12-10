@@ -17,6 +17,7 @@ export const SIMS = {
   'network-effects': { zh: '拖人数，看对子涨得多快；再只留一成有来往的', en: 'Drag the head count and watch the pairs pile up, then keep only the pairs that talk' },
   'absolute-vs-relative-risk': { zh: '拖原来的人数，看同一个「降低 50%」换成了几格', en: 'Drag the starting number and count the squares the same "50% lower" moves' },
   'information-cascades': { zh: '看二十个人怎么被头两个人带进店，再换一队', en: 'Watch the first two people lead twenty into the shop, then try a new queue' },
+  'stable-matching': { zh: '一轮一轮走，看谁被留下、谁被退回；再换医院先开口', en: 'Step through the rounds, then let the hospitals move first' },
 };
 
 export const TRY = { zh: '动手试试', en: 'Try it' };
