@@ -556,6 +556,8 @@ h3{scroll-margin-top:24px}
 .sim .rd b{font-size:var(--fs-17);font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums;margin-left:6px}
 .sim .rd .acc b{color:var(--accent)}
 .sim .rd .warn b{color:var(--wrong)}
+.sim .rd b.rn{margin:0 10px 0 0}
+.sim .struck{text-decoration:line-through}
 .sim .sw{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px}
 .sim .sw.f-acc{background:var(--accent)}.sim .sw.f-ink2{background:var(--ink2)}.sim .sw.f-mut{background:var(--ink3)}.sim .sw.f-warn{background:var(--wrong)}.sim .sw.f-ink{background:var(--ink)}.sim .sw.f-rule{background:var(--rule)}
 .sim .sp{display:grid;grid-template-columns:auto 1fr 1fr;gap:2px 14px;align-items:baseline}

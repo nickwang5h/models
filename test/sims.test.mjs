@@ -18,12 +18,22 @@ import * as winners from '../public/sims/winners-curse.mjs';
 import * as lindy from '../public/sims/lindy-effect.mjs';
 import * as braess from '../public/sims/braess-paradox.mjs';
 import * as network from '../public/sims/network-effects.mjs';
+import * as risk from '../public/sims/absolute-vs-relative-risk.mjs';
+import * as cascades from '../public/sims/information-cascades.mjs';
+import * as matching from '../public/sims/stable-matching.mjs';
+import * as commons from '../public/sims/tragedy-of-commons.mjs';
+import * as luck from '../public/sims/luck-and-skill.mjs';
+import * as middle from '../public/sims/median-vs-mean.mjs';
+import * as redundancy from '../public/sims/redundancy.mjs';
+import * as advantage from '../public/sims/comparative-advantage.mjs';
+import * as bottlenecks from '../public/sims/bottlenecks.mjs';
+import * as replication from '../public/sims/replication-publication-bias.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('thirteen cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 13);
+test('twenty-three cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 23);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -329,4 +339,367 @@ test('Braess: 4000 cars settle at 65 minutes without the shortcut and 80 with it
     near(braess.average(braess.settle(x, true)), x / 50, 0.05);   // at 4500 the old routes tie with the shortcut
     assert.equal(braess.average(braess.settle(x, false)), 45 + x / 200);
   }
+});
+
+test('absolute vs relative risk: the same relative change is one person in a thousand or a hundred, by where it starts', () => {
+  // the card's supplement: 2 in 1,000 become 1; 50% lower is 0.1 of a percentage point, a thousand people for one spared
+  const c = risk.change(2, -0.5);
+  assert.equal(c.after, 1);
+  assert.equal(c.diff, -1);
+  near(c.points, -0.1, 1e-12);
+  near(c.nnt, 1000, 1e-9);
+  assert.deepEqual(risk.squares(2, -0.5), { both: 1, moved: 1, rest: 998 });
+  // 20% → 10% and 2 in 10,000 → 1 in 10,000 are both 50% lower; the absolute cuts are a thousand times apart
+  near(risk.relative(0.2, 0.1), -0.5, 1e-12);
+  near(risk.relative(0.0002, 0.0001), -0.5, 1e-12);
+  const big = risk.change(200, -0.5);
+  near(big.points, -10, 1e-12);
+  near(big.points / risk.change(0.2, -0.5).points, 1000, 1e-6);
+  assert.deepEqual(risk.squares(200, -0.5), { both: 100, moved: 100, rest: 800 });
+  // an absolute cut of 0.5 of a point: 200 people for one spared (2 in 100 down a quarter, the card's question)
+  const statin = risk.change(20, -0.25);
+  near(statin.points, -0.5, 1e-12);
+  near(statin.nnt, 200, 1e-9);
+  // bacon: 56 in 1,000 against 66 is about 18% higher, ten more people; a rise spares no one
+  near(risk.relative(56, 66), 0.18, 0.002);
+  const bacon = risk.change(56, 0.18);
+  near(bacon.diff, 10, 0.1);
+  assert.equal(bacon.nnt, null);
+  assert.deepEqual(risk.squares(56, 0.18), { both: 56, moved: 10, rest: 934 });
+  // the pill scare's "doubled": whatever the start, as many again
+  assert.equal(risk.change(1, 1, 7000).after, 2);
+  // the squares always add up to a thousand, and the moved ones are the rounded difference
+  for (let base = 1; base <= 200; base++) {
+    for (const rel of risk.CHANGES) {
+      const q = risk.squares(base, rel);
+      assert.equal(q.both + q.moved + q.rest, 1000, `${base} ${rel}`);
+      assert.ok(q.moved >= 0 && Math.abs(q.moved - Math.abs(risk.change(base, rel).diff)) <= 1, `${base} ${rel}`);
+    }
+  }
+  // the readout counts whole people, like the squares: about 66, ten more; and says so when a change rounds to nothing
+  assert.deepEqual(risk.shown(56, 0.18), { after: 66, diff: 10, approx: true });
+  assert.deepEqual(risk.shown(2, -0.5), { after: 1, diff: -1, approx: false });
+  assert.deepEqual(risk.shown(2, -0.25), { after: 2, diff: 0, approx: true });
+  for (let base = 1; base <= 200; base++) for (const rel of risk.CHANGES) {
+    const v = risk.shown(base, rel); const q = risk.squares(base, rel);
+    assert.equal(Math.abs(v.diff), q.moved, `${base} ${rel}`);
+    assert.equal(Math.min(base, v.after), q.both, `${base} ${rel}`);
+  }
+  assert.equal(risk.num(1), '1');
+  assert.equal(risk.num(0.75), '0.75');
+});
+
+test('information cascades: own tip inside a lead of one, the crowd from a lead of two', () => {
+  // the first person, and anyone at a tie or one behind, goes by the own tip and so gives it away
+  for (const lead of [-1, 0, 1]) for (const tip of [true, false]) assert.deepEqual(cascades.choose(lead, tip), { enter: tip, own: true });
+  // two tips ahead one way: follow, whatever the own tip says, and give nothing away
+  for (const tip of [true, false]) {
+    assert.deepEqual(cascades.choose(2, tip), { enter: true, own: false });
+    assert.deepEqual(cascades.choose(-2, tip), { enter: false, own: false });
+  }
+});
+
+test('information cascades: the card\'s queues', () => {
+  // two go in, the third goes in against a tip that says bad, and so does everyone after
+  const q = cascades.walk([true, true, false, false, false, false]);
+  assert.equal(q.start, 2);
+  assert.equal(q.side, true);
+  assert.ok(q.people.every((p) => p.enter));
+  assert.deepEqual(q.people.map((p) => p.against), [false, false, true, true, true, true]);
+  assert.equal(cascades.vote(q.people), -1);   // a show of hands would have said bad
+  // one each way is a tie: it starts over, and the third person's own tip counts again
+  const again = cascades.walk([true, false, false, false, true]);
+  assert.equal(again.start, 4);
+  assert.equal(again.side, false);
+  assert.deepEqual(again.people.map((p) => p.enter), [true, false, false, false, false]);
+  // nobody follows before two more tips have shown one way than the other
+  for (let seed = 1; seed <= 200; seed++) {
+    const run = cascades.queue(seed, seed % 2 === 0);
+    let lead = 0;
+    run.people.forEach((p, i) => {
+      assert.equal(p.own, Math.abs(lead) < 2, `seed ${seed}, person ${i + 1}`);
+      if (p.own) { assert.equal(p.enter, p.tip); lead += p.tip ? 1 : -1; } else assert.equal(p.enter, lead > 0);
+    });
+    if (run.start >= 0) assert.ok(run.start >= 2);
+  }
+});
+
+test('information cascades: one queue in five goes wrong; the first queue is one of them', () => {
+  assert.ok(Math.abs(cascades.wrongChance() - 1 / 5) < 1e-12);   // (1/9) / (1/9 + 4/9)
+  assert.ok(Math.abs((1 / 3) ** 2 - 1 / 9) < 1e-12 && Math.abs((2 / 3) ** 2 - 4 / 9) < 1e-12);
+  for (const good of [true, false]) {
+    const wrong = cascades.tally(20000, good, 5) / 20000;
+    assert.ok(Math.abs(wrong - 0.2) < 0.012, `${wrong}`);
+  }
+  // tips are right two times in three
+  const heard = cascades.tips(rng(9), true, 30000);
+  assert.ok(Math.abs(heard.filter(Boolean).length / 30000 - 2 / 3) < 0.01);
+  // the queue every reader sees first: a bad shop, all twenty go in, most tips said bad
+  const first = cascades.queue(cascades.SEED, false);
+  assert.equal(first.people.length, 20);
+  assert.equal(first.start, 2);
+  assert.ok(first.people.every((p) => p.enter));
+  assert.equal(first.people.filter((p) => !p.tip).length, 14);
+  assert.equal(cascades.vote(first.people), -1);
+});
+
+test('stable matching: three students applying takes the card\'s four rounds', () => {
+  const { students, hospitals } = matching.EXAMPLES.three;
+  const all = matching.rounds(students, hospitals);
+  assert.equal(all.length, 4);
+  // round 1: 甲、乙 apply to 东院, which keeps 乙; 丙 applies to 西院 and is held
+  assert.deepEqual(all[0].applied, [['a', 'e'], ['b', 'e'], ['c', 'w']]);
+  assert.deepEqual(all[0].back, [['a', 'e']]);
+  assert.deepEqual(all[0].held, { e: 'b', w: 'c' });
+  // round 2: 甲 moves on to 西院, which sends 丙 back
+  assert.deepEqual(all[1].applied, [['a', 'w']]);
+  assert.deepEqual(all[1].back, [['c', 'w']]);
+  // round 3: 丙 moves on to 东院, which sends 乙 back
+  assert.deepEqual(all[2].applied, [['c', 'e']]);
+  assert.deepEqual(all[2].back, [['b', 'e']]);
+  // round 4: 乙 applies to 南院 and is held; no one is sent back
+  assert.deepEqual(all[3].applied, [['b', 'so']]);
+  assert.deepEqual(all[3].back, []);
+  assert.deepEqual(matching.match('three'), { a: 'w', b: 'so', c: 'e' });
+});
+
+test('stable matching: the card\'s first list falls apart, the algorithm\'s lists do not', () => {
+  const { students, hospitals } = matching.EXAMPLES.three;
+  // 甲去东院、乙去西院、丙去南院: 丙 and 西院 would rather have each other
+  const blocks = matching.blocking({ a: 'e', b: 'w', c: 'so' }, students, hospitals);
+  assert.ok(blocks.some(([st, ho]) => st === 'c' && ho === 'w'));
+  for (const example of ['three', 'two']) {
+    for (const by of ['students', 'hospitals']) {
+      const ex = matching.EXAMPLES[example];
+      assert.deepEqual(matching.blocking(matching.match(example, by), ex.students, ex.hospitals), [], `${example} ${by}`);
+    }
+  }
+});
+
+test('stable matching: with two each, whoever applies gets a first choice', () => {
+  const { students, hospitals } = matching.EXAMPLES.two;
+  const byStudents = matching.match('two', 'students');
+  assert.deepEqual(byStudents, { a: 'e', b: 'w' });
+  assert.deepEqual(matching.ranks(byStudents, students, hospitals), { students: { a: 1, b: 1 }, hospitals: { e: 2, w: 2 } });
+  const byHospitals = matching.match('two', 'hospitals');
+  assert.deepEqual(byHospitals, { a: 'w', b: 'e' });
+  assert.deepEqual(matching.ranks(byHospitals, students, hospitals), { students: { a: 2, b: 2 }, hospitals: { e: 1, w: 1 } });
+  // with three each there is only one stable list, so both orders end in the same place
+  assert.deepEqual(matching.match('three', 'hospitals'), matching.match('three', 'students'));
+});
+
+test('tragedy of the commons: each cow pays its owner while all the families lose', async () => {
+  // the card: ten families, one more cow nets you 80; two families, nothing; twenty, 90
+  assert.equal(commons.marginal(10), 80);
+  assert.equal(commons.marginal(2), 0);
+  assert.equal(commons.marginal(20), 90);
+  // the line on the card's figure is the same sum
+  const card = JSON.parse(await readFile('content/tragedy-of-commons.json', 'utf8'));
+  for (const [n, v] of card.figure.series[0].points) assert.ok(Math.abs(commons.marginal(n) - v) < 0.06, `${n}`);
+  // you add one cow: you are up 80, each of the other nine bears 20, the ten together are down 100
+  const one = [1, 0, 0, 0, 0, 0, 0, 0, 0, 0];
+  assert.deepEqual(commons.nets(one), [80, -20, -20, -20, -20, -20, -20, -20, -20, -20]);
+  assert.equal(commons.total(one), -100);
+  // everyone does the same sum: each cow still netted its owner 80, and every family is down 100
+  const all = new Array(10).fill(1);
+  assert.deepEqual(commons.nets(all), new Array(10).fill(-100));
+  assert.equal(commons.total(all), -1000);
+  // whatever the herd, the families' nets add up to the total, and one more cow of yours moves you by the marginal sum
+  for (const n of [2, 10, 20]) {
+    const cows = Array.from({ length: n }, (_, i) => i % (commons.MOST + 1));
+    assert.ok(Math.abs(commons.nets(cows).reduce((a, b) => a + b, 0) - commons.total(cows)) < 1e-9);
+    const more = cows.slice(); more[0] += 1;
+    assert.ok(Math.abs(commons.nets(more)[0] - commons.nets(cows)[0] - commons.marginal(n)) < 1e-9);
+  }
+});
+
+test('luck and skill: the card\'s chances of taking a match', () => {
+  // 每局 60%: 一局 60%，三局两胜 65%，五局三胜 68%，七局四胜 71%
+  assert.deepEqual([1, 3, 5, 7].map((n) => Math.round(luck.winChance(0.6, n) * 100)), [60, 65, 68, 71]);
+  // 每局 55% (the card's chart): 55、57、59、61; the weaker side keeps nearly four chances in ten over seven games
+  assert.deepEqual([1, 3, 5, 7].map((n) => Math.round(luck.winChance(0.55, n) * 100)), [55, 57, 59, 61]);
+  assert.ok(Math.abs(1 - luck.winChance(0.55, 7) - 0.39) < 0.005);
+  // best of three by hand: win both of the first two, or split them and win the third
+  assert.ok(Math.abs(luck.winChance(0.6, 3) - (0.36 + 2 * 0.6 * 0.4 * 0.6)) < 1e-12);
+  // an even game stays even however long the match; more games always help the stronger side
+  for (const n of luck.FORMATS) assert.ok(Math.abs(luck.winChance(0.5, n) - 0.5) < 1e-12, `${n}`);
+  for (const p of luck.EDGES) luck.FORMATS.slice(1).forEach((n, i) => assert.ok(luck.winChance(p, n) > luck.winChance(p, luck.FORMATS[i]), `${p} ${n}`));
+});
+
+test('luck and skill: matches stop when one side has more than half, and their share follows the chance', () => {
+  for (const p of luck.EDGES) for (const n of luck.FORMATS) {
+    const list = luck.matches(rng(11), p, n, 20000);
+    const need = (n + 1) / 2;
+    assert.ok(list.every((m) => Math.max(m.a, m.b) === need && Math.min(m.a, m.b) < need), `${p} ${n}`);
+    const share = luck.strongWins(list) / list.length;
+    assert.ok(Math.abs(share - luck.winChance(p, n)) < 0.012, `${p} ${n}: ${share}`);
+  }
+  // the same seed plays the same matches
+  assert.deepEqual(luck.matches(rng(luck.SEED), 0.55, 7), luck.matches(rng(luck.SEED), 0.55, 7));
+});
+
+test('median vs mean: the top earner moves the mean and never the median', () => {
+  // 5000, 6000, 7000, 8000, 24000: the sum is 50,000, the mean 10,000, the median 7,000; four of five are under the mean
+  assert.equal(middle.PAY.reduce((t, v) => t + v, 0), 50000);
+  assert.equal(middle.mean(middle.PAY), 10000);
+  assert.equal(middle.median(middle.PAY), 7000);
+  assert.equal(middle.below(middle.PAY), 4);
+  assert.equal(middle.PAY.filter((v) => v > 10000).length, 1);
+  // a 50,000 raise for the one on 24,000: the mean goes up 10,000, the median stays
+  const raised = middle.team(middle.PAY[4] + middle.RAISE);
+  assert.equal(middle.mean(raised), 20000);
+  assert.equal(middle.median(raised), 7000);
+  assert.equal(middle.TOP_MAX, 74000);
+  // wherever the handle goes, the third person is still in the middle
+  for (let top = middle.TOP_MIN; top <= middle.TOP_MAX; top += 1000) {
+    assert.equal(middle.median(middle.team(top)), 7000, `${top}`);
+    assert.equal(middle.mean(middle.team(top)), (26000 + top) / 5, `${top}`);
+  }
+  assert.equal(middle.below(middle.team(8000)), 2);   // mean 6,800: only 5,000 and 6,000 are under it
+  // the third person going from 7,000 to 9,000 moves to fourth: the median is 8,000, the mean up only 400
+  const third = [5000, 6000, 9000, 8000, 24000];
+  assert.equal(middle.median(third), 8000);
+  assert.equal(middle.mean(third) - middle.mean(middle.PAY), 400);
+  // the median times five does not give the total back
+  assert.equal(middle.median(middle.PAY) * 5, 35000);
+  assert.equal(middle.median([1, 2, 3, 4]), 2.5);
+});
+
+test('redundancy: each independent pump multiplies the chance again; a shared line puts a floor under it', () => {
+  // the card: 10% a pump gives 10%, 1%, 0.1%; 30% a pump gives 9% and 2.7%, more than two 10% pumps
+  near(redundancy.together(0.1, 1), 0.1, 1e-12);
+  near(redundancy.together(0.1, 2), 0.01, 1e-12);
+  near(redundancy.together(0.1, 3), 0.001, 1e-12);
+  near(redundancy.together(0.3, 2), 0.09, 1e-12);
+  near(redundancy.together(0.3, 3), 0.027, 1e-12);
+  assert.ok(redundancy.together(0.3, 3) > redundancy.together(0.1, 2));
+  // the alarm clocks: 1% of 1% is one morning in ten thousand
+  near(1 / redundancy.together(0.01, 2), 10000, 1e-6);
+  // on one power line the chance is at least the line's own, however many pumps
+  for (const n of [1, 2, 3, 10]) assert.ok(redundancy.shared(0.1, n) >= redundancy.LINE);
+  near(redundancy.shared(0.1, 3) - redundancy.LINE, 0.95 * 0.001, 1e-12);
+  near(redundancy.shared(0.1, 2, 0), redundancy.together(0.1, 2), 1e-12);
+});
+
+test('redundancy: the thousand periods follow the sums, and a pump only ever takes red squares away', () => {
+  // the same seed draws the same periods
+  assert.deepEqual(redundancy.draws(3, 50), redundancy.draws(3, 50));
+  const many = redundancy.draws(7, 200000);
+  for (const [p, n] of [[0.1, 1], [0.1, 2], [0.1, 3], [0.3, 2], [0.3, 3]]) {
+    near(redundancy.count(many, p, n).pumps / many.length, redundancy.together(p, n), 0.003, `${p} ${n}`);
+    const tied = redundancy.count(many, p, n, redundancy.LINE);
+    near((tied.pumps + tied.line) / many.length, redundancy.shared(p, n), 0.003, `${p} ${n} shared`);
+  }
+  const list = redundancy.draws(1);
+  assert.equal(list.length, 1000);
+  for (const p of [0.1, 0.3]) {
+    // a period dry with n + 1 pumps was dry with n; and one dry at 10% is dry at 30%
+    for (const d of list) for (const n of [1, 2]) if (redundancy.state(d, p, n + 1) === 'pumps') assert.equal(redundancy.state(d, p, n), 'pumps');
+    const c = [1, 2, 3].map((n) => redundancy.count(list, p, n));
+    assert.ok(c[0].pumps > c[1].pumps && c[1].pumps > c[2].pumps);
+    for (const x of c) assert.equal(x.pumps + x.line + x.ok, 1000);
+  }
+  // with the line, three pumps still leave about fifty dry periods in a thousand; without it, a handful at most
+  const tied = redundancy.count(list, 0.1, 3, redundancy.LINE);
+  assert.ok(tied.line >= 35 && tied.line <= 65, `${tied.line}`);
+  assert.ok(redundancy.count(list, 0.1, 3).pumps <= 5);
+  // the first picture: one pump, about a hundred red squares
+  near(redundancy.count(list, 0.1, 1).pumps, 100, 20);
+});
+
+test('comparative advantage: the faster one gives up three times as much, so the slower one cleans', () => {
+  // you: 3 hours at 200 yuan is 600; the cleaner: 4 hours at 50 is 200
+  assert.equal(advantage.cost(advantage.YOU), 600);
+  assert.equal(advantage.cost(advantage.CLEANER), 200);
+  assert.ok(advantage.YOU.hours < advantage.CLEANER.hours);
+  assert.equal(advantage.cleans(advantage.YOU, advantage.CLEANER), 'b');
+  // illustration is the other way round: an hour is worth 4 times as much in your hands
+  assert.equal(advantage.YOU.rate / advantage.CLEANER.rate, 4);
+});
+
+test('comparative advantage: a price between the two costs leaves both better off', () => {
+  // pay 320: you save 280, he earns 120 more, and the two add up to the 400 between the costs
+  const d = advantage.deal(advantage.PRICE);
+  assert.deepEqual([d.you, d.he, d.room, d.ok], [280, 120, 400, true]);
+  // wherever the price sits in between, the two gains share the same 400
+  for (let p = 200; p <= 600; p += 20) {
+    const at = advantage.deal(p);
+    assert.ok(at.ok, `${p}`);
+    assert.equal(at.you + at.he, 400, `${p}`);
+  }
+  // 700 is more than doing it yourself costs: you pick up the rag; under 200 he does other work
+  assert.deepEqual([advantage.deal(700).ok, advantage.deal(700).quits], [false, 'you']);
+  assert.deepEqual([advantage.deal(180).ok, advantage.deal(180).quits], [false, 'he']);
+});
+
+test('comparative advantage: when he earns 150 elsewhere the room to share is gone', () => {
+  const d = advantage.deal(600, 150);
+  assert.equal(d.his, 600);
+  assert.equal(d.room, 0);
+  assert.deepEqual([d.you, d.he], [0, 0]);
+  assert.equal(advantage.cleans(advantage.YOU, { hours: 4, rate: 150 }), null);
+  // past that he gives up more than you do, and no price suits both
+  for (let p = 0; p <= advantage.MAX; p += 20) assert.equal(advantage.deal(p, 200).ok, false, `${p}`);
+});
+
+test('bottlenecks: the slowest step sets the line, and speeding it up moves the bottleneck on', () => {
+  // folding 90, stapling 40, labeling 60: the line turns out 40 an hour, held up at the stapler
+  assert.deepEqual(bottlenecks.RATES, [90, 40, 60]);
+  assert.deepEqual(bottlenecks.line([90, 40, 60]), { out: 40, slow: [1] });
+  // a faster folding jig changes nothing
+  assert.equal(bottlenecks.line([120, 40, 60]).out, 40);
+  // a stapler that does 50 gives 50, one that does 60 gives 60, one that does 100 still 60: now labeling is slowest
+  assert.equal(bottlenecks.line([90, 50, 60]).out, 50);
+  assert.deepEqual(bottlenecks.line([90, 60, 60]), { out: 60, slow: [1, 2] });
+  assert.deepEqual(bottlenecks.line([90, 100, 60]), { out: 60, slow: [2] });
+});
+
+test('bottlenecks: the extra work piles up in front of the slow step', () => {
+  // an eight-hour day: 400 folded copies wait next to the stapler, and 320 come out
+  const day = bottlenecks.run([90, 40, 60], 8);
+  assert.deepEqual(day.passed, [720, 320, 320]);
+  assert.deepEqual(day.piles, [400, 0]);
+  assert.equal(day.out, 320);
+  // fold only 40 an hour (320 in the day) and the same 320 come out with nothing left lying about
+  assert.deepEqual(bottlenecks.run([40, 40, 60], 8), { passed: [320, 320, 320], piles: [0, 0], out: 320 });
+  // with the 100-an-hour stapler the pile moves: nothing waits for the stapler, 30 an hour wait for the labels
+  assert.deepEqual(bottlenecks.run([90, 100, 60], 1), { passed: [90, 90, 60], piles: [0, 30], out: 60 });
+  // every copy folded has come out or is waiting somewhere, and the line turns out its slowest step's rate
+  for (let a = 20; a <= 120; a += 10) for (let b = 20; b <= 120; b += 10) for (let c = 20; c <= 120; c += 10) {
+    const r = bottlenecks.run([a, b, c], 8);
+    assert.equal(r.out + r.piles[0] + r.piles[1], a * 8);
+    assert.equal(r.out, bottlenecks.line([a, b, c]).out * 8);
+    assert.ok(r.piles[0] >= 0 && r.piles[1] >= 0 && r.piles[0] / bottlenecks.SQUARE <= 80);
+  }
+});
+
+test('publication bias: one study of nothing in twenty clears the bar, and the published ones look like an effect', () => {
+  // no effect at all: about 5% of studies clear the bar, one lab in the card's twenty
+  const many = replication.labs(40000, rng(3), 0);
+  const all = replication.summary(many);
+  assert.ok(Math.abs(all.published / 40000 - replication.ALPHA) < 0.004, `${all.published / 40000}`);
+  assert.ok(Math.abs(replication.LABS * replication.ALPHA - 1) < 1e-12);
+  assert.equal(all.published + all.drawer, 40000);
+  // the journal alone shows an effect about two standard errors big; every study together shows nothing
+  assert.ok(all.pubMean > replication.BAR && Math.abs(all.pubMean - 2.06) < 0.05, `${all.pubMean}`);
+  assert.ok(Math.abs(all.allMean) < 0.02, `${all.allMean}`);
+  assert.ok(many.every((l) => l.pub === (l.d > replication.BAR)));
+  // a small real effect: more studies pass, and the published ones still overstate it about fourfold
+  const small = replication.summary(replication.labs(40000, rng(3), replication.SMALL));
+  assert.ok(Math.abs(small.published / 40000 - 0.126) < 0.006, `${small.published / 40000}`);
+  assert.ok(Math.abs(small.allMean - replication.SMALL) < 0.02);
+  assert.ok(small.pubMean > 4 * replication.SMALL, `${small.pubMean}`);
+  // the batch every reader sees first: twenty labs, one published, and the twenty together near zero
+  const first = replication.summary(replication.labs(replication.LABS, rng(replication.SEED), 0));
+  assert.equal(first.published, 1);
+  assert.equal(first.drawer, 19);
+  assert.ok(first.pubMean > 2 && Math.abs(first.allMean) < 0.2);
+  // nothing published: no average to show
+  assert.equal(replication.summary([{ d: 0.3, pub: false }]).pubMean, null);
+});
+
+test('publication bias: the card\'s 1,000 ideas give 50 true positives and 45 false ones', () => {
+  const p = replication.positives();
+  assert.ok(Math.abs(p.real - 50) < 1e-9 && Math.abs(p.fake - 45) < 1e-9 && Math.abs(p.all - 95) < 1e-9);
+  assert.ok(Math.abs(p.fakeShare - 45 / 95) < 1e-12 && p.fakeShare > 0.47 && p.fakeShare < 0.5);   // nearly half
 });

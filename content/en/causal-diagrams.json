@@ -183,5 +183,70 @@
     ]
    }
   ]
+ },
+ "figure": {
+  "kind": "flow",
+  "layout": "right",
+  "title": "Three connections: control one, leave two alone",
+  "caption": "Does exercise help sleep? Age is a common cause: compare within age groups. Fatigue carries the effect and the survey is a common result: split by neither.",
+  "nodes": [
+   {
+    "id": "gym",
+    "label": "Exercise",
+    "layer": 0
+   },
+   {
+    "id": "age",
+    "label": "Age",
+    "sub": "common cause: control",
+    "tone": "accent",
+    "layer": 1
+   },
+   {
+    "id": "tired",
+    "label": "Fatigue",
+    "sub": "on the road: leave it",
+    "tone": "muted",
+    "layer": 1
+   },
+   {
+    "id": "form",
+    "label": "Fills out survey",
+    "sub": "common result: leave it",
+    "tone": "warn",
+    "layer": 1
+   },
+   {
+    "id": "sleep",
+    "label": "Sleep",
+    "layer": 2
+   }
+  ],
+  "edges": [
+   {
+    "from": "age",
+    "to": "gym"
+   },
+   {
+    "from": "age",
+    "to": "sleep"
+   },
+   {
+    "from": "gym",
+    "to": "tired"
+   },
+   {
+    "from": "tired",
+    "to": "sleep"
+   },
+   {
+    "from": "gym",
+    "to": "form"
+   },
+   {
+    "from": "sleep",
+    "to": "form"
+   }
+  ]
  }
 }

@@ -176,5 +176,75 @@
     ]
    }
   ]
+ },
+ "figure": {
+  "kind": "chart",
+  "title": "Subtract one change from the other",
+  "caption": "The dashed line is what would have happened in New Jersey: down 2.2, like Pennsylvania. It went up 0.6 instead. The gap at the end, about 2.8 workers, is the raise.",
+  "x": {
+   "label": "1992",
+   "ticks": [
+    {
+     "at": 0,
+     "label": "Before the raise"
+    },
+    {
+     "at": 1,
+     "label": "After"
+    }
+   ]
+  },
+  "y": {
+   "label": "Full-time workers per shop",
+   "min": 17,
+   "max": 24
+  },
+  "series": [
+   {
+    "name": "Pennsylvania",
+    "points": [
+     [
+      0,
+      23.3
+     ],
+     [
+      1,
+      21.2
+     ]
+    ],
+    "tone": "ink",
+    "dots": true
+   },
+   {
+    "name": "New Jersey",
+    "points": [
+     [
+      0,
+      20.4
+     ],
+     [
+      1,
+      21
+     ]
+    ],
+    "tone": "accent",
+    "dots": true
+   },
+   {
+    "name": "Without the raise",
+    "points": [
+     [
+      0,
+      20.4
+     ],
+     [
+      1,
+      18.2
+     ]
+    ],
+    "tone": "muted",
+    "dashed": true
+   }
+  ]
  }
 }

@@ -15,6 +15,16 @@ export const SIMS = {
   'lindy-effect': { zh: '让书架过几年，再看书的底色', en: 'Let the years pass, then show what each book is made of' },
   'braess-paradox': { zh: '打开捷径，看大家怎么改道', en: 'Open the shortcut and watch the drivers switch' },
   'network-effects': { zh: '拖人数，看对子涨得多快；再只留一成有来往的', en: 'Drag the head count and watch the pairs pile up, then keep only the pairs that talk' },
+  'absolute-vs-relative-risk': { zh: '拖原来的人数，看同一个「降低 50%」换成了几格', en: 'Drag the starting number and count the squares the same "50% lower" moves' },
+  'information-cascades': { zh: '看二十个人怎么被头两个人带进店，再换一队', en: 'Watch the first two people lead twenty into the shop, then try a new queue' },
+  'stable-matching': { zh: '一轮一轮走，看谁被留下、谁被退回；再换医院先开口', en: 'Step through the rounds, then let the hospitals move first' },
+  'tragedy-of-commons': { zh: '给自己添一头牛，再让别家也照样算', en: "Add a cow for yourself, then let the others do the same sum" },
+  'luck-and-skill': { zh: '换每局的优势和局数，看一百场里弱的一方赢几场', en: "Change the edge and the games, then count the weaker side's wins" },
+  'median-vs-mean': { zh: '拖最高那一条，看平均数跟着跑、中位数不动', en: "Drag the longest bar and watch the mean follow while the median stays" },
+  'redundancy': { zh: '加一台泵，再加一台；然后把它们接到同一条电线上', en: "Add a pump, then another; then put them all on one power line" },
+  'comparative-advantage': { zh: '拖你付他的价钱，再把他在别处的时薪调高', en: "Drag the price you pay him, then raise what he earns elsewhere" },
+  'bottlenecks': { zh: '把哪一道调快都行，看产量动不动、活堆在谁手边', en: "Speed up any step and see whether output moves and where the work piles up" },
+  'replication-publication-bias': { zh: '先只看期刊上发表的，再打开抽屉', en: "Read only what got published, then open the drawer" },
 };
 
 export const TRY = { zh: '动手试试', en: 'Try it' };

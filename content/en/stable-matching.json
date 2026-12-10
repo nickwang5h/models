@@ -175,5 +175,64 @@
     ]
    }
   ]
+ },
+ "figure": {
+  "kind": "grid",
+  "title": "Both lists are stable; moving first pays",
+  "caption": "A wants East and B wants West; East wants B and West wants A. When students apply, each gets a first choice; when hospitals offer, each hospital does.",
+  "rowLabel": "Who moves",
+  "colLabel": "What each one gets",
+  "rows": [
+   "Students apply",
+   "Hospitals offer"
+  ],
+  "cols": [
+   "A",
+   "B",
+   "East",
+   "West"
+  ],
+  "cells": [
+   [
+    {
+     "text": "Goes to East",
+     "sub": "first choice",
+     "tone": "accent"
+    },
+    {
+     "text": "Goes to West",
+     "sub": "first choice",
+     "tone": "accent"
+    },
+    {
+     "text": "Takes A",
+     "sub": "second choice"
+    },
+    {
+     "text": "Takes B",
+     "sub": "second choice"
+    }
+   ],
+   [
+    {
+     "text": "Goes to West",
+     "sub": "second choice"
+    },
+    {
+     "text": "Goes to East",
+     "sub": "second choice"
+    },
+    {
+     "text": "Takes B",
+     "sub": "first choice",
+     "tone": "accent"
+    },
+    {
+     "text": "Takes A",
+     "sub": "first choice",
+     "tone": "accent"
+    }
+   ]
+  ]
  }
 }

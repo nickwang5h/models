@@ -173,5 +173,77 @@
     ]
    }
   ]
+ },
+ "figure": {
+  "kind": "demo",
+  "title": "A tenth can't be split, so 10 times is the limit",
+  "caption": "Drag the share that can't be split. At a tenth, the curve hugs the 10-times line however many machines you add; at a half, the limit is 2 times.",
+  "x": {
+   "label": "Machines",
+   "min": 1,
+   "max": 100
+  },
+  "y": {
+   "label": "Times faster",
+   "min": 0
+  },
+  "params": [
+   {
+    "id": "s",
+    "label": "Can't be split",
+    "min": 5,
+    "max": 50,
+    "step": 5,
+    "value": 10,
+    "unit": "%"
+   },
+   {
+    "id": "m",
+    "label": "Machines",
+    "min": 1,
+    "max": 100,
+    "step": 1,
+    "value": 10,
+    "unit": ""
+   }
+  ],
+  "series": [
+   {
+    "name": "Speed-up",
+    "expr": "1/(s/100+(1-s/100)/x)",
+    "tone": "accent"
+   }
+  ],
+  "marks": [
+   {
+    "y": "100/s",
+    "text": "Limit"
+   },
+   {
+    "x": "m",
+    "y": "1/(s/100+(1-s/100)/m)",
+    "text": "Now"
+   }
+  ],
+  "readouts": [
+   {
+    "label": "Now",
+    "expr": "1/(s/100+(1-s/100)/m)",
+    "unit": " times",
+    "digits": 1
+   },
+   {
+    "label": "Limit",
+    "expr": "100/s",
+    "unit": " times",
+    "digits": 1
+   },
+   {
+    "label": "Unsplittable share now",
+    "expr": "s/(s+(100-s)/m)*100",
+    "unit": "%",
+    "digits": 0
+   }
+  ]
  }
 }

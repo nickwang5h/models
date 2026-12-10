@@ -176,5 +176,77 @@
     ]
    }
   ]
+ },
+ "figure": {
+  "kind": "flow",
+  "layout": "right",
+  "title": "Two wrong tips at the start carry the whole queue",
+  "caption": "The shop is bad, and each tip is right two times in three. Look at the first two people: a tie starts over, so in the end one queue in five follows the wrong way.",
+  "nodes": [
+   {
+    "id": "s",
+    "label": "The first two tips",
+    "sub": "the shop is bad"
+   },
+   {
+    "id": "w",
+    "label": "Both say good",
+    "sub": "one in nine",
+    "tone": "warn"
+   },
+   {
+    "id": "r",
+    "label": "Both say bad",
+    "sub": "four in nine",
+    "tone": "accent"
+   },
+   {
+    "id": "t",
+    "label": "One each way",
+    "sub": "four in nine",
+    "tone": "muted"
+   },
+   {
+    "id": "in",
+    "label": "Everyone goes in",
+    "sub": "later tips are buried",
+    "tone": "warn"
+   },
+   {
+    "id": "out",
+    "label": "Everyone walks past",
+    "sub": "the right call",
+    "tone": "accent"
+   }
+  ],
+  "edges": [
+   {
+    "from": "s",
+    "to": "w"
+   },
+   {
+    "from": "s",
+    "to": "t"
+   },
+   {
+    "from": "s",
+    "to": "r"
+   },
+   {
+    "from": "w",
+    "to": "in",
+    "tone": "warn"
+   },
+   {
+    "from": "r",
+    "to": "out"
+   },
+   {
+    "from": "t",
+    "to": "s",
+    "label": "starts over",
+    "dashed": true
+   }
+  ]
  }
 }

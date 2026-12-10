@@ -172,5 +172,47 @@
     ]
    }
   ]
+ },
+ "figure": {
+  "kind": "grid",
+  "title": "Same words; what changed is seeing the others",
+  "caption": "The same email inviting people to meet. Sent by blind copy, everyone waits. With the recipients visible, each knows the others saw it too, and feels safe going.",
+  "rowLabel": "Sent how",
+  "colLabel": "For each recipient",
+  "rows": [
+   "Blind copy",
+   "Recipients visible"
+  ],
+  "cols": [
+   "What I got",
+   "Did others get it?",
+   "Go on Friday?"
+  ],
+  "cells": [
+   [
+    "The same sentence",
+    {
+     "text": "Can't see",
+     "sub": "no idea who else got it"
+    },
+    {
+     "text": "Everyone waits",
+     "sub": "afraid to be the only one",
+     "tone": "warn"
+    }
+   ],
+   [
+    "The same sentence",
+    {
+     "text": "Sees nine names",
+     "sub": "they saw the same list"
+    },
+    {
+     "text": "Feels safe going",
+     "sub": "can expect the others",
+     "tone": "accent"
+    }
+   ]
+  ]
  }
 }
