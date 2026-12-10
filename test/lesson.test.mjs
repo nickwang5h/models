@@ -3,9 +3,10 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
-import { KEY, complete, dotGroups, finish, fresh, goTo, load, markDone, save, show, stepAt, tuneAt, value, verdict } from '../public/lesson.mjs';
+import { KEY, complete, curveSpec, dotGroups, finish, fresh, goTo, goalsOf, load, markDone, save, show, stepAt, tuneAt, value, verdict } from '../public/lesson.mjs';
+import { runDemo } from '../public/figure.mjs';
 import { itemsOf, lessonLink, lessonPage, lessonProblems } from '../src/lesson.mjs';
-import { cardPage } from '../src/render.mjs';
+import { cardPage, homePage, listData } from '../src/render.mjs';
 
 const read = async (path) => JSON.parse(await readFile(new URL(`../${path}`, import.meta.url), 'utf8'));
 const lessons = async () => Promise.all((await readdir(new URL('../lessons/', import.meta.url))).filter((n) => n.endsWith('.json')).map((n) => read(`lessons/${n}`)));
@@ -47,6 +48,7 @@ test('every number in a lesson is on its card', async () => {
       texts.push(step.title, step.text, step.ask, step.reveal ?? '', step.high ?? '', step.low ?? '');
       for (const item of step.items ?? []) { texts.push(item.prompt ?? ''); for (const o of item.options.filter((x) => x.correct)) texts.push(o.text, o.feedback); }
       for (const g of step.dots?.groups ?? []) texts.push(g.label);
+      for (const row of step.table?.rows ?? []) texts.push(row.label, ...row.cells);
       for (const f of step.frames ?? []) texts.push(f.caption, ...(f.legend ?? []).map((l) => l.text));
     }
     // 1000 is the card's 一千个晚上, written in figures on the picture's legend.
@@ -76,6 +78,51 @@ test('the door example computes the numbers the card states', async () => {
   assert.equal(prior.headline.expr, card.figure.readouts.at(-1).expr);
   // the last step is one of the card's questions, with its options and feedback
   assert.equal(itemsOf(lesson.steps.at(-1), card)[0].options, card.use.questions[0].options);
+});
+
+test('the other lessons compute the numbers their cards state', async () => {
+  const at = async (id) => ({ lesson: await read(`lessons/${id}.json`), card: await read(`content/${id}.json`) });
+  // 复利：一万元 10% 三十年 17.4 万；5% 二十年约 2.65 万，10% 约 6.73 万
+  const c = await at('compounding');
+  near(value(c.lesson.steps[1].answer, c.lesson.vars), 17.45, 0.01);
+  const years = curveSpec(c.lesson.steps[2], c.card);
+  assert.deepEqual(years.params.map((p) => p.value), [10, 5]);
+  assert.deepEqual(runDemo(years, { yrs: 30 }).readouts.map((r) => r.value), ['17.4 万', '4 万', '13.4 万']);
+  const rate = curveSpec(c.lesson.steps[3], c.card);
+  assert.equal(runDemo(rate, { r: 5 }).readouts[0].value, '2.65 万');
+  assert.equal(runDemo(rate, { r: 10 }).readouts[0].value, '6.73 万');
+  // 基础比率：20 台漏液时报警 18 加 8，约七成真漏；2 台时约六分之一
+  const b = await at('base-rate');
+  const alarm = b.lesson.steps[3];
+  assert.deepEqual(tuneAt(alarm, b.lesson.vars, 20).parts.map(Math.round), [18, 8]);
+  near(value(b.lesson.steps[1].answer, b.lesson.vars), (18 / 26) * 100, 1e-9);
+  near(tuneAt(alarm, b.lesson.vars, 2).headline, 100 / 6, 1.5);
+  assert.deepEqual(b.lesson.steps[2].items.map((item) => item.options.find((o) => o.correct).text), ['18 台', '8 台', '26 台']);
+  // 幸存者偏差：留下 80 加 20 得八成；没学会的留下 120 人落回四成；走掉的全算坏 8%，全算好 98%
+  const s = await at('survivorship-bias');
+  const [, , crowd, stay, gone] = s.lesson.steps;
+  assert.deepEqual([crowd.groups[0] + crowd.groups[1], crowd.groups[2] + crowd.groups[3], crowd.groups[0] + crowd.groups[2]], [400, 600, 100]);
+  assert.equal(tuneAt(stay, s.lesson.vars, 20).headline, 80);
+  assert.equal(tuneAt(stay, s.lesson.vars, 120).headline, 40);
+  assert.deepEqual(goalsOf(gone).map((m) => tuneAt(gone, s.lesson.vars, m).headline), [8, 98]);
+  assert.equal(tuneAt(gone, s.lesson.vars, s.lesson.vars.m).headline, 40);
+});
+
+test('a curve step holds the other sliders still and a fill step needs its table', async () => {
+  const lesson = await read('lessons/compounding.json');
+  const card = await read('content/compounding.json');
+  const broken = (change) => { const copy = structuredClone(lesson); change(copy); return lessonProblems(copy, card).join('\n'); };
+  assert.match(broken((l) => { l.steps[2].param = 'zz'; }), /第 3 步：param/);
+  assert.match(broken((l) => { l.steps[2].goal = 5; }), /第 3 步：goal/);
+  assert.match(broken((l) => { l.steps[2].figure = { kind: 'flow' }; }), /第 3 步：figure/);
+  assert.equal(curveSpec({ figure: 'card', param: 'r' }, { figure: null }), null);
+  const base = await read('lessons/base-rate.json');
+  const baseCard = await read('content/base-rate.json');
+  const fill = structuredClone(base);
+  fill.steps[2].items[0].cell = [0, 0];
+  assert.match(lessonProblems(fill, baseCard).join('\n'), /第 3 步：每个 item 的 cell/);
+  delete fill.steps[2].table;
+  assert.match(lessonProblems(fill, baseCard).join('\n'), /第 3 步：table/);
 });
 
 test('a guess is close, too high or too low', () => {
@@ -165,4 +212,37 @@ test('a card with a lesson links to it; the rest of its page is untouched', asyn
   const link = linked.match(/<p class="tolearn">.*<\/p>\n/)[0];
   assert.match(link, /href="\/learn\/bayesian-updating"><b>一步步学<\/b><span>8 步/);
   assert.equal(linked.replace(link, ''), plain);
+});
+
+test('every lesson page reads without scripts: steps, answers, pictures and tables are in the article', async () => {
+  const index = await read('content/index.json');
+  for (const lesson of await lessons()) {
+    const card = await read(`content/${lesson.id}.json`);
+    const html = lessonPage(lesson, card, { index });
+    const article = html.slice(0, html.indexOf('<script type="application/json" id="lesson">'));
+    assert.equal((article.match(/<section class="lstep"/g) ?? []).length, lesson.steps.length, lesson.id);
+    lesson.steps.forEach((step, n) => {
+      const from = article.indexOf(`id="s${n + 1}"`);
+      const part = article.slice(from, n + 1 < lesson.steps.length ? article.indexOf(`id="s${n + 2}"`) : undefined);
+      assert.ok(from > 0 && part.includes('data-reveal') === (step.kind !== 'frames'), `${lesson.id} step ${n + 1}`);
+      if (step.kind === 'curve') assert.ok(/<svg class="fc"/.test(part) && /<table class="ltab">/.test(part), `${lesson.id} step ${n + 1}: chart and table`);
+      if (step.kind === 'fill') assert.ok(/<td data-cell="0-1" class="blank">\?<\/td>/.test(part), `${lesson.id} step ${n + 1}: the blanks stay blank`);
+      if (step.kind === 'tune') assert.ok(/<table class="ltab">/.test(part), `${lesson.id} step ${n + 1}: table`);
+    });
+  }
+});
+
+test('the home page marks the cards that have a lesson', async () => {
+  const index = await read('content/index.json');
+  const cards = {};
+  for (const e of index.cards) cards[e.id] = await read(`content/${e.id}.json`);
+  const plain = listData(index, cards);
+  const marked = listData(index, cards, 'zh', { 'bayesian-updating': {} });
+  assert.deepEqual(marked.filter((c) => c.lesson).map((c) => c.id), ['bayesian-updating']);
+  assert.deepEqual(marked.map(({ lesson, ...rest }) => rest), plain);
+  const today = { id: plain[0].id, date: '2026-12-10' };
+  const home = homePage(index, marked, { today });
+  assert.equal((home.match(/<i class="lm"/g) ?? []).length, 1);
+  assert.ok(/贝叶斯更新<i class="lm" title="一步步学" aria-label="一步步学">课<\/i>/.test(home));
+  assert.ok(!homePage(index, plain, { today }).includes('class="lm"'));
 });

@@ -3,7 +3,7 @@
 import { compile } from './figure.mjs';
 
 export const KEY = 'models-lesson-v1';
-export const KINDS = ['choose', 'predict', 'frames', 'tune'];
+export const KINDS = ['choose', 'fill', 'predict', 'frames', 'tune', 'curve'];
 // How a dot of a frames step can look: the site's colours, faded, barely there (ghost), or gone.
 export const DOT_TONES = ['accent', 'ink', 'mute', 'accent-faint', 'faint', 'ghost', 'none'];
 
@@ -83,4 +83,15 @@ export function show(v) {
 // Which group each dot of a frames step belongs to, row by row: [40, 10] → 40 zeros then 10 ones.
 export function dotGroups(groups) {
   return groups.flatMap((n, g) => Array.from({ length: n }, () => g));
+}
+
+// A tune or curve step asks for one slider value or for several (drag to both ends): always a list here.
+export const goalsOf = (step) => [].concat(step.goal ?? []);
+
+// A curve step's figure, ready to draw: the card's own demo (`"figure": "card"`) or the step's, with one slider left
+// free (`param`), the others held at `fixed` or their own value, and the free one starting at `start`.
+export function curveSpec(step, card) {
+  const base = step.figure === 'card' ? card?.figure : step.figure;
+  if (!base || base.kind !== 'demo') return null;
+  return { ...base, params: (base.params ?? []).map((p) => ({ ...p, value: p.id === step.param ? step.start ?? p.value : step.fixed?.[p.id] ?? p.value })) };
 }

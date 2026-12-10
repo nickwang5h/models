@@ -969,6 +969,9 @@ html.rvwait .foot,html.rvwait #review .empty{visibility:hidden}
 /* ---------- 一步步学 (docs/lessons.md): /learn/<id> ----------
    Without scripts the page is an article: every step in turn, answers folded where the reader should guess first.
    With them (html.lsjs, set in the head) one step shows at a time, its words on the left and its one thing to do on the right. */
+/* in the home page's list, a card with a lesson */
+.e .n .lm{display:inline-block;margin-left:.5em;padding:0 .5em;border:1px solid var(--accent);border-radius:999px;color:var(--accent);font-size:var(--fs-11);font-weight:600;font-style:normal;line-height:1.55;letter-spacing:0;vertical-align:.25em}
+.b3 .n .lm,.b4 .n .lm{vertical-align:.1em}
 .tolearn{margin:22px 0 0}
 .tolearn a{display:inline-flex;align-items:baseline;gap:10px;padding:8px 16px;border:1px solid var(--accent);border-radius:999px;color:var(--accent);font-size:var(--fs-15);line-height:1.5;transition:background var(--dur-1)}
 .tolearn a:hover{background:var(--accent-soft)}
@@ -1054,7 +1057,10 @@ html.rvwait .foot,html.rvwait #review .empty{visibility:hidden}
 .lq+.lq{margin-top:20px;padding-top:18px;border-top:1px solid var(--rule)}
 .lqp p{margin:0 0 12px;font-size:var(--fs-16);line-height:1.75;text-wrap:pretty}
 .lqp p:last-child{margin-bottom:14px}
-.lstage div.opt{cursor:default}
+.lstage div.opt{cursor:default;border:0;border-radius:0;padding:2px 0;background:none}
+.lstage .opts.short:has(div.opt){grid-template-columns:minmax(0,1fr)}
+.lstage .opts.short div.opt{grid-template-columns:28px 1fr 20px;justify-items:start;font-weight:400}
+.lstage .opts.short div.opt .k{display:inline}
 .lstage .opts.short{grid-template-columns:repeat(3,minmax(0,1fr))}
 .lstage .opts.short .opt{grid-template-columns:minmax(0,1fr) auto;justify-items:center;padding:10px 12px;font-weight:500}
 .lstage .opts.short .opt .k{display:none}
@@ -1078,8 +1084,23 @@ html.rvwait .foot,html.rvwait #review .empty{visibility:hidden}
 .pm.mine{color:var(--ink2)}.pm.mine b{top:4px}.pm.mine i{top:26px}
 .pm.ans{color:var(--accent);transition:left var(--dur-3) cubic-bezier(.3,.7,.2,1)}.pm.ans i{top:38px}.pm.ans b{top:52px;font-size:var(--fs-15)}
 .lgoal{margin:6px 0 0;font-size:var(--fs-13);color:var(--ink3);line-height:1.5}
-.lgoal.hit{color:var(--accent);font-weight:600}
-.lgoal.hit span::before{content:"✓ "}
+.lgoal span{font-variant-numeric:tabular-nums}
+.lgoal span.hit{color:var(--accent);font-weight:600}
+.lgoal span.hit::after{content:" ✓"}
+/* curve: one of the site's charts, the phone-sized drawing at every width */
+.lchart{margin:14px 0 0}
+.lchart svg{display:block;width:100%;height:auto}
+.lreads{display:flex;flex-wrap:wrap;gap:4px 20px;margin:12px 0 0;padding-top:12px;border-top:1px solid var(--rule);font-size:var(--fs-13);line-height:1.5;color:var(--ink2)}
+.lreads b{margin-left:4px;font-size:var(--fs-17);font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
+.lreads .hl b{color:var(--accent)}
+.lchart+.ltab{margin-top:12px}
+/* fill: a small table with blanks the reader fills in */
+.lfill{margin-bottom:18px;font-size:var(--fs-15)}
+.lfill td,.lfill th{padding:10px 0 10px 12px}
+.lfill tbody th{color:var(--ink2)}
+.lfill td.blank{color:var(--ink3)}
+.lfill td.asking{color:var(--accent);font-weight:600;box-shadow:inset 0 -2px 0 var(--accent)}
+.lfill td.filled{color:var(--accent);font-weight:600}
 .lbar{display:flex;gap:2px;height:28px;margin:18px 0 0;border-radius:6px;overflow:hidden}
 .lbar .seg{flex:1 1 0;min-width:0;background:var(--c);opacity:var(--o);transition:flex-grow var(--dur-2)}
 .lhead2{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:14px 0 0;padding-top:12px;border-top:1px solid var(--rule);font-size:var(--fs-15);color:var(--ink2);line-height:1.4}

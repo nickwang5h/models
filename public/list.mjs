@@ -33,7 +33,8 @@ export function entry(card, { q = '', read = new Set(), today = '', short = {}, 
   const USE_NAME = Object.fromEntries(uses(lang));
   const href = at(lang, `/m/${escape(card.id)}`);
   const meta = `<span class="m"><span class="r">${card.rank}</span><span class="d">${escape(short[card.discipline] ?? '')}</span></span>`;
-  const name = `<span class="n">${highlight(card.name, q)}</span>`;
+  // a card with a 一步步学 lesson (docs/lessons.md) carries a small mark after its name
+  const name = `<span class="n">${highlight(card.name, q)}${card.lesson ? `<i class="lm" title="${T[lang].learn}" aria-label="${T[lang].learn}">${T[lang].learnMark}</i>` : ''}</span>`;
   const line = `<span class="o">${highlight(card.one_line, q)}</span>`;
   if (b === 1) {
     return `<a class="${cls}" href="${href}" data-id="${escape(card.id)}">${meta}${name}<span class="en">${escape(card.en)}</span>${line}`

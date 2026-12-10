@@ -47,7 +47,7 @@ await mkdir(join(DIST, 'fig'), { recursive: true });
 await cp('public', DIST, { recursive: true });
 await cp('src/daily.mjs', join(DIST, 'daily.mjs'));   // the browser picks today's card the same way the Functions do
 
-const list = listData(index, cards);
+const list = listData(index, cards, 'zh', lessons);
 const order = list.map((c) => c.id);
 const total = order.length;
 // The first paint of the home page shows the build day's card; app.js redraws it for the reader's day.

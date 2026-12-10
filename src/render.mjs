@@ -158,10 +158,11 @@ export function lede(scene, lang = 'zh') {
 export const firstSentence = (text, lang = 'zh') => (lang === 'en' ? (text.match(/^.*?[.!?](?=\s|$)/) ?? [text])[0].replace(/[.!?]$/, '') : (text.match(/^[^。！？]+/) ?? [text])[0]);
 
 // What the browser needs for the list, search and today's card: one entry per card, in rank order.
-export function listData(index, cards, lang = 'zh') {
+// `lessons` holds the ids of cards with a 一步步学 lesson (docs/lessons.md); their entries carry `lesson: true`.
+export function listData(index, cards, lang = 'zh', lessons = {}) {
   return [...index.cards].sort((a, b) => a.rank - b.rank).map((e) => ({
     id: e.id, name: e.name, en: e.en, discipline: e.discipline, one_line: e.one_line, rank: e.rank, story: e.story ?? '',
-    uses: cards[e.id].use.uses.map((u) => u.use), lede: lede(cards[e.id].shallow.scene, lang), fig: cards[e.id].figure != null,
+    uses: cards[e.id].use.uses.map((u) => u.use), lede: lede(cards[e.id].shallow.scene, lang), fig: cards[e.id].figure != null, ...(lessons[e.id] ? { lesson: true } : {}),
   }));
 }
 

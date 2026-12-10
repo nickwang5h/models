@@ -1,19 +1,21 @@
 // 一步步学 in the browser (docs/lessons.md). The page arrives as a whole article (src/lesson.mjs); this shows one step
 // at a time, puts the one thing to do in each step's stage, and keeps the reader's place in this browser. What a step
 // computes comes from lesson.mjs, so the numbers are the ones the build wrote into the article.
-import { complete, dotGroups, finish, goTo, load, markDone, save, show as fmt, stepAt, tuneAt, value, verdict } from './lesson.mjs';
+import { complete, dotGroups, finish, goTo, goalsOf, load, markDone, save, show as fmt, stepAt, tuneAt, value, verdict } from './lesson.mjs';
+import { figureSvg, runDemo } from './figure.mjs';
+import * as progress from './progress.mjs';
 
 const WORDS = {
   zh: {
     prev: '上一步', next: (title) => `下一步：${title}`, last: '学完了', count: (n, total) => `${n} / ${total}`,
     reveal: '看答案', guess: '你猜', close: '你猜得很近。', high: (d) => `你猜高了 ${d} 个点。`, low: (d) => `你猜低了 ${d} 个点。`, about: '约 ',
-    more: '继续', restart: '从头数', frame: (n, total) => `${n} / ${total}`, goal: (label, v) => `目标：${label} ${v}`, reached: '到了',
+    more: '继续', restart: '从头数', frame: (n, total) => `${n} / ${total}`, goalWord: '拖到：', and: ' 和 ',
     start: '起点',
   },
   en: {
     prev: 'Back', next: (title) => `Next: ${title}`, last: 'Finish', count: (n, total) => `${n} / ${total}`,
     reveal: 'Show the answer', guess: 'Your guess', close: 'Close.', high: (d) => `${d} points too high.`, low: (d) => `${d} points too low.`, about: 'about ',
-    more: 'Next', restart: 'Start over', frame: (n, total) => `${n} / ${total}`, goal: (label, v) => `Goal: ${label} ${v}`, reached: 'there',
+    more: 'Next', restart: 'Start over', frame: (n, total) => `${n} / ${total}`, goalWord: 'Drag to: ', and: ' and ',
     start: 'start',
   },
 };
@@ -72,8 +74,14 @@ function start() {
     const box = section.querySelector('[data-reveal]');
     if (box && box.tagName !== 'DETAILS') box.hidden = true;
     section.querySelector('[data-ask]').hidden = false;
-    const ctx = { step, vars: data.vars, t, was, val: state.vals[n], done: (val) => done(n, val), stage: section.querySelector('[data-stage]') };
-    ({ choose, predict, frames, tune })[step.kind](ctx);
+    // The last step is one of the card's questions: its first pick counts as an answer for review, as on the card page.
+    const answered = (ok) => {
+      if (!Number.isInteger(step.question)) return;
+      const day = new Date().toISOString().slice(0, 10);
+      progress.save(localStorage, progress.record(progress.markRead(progress.load(localStorage), data.id, day), `${data.id}-${step.question}`, ok, Date.now()));
+    };
+    const ctx = { step, vars: data.vars, t, was, val: state.vals[n], done: (val) => done(n, val), stage: section.querySelector('[data-stage]'), answered };
+    ({ choose, fill: choose, predict, frames, tune, curve })[step.kind](ctx);
     if (was) openReveal(section);
   };
 
@@ -142,9 +150,12 @@ function start() {
 
 // choose: one or more small questions, shown one after another. The reader picks until the right option; every pick
 // shows that option's feedback under the options.
-function choose({ stage, done, was }) {
+function choose({ stage, done, was, answered }) {
   const items = [...stage.querySelectorAll('.lq')];
-  const open = (k) => { if (items[k]) items[k].hidden = false; };
+  // fill: each item asks for one blank cell of the table; the cell being asked is marked, a right pick writes it in.
+  const cellOf = (item) => (item?.dataset.cell ? stage.querySelector(`td[data-cell="${item.dataset.cell}"]`) : null);
+  const open = (k) => { if (items[k]) { items[k].hidden = false; cellOf(items[k])?.classList.add('asking'); } };
+  let tried = was;
   items.forEach((item, k) => {
     const fb = item.querySelector('[data-fb]');
     const lis = [...item.querySelectorAll('.li')];
@@ -161,11 +172,14 @@ function choose({ stage, done, was }) {
         buttons[n].disabled = true;
         if (right) { li.classList.add('good'); buttons[n].querySelector('.st').textContent = '✓'; fb.innerHTML = li.querySelector('.fb').innerHTML; fb.className = 'lfb good'; fb.hidden = false; } else if (!li.classList.contains('bad')) li.classList.add('dim');
       });
+      const cell = cellOf(item);
+      if (cell) { cell.textContent = buttons.find((b) => b.dataset.ok === '1').children[1].textContent; cell.classList.remove('asking', 'blank'); cell.classList.add('filled'); }
       open(k + 1);
     };
     item.hidden = k > 0;
     buttons.forEach((button, n) => button.addEventListener('click', () => {
       const ok = button.dataset.ok === '1';
+      if (!tried) { tried = true; answered(ok); }
       if (ok) { settle(); if (items.every((x) => x.classList.contains('done'))) done(); return; }
       lis[n].classList.add('bad');
       button.querySelector('.st').textContent = '✕';
@@ -176,6 +190,7 @@ function choose({ stage, done, was }) {
     }));
     if (was) settle();
   });
+  if (!was) open(0);
 }
 
 // predict: the reader commits to a number, then sees the answer beside their guess.
@@ -255,11 +270,13 @@ function tune({ stage, step, vars, t, done, was }) {
   const p = step.param;
   const unit = p.unit ?? '';
   const out = h('output');
-  const input = h('input', { type: 'range', min: p.min, max: p.max, step: p.step, value: was ? step.goal : vars[p.id], 'aria-label': p.label });
+  const goals = goalsOf(step);
+  const hit = new Set(was ? goals : []);
+  const input = h('input', { type: 'range', min: p.min, max: p.max, step: p.step, value: was ? goals.at(-1) : vars[p.id], 'aria-label': p.label });
   const segs = step.parts.map((part) => h('span', { class: `seg d-${part.tone}` }));
   const keys = step.parts.map((part) => h('span', {}, h('i', { class: `d-${part.tone}` }), `${part.label} `, h('b')));
   const big = h('b');
-  const goal = h('p', { class: 'lgoal' }, h('span', { text: t.goal(p.label, `${step.goal}${unit}`.trim()) }));
+  const goal = goalLine(t, p.label, goals, unit);
   const live = h('p', { class: 'vh', 'aria-live': 'polite' });
   let said = 0;
   const draw = () => {
@@ -269,10 +286,11 @@ function tune({ stage, step, vars, t, done, was }) {
     segs.forEach((seg, k) => { seg.style.flexGrow = String(Math.max(now.shares[k], 0.0001)); });
     keys.forEach((key, k) => { key.querySelector('b').textContent = `${Number.isInteger(now.parts[k]) ? '' : t.about}${fmt(now.parts[k])} ${step.parts[k].unit ?? ''}`; });
     big.textContent = `${Math.round(now.headline)}${step.headline.unit ?? ''}`;
-    goal.classList.toggle('hit', v === step.goal);
+    if (goals.includes(v)) hit.add(v);
+    goal.mark(hit);
     clearTimeout(said);
     said = setTimeout(() => { live.textContent = `${step.headline.label} ${big.textContent}`; }, 300);
-    if (v === step.goal) done();
+    if (goals.includes(v) && hit.size === goals.length) done();
   };
   input.addEventListener('input', draw);
   stage.replaceChildren(
@@ -280,5 +298,45 @@ function tune({ stage, step, vars, t, done, was }) {
     h('div', { class: 'lbar', 'aria-hidden': 'true' }, segs), h('p', { class: 'lleg' }, keys),
     h('p', { class: 'lhead2' }, h('span', { text: step.headline.label }), big), live,
   );
+  draw();
+}
+
+// The line under a slider that says where to drag it; each value is ticked once the reader has been there.
+function goalLine(t, label, goals, unit) {
+  const marks = goals.map((g) => h('span', { text: `${g}${unit}`.trim() }));
+  const line = h('p', { class: 'lgoal' }, `${t.goalWord}${label} `, marks.flatMap((m, k) => (k ? [t.and, m] : [m])));
+  line.mark = (hit) => { marks.forEach((m, k) => m.classList.toggle('hit', hit.has(goals[k]))); line.classList.toggle('hit', hit.size === goals.length); };
+  return line;
+}
+
+// curve: one of the site's charts (figure.mjs) with one slider left free. The reader drags it to the value the step
+// asks for and watches the lines and the readouts under them.
+function curve({ stage, step, t, done, was }) {
+  const spec = step.spec;
+  const p = spec.params.find((x) => x.id === step.param);
+  const unit = p.unit ?? '';
+  const goals = goalsOf(step);
+  const hit = new Set(was ? goals : []);
+  const out = h('output');
+  const input = h('input', { type: 'range', min: p.min, max: p.max, step: p.step ?? 1, value: was ? goals.at(-1) : p.value, 'aria-label': p.label });
+  const chart = stage.querySelector('[data-chart]');
+  const goal = goalLine(t, p.label, goals, unit);
+  const reads = spec.readouts.map((r, k) => h('span', { class: k === spec.readouts.length - 1 ? 'hl' : null }, `${r.label} `, h('b')));
+  const live = h('p', { class: 'vh', 'aria-live': 'polite' });
+  let said = 0;
+  const draw = () => {
+    const v = Number(input.value);
+    const values = { [p.id]: v };
+    out.textContent = `${v}${unit}`;
+    chart.innerHTML = figureSvg(spec, { size: 'narrow', values });
+    runDemo(spec, values).readouts.forEach((r, k) => { reads[k].querySelector('b').textContent = r.value; });
+    if (goals.includes(v)) hit.add(v);
+    goal.mark(hit);
+    clearTimeout(said);
+    said = setTimeout(() => { live.textContent = reads.map((r) => r.textContent).join('，'); }, 300);
+    if (goals.includes(v) && hit.size === goals.length) done();
+  };
+  input.addEventListener('input', draw);
+  stage.replaceChildren(h('label', { class: 'pl' }, h('span', { text: p.label }), out), input, goal, chart, h('p', { class: 'lreads' }, reads), live);
   draw();
 }
