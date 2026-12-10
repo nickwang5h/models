@@ -32,12 +32,16 @@ import * as clt from '../public/sims/central-limit-theorem.mjs';
 import * as liquidity from '../public/sims/liquidity.mjs';
 import * as stopping from '../public/sims/optimal-stopping.mjs';
 import * as pareto from '../public/sims/pareto-efficiency.mjs';
+import { averageWait, stretch, mean, emptyWindow, BUSY, SPAN } from '../public/sims/queueing-theory.mjs';
+import * as induction from '../public/sims/backward-induction.mjs';
+import * as schelling from '../public/sims/schelling-segregation.mjs';
+import * as path from '../public/sims/path-dependence.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('undefined cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 27);
+test('thirty-one cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 31);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -851,4 +855,176 @@ test('pareto efficiency: three one-for-one swaps pay both, the fourth costs the 
   assert.deepEqual(pareto.totals(3), { you: 3.8, him: 1.2 });
   assert.deepEqual(pareto.totals(4), { you: 3.9, him: 0.8 }); // forcing the fourth takes 0.4 from him
   assert.deepEqual(pareto.totals(0), { you: 0, him: 0 });
+});
+
+test('queueing: the formula gives the card’s waits', () => {
+  near(averageWait(0.5), 1, 1e-9);
+  near(averageWait(0.8), 4, 1e-9);
+  near(averageWait(0.9), 9, 1e-9);
+  near(averageWait(0.95), 19, 1e-9);
+  near(averageWait(0.99), 99, 1e-9);
+  near(averageWait(0.9, true), 4.5, 1e-9); // everyone takes exactly a minute: half
+  assert.deepEqual(BUSY, [0.5, 0.8, 0.9, 0.95]);
+  assert.equal(SPAN, 480);
+});
+
+test('queueing: a long run of the window comes out at the formula', () => {
+  for (const [u, exact, tol] of [[0.5, false, 0.1], [0.8, false, 0.4], [0.9, false, 1], [0.9, true, 0.5], [0.5, true, 0.05]]) {
+    const { waits } = stretch(u, 400000, rng(3), { exact });
+    near(mean(waits), averageWait(u, exact), tol);
+    near(waits.length / 400000, u, 0.01); // u people a minute arrive
+  }
+});
+
+test('queueing: the count at the window is consistent and carries over', () => {
+  const rand = rng(11);
+  let state = emptyWindow();
+  let prev = 0;
+  for (let k = 0; k < 20; k++) {
+    const r = stretch(0.9, SPAN, rand, { from: state });
+    assert.equal(r.line.length, SPAN + 1);
+    assert.ok(r.line.every((n) => Number.isInteger(n) && n >= 0));
+    assert.equal(r.line[0], prev);                 // starts where the last stretch ended
+    assert.equal(r.line[SPAN], r.state.inside.length);
+    assert.ok(r.waits.every((v) => v >= 0));
+    prev = r.line[SPAN];
+    state = r.state;
+  }
+  // the same seed draws the same day
+  assert.deepEqual(stretch(0.9, SPAN, rng(11)).line, stretch(0.9, SPAN, rng(11)).line);
+});
+
+test('queueing: half busy is mostly an empty window, 90% is not', () => {
+  const idle = (u) => { const { line } = stretch(u, 100000, rng(7)); return line.filter((n) => n === 0).length / line.length; };
+  near(idle(0.5), 0.5, 0.02);
+  near(idle(0.9), 0.1, 0.02);
+});
+
+test('backward induction: Race to 30 worked back from the end, as on the card', () => {
+  // the card's stops: 27, 24, 21, 18 … back to 3; ten of them, each a multiple of 3
+  assert.deepEqual(induction.stops(), [3, 6, 9, 12, 15, 18, 21, 24, 27, 30]);
+  const win = induction.winning();
+  assert.equal(win[27], true);
+  assert.equal(win[28], false);
+  assert.equal(win[29], false);
+  // at the start the first to count can only reach 1 or 2: the second to count wins
+  assert.equal(win[0], true);
+  // "if they count some numbers, you count 3 minus that many"
+  assert.equal(induction.best(1), 2);
+  assert.equal(induction.best(2), 1);
+  assert.equal(induction.best(28), 2);
+  assert.equal(induction.best(29), 1);
+  // no stop within reach: the demo's page counts one
+  assert.equal(induction.best(0), 1);
+  assert.equal(induction.best(27), 1);
+  // trying forward: "more than 1.3 million" ways to count from 0 to 30
+  assert.equal(induction.ways(), 1346269);
+  assert.equal(induction.ways(3), 3);
+});
+
+test('backward induction: whoever counts first against the page loses; letting it start wins', () => {
+  // every fixed habit and a mixed one, reader first: the page always says 30, and is on a multiple of 3 after each turn
+  for (const you of [() => 1, () => 2, (n) => (n % 2) + 1, (n) => ((n * 7) % 5 < 2 ? 1 : 2)]) {
+    const g = induction.play('you', you);
+    assert.equal(g.winner, 'page');
+    assert.equal(g.moves.at(-1).to, 30);
+    for (const m of g.moves) if (m.who === 'page') assert.equal(m.to % 3, 0);
+  }
+  // page first, reader plays the card's rule: reader wins, stopping on 3, 6 … 30
+  const g = induction.play('page', (n) => induction.best(n));
+  assert.equal(g.winner, 'you');
+  assert.deepEqual(g.moves.filter((m) => m.who === 'you').map((m) => m.to), [3, 6, 9, 12, 15, 18, 21, 24, 27, 30]);
+  // one slip is enough: the reader counts 1 from 1 (to 2) and the page takes the stops from there
+  const slip = induction.play('page', (n) => (n === 1 ? 1 : induction.best(n)));
+  assert.equal(slip.winner, 'page');
+  // moves never count more than two numbers nor pass 30
+  for (const m of slip.moves) assert.ok(m.to - m.from >= 1 && m.to - m.from <= 2 && m.to <= 30);
+});
+
+test('schelling-segregation: the card\'s board (30×30, half and half, nine in ten occupied) and its eight-neighbour rule', () => {
+  assert.equal(schelling.SIDE, 30);
+  assert.deepEqual(schelling.THRESHOLDS, [0, 20, 30, 60, 70]);
+  const cells = schelling.board(schelling.SIDE, schelling.FULL, rng(11));
+  assert.equal(cells.length, 900);
+  assert.equal(cells.filter((v) => v === 1).length, 405);
+  assert.equal(cells.filter((v) => v === 2).length, 405);
+  // a 3×3 block: the middle household has 2 of its own kind among 6 neighbours (two squares are empty)
+  const small = [1, 2, 2, 0, 1, 2, 1, 0, 2];
+  assert.deepEqual(schelling.around(small, 3, 4, 1), { like: 2, all: 6 });
+  assert.deepEqual(schelling.around(small, 3, 0, 1), { like: 1, all: 2 });
+  assert.equal(schelling.content({ like: 2, all: 6 }, 30), true); // a third is enough for 30%
+  assert.equal(schelling.content({ like: 2, all: 7 }, 30), false);
+  assert.equal(schelling.content({ like: 3, all: 10 }, 30), true); // exactly on the threshold counts as satisfied
+  assert.equal(schelling.content({ like: 0, all: 0 }, 70), true);
+});
+
+test('schelling-segregation: moves keep every household, and the end states match the card\'s figures', () => {
+  const end = (percent, seed) => {
+    const rand = rng(seed);
+    const cells = schelling.board(schelling.SIDE, schelling.FULL, rand);
+    const before = schelling.likeShare(cells, schelling.SIDE);
+    schelling.settle(cells, schelling.SIDE, percent, rand);
+    assert.equal(cells.filter((v) => v === 1).length, 405);
+    assert.equal(cells.filter((v) => v === 2).length, 405);
+    return { before, after: schelling.likeShare(cells, schelling.SIDE), sad: schelling.unhappy(cells, schelling.SIDE, percent).length };
+  };
+  const mean = (percent, pick) => [7, 8, 9, 10, 11].reduce((sum, seed) => sum + end(percent, seed)[pick], 0) / 5;
+  const near = (got, want, tol) => assert.ok(Math.abs(got - want) <= tol, `${got} is not within ${tol} of ${want}`);
+  near(mean(0, 'after'), 0.5, 0.02); // threshold zero: nobody moves, about half, which is random mixing
+  assert.equal(end(0, 11).before, end(0, 11).after);
+  near(mean(20, 'after'), 0.57, 0.03); // 两成 → 约五成七
+  near(mean(30, 'after'), 0.75, 0.03); // 三成 → 约七成五
+  near(mean(60, 'after'), 0.96, 0.03); // 六成 → 约九成六
+  near(mean(70, 'after'), 0.54, 0.03); // 七成 → 约五成四, stuck near random mixing
+  const stuck = mean(70, 'sad');
+  assert.ok(stuck >= 500 && stuck <= 650, `${stuck} households left unhappy at 70%`); // 五六百户
+  // the default view: seed 11 at 30% starts at about half and ends with nobody unhappy at about three quarters
+  const first = end(30, 11);
+  near(first.before, 0.5, 0.02);
+  near(first.after, 0.75, 0.02);
+  assert.equal(first.sad, 0);
+});
+
+test('path dependence: two untrodden routes are a coin flip, and each walker makes their route likelier', () => {
+  assert.equal(path.chanceLeft(0, 0), 0.5);
+  assert.equal(path.chanceLeft(7, 7), 0.5);
+  assert.ok(path.chanceLeft(1, 0) > 0.5 && path.chanceLeft(0, 1) < 0.5);
+  assert.ok(Math.abs(path.chanceLeft(4, 9) + path.chanceLeft(9, 4) - 1) < 1e-12, 'neither side is favoured');
+  for (let k = 0; k < 50; k++) assert.ok(path.chanceLeft(k + 1, 5) > path.chanceLeft(k, 5));
+  assert.ok(path.chanceLeft(100, 5) > 0.99, 'once one route is bare, hardly anyone takes the other');
+});
+
+test('path dependence: the same lawn replays the same; shares stay between 0 and 1', () => {
+  assert.deepEqual(path.walk(2), path.walk(2));
+  assert.equal(path.walk(2).length, path.MAX);
+  for (let seed = 1; seed <= 40; seed++) {
+    const sh = path.shares(path.walk(seed));
+    assert.ok(sh.every((v) => v >= 0 && v <= 1));
+  }
+  assert.deepEqual(path.shares([true, false, true, true]), [1, 0.5, 2 / 3, 0.75]);
+  assert.equal(path.leftOf([true, false, true, true], 1, 4), 2);
+});
+
+test('path dependence: identical lawns end on different sides, and the start decides more than the rest', () => {
+  let leftWins = 0; let rightWins = 0; let early = 0; let late = 0;
+  const N = 200;
+  for (let seed = 1; seed <= N; seed++) {
+    const went = path.walk(seed);
+    const sh = path.shares(went);
+    const last = sh[sh.length - 1];
+    if (last > 0.8) leftWins += 1;
+    if (last < 0.2) rightWins += 1;
+    early += Math.abs(sh[29] - 0.5);
+    late += Math.abs(sh[299] - sh[199]);
+  }
+  assert.ok(leftWins > N / 4 && rightWins > N / 4, `left ${leftWins}, right ${rightWins}`);
+  assert.ok(leftWins + rightWins > 0.8 * N, 'most lawns end with one bare path');
+  assert.ok(late < early / 4, 'the share moves far less between walkers 200 and 300 than in the first 30');
+});
+
+test('path dependence: the lawns the page opens with show both outcomes', () => {
+  const end = (seed) => path.shares(path.walk(seed)).at(-1);
+  assert.ok(end(2) > 0.8, 'the first lawn goes left, as on the card');
+  assert.ok(end(5) < 0.2 && end(9) < 0.2 && end(3) > 0.8);
+  assert.equal(path.leftOf(path.walk(2), 0, 10), 6, 'six of its first ten went left');
 });

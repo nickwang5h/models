@@ -29,6 +29,10 @@ export const SIMS = {
   'liquidity': { zh: '拖要卖的股数，看买单从最高价一档档被吃掉；再换成每天卖 50 股', en: "Drag the shares to sell and watch the buy orders get used up from the top, then try 50 a day" },
   'optimal-stopping': { zh: '拖动竖线改放过几个人，再换一批人试试', en: "Drag the line to change how many you let go, then try a new line-up" },
   'pareto-efficiency': { zh: '一个换一个地换下去，看换到第几个有人开始吃亏', en: "Swap one for one and see which swap starts to cost someone" },
+  'queueing-theory': { zh: '把窗口从忙五成调到忙九成，看队伍还清不清得掉', en: "Take the window from 50% busy to 90% and see whether the line still clears" },
+  'backward-induction': { zh: '和页面玩一局抢 30，再标出必争的数', en: "Play Race to 30 against the page, then mark the stops to reach" },
+  'schelling-segregation': { zh: '挑一个门槛，按「搬到底」，看混住的两类人分成块', en: "Pick a threshold, run to the end, and watch the mix sort into blocks" },
+  'path-dependence': { zh: '让人一个个走过草坪，再换一片草地重来', en: "Send walkers across the lawn, then start over on a fresh one" },
 };
 
 export const TRY = { zh: '动手试试', en: 'Try it' };
