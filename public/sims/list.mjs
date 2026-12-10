@@ -18,6 +18,7 @@ export const SIMS = {
   'absolute-vs-relative-risk': { zh: '拖原来的人数，看同一个「降低 50%」换成了几格', en: 'Drag the starting number and count the squares the same "50% lower" moves' },
   'information-cascades': { zh: '看二十个人怎么被头两个人带进店，再换一队', en: 'Watch the first two people lead twenty into the shop, then try a new queue' },
   'stable-matching': { zh: '一轮一轮走，看谁被留下、谁被退回；再换医院先开口', en: 'Step through the rounds, then let the hospitals move first' },
+  'tragedy-of-commons': { zh: '给自己添一头牛，再让别家也照样算', en: "Add a cow for yourself, then let the others do the same sum" },
 };
 
 export const TRY = { zh: '动手试试', en: 'Try it' };

@@ -21,12 +21,13 @@ import * as network from '../public/sims/network-effects.mjs';
 import * as risk from '../public/sims/absolute-vs-relative-risk.mjs';
 import * as cascades from '../public/sims/information-cascades.mjs';
 import * as matching from '../public/sims/stable-matching.mjs';
+import * as commons from '../public/sims/tragedy-of-commons.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('sixteen cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 16);
+test('seventeen cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 17);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -479,4 +480,29 @@ test('stable matching: with two each, whoever applies gets a first choice', () =
   assert.deepEqual(matching.ranks(byHospitals, students, hospitals), { students: { a: 2, b: 2 }, hospitals: { e: 1, w: 1 } });
   // with three each there is only one stable list, so both orders end in the same place
   assert.deepEqual(matching.match('three', 'hospitals'), matching.match('three', 'students'));
+});
+
+test('tragedy of the commons: each cow pays its owner while all the families lose', async () => {
+  // the card: ten families, one more cow nets you 80; two families, nothing; twenty, 90
+  assert.equal(commons.marginal(10), 80);
+  assert.equal(commons.marginal(2), 0);
+  assert.equal(commons.marginal(20), 90);
+  // the line on the card's figure is the same sum
+  const card = JSON.parse(await readFile('content/tragedy-of-commons.json', 'utf8'));
+  for (const [n, v] of card.figure.series[0].points) assert.ok(Math.abs(commons.marginal(n) - v) < 0.06, `${n}`);
+  // you add one cow: you are up 80, each of the other nine bears 20, the ten together are down 100
+  const one = [1, 0, 0, 0, 0, 0, 0, 0, 0, 0];
+  assert.deepEqual(commons.nets(one), [80, -20, -20, -20, -20, -20, -20, -20, -20, -20]);
+  assert.equal(commons.total(one), -100);
+  // everyone does the same sum: each cow still netted its owner 80, and every family is down 100
+  const all = new Array(10).fill(1);
+  assert.deepEqual(commons.nets(all), new Array(10).fill(-100));
+  assert.equal(commons.total(all), -1000);
+  // whatever the herd, the families' nets add up to the total, and one more cow of yours moves you by the marginal sum
+  for (const n of [2, 10, 20]) {
+    const cows = Array.from({ length: n }, (_, i) => i % (commons.MOST + 1));
+    assert.ok(Math.abs(commons.nets(cows).reduce((a, b) => a + b, 0) - commons.total(cows)) < 1e-9);
+    const more = cows.slice(); more[0] += 1;
+    assert.ok(Math.abs(commons.nets(more)[0] - commons.nets(cows)[0] - commons.marginal(n)) < 1e-9);
+  }
 });
