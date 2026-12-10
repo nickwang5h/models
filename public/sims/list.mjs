@@ -27,6 +27,7 @@ export const SIMS = {
   'replication-publication-bias': { zh: '先只看期刊上发表的，再打开抽屉', en: "Read only what got published, then open the drawer" },
   'central-limit-theorem': { zh: '先掷一颗，再加到两颗、十颗，看格子堆成什么形状', en: "Throw one die, then add up two, then ten, and watch the shape of the pile" },
   'liquidity': { zh: '拖要卖的股数，看买单从最高价一档档被吃掉；再换成每天卖 50 股', en: "Drag the shares to sell and watch the buy orders get used up from the top, then try 50 a day" },
+  'optimal-stopping': { zh: '拖动竖线改放过几个人，再换一批人试试', en: "Drag the line to change how many you let go, then try a new line-up" },
 };
 
 export const TRY = { zh: '动手试试', en: 'Try it' };

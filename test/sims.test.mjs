@@ -30,12 +30,13 @@ import * as bottlenecks from '../public/sims/bottlenecks.mjs';
 import * as replication from '../public/sims/replication-publication-bias.mjs';
 import * as clt from '../public/sims/central-limit-theorem.mjs';
 import * as liquidity from '../public/sims/liquidity.mjs';
+import * as stopping from '../public/sims/optimal-stopping.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('twenty-five cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 25);
+test('undefined cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 26);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -805,4 +806,29 @@ test('liquidity: fifty a day all go at 99; after other sellers only the 90 order
   assert.equal(late.avg, 90);
   assert.equal(late.shortEach, 9);
   assert.equal(liquidity.crowd(60).unsold, 0);
+});
+
+test('optimal stopping: the exact chance matches the card (10 → 23%, 37 → 37%, 70 → 25%) and peaks at 37', () => {
+  assert.equal(Math.round(stopping.exact(100, 10) * 100), 23);
+  assert.equal(Math.round(stopping.exact(100, 37) * 100), 37);
+  assert.equal(Math.round(stopping.exact(100, 70) * 100), 25);
+  assert.equal(stopping.bestCut(100), 37);
+  assert.equal(stopping.exact(100, 0), 0.01);                       // hire the first: one in a hundred
+  assert.equal(Math.round(stopping.exact(10, 3) * 10), 4);          // ten flats, pass three: about four in ten
+  assert.equal(Math.round(stopping.exact(1000, 368) * 100), 37);    // a thousand people, let 368 go
+});
+
+test('optimal stopping: the rule hires the first to beat the batch, else the last', () => {
+  assert.deepEqual(stopping.hire([2, 1, 3, 5, 4], 2), { at: 2, place: 3, top: 3, how: 'early' });
+  assert.deepEqual(stopping.hire([2, 1, 5, 3, 4], 2), { at: 2, place: 1, top: 2, how: 'best' });
+  assert.deepEqual(stopping.hire([5, 1, 2, 3, 4], 2), { at: 4, place: 2, top: 0, how: 'gone' });
+  assert.equal(stopping.hire([3, 5, 1, 2, 4], 0).at, 0);
+  const line = stopping.lineup(100, rng(4));
+  assert.deepEqual([...line].sort((a, b) => a - b), Array.from({ length: 100 }, (_, i) => i + 1));
+});
+
+test('optimal stopping: a thousand line-ups land near the exact chance, and 37 beats 10 and 70', () => {
+  const at = (r) => stopping.wins(100, r, 1000, rng(4000 + r));
+  assert.ok(Math.abs(at(37) / 1000 - stopping.exact(100, 37)) < 0.05);
+  assert.ok(at(37) > at(10) && at(37) > at(70));
 });
