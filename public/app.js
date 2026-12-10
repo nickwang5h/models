@@ -471,31 +471,6 @@ function card(root) {
   dots.forEach((d, n) => d.addEventListener('click', () => { ex3.scrollTo({ left: ex3.scrollLeft + articles[n].getBoundingClientRect().left - ex3.getBoundingClientRect().left - 16, behavior: 'smooth' }); }));
 }
 
-// The three examples on a desk: field and title side by side, the text of the one picked under them, as wide as the
-// reading column. Without this script all three are open, one under another (style.css); phones swipe them instead.
-function examples(ex3) {
-  const articles = ex3 ? [...ex3.children] : [];
-  if (articles.length < 2) return;
-  const buttons = articles.map((article) => {
-    const title = article.querySelector('h4');
-    const button = document.createElement('button');
-    button.type = 'button';
-    button.append(...title.childNodes);
-    title.append(button);
-    return button;
-  });
-  const pick = (n) => articles.forEach((article, i) => {
-    article.classList.toggle('on', i === n);
-    buttons[i].setAttribute('aria-expanded', String(i === n));
-  });
-  buttons.forEach((button, n) => button.addEventListener('click', () => pick(n)));
-  // the outline's links to an example open it
-  const fromHash = () => { const n = articles.findIndex((article) => `#${article.id}` === location.hash); if (n >= 0) pick(n); return n >= 0; };
-  addEventListener('hashchange', fromHash);
-  ex3.classList.add('tabs');
-  if (!fromHash()) pick(0);
-}
-
 // The page shows its footer (and the empty note) once the questions are in place: see reviewPage.
 const settled = (box) => { box.dataset.ready = ''; document.documentElement.classList.remove('rvwait'); };
 async function review(box) {
@@ -620,7 +595,6 @@ if (data) home(JSON.parse(data.textContent));
 if (document.querySelector('[data-go-random]')) goRandom();
 const page = document.querySelector('[data-card]');
 if (page) card(page);
-if (page && matchMedia('(min-width:721px)').matches) examples(page.querySelector('[data-ex3]'));
 for (const q of document.querySelectorAll('[data-today-quiz] .q')) { wire(q); warm(q); }
 const box = document.getElementById('review');
 if (box) review(box);

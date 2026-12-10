@@ -852,18 +852,6 @@ h3{scroll-margin-top:24px}
   .page .ex3 article+article{border-top:1px solid var(--rule)}
   .page .ex3 article:last-child{padding-bottom:0}
   .page .ex3 h4{font-size:var(--fs-21);line-height:1.45;margin:2px 0 8px}
-  /* with scripts (app.js examples()): the three fields and titles side by side, the picked one's text under them
-     across the whole column; without, the three stay open one under another, as above */
-  .page .ex3.tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .page .ex3.tabs article,.page .ex3.tabs article+article{padding:12px 16px 0 0;border-top:2px solid var(--rule)}
-  .page .ex3.tabs article.on{border-top-color:var(--ink)}
-  .page .ex3.tabs h4{font-size:var(--fs-19);margin:2px 0 0}
-  .page .ex3.tabs h4 button{font:inherit;color:var(--ink2);background:none;border:0;padding:0;text-align:left;cursor:pointer}
-  .page .ex3.tabs h4 button:hover,.page .ex3.tabs .on h4 button{color:var(--ink)}
-  .page .ex3.tabs article:not(.on) p:not(.f){display:none}
-  .page .ex3.tabs article.on p:not(.f){width:calc(300% + 48px);margin-top:20px}
-  .page .ex3.tabs article.on:nth-child(2) p:not(.f){margin-left:calc(-100% - 16px)}
-  .page .ex3.tabs article.on:nth-child(3) p:not(.f){margin-left:calc(-200% - 32px)}
   .page .with a.w{grid-template-columns:minmax(0,1fr);gap:10px}
   .page .stem{color:var(--ink)}
   .page .fig .fcap{color:var(--ink2)}
