@@ -38,12 +38,13 @@ import * as schelling from '../public/sims/schelling-segregation.mjs';
 import * as path from '../public/sims/path-dependence.mjs';
 import * as auction from '../public/sims/mechanism-design.mjs';
 import * as nash from '../public/sims/nash-equilibrium.mjs';
+import * as berkson from '../public/sims/selection-bias-berkson.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('thirty-three cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 33);
+test('thirty-four cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 34);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -1129,4 +1130,41 @@ test('a handle keeps the arrow keys to itself, so the page does not also turn th
   assert.equal(value, 55);
   // keys the handle has no use for go on to the page untouched
   for (const key of ['r', 'Tab', 'Enter', 'Escape']) assert.deepEqual(press(el, key), { stopped: 0, prevented: 0 }, key);
+});
+
+test('berkson: among all hundred the two are unrelated, and the card’s filter makes a link', () => {
+  assert.equal(berkson.EACH * berkson.KINDS.length, 100);
+  const all = berkson.shares(berkson.ALL);
+  assert.equal(all.met, 100);
+  assert.deepEqual([all.looks.nice, all.looks.all, all.looks.share], [25, 50, 0.5]);
+  assert.deepEqual([all.plain.nice, all.plain.all, all.plain.share], [25, 50, 0.5]);
+  assert.equal(berkson.verdict(berkson.ALL), 'same');
+  // the card: of the 75 you meet, half of the 50 good-looking are easygoing, all 25 of the others are
+  const bar = berkson.shares(berkson.BAR);
+  assert.equal(bar.met, 75);
+  assert.deepEqual([bar.looks.nice, bar.looks.all, bar.looks.share], [25, 50, 0.5]);
+  assert.deepEqual([bar.plain.nice, bar.plain.all, bar.plain.share], [25, 25, 1]);
+  assert.equal(berkson.verdict(berkson.BAR), 'harder');
+  assert.equal(berkson.preset(berkson.BAR), 'bar');
+  assert.equal(berkson.preset(['neither', 'nice', 'looks', 'both']), 'all');
+  assert.equal(berkson.preset(['both']), null);
+});
+
+test('berkson: which missing box makes which link', () => {
+  const without = (k) => berkson.KINDS.filter((v) => v !== k);
+  assert.equal(berkson.verdict(without('neither')), 'harder');
+  assert.equal(berkson.verdict(without('both')), 'harder');     // 0% against 50%
+  assert.equal(berkson.verdict(without('looks')), 'easier');    // 100% against 50%
+  assert.equal(berkson.verdict(without('nice')), 'easier');     // 50% against 0%
+  // a whole row or a whole column missing: nothing to compare, or no link
+  assert.equal(berkson.verdict(['both', 'looks']), null);
+  assert.equal(berkson.verdict(['both', 'nice']), 'same');
+  assert.equal(berkson.verdict([]), null);
+  assert.equal(berkson.shares([]).met, 0);
+  for (let m = 0; m < 16; m++) {
+    const seen = berkson.KINDS.filter((_, n) => m & (1 << n));
+    const v = berkson.shares(seen);
+    assert.equal(v.met, seen.length * 25);
+    for (const g of [v.looks, v.plain]) assert.ok(g.share == null || (g.share >= 0 && g.share <= 1));
+  }
 });

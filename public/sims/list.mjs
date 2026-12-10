@@ -35,6 +35,7 @@ export const SIMS = {
   'path-dependence': { zh: '让人一个个走过草坪，再换一片草地重来', en: "Send walkers across the lawn, then start over on a fresh one" },
   'mechanism-design': { zh: '拖动你的报价，试试能不能比照实报赚得多', en: "Drag your bid and try to beat bidding the truth" },
   'nash-equilibrium': { zh: '点一格站进去，让一个人单独换，看他赚不赚', en: "Tap a cell, let one player switch alone, and see whether it pays" },
+  'selection-bias-berkson': { zh: '换你见得到哪几格的人，看好看和好相处怎么绑到一起', en: "Change which boxes of people you get to meet and watch a link appear" },
 };
 
 export const TRY = { zh: '动手试试', en: 'Try it' };
