@@ -27,12 +27,13 @@ import * as middle from '../public/sims/median-vs-mean.mjs';
 import * as redundancy from '../public/sims/redundancy.mjs';
 import * as advantage from '../public/sims/comparative-advantage.mjs';
 import * as bottlenecks from '../public/sims/bottlenecks.mjs';
+import * as replication from '../public/sims/replication-publication-bias.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('twenty-two cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 22);
+test('twenty-three cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 23);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -670,4 +671,35 @@ test('bottlenecks: the extra work piles up in front of the slow step', () => {
     assert.equal(r.out, bottlenecks.line([a, b, c]).out * 8);
     assert.ok(r.piles[0] >= 0 && r.piles[1] >= 0 && r.piles[0] / bottlenecks.SQUARE <= 80);
   }
+});
+
+test('publication bias: one study of nothing in twenty clears the bar, and the published ones look like an effect', () => {
+  // no effect at all: about 5% of studies clear the bar, one lab in the card's twenty
+  const many = replication.labs(40000, rng(3), 0);
+  const all = replication.summary(many);
+  assert.ok(Math.abs(all.published / 40000 - replication.ALPHA) < 0.004, `${all.published / 40000}`);
+  assert.ok(Math.abs(replication.LABS * replication.ALPHA - 1) < 1e-12);
+  assert.equal(all.published + all.drawer, 40000);
+  // the journal alone shows an effect about two standard errors big; every study together shows nothing
+  assert.ok(all.pubMean > replication.BAR && Math.abs(all.pubMean - 2.06) < 0.05, `${all.pubMean}`);
+  assert.ok(Math.abs(all.allMean) < 0.02, `${all.allMean}`);
+  assert.ok(many.every((l) => l.pub === (l.d > replication.BAR)));
+  // a small real effect: more studies pass, and the published ones still overstate it about fourfold
+  const small = replication.summary(replication.labs(40000, rng(3), replication.SMALL));
+  assert.ok(Math.abs(small.published / 40000 - 0.126) < 0.006, `${small.published / 40000}`);
+  assert.ok(Math.abs(small.allMean - replication.SMALL) < 0.02);
+  assert.ok(small.pubMean > 4 * replication.SMALL, `${small.pubMean}`);
+  // the batch every reader sees first: twenty labs, one published, and the twenty together near zero
+  const first = replication.summary(replication.labs(replication.LABS, rng(replication.SEED), 0));
+  assert.equal(first.published, 1);
+  assert.equal(first.drawer, 19);
+  assert.ok(first.pubMean > 2 && Math.abs(first.allMean) < 0.2);
+  // nothing published: no average to show
+  assert.equal(replication.summary([{ d: 0.3, pub: false }]).pubMean, null);
+});
+
+test('publication bias: the card\'s 1,000 ideas give 50 true positives and 45 false ones', () => {
+  const p = replication.positives();
+  assert.ok(Math.abs(p.real - 50) < 1e-9 && Math.abs(p.fake - 45) < 1e-9 && Math.abs(p.all - 95) < 1e-9);
+  assert.ok(Math.abs(p.fakeShare - 45 / 95) < 1e-12 && p.fakeShare > 0.47 && p.fakeShare < 0.5);   // nearly half
 });
