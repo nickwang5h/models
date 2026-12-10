@@ -26,14 +26,15 @@
   --paper:#ffffff; --ink:#16181b; --ink2:#4a4f55; --ink3:#70767d;
   --rule:#e4e6e9; --block:#f4f5f7; --hover:#f0f2f4;
   --accent:#0e6b56; --accent-soft:#e6f2ee; --wrong:#b23b2b; --wrong-soft:#fbeeeb;
-  /* Chinese: the system's own font where it has one with medium and semibold (PingFang on Apple, Noto/Source Han on
-     Android and Linux); otherwise, as on Windows, whose YaHei has only regular and bold, the self-hosted Noto Sans SC.
-     A browser fetches a web font only when the fonts before it lack a character, so Apple and Android download none.
-     The three symbol fonts before the web font are Apple's: the quiz marks ✓ ✕ ✗ are in none of Inter, PingFang or
-     Hiragino, and without them a Mac fetched a slice of Noto Sans SC for those alone (✓ is in Lucida Grande, ✕ ✗ in
-     Zapf Dingbats). Windows has none of the three and goes on to the web font as before. Inter comes first and its
-     slice here has · × ÷ and the curly quotes, so no local "Latin Punct" face is needed in front of the Chinese fonts. */
-  --font:"Inter","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Noto Sans SC","Source Han Sans SC","Lucida Grande","Apple Symbols","Zapf Dingbats","Noto Sans SC Web","Microsoft YaHei",sans-serif;
+  /* Chinese: PingFang on Apple; everywhere else the self-hosted Noto Sans SC ("Noto Sans SC Web"), because the fonts
+     found there cannot be trusted for the weights this site uses: YaHei has only regular and bold, and the Noto Sans SC
+     that newer Windows 11 ships has no 600, so 600 and 650 were drawn as bold, a step heavier than designed. The web
+     font therefore comes before the local Noto and Source Han names, which stay behind it for a reader whose browser
+     does not load web fonts. A browser fetches a web font only when the fonts before it lack a character, so a Mac
+     downloads none: PingFang has the Chinese, and the three Apple symbol fonts have the quiz marks ✓ ✕ ✗, which are in
+     none of Inter, PingFang or Hiragino (✓ in Lucida Grande, ✕ ✗ in Zapf Dingbats). Inter comes first and its slice
+     here has · × ÷ and the curly quotes, so no local "Latin Punct" face is needed in front of the Chinese fonts. */
+  --font:"Inter","PingFang SC","Hiragino Sans GB","Lucida Grande","Apple Symbols","Zapf Dingbats","Noto Sans SC Web","Noto Sans CJK SC","Noto Sans SC","Source Han Sans SC","Microsoft YaHei",sans-serif;
   --w:1228px;
   color-scheme:light;
 }
