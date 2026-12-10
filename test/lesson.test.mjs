@@ -343,3 +343,10 @@ test('a number below zero is said the other way round, and a guess cannot start 
   const oc = await read('lessons/opportunity-cost.json');
   assert.ok(oc.steps.some((s) => s.headline?.negLabel));
 });
+
+test('the service worker keeps the lessons for offline use', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const sw = await readFile(new URL('../public/sw.js', import.meta.url), 'utf8');
+  for (const file of ['/learn', '/lessons.js', '/lesson.js', '/lesson.mjs']) assert.ok(sw.includes(`'${file}'`), file);
+  assert.match(sw, /keepLessons\(\)/);
+});

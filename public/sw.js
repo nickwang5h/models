@@ -1,10 +1,12 @@
 // Offline use and "add to home screen". Pages come fresh from the network when it answers in time, else from the copy kept here;
 // after install every card is fetched in the background, so the whole lattice reads offline. Progress stays in localStorage.
-const CACHE = 'models-v15';
+const CACHE = 'models-v16';
 const SHELL = ['/', '/style.css', '/app.js', '/progress.mjs', '/quiz.mjs', '/display.mjs', '/keys.mjs', '/list.mjs', '/daily.mjs', '/figure.mjs', '/figs.js', '/i18n.mjs', '/questions.json', '/qn.json', '/ids.json', '/review', '/icon.svg', '/timeline', '/timeline.js', '/timeline.mjs',
   // the cards' hands-on simulations (public/sims/list.mjs), so they play offline too
   '/sims.js', '/sims/kit.mjs', ...['compounding', 'survivorship-bias', 'repeated-games', 'network-effects', 'feedback-loops', 'regression-to-mean', 'base-rate', 'entropy', 'half-life',
     'simpsons-paradox', 'winners-curse', 'lindy-effect', 'braess-paradox', 'absolute-vs-relative-risk', 'information-cascades', 'stable-matching', 'explore-exploit', 'time-delays', 'hotelling-competition', 'kelly-criterion', 'local-optimum', 'law-of-large-numbers', 'supply-demand', 'price-discrimination', 'selection-bias-berkson', 'nash-equilibrium', 'mechanism-design', 'path-dependence', 'schelling-segregation', 'backward-induction', 'queueing-theory', 'pareto-efficiency', 'optimal-stopping', 'liquidity', 'central-limit-theorem', 'replication-publication-bias', 'bottlenecks', 'comparative-advantage', 'redundancy', 'median-vs-mean', 'luck-and-skill', 'tragedy-of-commons'].map((id) => `/sims/${id}.mjs`),
+  // 一步步学: the list of lessons and the two scripts a lesson runs on; the lessons themselves are fetched like the cards
+  '/learn', '/lessons.js', '/lesson.js', '/lesson.mjs',
   '/fonts/inter-latin.woff2',
   '/icons/icon-192.png', '/manifest.webmanifest'];
 const WAIT = 3000;   // after this long without the network, the kept copy is shown
@@ -28,11 +30,25 @@ async function keepCards() {
   }
 }
 
+// Every lesson, the same way. There is no list of them as data: the kept /learn page links to each one.
+async function keepLessons() {
+  const cache = await caches.open(CACHE);
+  const page = await ((await cache.match('/learn')) ?? await fetch('/learn')).text();
+  const urls = [...new Set(page.match(/\/learn\/[a-z0-9-]+(?=")/g) ?? [])];
+  for (let start = 0; start < urls.length; start += 6) {
+    await Promise.all(urls.slice(start, start + 6).map(async (url) => {
+      if (await cache.match(url)) return;
+      const response = await fetch(url).catch(() => null);
+      if (response?.ok) await cache.put(url, response);
+    }));
+  }
+}
+
 self.addEventListener('activate', (event) => {
   event.waitUntil(caches.keys()
     .then((keys) => Promise.all(keys.filter((key) => key.startsWith('models-') && key !== CACHE).map((key) => caches.delete(key))))
     .then(() => self.clients.claim())
-    .then(() => { keepCards().catch(() => {}); }));
+    .then(() => { keepLessons().catch(() => {}).then(() => keepCards()).catch(() => {}); }));
 });
 
 async function fresh(request) {
