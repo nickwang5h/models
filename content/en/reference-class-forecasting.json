@@ -177,5 +177,77 @@
     ]
    }
   ]
+ },
+ "figure": {
+  "kind": "demo",
+  "title": "A gut with little track record moves you little",
+  "caption": "Left end: the 14-month average of similar small shops. Right end: your gut. Drag r: only details that have predicted well move you toward your gut.",
+  "x": {
+   "label": "r: how well such details predict",
+   "min": 0,
+   "max": 1
+  },
+  "y": {
+   "label": "Months to pay back",
+   "min": 0,
+   "max": 16
+  },
+  "params": [
+   {
+    "id": "r",
+    "label": "r",
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "value": 0.25
+   },
+   {
+    "id": "g",
+    "label": "Gut estimate",
+    "min": 3,
+    "max": 14,
+    "step": 1,
+    "value": 6,
+    "unit": " mo"
+   }
+  ],
+  "series": [
+   {
+    "name": "Final estimate",
+    "expr": "14+x*(g-14)",
+    "tone": "accent"
+   }
+  ],
+  "marks": [
+   {
+    "y": 14,
+    "text": "Similar-case average"
+   },
+   {
+    "x": "r",
+    "y": "14+r*(g-14)",
+    "text": "Report this"
+   }
+  ],
+  "readouts": [
+   {
+    "label": "Similar cases",
+    "expr": "14",
+    "unit": " months",
+    "digits": 0
+   },
+   {
+    "label": "Gut estimate",
+    "expr": "g",
+    "unit": " months",
+    "digits": 0
+   },
+   {
+    "label": "Final estimate",
+    "expr": "14+r*(g-14)",
+    "unit": " months",
+    "digits": 1
+   }
+  ]
  }
 }
