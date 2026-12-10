@@ -126,7 +126,7 @@
      {
       "text": "About 85%: seven in ten bikes were checked, a large enough sample.",
       "correct": false,
-      "feedback": "However large, the sample comes only from bikes that held up. The missing third are exactly the ones with poor batteries, and checking more bikes can't make up for that."
+      "feedback": "However large, the sample comes only from bikes that held up. The missing third are mostly the ones with poor batteries, and checking more bikes can't make up for that."
      },
      {
       "text": "Above 85%: bikes that can't be found aren't in the figures, so they can't pull the average down.",
