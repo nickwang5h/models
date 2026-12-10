@@ -1,0 +1,138 @@
+{
+ "id": "opportunity-cost",
+ "vars": {"s": 600},
+ "steps": [
+  {
+   "kind": "choose",
+   "title": "What could one bomber's money buy?",
+   "text": "On April 16, 1953, President Eisenhower gave a speech in Washington to the American Society of Newspaper Editors. He didn't give the total spent on the military. He talked only about what one modern heavy bomber cost: enough for a new brick school in each of more than thirty cities, or two power plants each supplying a town of 60,000 people, or two fully equipped hospitals.",
+   "ask": "Could the money for this one bomber buy the schools, the power plants and the hospitals?",
+   "items": [{
+    "options": [
+     {"text": "All three", "feedback": "Each one uses up the whole sum. The money is enough for any one of them, not all three together."},
+     {"text": "Only one of them", "correct": true, "feedback": "The schools, the power plants and the hospitals each take the whole sum. The same money can only go one place."},
+     {"text": "None of them", "feedback": "The money is enough for a school in each of more than thirty cities, so it can buy them, but only one of the three."}
+    ]
+   }],
+   "reveal": "He gave no total. He put the places the same money could go in front of his listeners. Build the bomber, and the schools, power plants and hospitals all fall through. But without the bomber you could still pick only one of them. So the price of this bomber counts only the best of the three."
+  },
+  {
+   "kind": "fill",
+   "title": "What does an afternoon nap cost?",
+   "text": "Now a much smaller account. You have only two hours on Saturday afternoon, and you choose to sleep. Taking a proofreading job in those two hours would earn 300 yuan; going to the gym would cost you 50 yuan. Two hours is only enough for one thing.",
+   "ask": "Fill in the three blanks in the table.",
+   "table": {"cols": ["Money", "Counted in the price?"], "rows": [
+    {"label": "Sleep", "cells": ["Not a cent out of your account", "Chosen, not counted"]},
+    {"label": "Proofreading", "cells": ["Earns 300 yuan", "?"]},
+    {"label": "Gym", "cells": ["Costs you 50 yuan", "?"]},
+    {"label": "Price of the nap", "cells": ["?", ""]}
+   ]},
+   "items": [
+    {
+     "cell": [1, 1],
+     "prompt": "Proofreading would earn 300 yuan. Is it counted in the price of the nap?",
+     "options": [
+      {"text": "Yes", "correct": true, "feedback": "Those two hours could have brought in 300 yuan, and sleeping gave that up."},
+      {"text": "No", "feedback": "Money you never received still counts. Those two hours could have brought in 300 yuan, and sleeping gave that up."}
+     ]
+    },
+    {
+     "cell": [2, 1],
+     "prompt": "The gym would cost you 50 yuan. Is it counted in the price too?",
+     "options": [
+      {"text": "Yes", "feedback": "Two hours is only enough for one thing. You can't do both proofreading and the gym, so you can't count both."},
+      {"text": "No", "correct": true, "feedback": "The price counts only the best option not chosen. Proofreading earns money and the gym costs you money, so proofreading is better."}
+     ]
+    },
+    {
+     "cell": [3, 0],
+     "prompt": "What is the price of the nap?",
+     "options": [
+      {"text": "0 yuan", "feedback": "Nothing leaving your account doesn't mean there is no price. Those two hours could have brought in money."},
+      {"text": "250 yuan", "feedback": "250 yuan adds the two options together, what you earn minus what you pay. But two hours is only enough for one thing."},
+      {"text": "300 yuan", "correct": true, "feedback": "The best option not chosen is proofreading, so sleeping gave up these 300 yuan."}
+     ]
+    }
+   ],
+   "reveal": "When you choose something, its real price is the best option you gave up. This is called **opportunity cost**. The opportunity cost of this afternoon is the 300 yuan from proofreading; the gym isn't counted. Not a cent went out of your account, so the nap looks free. Whether the sleep was worth it comes down to weighing it against those 300 yuan."
+  },
+  {
+   "kind": "choose",
+   "title": "Growing corn: which number is the price?",
+   "text": "Now take one mu of land (about a sixth of an acre). Growing corn on it nets 800 yuan a year; growing soybeans nets 600, with seed and fertilizer already taken out of both. The land can only grow one of them, and you grow corn.",
+   "ask": "What is the price of growing corn?",
+   "items": [{
+    "options": [
+     {"text": "200 yuan", "feedback": "200 yuan is how much more corn earns than soybeans. What growing corn gives up is the soybeans' earnings."},
+     {"text": "600 yuan", "correct": true, "feedback": "If you grow corn you can't grow soybeans, so you give up the soybeans' 600 yuan."},
+     {"text": "800 yuan", "feedback": "800 yuan is what corn itself earns, the money you get. The price depends on what you give up."}
+    ]
+   }],
+   "reveal": "The price is the 600 yuan you give up. Corn earns 800 yuan, 200 more than its price, so growing corn is worth it."
+  },
+  {
+   "kind": "tune",
+   "title": "Soybeans went up: still grow corn?",
+   "text": "Corn still nets 800 yuan a mu, but now the price of soybeans has gone up. The green part of the bar is what corn nets; the other part is the price of growing corn, the soybean earnings you give up.",
+   "ask": "Drag soybeans' net earnings per mu from 600 yuan to 1,000 yuan.",
+   "param": {"id": "s", "label": "Soybeans' net per mu", "min": 600, "max": 1000, "step": 100, "unit": " yuan"},
+   "parts": [
+    {"label": "Corn nets", "expr": "800", "tone": "accent", "unit": " yuan"},
+    {"label": "Price of growing corn", "expr": "s", "tone": "mute", "unit": " yuan"}
+   ],
+   "headline": {"negLabel": "Corn earns less than soybeans by", "label": "Corn earns more than soybeans by", "expr": "800-s", "unit": " yuan"},
+   "goal": 1000,
+   "table": [600, 1000],
+   "reveal": "When soybeans rise to 1,000 yuan, corn still makes 800, but now its price is 1,000, so it earns 200 less, and you switch to soybeans. Corn itself didn't change at all. What changed is what it gives up."
+  },
+  {
+   "kind": "choose",
+   "title": "What does the second mu give up?",
+   "text": "You switched the first mu to soybeans, which nets 1,000 yuan. You rent the mu next door as well, but the buyer can only take one mu's worth of soybeans. Soybeans on the second mu wouldn't sell, which is the same as leaving it empty, which is the same as leaving it empty.",
+   "ask": "What is the price of growing corn on the second mu?",
+   "items": [{
+    "options": [
+     {"text": "1,000 yuan", "feedback": "1,000 yuan is what a mu of soybeans earns when they sell. Nobody will buy soybeans from the second mu, so that money can't be had."},
+     {"text": "800 yuan", "feedback": "800 yuan is the money growing corn gets you. The price depends on what you give up."},
+     {"text": "Zero", "correct": true, "feedback": "Soybeans on the second mu wouldn't sell, which is the same as leaving it empty, so growing corn there gives up nothing."}
+    ]
+   }],
+   "reveal": "The second mu has nowhere else to go, so the price is zero. Once the buyer will take as much as you grow, every mu of corn again means giving up the money from that mu of soybeans."
+  },
+  {
+   "kind": "choose",
+   "title": "A free ticket: where is the price?",
+   "text": "A friend gives you a ticket to a music festival, so it costs you nothing. The festival runs from afternoon until midnight and fills your whole Saturday. That day you were going to go to a class reunion that only happens every six months, or you could have stayed home and caught up on sleep. Of the two, you value the reunion more.",
+   "ask": "If you go to the festival, what is the price?",
+   "items": [{
+    "options": [
+     {"text": "Nothing, the ticket was a gift", "feedback": "The ticket costs nothing, but the festival fills your whole Saturday, and you can't go anywhere else that day."},
+     {"text": "The class reunion", "correct": true, "feedback": "Of the reunion and catching up on sleep, you value the reunion more. Going to the festival gives up that best option."},
+     {"text": "The reunion plus the sleep", "feedback": "Both are places this Saturday could go. The price counts only the one you value most; you don't add the two together."}
+    ]
+   }],
+   "reveal": "The ticket costs nothing, but the price of this Saturday is a reunion that only happens every six months. You look over the reunion's sign-up list, decide to go to the reunion, and pass the ticket on to your roommate."
+  },
+  {
+   "kind": "choose",
+   "title": "A rise seen only afterward: is it a price?",
+   "text": "Opportunity cost works best when a resource has several places it could go and can only go to one. You once put a sum of money in a fixed deposit. Looking back, the fund you didn't buy at the time rose 30%.",
+   "ask": "Can that 30% rise count as the price of putting the money in a fixed deposit?",
+   "items": [{
+    "options": [
+     {"text": "Yes, what you missed out on is the price", "feedback": "You only saw what you missed out on afterward. On the day you decided, nobody knew it would rise."},
+     {"text": "No, on the day you decided nobody knew it would rise", "correct": true, "feedback": "The price is what you expect to lose at the moment of choosing. The later rise didn't exist yet."},
+     {"text": "Yes, as long as the rise beats the deposit's interest", "feedback": "This still compares numbers seen afterward. On the day you decided, nobody knew whether it would rise."}
+    ]
+   }],
+   "reveal": "The economist Buchanan said that opportunity cost exists only in the mind of the person deciding. It is what he expects to lose at the moment of choosing. Using the later outcome to work out the original cost no longer computes opportunity cost."
+  },
+  {
+   "kind": "choose",
+   "title": "The publisher job: what did you give up?",
+   "text": "One last question, about finding a job. Before you work it out, ask: is that alternative actually possible right now? Do you qualify, and has the other side agreed?",
+   "ask": "Pick an answer. You can pick again if it is wrong.",
+   "question": 2
+  }
+ ]
+}

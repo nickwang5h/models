@@ -1,6 +1,6 @@
 # 一步步学：把一张卡拆成几步，每步动一下手
 
-日期：2026-12-10。十张卡有课（见下面「各课用了什么」），地址是 `/learn/<卡片 id>`；贝叶斯更新和复利两课有英文版，在 `/en/learn/<卡片 id>`。卡片页的一句话下面有入口，首页列表里有课的卡名字后面带一个「课」字。卡片内容一个字没动，`content/` 不变。
+日期：2026-12-10。十八张卡有课（见下面「各课用了什么」），地址是 `/learn/<卡片 id>`，全部列在 `/learn`；其中十课有英文版，在 `/en/learn/<卡片 id>`。卡片页的一句话下面有入口，首页列表里有课的卡名字后面带一个「课」字。卡片内容只改了核查查出的几处错，列在「卡片修正清单」。
 
 卡片是一篇从头读到尾的文章。课把同一张卡的主线拆成 6–9 步，每一步只讲一个意思，并且要读者做一件事：选一个、猜一个数、点着数一遍、拖一个滑块。做完，这一步的结论才出现。
 
@@ -73,7 +73,7 @@
  "answer": "100*p*r/(p*r+100-p)", "answerLabel": "算出来", "high": "猜高了时说的话", "low": "猜低了时说的话", "reveal": "…"}
 ```
 
-读者拖到自己的数，点「看答案」，答案的刻度从他的猜测滑到真实的位置。差在 `tolerance` 以内算猜得近；否则说出差了多少，再接 `high` 或 `low`。`answer` 是公式，用 `vars` 里的数算。
+读者拖到自己的数，点「看答案」，答案的刻度从他的猜测滑到真实的位置。差在 `tolerance` 以内算猜得近；否则说出差了多少，再接 `high` 或 `low`。`answer` 是公式，用 `vars` 里的数算。滑块默认一格是 1，答案不是整数时加 `"step": 0.5` 之类。
 
 ### frames：一张圆点图，点着数
 
@@ -97,6 +97,7 @@
 
 - `param.id` 是 `vars` 里的一个字母，初值就是 `vars` 里的值；别的字母保持不动。
 - `parts` 恰好两段，画成一根横条，两段的长短是它们各占多少；`headline` 是下面那个大数。
+- `headline` 可以加 `negLabel`：算出负数时界面改用这个说法并显示绝对值（「种玉米比种大豆少赚 200 元」，不写「多赚 -200 元」）。`curve` 步同理，加 `"negative": {"修比换多花": "修比换少花"}`，键是图里读数的 label。
 - `goal` 是 `ask` 要读者拖到的值，拖到了这一步才算做完，`reveal` 出现。也可以写一组值（`[0, 900]`），每个都拖到过才算做完，用来让读者看两头。
 - `table` 是没有脚本时那张表里列哪几个值。
 
@@ -158,6 +159,7 @@
 ## 页面怎么工作
 
 - `src/lesson.mjs` 把课渲染成 `/learn/<id>`，`build.mjs` 写到 `dist/learn/<id>.html`。`public/lesson.mjs` 是构建、浏览器和测试共用的纯函数：进度、公式取值、猜测的判定。`public/lesson.js` 是浏览器里的部分。
+- **课的索引页**在 `/learn`（英文 `/en/learn`），顶栏有入口，课页左上的「一步步学」也通到这里。它按卡片的名次列出所有课；有脚本时每课后面写上这台设备上学到第几步或学完了，没有脚本时就是一张普通的链接列表。
 - **没有脚本时**，页面是一篇文章：八步依次排下来，每步有标题和正文。要读者先想一想的步子（`choose`、`fill`、`predict`），答案折在「看答案」里，用的是 `<details>`，不靠脚本；选项排成 A、B、C 几行字，不画成按钮，表里的空留着 `?`。`frames` 是一张图加每一帧的说明；`tune` 是一张列出几个取值的表，`curve` 是拖到目标时的那张图加一张读数表，数由同一个公式在构建时算出。
 - **有脚本时**，`<head>` 里的一行先给 `<html>` 加上 `lsjs`，页面只显示一步：左边是这一步的话和要做的事，右边是动手的地方。`lesson.js` 4 秒内没有接手，这个类会被拿掉，页面回到文章。
 - 进度存在 localStorage 的 `models-lesson-v1` 里，每课一条：停在第几步、做完了哪几步、猜过的数、哪天学完。它和读卡、答题的进度（`models-progress-v1`）分开存。只有最后一步例外：它是卡上的题，第一次选的对错照卡片页的规矩记进答题进度，这张卡也算读过，所以答错了会回到「复习」里。
@@ -180,6 +182,14 @@
 | 回归均值 `regression-to-mean` | 飞镖；高尔顿；飞行教官；蒙特卡洛 | choose、predict、curve（拖运气占比）、tune、choose、choose、choose、choose、题 |
 | 沉没成本 `sunk-cost` | 电影票；修还是换；协和飞机 | choose、fill、predict、curve（拖二手机价）、choose、choose、choose、题 |
 | 幸存者偏差 `survivorship-bias` | 搪瓷杯；1000 人学语言；还愿画板 | choose、predict、frames（一千个人）、tune（两组都留下两成）、tune（拖到两头，报范围）、choose、choose、题 |
+| 确认偏误 `confirmation-bias` | 月底想起来的几次；2、4、6 三个数；达尔文的笔记 | predict、curve（顺利的全记得）、choose、choose、fill（两道筛）、choose、choose、题 |
+| 大数定律与小样本 `law-of-large-numbers` | 克里奇抛硬币；罚球命中率；《文学摘要》 | choose、curve（拖罚球次数）、fill（多一个正面动多少）、predict（投一百次偏多少）、choose、choose、choose、题 |
+| 边际收益递减 `diminishing-returns` | 肥料；面馆后厨加人 | choose、choose、curve、fill（每多一个人多出几碗）、choose、predict、choose、题 |
+| 激励 `incentives` | 联邦快递的夜班；擦窗的三种付法；献血 | choose、predict（半小时一格）、tune（按小时和按扇，负值换说法）、fill、choose、choose、choose、题 |
+| 委托代理 `principal-agent` | 卖房的中介；安然的法斯托 | choose、predict、curve（压低代价）、curve（提高分成）、choose、fill、choose、题 |
+| 公地悲剧 `tragedy-of-commons` | 办公室的咖啡；二十户的牧场；纽芬兰鳕鱼；奥斯特罗姆 | choose、fill、predict、tune（户数）、choose、choose、choose、choose、题 |
+| 比较优势 `comparative-advantage` | 英国和葡萄牙；你和保洁 | choose、fill、fill、predict、choose、tune、choose、题 |
+| 零和与正和 `zero-sum` | 微软投资苹果；二手电脑的要价；两家驾校 | choose、choose、matrix（要价和买不买）、curve（买家估值）、choose、choose、choose、题 |
 
 ## 核查改了什么（2026-12-10）
 
@@ -202,6 +212,33 @@
 - **期望值、反馈回路、回归均值、沉没成本**：没有必须改的，各采纳了一两条可改项（沉没成本把图上「修比换多花」为负数和「省 300 元」接上；回归均值补了「水平就占九成」；反馈回路把「才一路推高」改回卡上的「就」，标题里监管局的表态不再写成事实）。
 - **英文两课**由另一个模型对着英文卡核过：结构和中文课一致，数都在英文卡上，没有必须改的。
 
+第三批八课（确认偏误、大数定律、边际收益递减、激励、委托代理、公地悲剧、比较优势、零和与正和）同样一课一个模型写、另一个模型核：
+
+- **比较优势**：猜数那一步的起点落在「算猜得近」的范围里，读者不动滑块就算猜对。改了容差，构建也加了一条检查：`predict` 的起点不能离答案在容差以内。
+- **委托代理**：填表问「法斯托自己的钱从哪来」，他本来也领安然的工资，「安然发的工资」字面上也对；改成问「这些交易里」的报酬。滑块叫「他分几成」、单位却是 %，「拖到四成」会被拖到 4，补了「也就是滑块上的百分之四十」。
+- **激励**：「验收过了才算一扇，规则奖励的是什么」，选「扇数」也说得通；改成问比每扇 30 元多奖励了什么。
+- **零和与正和**：一步的标题「为什么有人不签」提前露了下面那道题的答案，改掉。
+- **公地悲剧、边际收益递减**：各查出卡片一处错，见下表。课文里把「纯利」之类卡上没有的说法改回卡上的词。
+- **确认偏误、大数定律**：没有必须改的，各采纳了三条可改项。
+- **英文八课**由另一个模型对着英文卡核过，没有必须改的，改了几句不顺的话。
+
+## 卡片修正清单
+
+核查课文时查出的卡片错误，已在本仓库的中英文卡片上改掉。私有流水线里的底稿要照这张表同步，否则下次导出会盖回去。
+
+| 卡 | 字段 | 原句 | 改成 | 提交 |
+|---|---|---|---|---|
+| `base-rate` | `shallow.scene` | 可两个孩子基因相同，又在同一个家长大 | 可两个孩子是亲兄弟，基因相近，又在同一个家长大 | `e859d88` |
+| `base-rate`（英文） | `shallow.scene` | but the two children had the same genes and grew up in the same home | but the two children were brothers who shared many of their genes and grew up in the same home | `e859d88` |
+| `survivorship-bias` | `use.questions[1].options[1].feedback` | 没查到的三成恰好是电池差的 | 没查到的三成多半是电池差的 | `9140cf5` |
+| `survivorship-bias`（英文） | 同上 | The missing third are exactly the ones with poor batteries | The missing third are mostly the ones with poor batteries | `9140cf5` |
+| `prisoners-dilemma` | `use.questions[2].options[0].feedback` | 两家都不加开就能各赚 8，不会走到都加开。 | 两家都不加开各赚 8，谁也不想单独改，所以不一定走到都加开。 | `f6e2239` |
+| `prisoners-dilemma`（英文） | 同上 | Neither opening gets each 8, and they never get to both opening. | Neither opening gets each 8 and neither wants to change alone, so they need not end up both opening. | `f6e2239` |
+| `tragedy-of-commons` | `shallow.plain` | 牧场撑不过夏天。 | 每户都不停加牛，公地上的自由最后毁了所有人。 | `3ce1b59` |
+| `tragedy-of-commons`（英文） | 同上 | the pasture didn't last the summer. | each herder keeps adding animals, and freedom in a commons brings ruin to all. | `3ce1b59` |
+| `diminishing-returns` | `figure.params[0].min` | 20 | 30（滑块拖到 20 时图上的数和正文对不上） | `2a8e404` |
+| `diminishing-returns`（英文） | 同上 | 20 | 30 | `2a8e404` |
+
 ## 英文版
 
 `lessons/en/<id>.json` 是同一课的英文版，格式一样，对着英文卡 `content/en/<id>.json` 检查：措辞、货币和数字跟英文卡走，不是把中文课直接翻过去。标题上限是 44 个字符。有英文版的课，中英文两页互为另一半（页脚的语言链接、`hreflang`、sitemap）；没有的只有中文页。英文卡片页和英文首页的入口只给有英文课的卡。
@@ -210,7 +247,8 @@
 
 ## 还没做的
 
-- 英文只有贝叶斯更新和复利两课，另外八课只有中文。
+- 英文有十课（第一、二批）；第三批八课只有中文。
+- 公地悲剧那张卡改掉的一句，依据是核查模型说哈丁 1968 年的文章里没有「撑不过夏天」这层意思，没有另找原文对过。
 - Service Worker 的预存清单里还没有课（`sw.js` 留给合并时统一处理）。读过一次的课离线能打开，没读过的不能。
 - 课里前面几步的小题只记在这一课的进度里，不进复习；进复习的只有最后那道卡上的题。
 - `tune` 的横条只能分两段，`frames` 只会画圆点，`curve` 只认 demo 图，`matrix` 只有两个人，`loop` 只会画一个圈。

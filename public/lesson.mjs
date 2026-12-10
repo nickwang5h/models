@@ -95,3 +95,11 @@ export function curveSpec(step, card) {
   if (!base || base.kind !== 'demo') return null;
   return { ...base, params: (base.params ?? []).map((p) => ({ ...p, value: p.id === step.param ? step.start ?? p.value : step.fixed?.[p.id] ?? p.value })) };
 }
+
+// A number that has gone negative reads better turned round: 「少赚 200 元」, not 「多赚 -200 元」. A tune step's headline
+// may carry `negLabel`; a curve step may carry `negative`, from a readout's label to the label to use below zero.
+export const turned = (label, negLabel, v) => (v < 0 && negLabel ? { label: negLabel, value: -v, neg: true } : { label, value: v, neg: false });
+export const turnedReadouts = (step, readouts) => readouts.map((r) => {
+  const neg = step.negative?.[r.label];
+  return neg && /^[-−]/.test(r.value) ? { label: neg, value: r.value.replace(/^[-−]\s*/, ''), neg: true } : { ...r, neg: false };
+});

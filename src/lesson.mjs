@@ -3,7 +3,7 @@
 // is on the page, folded where the reader should guess first), and public/lesson.js turns it into one step at a time.
 import { escape } from '../public/quiz.mjs';
 import { T, href } from '../public/i18n.mjs';
-import { DOT_TONES, KINDS, curveSpec, dotGroups, goalsOf, show, tuneAt, value } from '../public/lesson.mjs';
+import { DOT_TONES, KINDS, curveSpec, dotGroups, goalsOf, show, tuneAt, turned, turnedReadouts, value, verdict } from '../public/lesson.mjs';
 import { figureProblems, figureSvg, runDemo } from '../public/figure.mjs';
 import { markdown } from './render.mjs';
 import { reportUrl, shell } from './shell.mjs';
@@ -14,12 +14,14 @@ export const WORDS = {
     done: '学完了', ask: '遇事时，拿这几句问自己', back: (name) => `读「${name}」整张卡`, backNote: '出处、边界、别处的例子，还有几道题', again: '再学一遍',
     title: (name) => `${name} · 一步步学 · 思维模型`, description: (name, n) => `${n} 步学会${name}：每一步一个意思，动一下手。`, outline: '这一课的步骤',
     cardLink: '一步步学', cardNote: (n) => `${n} 步，每步动一下手`, about: '约 ', stop: '。',
+    listTitle: '一步步学 · 思维模型', listDescription: (n) => `${n} 张卡拆成了一步步的小课：每一步一个意思，动一下手。`, listLead: (n) => `${n} 张卡有课。一课八步上下，每步一个意思，动一下手；学到哪一步记在这台设备上。`, listSteps: (n) => `${n} 步`,
   },
   en: {
     name: 'Step by step', step: (n) => `Step ${n}`, of: (n) => `of ${n}`, steps: (n) => `${n} steps`, doIt: 'Try it', answer: 'Show the answer', answerIs: 'Answer',
     done: 'Done', ask: 'Questions to ask yourself', back: (name) => `Read the whole card: ${name}`, backNote: 'origin, limits, examples and more questions', again: 'Start over',
     title: (name) => `${name} · Step by step · Mental Models`, description: (name, n) => `${name} in ${n} short steps, each with one idea and one thing to do.`, outline: 'Steps of this lesson',
     cardLink: 'Step by step', cardNote: (n) => `${n} steps, one thing to do in each`, about: 'about ', stop: '. ',
+    listTitle: 'Step by step · Mental Models', listDescription: (n) => `${n} cards taught as short lessons: one idea and one thing to do in each step.`, listLead: (n) => `${n} cards have a lesson of about eight steps, each with one idea and one thing to do. Your place is kept on this device.`, listSteps: (n) => `${n} steps`,
   },
 };
 
@@ -83,6 +85,7 @@ export function lessonProblems(lesson, card, lang = 'zh') {
       const { min, max } = step;
       if (![min, max, step.start].every(Number.isFinite) || min >= max || step.start < min || step.start > max) bad('min、max、start 要是数，start 在两者之间');
       else if (!finite(() => value(step.answer, vars)) || value(step.answer, vars) < min || value(step.answer, vars) > max) bad('answer 要算得出，并落在 min 和 max 之间');
+      else if (verdict(step.start, value(step.answer, vars), step.tolerance) === 'close') bad('start 不能落在答案的 tolerance 以内，不然不拖也算猜得近');
       for (const key of ['label', 'high', 'low']) if (!filled(step[key])) bad(`缺 ${key}`);
     }
     if (step.kind === 'frames') {
@@ -113,7 +116,7 @@ export function lessonProblems(lesson, card, lang = 'zh') {
       else {
         if (!filled(p.label)) bad('param 缺 label');
         if ((step.parts ?? []).length !== 2 || step.parts.some((x) => !filled(x.label) || !DOT_TONES.includes(x.tone))) bad('parts 要恰好两段，各有 label 和 tone');
-        else if (!filled(step.headline?.label)) bad('缺 headline.label');
+        else if (!filled(step.headline?.label) || ('negLabel' in step.headline && !filled(step.headline.negLabel))) bad('缺 headline.label（negLabel 写了就不能空）');
         else for (const v of [p.min, p.max, vars[p.id], ...goalsOf(step), ...(step.table ?? [])]) {
           if (!finite(() => tuneAt(step, vars, v).headline) || tuneAt(step, vars, v).parts.some((x) => !Number.isFinite(x) || x < 0)) bad(`滑块在 ${v} 时算不出数`);
         }
@@ -126,6 +129,7 @@ export function lessonProblems(lesson, card, lang = 'zh') {
       if (!spec) bad('figure 要是一张 demo 图（docs/figures.md），或写 "card" 用卡片自己的图');
       else if (figureProblems(spec).length) bad(`图不合格：${figureProblems(spec)[0]}`);
       else if (!p) bad('param 要是图里一个滑块的 id');
+      else if (Object.entries(step.negative ?? {}).some(([k, v]) => !(spec.readouts ?? []).some((r) => r.label === k) || !filled(v))) bad('negative 的键要是图里 readout 的 label，值是它为负时的说法');
       else if (!goalsOf(step).length || goalsOf(step).some((g) => !Number.isFinite(g) || g < p.min || g > p.max || g === p.value || (g - p.min) % (p.step ?? 1))) bad('goal 要是滑块拖得到的值，且不是初值');
     }
   });
@@ -202,9 +206,10 @@ function loopHtml(step) {
 function tuneHtml(step, vars) {
   const p = step.param;
   const unit = (x) => escape(x.unit ?? '');
+  const head = (v) => { const now = turned('', step.headline.negLabel, Math.round(v)); return `${now.neg ? `${escape(now.label)} ` : ''}${now.value}${unit(step.headline)}`; };
   const rows = (step.table ?? [p.min, vars[p.id], p.max]).map((v) => {
     const at = tuneAt(step, vars, v);
-    return `<tr><th scope="row">${show(v)}${unit(p)}</th>${at.parts.map((x, k) => `<td>${Math.round(x)}${unit(step.parts[k])}</td>`).join('')}<td class="hl">${Math.round(at.headline)}${unit(step.headline)}</td></tr>`;
+    return `<tr><th scope="row">${show(v)}${unit(p)}</th>${at.parts.map((x, k) => `<td>${Math.round(x)}${unit(step.parts[k])}</td>`).join('')}<td class="hl">${head(at.headline)}</td></tr>`;
   }).join('');
   return {
     stage: `<table class="ltab"><thead><tr><th scope="col">${escape(p.label)}</th>${step.parts.map((x) => `<th scope="col">${escape(x.label)}</th>`).join('')}<th scope="col">${escape(step.headline.label)}</th></tr></thead><tbody>${rows}</tbody></table>`,
@@ -218,12 +223,26 @@ function curveHtml(step, card) {
   const spec = curveSpec(step, card);
   const p = spec.params.find((x) => x.id === step.param);
   const unit = escape(p.unit ?? '');
-  const rows = (step.table ?? [p.value, ...goalsOf(step)]).map((v) => `<tr><th scope="row">${show(v)}${unit}</th>${runDemo(spec, { [p.id]: v }).readouts.map((r, k, all) => `<td${k === all.length - 1 ? ' class="hl"' : ''}>${escape(r.value)}</td>`).join('')}</tr>`).join('');
+  const rows = (step.table ?? [p.value, ...goalsOf(step)]).map((v) => `<tr><th scope="row">${show(v)}${unit}</th>${turnedReadouts(step, runDemo(spec, { [p.id]: v }).readouts).map((r, k, all) => `<td${k === all.length - 1 ? ' class="hl"' : ''}>${r.neg ? `${escape(r.label)} ` : ''}${escape(r.value)}</td>`).join('')}</tr>`).join('');
   return {
     stage: `<div class="lchart" data-chart>${curveFigure(spec, { [p.id]: goalsOf(step).at(-1) })}</div>`
       + (!(spec.readouts ?? []).length ? '' : `<table class="ltab"><thead><tr><th scope="col">${escape(p.label)}</th>${spec.readouts.map((r) => `<th scope="col">${escape(r.label)}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table>`),
     reveal: `<div class="lreveal" data-reveal>${markdown(step.reveal)}</div>`,
   };
+}
+
+// /learn: every lesson, in the cards' own order. Without scripts it is a plain list; public/lessons.js adds how far the
+// reader has got in each (lesson.mjs keeps that in this browser).
+export function lessonsPage(lessons, cards, { index, lang = 'zh' }) {
+  const w = WORDS[lang];
+  const at = (path) => href(lang, path);
+  const ids = index.cards.map((e) => e.id).filter((id) => lessons[id]);
+  const subject = Object.fromEntries(index.disciplines.map((d) => [d.id, d.title]));
+  const body = `<div class="learn lindex wrap">
+<header class="lhead"><h1>${w.name}</h1><p class="one">${w.listLead(ids.length)}</p></header>
+<ol class="llist">${ids.map((id) => { const card = cards[id]; const n = lessons[id].steps.length; return `<li><a href="${at(`/learn/${escape(id)}`)}" data-lesson-id="${escape(id)}" data-steps="${n}"><span class="ld0">${escape(subject[card.discipline] ?? '')}</span><b>${escape(card.name)}</b><span class="lo">${escape(card.one_line)}</span><span class="lp" data-progress>${w.listSteps(n)}</span></a></li>`; }).join('\n')}</ol>
+</div>`;
+  return shell({ title: w.listTitle, description: w.listDescription(ids.length), body, total: index.cards.length, script: '<script type="module" src="/lessons.js"></script>', tab: null, lang, path: '/learn' });
 }
 
 // What a card page needs to link to its lesson.
@@ -250,7 +269,7 @@ ${reveal}</div>
   });
   const body = `<div class="learn wrap" data-lesson="${escape(lesson.id)}">
 <p class="crumbs"><a href="${at('/')}">${t.site}</a><span class="sep">/</span><a href="${at(`/d/${escape(discipline.id)}`)}">${escape(discipline.title)}</a><span class="sep">/</span><a href="${at(`/m/${escape(card.id)}`)}">${escape(card.name)}</a></p>
-<header class="lhead"><p class="lkick">${w.name}<span>${w.steps(total)}</span></p><h1>${escape(card.name)}</h1><p class="one">${escape(card.one_line)}</p></header>
+<header class="lhead"><p class="lkick"><a href="${at('/learn')}">${w.name}</a><span>${w.steps(total)}</span></p><h1>${escape(card.name)}</h1><p class="one">${escape(card.one_line)}</p></header>
 <nav class="lrail" aria-label="${w.outline}"><ol>${lesson.steps.map((s, n) => `<li><a href="#s${n + 1}" data-to="${n}"><i>${n + 1}</i><span>${md0(s.title)}</span></a></li>`).join('')}</ol></nav>
 <div class="lbody">
 ${steps.join('\n')}

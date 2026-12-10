@@ -1,0 +1,175 @@
+{
+ "id": "prisoners-dilemma",
+ "vars": {},
+ "steps": [
+  {
+   "kind": "choose",
+   "title": "The next stall cuts its price. Do you?",
+   "text": "You sell jianbing, a Chinese savory crepe, at a food market, and the stall next to you sells them too. Both of you charge 10 yuan, and each of you makes 60 yuan a day. You cut your price to 8 yuan, customers flock to you, and you make 90 yuan while your neighbor makes only 20. Your neighbor cuts too, and now you each make 40.",
+   "ask": "First take the case where your neighbor doesn't cut, then the case where your neighbor has cut. What should you do in each?",
+   "items": [
+    {
+     "prompt": "Your neighbor stays at 10 yuan. If you cut to 8 yuan, how much more do you make than if you don't cut?",
+     "options": [
+      {"text": "20 yuan", "feedback": "20 yuan is what your neighbor is left with, not your gain. Cutting earns you 90 yuan; not cutting earns you 60."},
+      {"text": "30 yuan", "correct": true, "feedback": "Cutting earns you 90 yuan and not cutting earns you 60, so you make 30 more."},
+      {"text": "50 yuan", "feedback": "That is more than you gain. Cutting earns you 90 yuan and not cutting 60, a difference of 30."}
+     ]
+    },
+    {
+     "prompt": "Your neighbor has already cut to 8 yuan. Do you stay at 10 yuan?",
+     "options": [
+      {"text": "Stay at 10 yuan", "feedback": "Staying leaves you less. Holding your price leaves you only 20 yuan, while cutting too still leaves you 40."},
+      {"text": "Cut too", "correct": true, "feedback": "Not cutting leaves you 20 yuan; cutting too still leaves you 40."}
+     ]
+    }
+   ],
+   "reveal": "Every step makes sense on its own. If the other side doesn't cut, cutting earns you 30 more; if the other side has cut, cutting too still leaves you 40. That is how the two stalls slide together to 40 each, worse for both than the 60 they started with. Whoever goes back up to 10 yuan first is left with only 20, so the price can't go back either."
+  },
+  {
+   "kind": "matrix",
+   "title": "Your best move for each colleague choice",
+   "text": "A new example. You and a colleague are writing a report together. Each of you can either do your part properly or slack off and hand in the minimum. In each cell, the first number is what you get and the second is what your colleague gets.",
+   "ask": "First look at the column where your colleague tries, then the one where your colleague slacks.",
+   "players": ["You", "Colleague"],
+   "rows": ["Try", "Slack"],
+   "cols": ["Try", "Slack"],
+   "unit": "points",
+   "cells": [[[3, 3], [0, 5]], [[5, 0], [1, 1]]],
+   "items": [
+    {
+     "prompt": "When your colleague tries, what gets you the higher score?",
+     "mark": [[0, 0], [1, 0]],
+     "options": [
+      {"text": "Try", "feedback": "Trying scores less. It gets you only 3, and slacking gets you 5."},
+      {"text": "Slack", "correct": true, "feedback": "Slacking gets you 5, more than the 3 for trying."}
+     ]
+    },
+    {
+     "prompt": "When your colleague slacks, what gets you the higher score?",
+     "mark": [[0, 1], [1, 1]],
+     "options": [
+      {"text": "Try", "feedback": "Trying still scores less. It gets you 0, while slacking still gets you 1."},
+      {"text": "Slack", "correct": true, "feedback": "Slacking gets you 1, more than the 0 for trying."}
+     ]
+    }
+   ],
+   "reveal": "When your colleague tries, slacking gets you 5, more than the 3 for trying; when your colleague slacks, slacking gets you 1, more than the 0 for trying. Whatever your colleague does, slacking pays you more."
+  },
+  {
+   "kind": "matrix",
+   "title": "Both do the sums. Where do they land?",
+   "text": "Your colleague has the same table and does the same sums. Whether you try or slack, slacking pays your colleague more.",
+   "ask": "Each of you picks by your own sums. See which cell you end up in.",
+   "players": ["You", "Colleague"],
+   "rows": ["Try", "Slack"],
+   "cols": ["Try", "Slack"],
+   "unit": "points",
+   "cells": [[[3, 3], [0, 5]], [[5, 0], [1, 1]]],
+   "items": [
+    {
+     "prompt": "If both of you pick by your own sums, what does each of you get in the end?",
+     "mark": [[0, 0], [1, 1]],
+     "options": [
+      {"text": "3 each", "feedback": "Getting 3 each needs both of you to try. But when the other tries, slacking gets 5, so neither of you will try."},
+      {"text": "1 each", "correct": true, "feedback": "Both of you slack, and each gets 1."},
+      {"text": "You 5, colleague 0", "feedback": "That cell needs your colleague to try. But your colleague works out that slacking pays more, and won't try."}
+     ]
+    }
+   ],
+   "reveal": "Both of you slack and each gets 1, when both trying would have given each of you 3. Each of you picked what was best for yourself, and both ended up worse off. This is the **prisoner's dilemma**."
+  },
+  {
+   "kind": "choose",
+   "title": "Why the tobacco companies couldn't stop",
+   "text": "In 1970, President Nixon signed a law banning cigarette advertising on American television and radio, in force from 1971. Until then, Philip Morris and the other tobacco companies had kept competing to buy ads.",
+   "ask": "Why could no company's managers stop on their own?",
+   "items": [
+    {
+     "options": [
+      {"text": "The law required them to advertise", "feedback": "The law did not require advertising. The 1970 law did the opposite: it banned cigarette ads on television and radio."},
+      {"text": "If a rival advertised and you didn't, you feared losing customers", "correct": true, "feedback": "And if a rival stopped and you kept going, you could take its customers. As in the report table, whatever the rival did, advertising paid more."},
+      {"text": "The managers agreed to advertise together", "feedback": "An agreement doesn't explain why no one could stop. The reason lay in each company's own account: if a rival advertised and you didn't, you feared losing customers."}
+     ]
+    }
+   ],
+   "reveal": "If a rival advertised and you didn't, you feared losing customers; if a rival stopped and you kept going, you could take its customers. So no company's managers could stop on their own. The ban made all the tobacco companies pull out of both channels at the same time, and the money they had been spending to compete on television and radio went away with it."
+  },
+  {
+   "kind": "curve",
+   "title": "Cut the lone slacker's gain",
+   "text": "Back to the report table. The horizontal axis is your trust that your colleague tries; the two lines are your average score when you try and when you slack. Right now slacking alone gets 5, and \"You slack\" lies above \"You try\" all the way: slack, trust or not.",
+   "ask": "Drag \"Slack alone gets\" from 5 to 2.",
+   "figure": {
+    "kind": "demo",
+    "title": "Cut the lone slacker's gain, and trust pays",
+    "x": {"label": "Your trust that colleague tries", "unit": "%", "min": 0, "max": 100},
+    "y": {"label": "Your average score", "min": 0, "max": 5},
+    "params": [{"id": "t", "label": "Slack alone gets", "min": 1, "max": 5, "step": 1, "value": 5}],
+    "series": [
+     {"name": "You try", "expr": "3*x/100", "tone": "accent"},
+     {"name": "You slack", "expr": "t*x/100 + (1 - x/100)", "tone": "warn"}
+    ],
+    "readouts": [
+     {"label": "Both try", "expr": "3", "digits": 0},
+     {"label": "Slack alone", "expr": "t", "digits": 0}
+    ]
+   },
+   "param": "t", "start": 5, "goal": 2, "table": [5, 2],
+   "reveal": "Drag to 2, and the two lines cross at 50%. When your colleague tries, slacking gets you only 2, less than the 3 for trying; when your colleague slacks, slacking gets you 1, still more than the 0 for trying. Trust your colleague over half, and trying pays more."
+  },
+  {
+   "kind": "choose",
+   "title": "When does a promise work?",
+   "text": "Once slacking alone gets only 2, whether you try or slack depends only on whether you believe your colleague will try. Your colleague has put in a proper effort first once and promises to keep trying, and you believe it.",
+   "ask": "Compare before and after the payoff was cut: what gets you the higher score in each case?",
+   "items": [
+    {
+     "prompt": "Slacking alone gets only 2, and you believe your colleague will try. What gets you the higher score?",
+     "options": [
+      {"text": "Try", "correct": true, "feedback": "When your colleague tries, trying gets you 3 and slacking only 2. If you believe your colleague, you try."},
+      {"text": "Slack", "feedback": "Slacking scores less here. When your colleague tries, slacking gets you only 2, less than the 3 for trying."}
+     ]
+    },
+    {
+     "prompt": "Switch back to slacking alone getting 5. Your colleague again puts in a proper effort first once. What gets you the higher score?",
+     "options": [
+      {"text": "Try", "feedback": "Trying scores less here. When your colleague tries, slacking gets you 5, more than the 3 for trying, and the promise can't change that account."},
+      {"text": "Slack", "correct": true, "feedback": "Whatever your colleague does, slacking pays you more, so the promise gets you nothing."}
+     ]
+    }
+   ],
+   "reveal": "Once the payoff for slacking alone is cut, a promise, or putting in a proper effort first once, can bring the two of you to \"both try.\" Before the payoff was cut, the same promise got you nothing, because whatever your colleague did, slacking paid you more."
+  },
+  {
+   "kind": "choose",
+   "title": "Two teams, one player: a dilemma?",
+   "text": "The prisoner's dilemma fits best when each side decides on its own, neither can bind the other beforehand, and the payoff mostly depends on the account right in front of them. Price wars and ad wars are like this.",
+   "ask": "How does the account work in each of these two situations?",
+   "items": [
+    {
+     "prompt": "Two teams go after the same player, and one side's win is the other's loss. Is this a prisoner's dilemma?",
+     "options": [
+      {"text": "Yes, the two sides are competing", "feedback": "Not every competition is a prisoner's dilemma. Here there is no cell where \"both cooperating is better.\""},
+      {"text": "No, this is zero-sum", "correct": true, "feedback": "One side's win is the other's loss, and there is no cell where \"both cooperating is better.\""}
+     ]
+    },
+    {
+     "prompt": "The same people deal with each other over many rounds. Is the account the same as for a single deal?",
+     "options": [
+      {"text": "The same: taking advantage still pays more", "feedback": "Over many rounds the account is not the same. Breaking away today brings revenge tomorrow."},
+      {"text": "Not the same: the account changes", "correct": true, "feedback": "Breaking away today brings revenge tomorrow, and the account changes."}
+     ]
+    }
+   ],
+   "reveal": "Calling every competition and conflict a prisoner's dilemma is a misreading. First check whether there is a cell where \"both cooperating is better,\" then whether you deal with each other only once."
+  },
+  {
+   "kind": "choose",
+   "title": "Two bookshops: judge it once more",
+   "text": "The last question switches to two bookshops, with a new set of numbers. Again, first see what you would pick for each of the other side's two choices, then see where you end up when both pick that way.",
+   "ask": "Pick an answer. You can pick again if it is wrong.",
+   "question": 2
+  }
+ ]
+}

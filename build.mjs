@@ -8,7 +8,7 @@ import { timelinePage } from './src/timeline.mjs';
 import { dailyPick, dayText, utcDate } from './src/daily.mjs';
 import { checkTranslation } from './src/translation.mjs';
 import { existsSync } from 'node:fs';
-import { lessonLink, lessonPage, lessonProblems } from './src/lesson.mjs';
+import { lessonLink, lessonPage, lessonProblems, lessonsPage } from './src/lesson.mjs';
 
 const CONTENT = process.env.MODELS_CONTENT ?? 'content';
 const questionCounts = (set, ids) => Object.fromEntries(ids.map((id) => [id, set[id].use.questions.length]));
@@ -61,6 +61,7 @@ if (existsSync(join(LESSONS, 'en'))) for (const name of await readdir(join(LESSO
   if (name.endsWith('.json')) enLessons[name.slice(0, -5)] = JSON.parse(await readFile(join(LESSONS, 'en', name), 'utf8'));
 }
 for (const id of Object.keys(lessons)) await writeFile(join(DIST, 'learn', `${id}.html`), lessonPage(lessons[id], cards[id], { index, both: Boolean(enLessons[id]) }));
+await writeFile(join(DIST, 'learn.html'), lessonsPage(lessons, cards, { index }));
 // Each figure on its own, for the home page when the reader's day has a different card than the build's.
 for (const id of order) if (cards[id].figure) await writeFile(join(DIST, 'fig', `${id}.json`), JSON.stringify(cards[id].figure));
 const figure = cards[today.id].figure ?? null;
@@ -130,6 +131,7 @@ if (existsSync(join(EN, 'index.json'))) {
   }
   await mkdir(join(OUT, 'learn'), { recursive: true });
   for (const [id, lesson] of Object.entries(enLessons)) await writeFile(join(OUT, 'learn', `${id}.html`), lessonPage(lesson, en[id], { index: enIndex, lang: 'en', both: true }));
+  await writeFile(join(OUT, 'learn.html'), lessonsPage(enLessons, en, { index: enIndex, lang: 'en' }));
   const enList = listData(enIndex, en, 'en', enLessons);
   const zhEntry = Object.fromEntries(index.cards.map((e) => [e.id, e]));
   for (const id of order) await writeFile(join(OUT, 'm', `${id}.html`), cardPage(en[id], { cards: en, index: enIndex, lang: 'en', zh: { card: cards[id], entry: zhEntry[id] }, lesson: enLessons[id] ? lessonLink(enLessons[id]) : null }));

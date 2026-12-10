@@ -107,7 +107,7 @@ ${head}</head>
 <a class="skip" href="#main">${lang === 'en' ? 'Skip to content' : '跳到正文'}</a>
 <header class="bar"><div class="wrap">
 <a class="mark" href="${href(lang, '/')}">${t.site}<small>${t.brandCount(total)}</small></a>
-<nav><a href="${href(lang, '/timeline')}"${here('/timeline')}>${t.timeline}</a><a href="${href(lang, '/review')}">${t.review}</a><a href="${href(lang, '/random')}" data-random>${t.random}</a><a class="count" href="${href(lang, '/#read')}" data-count>${t.count(total)}</a>${tip(' hd', lang)}<button class="theme" type="button" aria-label="${t.theme}" data-theme-toggle>${THEME_ICON}</button></nav>
+<nav><a href="${href(lang, '/timeline')}"${here('/timeline')}>${t.timeline}</a><a href="${href(lang, '/learn')}"${here('/learn')}>${t.learn}</a><a href="${href(lang, '/review')}">${t.review}</a><a href="${href(lang, '/random')}" data-random>${t.random}</a><a class="count" href="${href(lang, '/#read')}" data-count>${t.count(total)}</a>${tip(' hd', lang)}<button class="theme" type="button" aria-label="${t.theme}" data-theme-toggle>${THEME_ICON}</button></nav>
 </div></header>
 <main id="main" tabindex="-1">
 ${body}

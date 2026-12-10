@@ -969,6 +969,21 @@ html.rvwait .foot,html.rvwait #review .empty{visibility:hidden}
 /* ---------- 一步步学 (docs/lessons.md): /learn/<id> ----------
    Without scripts the page is an article: every step in turn, answers folded where the reader should guess first.
    With them (html.lsjs, set in the head) one step shows at a time, its words on the left and its one thing to do on the right. */
+/* /learn: the list of lessons, each with how far the reader has got */
+.lkick a{color:inherit;text-decoration:none}
+.lkick a:hover{text-decoration:underline}
+.lindex .lhead{margin-bottom:28px}
+.llist{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule);max-width:760px}
+.llist a{display:grid;grid-template-columns:1fr auto;gap:2px 20px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--rule);color:inherit;text-decoration:none}
+.llist .ld0{grid-column:1/-1;font-size:var(--fs-12);color:var(--ink3)}
+.llist b{font-size:var(--fs-20);font-weight:650;line-height:1.35}
+.llist a:hover b{color:var(--accent)}
+.llist .lo{grid-column:1;font-size:var(--fs-15);line-height:1.6;color:var(--ink2)}
+.llist .lp{grid-column:2;grid-row:2;font-size:var(--fs-13);color:var(--ink3);white-space:nowrap;font-variant-numeric:tabular-nums}
+.llist a.going .lp{color:var(--accent)}
+.llist a.fin .lp{color:var(--accent);font-weight:600}
+.llist a.fin .lp::before{content:"✓ "}
+@media (max-width:720px){.llist a{grid-template-columns:1fr}.llist .lp{grid-column:1;grid-row:auto;margin-top:4px}}
 /* in the home page's list, a card with a lesson */
 .e .n .lm{display:inline-block;margin-left:.5em;padding:0 .5em;border:1px solid var(--accent);border-radius:999px;color:var(--accent);font-size:var(--fs-11);font-weight:600;font-style:normal;line-height:1.55;letter-spacing:0;vertical-align:.25em}
 .b3 .n .lm,.b4 .n .lm{vertical-align:.1em}
@@ -1091,6 +1106,7 @@ html.rvwait .foot,html.rvwait #review .empty{visibility:hidden}
 .lchart{margin:14px 0 0}
 .lchart svg{display:block;width:100%;height:auto}
 .lreads{display:flex;flex-wrap:wrap;gap:4px 20px;margin:12px 0 0;padding-top:12px;border-top:1px solid var(--rule);font-size:var(--fs-13);line-height:1.5;color:var(--ink2)}
+.lreads i{font-style:normal}
 .lreads b{margin-left:4px;font-size:var(--fs-17);font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
 .lreads .hl b{color:var(--accent)}
 .lchart+.ltab{margin-top:12px}

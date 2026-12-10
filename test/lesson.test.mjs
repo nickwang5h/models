@@ -3,7 +3,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
-import { KEY, complete, curveSpec, dotGroups, finish, fresh, goTo, goalsOf, load, markDone, save, show, stepAt, tuneAt, value, verdict } from '../public/lesson.mjs';
+import { KEY, complete, curveSpec, dotGroups, finish, fresh, goTo, goalsOf, load, markDone, save, show, stepAt, tuneAt, turned, turnedReadouts, value, verdict } from '../public/lesson.mjs';
 import { runDemo } from '../public/figure.mjs';
 import { itemsOf, lessonLink, lessonPage, lessonProblems, loopSvg } from '../src/lesson.mjs';
 import { cardPage, homePage, listData } from '../src/render.mjs';
@@ -60,7 +60,7 @@ test('every number in a lesson is on its card', async () => {
       for (const f of step.frames ?? []) texts.push(f.caption, ...(f.legend ?? []).map((l) => l.text));
       for (const row of step.cells ?? []) texts.push(...row.flat());
       for (const x of [...(step.nodes ?? []), ...(step.edges ?? [])]) texts.push(x.label);
-      texts.push(step.center ?? '', step.label ?? '', step.param?.label ?? '', step.headline?.label ?? '', ...(step.parts ?? []).map((x) => x.label));
+      texts.push(step.center ?? '', step.label ?? '', step.param?.label ?? '', step.headline?.label ?? '', step.headline?.negLabel ?? '', ...Object.values(step.negative ?? {}), ...(step.parts ?? []).map((x) => x.label));
     }
     // 1000 is the card's 一千个晚上, written in figures on the picture's legend.
     const unknown = [...new Set(texts.join(' ').match(/\d+/g))].filter((n) => !known.has(n) && n !== '1000');
@@ -307,4 +307,39 @@ test('a matrix step needs a full payoff table and a loop step a ring to walk', a
   const svg = loopSvg(tank);
   assert.equal((svg.match(/<g class="ln"/g) ?? []).length, 3);
   assert.equal((svg.match(/<g class="le warn"/g) ?? []).length, 1);
+});
+
+test('/learn lists every lesson as plain links, in the cards\' order, and the top bar leads there', async () => {
+  const { lessonsPage } = await import('../src/lesson.mjs');
+  const index = await read('content/index.json');
+  const all = Object.fromEntries((await lessons()).map((l) => [l.id, l]));
+  const cards = {};
+  for (const id of Object.keys(all)) cards[id] = await read(`content/${id}.json`);
+  const html = lessonsPage(all, cards, { index });
+  const ids = [...html.matchAll(/<li><a href="\/learn\/([a-z-]+)" data-lesson-id="\1" data-steps="(\d+)">/g)].map((m) => m[1]);
+  assert.deepEqual(ids, index.cards.map((e) => e.id).filter((id) => all[id]));
+  assert.ok(html.includes('<link rel="canonical" href="https://models.wuhua.app/learn">'));
+  assert.ok(/<nav><a href="\/timeline">模型年谱<\/a><a href="\/learn" aria-current="page">一步步学<\/a>/.test(html));
+  const en = lessonsPage({ compounding: all.compounding }, { compounding: await cardIn('en', 'compounding') }, { index: { ...index, ...(await read('content/en/index.json')) }, lang: 'en' });
+  assert.ok(en.includes('<li><a href="/en/learn/compounding" data-lesson-id="compounding"'));
+  const { sitemapXml } = await import('../src/render.mjs');
+  assert.ok(sitemapXml(['a'], ['math'], { zh: ['a'], en: ['a'] }).includes('<url><loc>https://models.wuhua.app/en/learn</loc>'));
+});
+
+test('a number below zero is said the other way round, and a guess cannot start on the answer', async () => {
+  assert.deepEqual(turned('多赚', '少赚', -200), { label: '少赚', value: 200, neg: true });
+  assert.deepEqual(turned('多赚', '少赚', 200), { label: '多赚', value: 200, neg: false });
+  assert.deepEqual(turned('多赚', undefined, -200), { label: '多赚', value: -200, neg: false });
+  const step = { negative: { 修比换多花: '修比换少花' } };
+  assert.deepEqual(turnedReadouts(step, [{ label: '修比换多花', value: '-300 元' }, { label: '别的', value: '-1' }]),
+    [{ label: '修比换少花', value: '300 元', neg: true }, { label: '别的', value: '-1', neg: false }]);
+  const lesson = await read('lessons/comparative-advantage.json');
+  const card = await read('content/comparative-advantage.json');
+  const at = lesson.steps.findIndex((s) => s.kind === 'predict');
+  const copy = structuredClone(lesson);
+  copy.steps[at].tolerance = Math.abs(copy.steps[at].start - value(copy.steps[at].answer, copy.vars ?? {})) + 1;
+  assert.match(lessonProblems(copy, card).join('\n'), /start 不能落在答案的 tolerance 以内/);
+  // the pages say it too, without scripts
+  const oc = await read('lessons/opportunity-cost.json');
+  assert.ok(oc.steps.some((s) => s.headline?.negLabel));
 });

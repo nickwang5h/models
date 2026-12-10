@@ -1,20 +1,20 @@
 // 一步步学 in the browser (docs/lessons.md). The page arrives as a whole article (src/lesson.mjs); this shows one step
 // at a time, puts the one thing to do in each step's stage, and keeps the reader's place in this browser. What a step
 // computes comes from lesson.mjs, so the numbers are the ones the build wrote into the article.
-import { complete, dotGroups, finish, goTo, goalsOf, load, markDone, save, show as fmt, stepAt, tuneAt, value, verdict } from './lesson.mjs';
+import { complete, dotGroups, finish, goTo, goalsOf, load, markDone, save, show as fmt, stepAt, tuneAt, turned, turnedReadouts, value, verdict } from './lesson.mjs';
 import { figureSvg, runDemo } from './figure.mjs';
 import * as progress from './progress.mjs';
 
 const WORDS = {
   zh: {
     prev: '上一步', next: (title) => `下一步：${title}`, last: '学完了', count: (n, total) => `${n} / ${total}`,
-    reveal: '看答案', guess: '你猜', close: '你猜得很近。', high: (d) => `你猜高了 ${d} 个点。`, low: (d) => `你猜低了 ${d} 个点。`, about: '约 ',
+    reveal: '看答案', guess: '你猜', close: '你猜得很近。', high: (d, unit) => (unit.trim() === '%' ? `你猜高了 ${d} 个点。` : `你猜高了 ${d}${unit}。`), low: (d, unit) => (unit.trim() === '%' ? `你猜低了 ${d} 个点。` : `你猜低了 ${d}${unit}。`), about: '约 ',
     more: '继续', restart: '从头数', frame: (n, total) => `${n} / ${total}`, goalWord: '拖到：', and: ' 和 ',
     start: '起点',
   },
   en: {
     prev: 'Back', next: (title) => `Next: ${title}`, last: 'Finish', count: (n, total) => `${n} / ${total}`,
-    reveal: 'Show the answer', guess: 'Your guess', close: 'Close.', high: () => 'Too high. ', low: () => 'Too low. ', about: 'about ',
+    reveal: 'Show the answer', guess: 'Your guess', close: 'Close.', high: (d, unit) => (unit.trim() === '%' ? `${d} points too high. ` : `Too high by ${d}${unit}. `), low: (d, unit) => (unit.trim() === '%' ? `${d} points too low. ` : `Too low by ${d}${unit}. `), about: 'about ',
     more: 'Next', restart: 'Start over', frame: (n, total) => `${n} / ${total}`, goalWord: 'Drag to: ', and: ' and ',
     start: 'start',
   },
@@ -207,7 +207,7 @@ function predict({ stage, step, vars, t, done, was, val }) {
   const unit = step.unit ?? '';
   const pos = (v) => `${((v - step.min) / (step.max - step.min)) * 100}%`;
   const out = h('output', { text: `${step.start}${unit}` });
-  const input = h('input', { type: 'range', min: step.min, max: step.max, step: 1, value: step.start, 'aria-label': step.label });
+  const input = h('input', { type: 'range', min: step.min, max: step.max, step: step.step ?? 1, value: step.start, 'aria-label': step.label });
   const mine = h('span', { class: 'pm mine' }, h('b'), h('i'));
   const theirs = h('span', { class: 'pm ans', hidden: true }, h('i'), h('b'));
   const track = h('div', { class: 'ptrack', 'aria-hidden': 'true' }, h('span', { class: 'pline' }), mine, theirs);
@@ -232,8 +232,8 @@ function predict({ stage, step, vars, t, done, was, val }) {
     side(theirs, answer);
     if (first) requestAnimationFrame(() => requestAnimationFrame(() => { theirs.style.left = pos(answer); }));
     const how = verdict(v, answer, step.tolerance);
-    const gap = Math.round(Math.abs(v - answer));
-    say.textContent = how === 'close' ? t.close : `${t[how](gap)}${step[how]}`;
+    const gap = fmt(Math.abs(v - answer));
+    say.textContent = how === 'close' ? t.close : `${t[how](gap, unit)}${step[how]}`;
     say.className = `lfb ${how === 'close' ? 'good' : 'note'}`;
     say.hidden = false;
   };
@@ -311,6 +311,7 @@ function tune({ stage, step, vars, t, done, was }) {
   const segs = step.parts.map((part) => h('span', { class: `seg d-${part.tone}` }));
   const keys = step.parts.map((part) => h('span', {}, h('i', { class: `d-${part.tone}` }), `${part.label} `, h('b')));
   const big = h('b');
+  const bigLabel = h('span');
   const goal = goalLine(t, p.label, goals, unit);
   const live = h('p', { class: 'vh', 'aria-live': 'polite' });
   let said = 0;
@@ -320,18 +321,20 @@ function tune({ stage, step, vars, t, done, was }) {
     out.textContent = `${v}${unit}`;
     segs.forEach((seg, k) => { seg.style.flexGrow = String(Math.max(now.shares[k], 0.0001)); });
     keys.forEach((key, k) => { key.querySelector('b').textContent = `${Number.isInteger(now.parts[k]) ? '' : t.about}${fmt(now.parts[k])} ${step.parts[k].unit ?? ''}`; });
-    big.textContent = `${Math.round(now.headline)}${step.headline.unit ?? ''}`;
+    const head = turned(step.headline.label, step.headline.negLabel, Math.round(now.headline));
+    bigLabel.textContent = head.label;
+    big.textContent = `${head.value}${step.headline.unit ?? ''}`;
     if (goals.includes(v)) hit.add(v);
     goal.mark(hit);
     clearTimeout(said);
-    said = setTimeout(() => { live.textContent = `${step.headline.label} ${big.textContent}`; }, 300);
+    said = setTimeout(() => { live.textContent = `${bigLabel.textContent} ${big.textContent}`; }, 300);
     if (goals.includes(v) && hit.size === goals.length) done();
   };
   input.addEventListener('input', draw);
   stage.replaceChildren(
     h('label', { class: 'pl' }, h('span', { text: p.label }), out), input, goal,
     h('div', { class: 'lbar', 'aria-hidden': 'true' }, segs), h('p', { class: 'lleg' }, keys),
-    h('p', { class: 'lhead2' }, h('span', { text: step.headline.label }), big), live,
+    h('p', { class: 'lhead2' }, bigLabel, big), live,
   );
   draw();
 }
@@ -356,7 +359,7 @@ function curve({ stage, step, t, done, was }) {
   const input = h('input', { type: 'range', min: p.min, max: p.max, step: p.step ?? 1, value: was ? goals.at(-1) : p.value, 'aria-label': p.label });
   const chart = stage.querySelector('[data-chart]');
   const goal = goalLine(t, p.label, goals, unit);
-  const reads = spec.readouts.map((r, k) => h('span', { class: k === spec.readouts.length - 1 ? 'hl' : null }, `${r.label} `, h('b')));
+  const reads = (spec.readouts ?? []).map((r, k, all) => h('span', { class: k === all.length - 1 ? 'hl' : null }, h('i'), ' ', h('b')));
   const live = h('p', { class: 'vh', 'aria-live': 'polite' });
   let said = 0;
   const draw = () => {
@@ -364,7 +367,7 @@ function curve({ stage, step, t, done, was }) {
     const values = { [p.id]: v };
     out.textContent = `${v}${unit}`;
     chart.innerHTML = figureSvg(spec, { size: 'narrow', values });
-    runDemo(spec, values).readouts.forEach((r, k) => { reads[k].querySelector('b').textContent = r.value; });
+    turnedReadouts(step, runDemo(spec, values).readouts).forEach((r, k) => { reads[k].querySelector('i').textContent = r.label; reads[k].querySelector('b').textContent = r.value; });
     if (goals.includes(v)) hit.add(v);
     goal.mark(hit);
     clearTimeout(said);
