@@ -84,6 +84,7 @@ const W = {
     start: (t) => `刚混住好：两类各半，九成格子住满。每户看周围八格，同类不到 ${t}% 就搬去一个能让自己满意的空格。`,
     zero: '门槛是零，没人搬。这就是随机混住的样子。',
     moving: (n) => `这一轮搬了 ${n} 户。一户搬走，旧街和新街都可能有人跟着不满意。`,
+    once: '这是一盘的结果；卡上的数是每个门槛 5 盘的平均，单看一盘会差几个点。',
     done: (t, g) => `没人再想搬了。每户只要 ${t}%，搬完身边同类平均 ${g}%。`,
     stuck: (n) => `还有 ${n} 户不满意，可找不到能让自己满意的空格，只好留在原地。`,
     say: (t, g, u) => `门槛 ${t}%，身边同类平均 ${g}%，不满意 ${u} 户`,
@@ -93,9 +94,11 @@ const W = {
     a: 'Kind A', b: 'Kind B', sad: 'Dot: unhappy', want: 'Each asks for', got: 'Own kind nearby, average', un: 'Unhappy', hh: '', rounds: 'Rounds', rd: '',
     start: (t) => `Freshly mixed: half of each kind, 90% of the squares occupied. Each looks at the eight squares around it and, with under ${t}% of its own kind, moves to an empty square where it would be satisfied.`,
     zero: 'With a threshold of zero nobody moves. This is what random mixing looks like.',
-    moving: (n) => `${n} households moved this round. Each move can leave people unhappy on both the old street and the new one.`,
+    moving: (n) => `${n} ${n === 1 ? 'household' : 'households'} moved this round. Each move can leave people unhappy on both the old street and the new one.`,
+    once: 'This is one board; the card’s figures average 5 boards per threshold, so a single board can be a few points off.',
     done: (t, g) => `No one wants to move any more. Each asked for only ${t}%; after the moves the average is ${g}% of its own kind nearby.`,
-    stuck: (n) => `${n} households are still unhappy but can't find an empty square that would satisfy them, so they stay where they are.`,
+    stuck: (n) => (n === 1 ? `1 household is still unhappy but can't find an empty square that would satisfy it, so it stays where it is.`
+      : `${n} households are still unhappy but can't find an empty square that would satisfy them, so they stay where they are.`),
     say: (t, g, u) => `Threshold ${t}%, own kind nearby ${g}% on average, ${u} unhappy`,
   },
 };
@@ -163,7 +166,7 @@ export function mount(root, lang) {
       h('span', { class: sad.length ? 'warn' : null }, w.un, h('b', { text: `${sad.length}${w.hh}` })),
       h('span', {}, w.rounds, h('b', { text: `${rounds}${w.rd}` })));
     const text = percent === 0 ? w.zero : last < 0 ? w.start(percent) : last > 0 ? w.moving(last) : sad.length ? w.stuck(sad.length) : w.done(percent, g);
-    put(note, h('span', { text }));
+    put(note, h('span', { text }), h('span', { text: w.once }));
     say.say(w.say(percent, g, sad.length));
   }
   mix(false);

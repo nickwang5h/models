@@ -34,7 +34,7 @@ const W = {
     apple: '苹果', orange: '橙子', done: (k) => (k ? `换了 ${k} 个` : '还没换'),
     next: (y, m) => `下一个：你赚 ${y}，邻居赚 ${m}`, top: '到顶了：没法再让一个人更好而不让另一个更差',
     forced: (y, m) => `硬换第 4 个：你只多赚 ${y}，邻居亏 ${m}`,
-    chart: '每换一个各赚多少（折成苹果）', ty: '你一共赚', tm: '邻居一共赚', unit: ' 个苹果',
+    chart: '每换一个各赚多少（折成苹果）', ty: '你一共赚', tm: '邻居一共赚', unit: () => ' 个苹果',
     how: '赚的 = 这个橙子在自己心里值几个苹果，和换它的那 1 个苹果之间的差',
     label: '上面是两人手里的水果，方块是苹果，圆是橙子；下面是每换一个橙子两人各赚多少',
     say: (k, y, m) => `换了 ${k} 个，你一共赚 ${y}，邻居一共赚 ${m}`,
@@ -45,7 +45,7 @@ const W = {
     apple: 'Apple', orange: 'Orange', done: (k) => (k ? `${k} swapped` : 'No swaps yet'),
     next: (y, m) => `Next swap: you gain ${y}, he gains ${m}`, top: 'As good as it gets: nobody can gain unless someone loses',
     forced: (y, m) => `Forced 4th swap: you gain only ${y}, he loses ${m}`,
-    chart: 'Gain from each swap, in apples', ty: 'You gained', tm: 'Neighbor gained', unit: ' apples',
+    chart: 'Gain from each swap, in apples', ty: 'You gained', tm: 'Neighbor gained', unit: (v) => (Math.abs(v) === 1 ? ' apple' : ' apples'),
     how: 'Gain = what the orange is worth to each of you, against the 1 apple it is swapped for',
     label: 'Top: what each of you holds, squares for apples and circles for oranges. Below: what each swap pays each of you',
     say: (k, y, m) => `${k} swapped. You gained ${y} in all, the neighbor ${m}`,
@@ -110,8 +110,8 @@ export function mount(root, lang) {
     force.disabled = k < stop || k >= START;
     const t = totals(k);
     put(read,
-      key('f-acc', w.ty, `${signed(t.you)}${w.unit}`, 'acc'),
-      key('f-ink2', w.tm, `${signed(t.him)}${w.unit}`, over ? 'warn' : ''),
+      key('f-acc', w.ty, `${signed(t.you)}${w.unit(t.you)}`, 'acc'),
+      key('f-ink2', w.tm, `${signed(t.him)}${w.unit(t.him)}`, over ? 'warn' : ''),
       key('f-mut', w.apple), key('f-acc', w.orange),
       h('span', { text: w.how }));
     say.say(w.say(k, num(t.you), signed(t.him)));

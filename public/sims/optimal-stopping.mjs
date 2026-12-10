@@ -50,12 +50,12 @@ const W = {
     kBar: '放走的人里最强的（标准）', kTop: '全场最强', kHit: '录的人', axis: '放过几个人 → 录到最强的机会', peak: `放过 ${LET_GO} 个最高`,
     say: (r, i, p, c) => `先放过 ${r} 个，录了第 ${i} 个，全场第 ${p} 名；这样做录到最强的机会 ${c}` },
   en: { label: 'A hundred people in the order they arrive; taller is stronger. Drag the line to change how many you let go. Below: the chance of hiring the best for each number let go',
-    cut: 'How many you let go first', let: (r) => `Let the first ${r} go`, none: 'Let nobody go: hire the first', again: 'New line-up', many: `Try ${BATCHES} line-ups`,
+    cut: 'How many you let go first', let: (r) => (r === 1 ? 'Let the first one go' : `Let the first ${r} go`), none: 'Let nobody go: hire the first', again: 'New line-up', many: `Try ${BATCHES.toLocaleString('en-US')} line-ups`,
     hired: (i) => `Hired no. ${i}`, isBest: 'the very best', place: (p) => `ranked ${p} of ${N}`,
     why: { gone: 'The best was among those you let go', early: 'Someone beat the bar first; the best came later' },
-    chance: 'Chance of hiring the best this way', tried: `Hired the best in`, times: (v) => `${v} of ${BATCHES}`,
+    chance: 'Chance of hiring the best this way', tried: `Hired the best in`, times: (v) => `${v} of ${BATCHES.toLocaleString('en-US')}`,
     kBar: 'strongest let go (the bar)', kTop: 'the very best', kHit: 'hired', axis: 'Number let go → chance of the best', peak: `Highest at ${LET_GO}`,
-    say: (r, i, p, c) => `Let the first ${r} go: hired no. ${i}, ranked ${p} of ${N}. Chance of hiring the best this way: ${c}` },
+    say: (r, i, p, c) => `${W.en.let(r)}: hired no. ${i}, ranked ${p} of ${N}. Chance of hiring the best this way: ${c}` },
 };
 
 export function mount(root, lang) {

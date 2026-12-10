@@ -62,7 +62,7 @@ const W = {
     label: 'People at one window, minute by minute over 8 hours; the row below is who is there now',
     y: 'People at the window', hour: (n) => `${n} h`, nowAt: (n) => (n ? `${n} at the window now` : 'Nobody at the window now'),
     peak: (n) => `peak ${n}`, idle: (v) => `Window idle ${v} of these 8 hours`,
-    here: 'Average wait, these 8 hours', all: (hrs) => `Over ${hrs} hours`, rule: 'The formula says', min: (v) => `${v} min`,
+    here: 'Average wait, these 8 hours', all: (hrs) => `Average over all ${hrs} hours`, rule: 'The formula says', min: (v) => `${v} min`,
     note: 'An assumption of this demo: 8 hours at a time, starting with nobody at the window.',
     say: (u, a, r) => `Window busy ${u}: average wait ${a} minutes over these 8 hours; the formula says ${r}`,
   },
