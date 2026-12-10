@@ -1,0 +1,153 @@
+{
+ "id": "zero-sum",
+ "vars": {},
+ "steps": [
+  {
+   "kind": "choose",
+   "title": "Microsoft invests. Why does the crowd boo?",
+   "text": "In August 1997, at the Macworld conference in Boston, Steve Jobs announced that Microsoft would invest 150 million dollars in Apple and keep developing Office for the Mac. Bill Gates appeared on the big screen, and the audience booed.",
+   "ask": "Which company came out ahead on this deal?",
+   "items": [{
+    "options": [
+     {"text": "Only Microsoft", "feedback": "Apple came out ahead too. Apple was short of cash at the time, and the Mac couldn't do without Office."},
+     {"text": "Only Apple", "feedback": "Microsoft came out ahead too. It got to keep making money from Mac users, and it settled its patent disputes with Apple."},
+     {"text": "Both", "correct": true, "feedback": "Apple was short of cash at the time, and the Mac couldn't do without Office; Microsoft got to keep making money from Mac users, and the two companies settled their patent disputes in the same deal."}
+    ]
+   }],
+   "reveal": "To many Apple fans, anything Microsoft gained was Apple's loss. Yet both companies came out ahead on the deal. Your gain isn't always my loss, and some things make the whole pie bigger."
+  },
+  {
+   "kind": "choose",
+   "title": "A repair for a haircut: who loses out?",
+   "text": "You can fix computers but can't cut hair; your downstairs neighbor can cut hair, and his computer is always acting up. You spend an afternoon fixing his computer, and he gives you a haircut.",
+   "ask": "First look at this swap, then at a game of chess.",
+   "items": [
+    {
+     "prompt": "In this swap, who loses out?",
+     "options": [
+      {"text": "You", "feedback": "You don't lose out. You gave up an afternoon, but you saved the money you would have paid someone else for a haircut."},
+      {"text": "Your neighbor", "feedback": "Your neighbor doesn't lose out. He gave one haircut, but he saved the money he would have paid someone else to fix his computer."},
+      {"text": "Nobody", "correct": true, "feedback": "Both of you save the money you would have paid someone else, so nobody loses out."}
+     ]
+    },
+    {
+     "prompt": "Now play a game of chess instead. You win one more point. What do the two of you add up to?",
+     "options": [
+      {"text": "Zero", "correct": true, "feedback": "Every point you win is exactly a point your opponent loses, so the two of you always add up to zero."},
+      {"text": "One point more", "feedback": "That counts only your side. Your opponent loses exactly the point you win, so together the two cancel out."},
+      {"text": "Depends who wins", "feedback": "The total doesn't depend on who wins. Whatever one side gains the other loses, so the two always add up to zero."}
+     ]
+    }
+   ],
+   "reveal": "In the swap, both of you save money and nobody loses out: it is **positive-sum**. In chess, the two of you always add up to zero: that is **zero-sum**. Which kind a thing is depends on whether it can create new value."
+  },
+  {
+   "kind": "matrix",
+   "title": "The price changes. Does the total?",
+   "text": "A seller spends 60 yuan making a table, and a buyer will pay at most 100 yuan for it. At a price of 80 yuan, the seller gets 20 more than his cost and the buyer pays 20 less than his limit. In each cell, the first number is what the seller gains and the second is what the buyer gains.",
+   "ask": "Add up the two numbers in each cell and see whether the total changes.",
+   "players": ["Seller", "Buyer"],
+   "rows": ["Asks 80 yuan", "Asks 90 yuan"],
+   "cols": ["Buys", "Doesn't buy"],
+   "unit": "yuan",
+   "cells": [[[20, 20], [0, 0]], [[30, 10], [0, 0]]],
+   "items": [
+    {
+     "prompt": "The buyer buys. What do the two gain together at 80 yuan, and at 90 yuan?",
+     "mark": [[0, 0], [1, 0]],
+     "options": [
+      {"text": "40 yuan both times", "correct": true, "feedback": "20 plus 20 is 40, and 30 plus 10 is 40 as well."},
+      {"text": "40 yuan, then 30 yuan", "feedback": "30 yuan is only the seller's part. Add the buyer's 10 yuan and the total is 40."},
+      {"text": "40 yuan, then 50 yuan", "feedback": "The total doesn't rise with the price, because the buyer's part shrinks as the seller's grows. The seller's 30 yuan plus the buyer's 10 is still 40."}
+     ]
+    },
+    {
+     "prompt": "The buyer doesn't buy. What do the two gain together?",
+     "mark": [[0, 1], [1, 1]],
+     "options": [
+      {"text": "0 yuan", "correct": true, "feedback": "With no deal, the table never reaches the buyer's hands, and that 40 yuan never exists."},
+      {"text": "20 yuan", "feedback": "20 yuan is one side's gain when the table sells at 80 yuan. With no deal, neither side gains anything."},
+      {"text": "40 yuan", "feedback": "The 40 yuan exists only if there is a deal. With no deal, the table never reaches the buyer's hands, and that value is never created."}
+     ]
+    }
+   ],
+   "reveal": "With a deal, every cell adds up to 40 yuan, because once the table is in the buyer's hands, it is worth 40 yuan more. Haggling over the price only changes how it's cut; the 40-yuan piece stays the same. If there is no deal, that 40 yuan never exists."
+  },
+  {
+   "kind": "curve",
+   "title": "The buyer's limit drops. How big a piece?",
+   "text": "The same table. The price runs along the bottom of the figure; the three lines are what the seller gets, what the buyer gets, and both together. With the buyer's max at 100 yuan, the \"Both together\" line stays flat at 40 yuan for every price from 60 to 100.",
+   "ask": "Drag \"Buyer's max\" from 100 yuan to 70 yuan and watch the \"Both together\" line.",
+   "figure": "card", "param": "b", "start": 100, "goal": 70, "table": [100, 70],
+   "reveal": "The total drops to 10 yuan, and the price has to land between 60 and 70. How much value a deal can create depends on how far the buyer's value sits above the cost."
+  },
+  {
+   "kind": "choose",
+   "title": "Down at cost, how much value is left?",
+   "text": "The most the buyer will pay keeps dropping, down to 60 yuan, the same as the cost of the table.",
+   "ask": "How much value does a deal create now?",
+   "items": [{
+    "options": [
+     {"text": "10 yuan", "feedback": "10 yuan is the value when the buyer will pay at most 70 yuan. At 60, the same as the cost, there is nothing extra left."},
+     {"text": "Zero", "correct": true, "feedback": "The buyer's limit and the cost are both 60 yuan, so the value is zero, and the deal just moves the table from one owner to another."},
+     {"text": "Depends on the price", "feedback": "The price only changes how the value is cut, not how big it is. The buyer's limit equals the cost, so the value is zero."}
+    ]
+   }],
+   "reveal": "The value is zero, and the deal just moves the table from one owner to another. Any lower, and the seller would have to sell at a loss, so nobody would make that deal. Zero-sum means this piece is always zero, as in chess: whatever one side gains the other must lose."
+  },
+  {
+   "kind": "choose",
+   "title": "A bigger total: will the deal get signed?",
+   "text": "A different deal. Working together earns 40 yuan more in total, but one side ends up with 10 yuan less than if they hadn't worked together.",
+   "ask": "First judge that side, then go back to the table.",
+   "items": [
+    {
+     "prompt": "The side that ends up with 10 yuan less than if they hadn't worked together: will they sign?",
+     "options": [
+      {"text": "Yes, the total is positive", "feedback": "A positive total is not enough for them: they end up with 10 yuan less than if they hadn't worked together. They will say no, however good the total looks."},
+      {"text": "No, unless someone makes it up to them", "correct": true, "feedback": "They end up with 10 yuan less than if they hadn't worked together, so they will say no. Someone has to make up that 10 yuan for them."}
+     ]
+    },
+    {
+     "prompt": "Back to the table, where the buyer will pay at most 100 yuan. The seller insists on 101 yuan and won't budge. What does the seller end up with?",
+     "options": [
+      {"text": "41 yuan", "feedback": "41 yuan would need the buyer to pay 101 yuan. That is above the 100 yuan that's the most he will pay, so he walks away."},
+      {"text": "40 yuan", "feedback": "40 yuan is the most the seller could have taken. At 101 yuan, above the 100 yuan that's the most the buyer will pay, the buyer walks away."},
+      {"text": "0 yuan", "correct": true, "feedback": "101 yuan is above the 100 yuan that's the most the buyer will pay, so the buyer walks away, and the 40 yuan the seller could have taken at most is gone as well."}
+     ]
+    }
+   ],
+   "reveal": "The new value has to reach everyone before a deal gets signed. People who only try to squeeze what the other side gets often lose their own share too."
+  },
+  {
+   "kind": "choose",
+   "title": "Fixed prize money and trucks at night",
+   "text": "To tell whether something can make the pie bigger, first check whether the total is fixed, then whether anyone has been left out of the total.",
+   "ask": "Judge each of these two cases.",
+   "items": [
+    {
+     "prompt": "There is a single championship and a set amount of prize money. Can the players make the total grow?",
+     "options": [
+      {"text": "Yes, by working together", "feedback": "Working together can't make this total grow. The prize money is a set amount, whatever the players do."},
+      {"text": "No, they can only fight over the split", "correct": true, "feedback": "The prize is fixed, so the total can't grow, and all they can fight over is how to split it."}
+     ]
+    },
+    {
+     "prompt": "The buyer and seller both profit, but the neighbor next door can't sleep because of trucks at night. Is the total sure to be positive?",
+     "options": [
+      {"text": "Yes, it is positive", "feedback": "That counts only the buyer and the seller. The neighbor's lost sleep is a loss too, and it hasn't been counted in the total."},
+      {"text": "Not necessarily", "correct": true, "feedback": "The neighbor is outside the deal, and his loss has to be counted too. Once it is, the total isn't necessarily positive."}
+     ]
+    }
+   ],
+   "reveal": "When the prize is fixed, all you can fight over is how to split it. When you add up the total, you also have to count people outside the deal. Telling the side that loses out to go along first because \"we all come out ahead overall,\" without saying how they'll be made whole, is not an argument that holds up."
+  },
+  {
+   "kind": "choose",
+   "title": "Two driving schools: how the total moves",
+   "text": "The last question moves to two driving schools in a small town. As with the seller and the buyer of the table, add up what the two schools gain and lose, then see how the total changes.",
+   "ask": "Pick an answer. You can pick again if it is wrong.",
+   "question": 1
+  }
+ ]
+}
