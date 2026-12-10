@@ -6,6 +6,17 @@ export function keyAction(key) {
   return {ArrowLeft: 'previous', ArrowRight: 'next', r: 'random'}[lower] ?? null;
 }
 
+// True when the key belongs to whatever has the focus, and the page's shortcuts must stay out of it: a field being typed in,
+// a key some control has already used (a sim's handle moved by the arrows calls preventDefault), or a control that moves with
+// the arrows itself. Without this, → on a handle also opened the next card.
+const ARROWS_OWN = '[role="slider"], [role="tablist"], [role="radiogroup"], [role="listbox"], [role="menu"], [contenteditable]';
+export function ownsKey(event) {
+  const target = event.target ?? {};
+  if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.altKey) return true;
+  if (/^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName ?? '') || target.isContentEditable) return true;
+  return /^Arrow/.test(event.key ?? '') && Boolean(target.closest?.(ARROWS_OWN));
+}
+
 // Do the action on the page; false when it had nothing to act on.
 export function act(action, document) {
   const press = (element) => { if (!element) return false; element.click(); return true; };

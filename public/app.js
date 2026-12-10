@@ -3,7 +3,7 @@
 // storage errors.
 import { load, markRead, pickUnread, record, reviewQueue, save } from './progress.mjs';
 import { escape, questionHtml } from './quiz.mjs';
-import { act, keyAction } from './keys.mjs';
+import { act, keyAction, ownsKey } from './keys.mjs';
 import { read as readDisplay, save as saveDisplay } from './display.mjs';
 import { bands, leadHtml, dayLabel, matches } from './list.mjs';
 import { EPOCH, addDays, dailyPick, isDate, recentDates, utcDate } from './daily.mjs';
@@ -606,7 +606,7 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.se
 
 // Keyboard: see keys.mjs.
 document.addEventListener('keydown', (event) => {
-  if (/^(INPUT|TEXTAREA|SELECT)$/.test(event.target?.tagName ?? '') || event.metaKey || event.ctrlKey || event.altKey) return;
+  if (ownsKey(event)) return;
   const action = keyAction(event.key);
   if (action && act(action, document)) event.preventDefault();
 });
