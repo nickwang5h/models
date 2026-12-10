@@ -182,5 +182,70 @@
     ]
    }
   ]
+ },
+ "figure": {
+  "kind": "flow",
+  "layout": "right",
+  "title": "三种连法：一个要控制，两个不能碰",
+  "caption": "想知道健身对睡眠的作用：年纪是两头的共同原因，按它分开比；疲劳是作用走的路，填问卷是两头的共同结果，都别拿来分组。",
+  "nodes": [
+   {
+    "id": "gym",
+    "label": "健身",
+    "layer": 0
+   },
+   {
+    "id": "age",
+    "label": "年纪",
+    "sub": "共同原因：分开比",
+    "tone": "accent",
+    "layer": 1
+   },
+   {
+    "id": "tired",
+    "label": "疲劳",
+    "sub": "中间一环：别分组",
+    "tone": "muted",
+    "layer": 1
+   },
+   {
+    "id": "form",
+    "label": "填问卷",
+    "sub": "共同结果：别只看它",
+    "tone": "warn",
+    "layer": 1
+   },
+   {
+    "id": "sleep",
+    "label": "睡眠",
+    "layer": 2
+   }
+  ],
+  "edges": [
+   {
+    "from": "age",
+    "to": "gym"
+   },
+   {
+    "from": "age",
+    "to": "sleep"
+   },
+   {
+    "from": "gym",
+    "to": "tired"
+   },
+   {
+    "from": "tired",
+    "to": "sleep"
+   },
+   {
+    "from": "gym",
+    "to": "form"
+   },
+   {
+    "from": "sleep",
+    "to": "form"
+   }
+  ]
  }
 }
