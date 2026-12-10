@@ -183,5 +183,66 @@
     ]
    }
   ]
+ },
+ "figure": {
+  "kind": "demo",
+  "title": "Reporting a true 70% loses the fewest points",
+  "caption": "Across: the chance you report. The curve: points lost per question on average. Drag how often it really happens: the low point always sits at the honest number.",
+  "x": {
+   "label": "Chance you report",
+   "unit": "%",
+   "min": 0,
+   "max": 100
+  },
+  "y": {
+   "label": "Avg points lost",
+   "min": 0,
+   "max": 1
+  },
+  "params": [
+   {
+    "id": "p",
+    "label": "Really happens",
+    "min": 10,
+    "max": 90,
+    "step": 10,
+    "value": 70,
+    "unit": "%"
+   }
+  ],
+  "series": [
+   {
+    "name": "Avg lost",
+    "expr": "p/100*(1-x/100)^2+(1-p/100)*(x/100)^2",
+    "tone": "accent"
+   }
+  ],
+  "marks": [
+   {
+    "x": "p",
+    "y": "p/100*(1-p/100)",
+    "text": "Honest"
+   }
+  ],
+  "readouts": [
+   {
+    "label": "Honest report",
+    "expr": "p/100*(1-p/100)",
+    "unit": " pts",
+    "digits": 2
+   },
+   {
+    "label": "Report 100%",
+    "expr": "1-p/100",
+    "unit": " pts",
+    "digits": 2
+   },
+   {
+    "label": "Shrink to 50%",
+    "expr": "0.25",
+    "unit": " pts",
+    "digits": 2
+   }
+  ]
  }
 }
