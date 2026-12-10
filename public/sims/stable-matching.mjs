@@ -70,14 +70,14 @@ const W = {
     which: '例子', three: '三对三', two: '两对两', who: '谁先开口', students: '学生先申请', hospitals: '医院先邀请', step: '下一轮', again: '重来',
     stu: '学生（志愿）', hos: '医院（想要）', first: '先开口', round: (k) => `第 ${k} 轮`, sep: '、',
     apply: (ps, r, kept, back, by) => `${ps}${by === 'students' ? '申请' : '邀请'}${r}，${r}留下${kept}${back ? `，退回${back}` : ''}`, end: '。', join: '；', gap: '', list: '、', colon: '，',
-    final: '没人再被退回，暂留的就是定局。', sGot: '学生拿到第', hGot: '医院拿到第', choice: '志愿', pick: '人选', label: '左边学生，右边医院，名字下面是各自排的先后；连线是暂留，虚线是这一轮被退回的',
+    final: '没人再被退回，暂留的就是定局。', one: '这个例子只有一份稳定名单，谁先开口都一样。', tryTwo: '换两对两，看谁占便宜', tryHos: '换医院先邀请', tryStu: '换学生先申请', sGot: '学生拿到第', hGot: '医院拿到第', choice: '志愿', pick: '人选', label: '左边学生，右边医院，名字下面是各自排的先后；连线是暂留，虚线是这一轮被退回的',
   },
   en: {
     name: { a: 'A', b: 'B', c: 'C', e: 'East', w: 'West', so: 'South' }, short: { a: 'A', b: 'B', c: 'C', e: 'East', w: 'West', so: 'South' },
     which: 'Example', three: 'Three each', two: 'Two each', who: 'Who moves first', students: 'Students apply', hospitals: 'Hospitals offer', step: 'Next round', again: 'Start over',
     stu: 'Students (choices)', hos: 'Hospitals (wants)', first: 'move first', round: (k) => `Round ${k}`, sep: ' and ',
     apply: (ps, r, kept, back, by) => `${ps} ${by === 'students' ? (ps.length > 1 ? 'apply to' : 'applies to') : (ps.includes(' and ') ? 'make offers to' : 'makes an offer to')} ${r}; ${r} holds ${kept}${back ? `, sends ${back} back` : ''}`, end: '.', join: '. ', gap: ' ', list: ', ', colon: ': ',
-    final: 'No one is sent back any more, so the holds are final.', sGot: 'Students got choice', hGot: 'Hospitals got choice', choice: '', pick: '', label: 'Students on the left, hospitals on the right, each with its ranking underneath; solid lines are holds, dashed lines were sent back this round',
+    final: 'No one is sent back any more, so the holds are final.', one: ' This example has only one stable list, so it ends the same whoever moves first.', tryTwo: 'Try two each: who gains?', tryHos: 'Now let hospitals offer', tryStu: 'Now let students apply', sGot: 'Students got choice', hGot: 'Hospitals got choice', choice: '', pick: '', label: 'Students on the left, hospitals on the right, each with its ranking underneath; solid lines are holds, dashed lines were sent back this round',
   },
 };
 
@@ -95,7 +95,12 @@ export function mount(root, lang) {
   const again = button(w.again, () => { k = 1; draw(); });
   const which = chips(w.which, [['three', w.three], ['two', w.two]], example, (v) => { example = v; start(); });
   const who = chips(w.who, [['students', w.students], ['hospitals', w.hospitals]], by, (v) => { by = v; start(); });
-  root.append(svg, h('div', { class: 'sc' }, which, who), h('div', { class: 'sc' }, go, again), read, say);
+  // once a run is over, the next thing worth trying: the two-by-two, then the other side moving first
+  const more = button('', () => {
+    if (example === 'three') { example = 'two'; which.set('two'); } else { by = by === 'students' ? 'hospitals' : 'students'; who.set(by); }
+    start();
+  }, 'go');
+  root.append(svg, h('div', { class: 'sc' }, which, who), h('div', { class: 'sc' }, go, again, more), read, say);
 
   function start() {
     const ex = EXAMPLES[example];
@@ -123,8 +128,8 @@ export function mount(root, lang) {
       const items = prefs.flatMap((o, n) => [
         n ? s('tspan', { class: 'f-mut', text: ' › ' }) : null,
         s('tspan', {
-          text: w.short[o], class: o === mine ? 'f-acc' : (applies && gone[id]?.has(o)) ? 'f-warn' : null,
-          'font-weight': o === mine ? 600 : null, style: applies && gone[id]?.has(o) ? 'text-decoration:line-through' : null,
+          text: w.short[o], class: o === mine ? 'f-acc' : (applies && gone[id]?.has(o)) ? 'f-warn struck' : null,
+          'font-weight': o === mine ? 600 : null, 
         }),
       ]);
       return s('g', {},
@@ -166,8 +171,11 @@ export function mount(root, lang) {
     const got = done ? ranks(pairs, ex.students, ex.hospitals) : null;
     const list = (o, ids) => ids.map((id) => o[id]).join(w.list);
     go.disabled = done;
+    go.className = done ? '' : 'go';
+    more.hidden = !done;
+    more.textContent = example === 'three' ? w.tryTwo : by === 'students' ? w.tryHos : w.tryStu;
     put(read,
-      h('span', {}, h('b', { text: w.round(k), style: 'margin-left:0;margin-right:10px' }), told + (done ? w.gap + w.final : '')),
+      h('span', {}, h('b', { class: 'rn', text: w.round(k) }), told + (done ? w.gap + w.final + (example === 'three' ? w.one : '') : '')),
       done ? h('span', { class: fromStu ? 'acc' : null }, w.sGot, h('b', { text: list(got.students, stu) }), w.choice ? ` ${w.choice}` : null) : null,
       done ? h('span', { class: fromStu ? null : 'acc' }, w.hGot, h('b', { text: list(got.hospitals, hos) }), w.pick ? ` ${w.pick}` : null) : null,
     );
