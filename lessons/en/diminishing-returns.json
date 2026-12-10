@@ -1,0 +1,143 @@
+{
+ "id": "diminishing-returns",
+ "vars": {},
+ "steps": [
+  {
+   "kind": "choose",
+   "title": "Double the fertilizer, double the harvest?",
+   "text": "Wheat farmers care about one question: if you double the fertilizer, does the harvest double too? In 1843, John Bennet Lawes and Joseph Henry Gilbert divided a wheat field at Rothamsted in England into strips, gave each strip a different fertilizer, and recorded the harvest every year. The experiment is still being grown today.",
+   "ask": "Later researchers lined up the harvests by how much nitrogen each strip got. What kind of line do you think they saw?",
+   "items": [{
+    "options": [
+     {"text": "A straight line going up", "feedback": "A straight line would mean every extra dose of nitrogen brings in the same amount of extra wheat. In the records, the first few doses made yields rise fast, and the further along, the slower they rose."},
+     {"text": "A curve that slowly flattens out", "correct": true, "feedback": "The first few doses of nitrogen made yields rise fast; the further along, the slower they rose."},
+     {"text": "A line that gets steeper and steeper", "feedback": "A steeper line would mean the later doses bring in more wheat than the early ones. The records show the opposite: the further along, the slower yields rose."}
+    ]
+   }],
+   "reveal": "The fertilizer was still going in, the same amount at each step, but the extra wheat it brought in got smaller with every step. Anyone who has grown flowers has seen the same thing: give a pot a little fertilizer, and the flowers clearly bloom better; give it twice as much, and you don't get twice the flowers."
+  },
+  {
+   "kind": "choose",
+   "title": "Why does the second read catch fewer?",
+   "text": "You read through a résumé from start to finish and catch 12 typos and clumsy sentences. You read it again and catch only 5; a third time, 2. Each read takes the same time, and your eyes are just as good.",
+   "ask": "Why do you catch fewer with each read?",
+   "items": [{
+    "options": [
+     {"text": "Your eyes get tired by the later reads", "feedback": "Tired eyes are not the reason: each read takes the same time, and your eyes are just as good."},
+     {"text": "The easy ones were caught first", "correct": true, "feedback": "The easy ones were caught first, and the ones left are fewer and better hidden."},
+     {"text": "The later reads are more careless", "feedback": "The later reads are not careless: each one takes the same time. What changes is the errors that are left, which are fewer and better hidden."}
+    ]
+   }],
+   "reveal": "Each extra unit of the same effort brings a smaller gain than the one before: that is **diminishing returns**. Over the three reads the running total is about 12, 17 and 19. It is still going up, only more and more slowly."
+  },
+  {
+   "kind": "curve",
+   "title": "With a sharper eye, do gains still shrink?",
+   "text": "Suppose the résumé hides 20 errors in all, and every time you read it you catch 60% of the ones still left. The first read catches 12, the second about 5, the third about 2. Each read newly catches only 40% of what the read before it did.",
+   "ask": "Drag \"Caught per read\" from 60% to 90%, then to 30%, and watch the three readouts below.",
+   "figure": "card", "param": "c", "start": 60, "goal": [90, 30], "table": [30, 60, 90],
+   "reveal": "A sharp eye gets more at first, then drops faster. At 90% the first read already catches 18 errors, and by the third there is almost nothing left to catch; at 30% the three reads catch 6, 4 and 3. Wherever you drag it, each read finds fewer new errors than the one before."
+  },
+  {
+   "kind": "fill",
+   "title": "What does each extra person add?",
+   "text": "A small noodle shop has only one stove. Suppose one person turns out 20 bowls an hour, two people 35 bowls, three people 45, and four people 50. Everyone is equally skilled.",
+   "ask": "Fill in the three blanks in the table.",
+   "table": {"cols": ["Bowls an hour", "Added by the last person"], "rows": [
+    {"label": "One person", "cells": ["20 bowls", "20 bowls"]},
+    {"label": "Two people", "cells": ["35 bowls", "?"]},
+    {"label": "Three people", "cells": ["45 bowls", "?"]},
+    {"label": "Four people", "cells": ["50 bowls", "?"]}
+   ]},
+   "items": [
+    {
+     "cell": [1, 1],
+     "prompt": "Two people turn out 35 bowls, one person 20. How many does the second person add?",
+     "options": [
+      {"text": "15 bowls", "correct": true, "feedback": "35 minus 20: the second person adds 15 bowls."},
+      {"text": "35 bowls", "feedback": "35 bowls is what the two turn out together. You still have to take away the 20 bowls one person makes alone."},
+      {"text": "20 bowls", "feedback": "20 bowls is what the first person turns out. For what the second adds, take 20 away from 35."}
+     ]
+    },
+    {
+     "cell": [2, 1],
+     "prompt": "Three people turn out 45 bowls. How many does the third person add?",
+     "options": [
+      {"text": "15 bowls", "feedback": "15 bowls is what the second person added. For the third, take 35 away from 45."},
+      {"text": "10 bowls", "correct": true, "feedback": "45 minus 35: the third person adds 10 bowls."},
+      {"text": "45 bowls", "feedback": "45 bowls is what the three turn out together. You still have to take away the 35 bowls two people make."}
+     ]
+    },
+    {
+     "cell": [3, 1],
+     "prompt": "Four people turn out 50 bowls. How many does the fourth person add?",
+     "options": [
+      {"text": "10 bowls", "feedback": "10 bowls is what the third person added. For the fourth, take 45 away from 50."},
+      {"text": "12.5 bowls", "feedback": "12.5 bowls is the average of the four, pulled up by the first person. For what the fourth adds, take 45 away from 50."},
+      {"text": "5 bowls", "correct": true, "feedback": "50 minus 45: the fourth person adds only 5 bowls."}
+     ]
+    }
+   ],
+   "reveal": "Everyone is equally skilled, yet each extra person adds only 15, 10, then 5 bowls. The total is still going up, but each addition is smaller than the one before."
+  },
+  {
+   "kind": "choose",
+   "title": "Where are the missing bowls stuck?",
+   "text": "In the noodle shop everyone is equally skilled, and the work hasn't got harder. Yet what each extra person adds falls from 15 bowls to 5.",
+   "ask": "Where are the missing bowls stuck?",
+   "items": [{
+    "options": [
+     {"text": "The new people are less skilled", "feedback": "The new people are not less skilled: everyone is equally skilled."},
+     {"text": "There is still just the one stove", "correct": true, "feedback": "The second person keeps prep and cooking flowing into each other, but there is still just the one stove; the third person starts spending part of the time standing at the stove waiting for a spot."},
+     {"text": "Each bowl is harder to make", "feedback": "The bowls are not getting harder to make: the work hasn't got harder. What is stuck is the spot at the stove."}
+    ]
+   }],
+   "reveal": "Returns also shrink for another reason: something that wasn't added along with everything else has filled up. People were added, the stove wasn't, so the new hands are held back at the stove."
+  },
+  {
+   "kind": "predict",
+   "title": "A smaller stove: what does the second add?",
+   "text": "Swap in a small stove that can turn out at most 30 bowls an hour, with the same staff, just as skilled. The first person still turns out 20 bowls.",
+   "ask": "How many bowls can the second person add? Drag to your guess first, then see the answer.",
+   "label": "Your guess: the second person adds",
+   "unit": " bowls", "min": 0, "max": 20, "start": 15, "tolerance": 1,
+   "answer": "30-20",
+   "answerLabel": "Worked out",
+   "high": "The small stove turns out at most 30 bowls an hour, and the first person already takes up 20 of them, so the second can't add this many.",
+   "low": "The small stove isn't full yet: the first person turns out 20 bowls, short of the 30 it can manage, and the second person can make up the difference.",
+   "reveal": "The second person can add only 10 bowls, and the third can't add a single bowl. Swap back to the original stove, and a fourth person still adds 5 bowls. The bigger the stove, the more people have to be added before output flattens out; the smaller the stove, the sooner you hit the ceiling, already with the second person."
+  },
+  {
+   "kind": "choose",
+   "title": "When not to read it this way",
+   "text": "Farmland, a stove, a server: places where one thing is fixed and you keep adding only another kind of input are exactly where diminishing returns explains things clearly. Take it outside those places, or read too much into it, and you will get things wrong.",
+   "ask": "How should you read each of these two cases?",
+   "items": [
+    {
+     "prompt": "You start learning a craft, and your first few tries show no results. Is that diminishing returns?",
+     "options": [
+      {"text": "Yes: the more you practice, the less it helps", "feedback": "No results from the first few tries doesn't show that practice helps less and less. Learning often takes a while to show results."},
+      {"text": "No: learning often takes a while to show results", "correct": true, "feedback": "Learning and research often take a while to show results, so no results from the first few tries doesn't count as diminishing."},
+      {"text": "Yes: the craft is too hard", "feedback": "A hard craft is not the same thing as diminishing returns. Learning often takes a while to show results, so no results from the first few tries doesn't count as diminishing."}
+     ]
+    },
+    {
+     "prompt": "The noodle shop is up to its fourth person, who adds only 5 bowls an hour. Should the shop keep that person on?",
+     "options": [
+      {"text": "No: the gain is too small", "feedback": "Stopping as soon as you see the gains shrink is a misreading. If those 5 bowls bring back more than the fourth person costs, the shop should keep them on."},
+      {"text": "It depends on whether the 5 bowls bring back more than the person costs", "correct": true, "feedback": "As long as the extra unit still brings back more than it costs, keep adding."},
+      {"text": "Yes: the total is still going up", "feedback": "A rising total doesn't show that the extra person pays. If those 5 bowls bring back less than the fourth person costs, keeping them on loses money."}
+     ]
+    }
+   ],
+   "reveal": "No results from the first few tries doesn't count as diminishing. Stopping as soon as you see the gains shrink is also a misreading: as long as the extra unit still brings back more than it costs, keep adding."
+  },
+  {
+   "kind": "choose",
+   "title": "Move to a warehouse and judge once more",
+   "text": "The last question moves to an online shop's warehouse. You are looking at the same thing: workers are added one at a time, and something isn't added along with them.",
+   "ask": "Pick an answer. You can pick again if it is wrong.",
+   "question": 0
+  }
+ ]
+}

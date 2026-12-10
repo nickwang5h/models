@@ -1,0 +1,167 @@
+{
+ "id": "tragedy-of-commons",
+ "vars": {"n": 10},
+ "steps": [
+  {
+   "kind": "choose",
+   "title": "One more cup: how much do you lose?",
+   "text": "Ten of you share a bag of coffee beans in the office kitchen; say it makes 100 cups. If you make yourself one more cup, you're the one who drinks it.",
+   "ask": "The cup's worth of beans that disappears is shared among ten people. How much of it do you lose?",
+   "items": [{
+    "options": [
+     {"text": "A whole cup", "feedback": "A whole cup is what the bag loses in total. It is shared among ten people, and only one share of it is yours."},
+     {"text": "A tenth of a cup", "correct": true, "feedback": "The missing cup is shared among ten people, so you only lose a tenth of a cup."},
+     {"text": "Nothing at all", "feedback": "You do lose something: the beans are shared, and part of them is yours. The missing cup is split among ten people, you included."}
+    ]
+   }],
+   "reveal": "With one more cup, you drink a whole cup and lose only a tenth of a cup. And if you hold back, the beans you save aren't yours; someone else will make a cup with them. If everyone does the same sum, the beans won't last until the end of the month. When the gains from something shared go to each person and the losses are split among everyone, it gets used up until no one can use it: that is the **tragedy of the commons**."
+  },
+  {
+   "kind": "fill",
+   "title": "One more cow: how do the sums come out?",
+   "text": "Now a pasture. Ten herding families share one that is already close to what it can support. If you keep one more cow, you earn 100 yuan more a year. The grass it eats costs the ten families 200 yuan in total, split ten ways.",
+   "ask": "Fill in the three blanks in the table.",
+   "table": {"cols": ["You", "All ten families"], "rows": [{"label": "Extra earned", "cells": ["100 yuan", "100 yuan"]}, {"label": "Grass lost", "cells": ["?", "200 yuan"]}, {"label": "Net", "cells": ["?", "?"]}]},
+   "items": [
+    {
+     "cell": [1, 0],
+     "prompt": "The 200 yuan of lost grass is split ten ways. How much do you bear?",
+     "options": [
+      {"text": "20 yuan", "correct": true, "feedback": "200 yuan split ten ways: you bear 20 yuan."},
+      {"text": "200 yuan", "feedback": "200 yuan is the loss to all ten families together. It is split ten ways, so you bear only a tenth of it."},
+      {"text": "100 yuan", "feedback": "100 yuan is what each would bear if two families split it. Here ten families split it."}
+     ]
+    },
+    {
+     "cell": [2, 0],
+     "prompt": "You earn 100 yuan more and bear 20 yuan. What is your net?",
+     "options": [
+      {"text": "120 yuan ahead", "feedback": "The loss you bear has to be taken away from what you earn, not added to it."},
+      {"text": "80 yuan ahead", "correct": true, "feedback": "100 yuan minus 20 yuan: you come out 80 yuan ahead."},
+      {"text": "100 yuan behind", "feedback": "100 yuan behind is the sum for the ten families together. You bear only 20 yuan of the loss yourself, so you come out ahead."}
+     ]
+    },
+    {
+     "cell": [2, 1],
+     "prompt": "The ten families together earn 100 yuan more and lose 200 yuan. What is their net?",
+     "options": [
+      {"text": "80 yuan ahead", "feedback": "80 yuan is the sum for your family alone. For the ten together, take 200 yuan away from 100 yuan."},
+      {"text": "Break even", "feedback": "They don't break even: the extra 100 yuan can't cover a 200 yuan loss, so together they come out behind."},
+      {"text": "100 yuan behind", "correct": true, "feedback": "100 yuan minus 200 yuan: the ten families together come out 100 yuan behind."}
+     ]
+    }
+   ],
+   "reveal": "You come out 80 yuan ahead, while the ten families together come out 100 yuan behind. Each of the other nine families, doing its own sums, also comes out 80 yuan ahead, so every family wants one more cow."
+  },
+  {
+   "kind": "predict",
+   "title": "With twenty families, what do you net?",
+   "text": "Now twenty families share the pasture. One more cow still earns you 100 yuan more, and the grass it eats still costs 200 yuan, now split twenty ways.",
+   "ask": "How many yuan a year do you net from keeping one more cow? Drag to your guess first, then see the answer.",
+   "label": "Your guess: you net",
+   "unit": " yuan", "min": 0, "max": 100, "start": 50, "tolerance": 2,
+   "answer": "100-200/20",
+   "answerLabel": "Worked out",
+   "high": "The extra 100 yuan is all yours, but you still bear a share of the lost grass, so your net falls short of 100 yuan.",
+   "low": "The 200 yuan loss is split twenty ways, so your share is small and takes little off the 100 yuan.",
+   "reveal": "With twenty families, you bear only 10 yuan and come out 90 ahead, more than with ten. The more people share, the less using more hurts."
+  },
+  {
+   "kind": "tune",
+   "title": "When does one more cow stop paying?",
+   "text": "When $n$ families share, you net $100-\\frac{200}{n}$ yuan from keeping one more cow: the extra 100 yuan is all yours, while you bear only one $n$th of the 200 yuan of lost grass. The bar is that 200 yuan loss; the green part is what falls on you.",
+   "ask": "Drag the number of families sharing the pasture down from ten until one more cow leaves you exactly even.",
+   "param": {"id": "n", "label": "Families sharing the pasture", "min": 1, "max": 20, "step": 1, "unit": " families"},
+   "parts": [
+    {"label": "Loss you bear", "expr": "200/n", "tone": "accent", "unit": " yuan"},
+    {"label": "Loss the others bear", "expr": "200-200/n", "tone": "mute", "unit": " yuan"}
+   ],
+   "headline": {"label": "One more cow nets you, per year", "negLabel": "One more cow loses you, per year", "expr": "100-200/n", "unit": " yuan"},
+   "goal": 2,
+   "table": [2, 10, 20],
+   "reveal": "With just two families, you bear 100 yuan, which exactly cancels what you earn. The more families share, the shorter the green part and the less one more cow hurts you; yet however many share, all together always lose 100 yuan."
+  },
+  {
+   "kind": "choose",
+   "title": "If you hold back, is the grass saved?",
+   "text": "The pasture can't keep outsiders out. Every family knows the grass will be eaten up in the end.",
+   "ask": "You graze one cow fewer. What happens to the grass you saved?",
+   "items": [{
+    "options": [
+     {"text": "It stays on the pasture and grows back", "feedback": "The saved grass doesn't stay: the pasture can't keep outsiders out, so someone else eats it."},
+     {"text": "Someone else eats it", "correct": true, "feedback": "The pasture can't keep outsiders out, so someone else eats the grass you saved."},
+     {"text": "It is yours to use next year", "feedback": "The saved grass isn't yours: the pasture is shared, and someone else eats it."}
+    ]
+   }],
+   "reveal": "No family can save the grass by holding back on its own. The less grass there is, the harder the cows are to raise; but since the grass can't be saved anyway, everyone just rushes to graze more before it's gone."
+  },
+  {
+   "kind": "choose",
+   "title": "Why did the cod keep getting scarcer?",
+   "text": "On July 2, 1992, Canada's fisheries minister, John Crosbie, announced a halt to fishing for northern cod on the Grand Banks off Newfoundland. The cod there had fed the coastal fishing villages for centuries, but over a few decades trawlers had caught the stocks down further and further.",
+   "ask": "First think about why no boat would hold back first, then about why the quotas didn't work.",
+   "items": [
+    {
+     "prompt": "Why was no boat willing to hold back first?",
+     "options": [
+      {"text": "The owners didn't know the cod were getting scarcer", "feedback": "Knowing would not have been enough: any fish a boat held back from catching, the other boats could still take."},
+      {"text": "Any fish one boat didn't catch, the other boats could still take", "correct": true, "feedback": "It is the same as the pasture: if you hold back, what you save isn't yours."},
+      {"text": "There were no quotas at all back then", "feedback": "There were quotas, and had been for a long time. No boat would hold back first because the other boats could still take the fish it left."}
+     ]
+    },
+    {
+     "prompt": "There had long been quotas. Why didn't they work?",
+     "options": [
+      {"text": "They were based on estimates of the stock that were too high, so they allowed a bigger catch than the cod could withstand", "correct": true, "feedback": "The quotas were set at a level the cod couldn't withstand, so they allowed everyone to catch too much."},
+      {"text": "They were set too low, so fishermen had to break them", "feedback": "The quotas were too high, not too low. They were based on estimates of the stock that were too high, so the catch they allowed was more than the cod could withstand."}
+     ]
+    }
+   ],
+   "reveal": "No boat was willing to hold back first, and the quotas allowed more than the cod could withstand. When the ban came, fishermen and fish-plant workers lost their jobs together."
+  },
+  {
+   "kind": "choose",
+   "title": "What kept a shared pasture from ruin?",
+   "text": "In Törbel, a village in the Swiss Alps, a written village rule from 1517 says that no household may send more cows up the mountain in summer than it can feed through the winter, and people chosen by the village check on it. The pasture has always been owned by the whole village, and the grass has never been grazed bare.",
+   "ask": "What did this rule change in each herder's sums?",
+   "items": [{
+    "options": [
+     {"text": "It divided the pasture among the households", "feedback": "The pasture was never divided: it has always been owned by the whole village."},
+     {"text": "Grazing extra cows costs you, and keeping the rules lets you hold on to your share", "correct": true, "feedback": "How many cows each household may send is spelled out and someone checks, so grazing extra has to be paid for, and holding back no longer just hands your share to others."},
+     {"text": "It made every household care more about the grass", "feedback": "The rule doesn't rely on urging people to care. It spells out how many cows each household may send, and people are chosen to check."}
+    ]
+   }],
+   "reveal": "The communities Elinor Ostrom studied spelled out clearly who could use the resource and how much each household could use. The users took part in making the rules themselves, someone patrolled, and penalties got heavier with each offense. Rules that can be enforced can change the sums, and users who make their own rules can often avoid the tragedy."
+  },
+  {
+   "kind": "choose",
+   "title": "Is every shortage down to overuse?",
+   "text": "The tragedy of the commons fits best with resources where one person using more crowds out someone else's share and newcomers can't be kept out, such as coastal fishing grounds and groundwater.",
+   "ask": "Is each of these two situations a tragedy of the commons?",
+   "items": [
+    {
+     "prompt": "Hundreds of farming households each drill their own wells and pump groundwater, with no agreement on how much. The water table is lower every year.",
+     "options": [
+      {"text": "Yes", "correct": true, "feedback": "The water each household pumps is its own, the falling water table is shared by everyone with a well, and no agreement holds anyone back."},
+      {"text": "No", "feedback": "Groundwater is exactly this kind of resource: the water each household pumps is its own, the falling water table is shared by everyone with a well, and there is no agreement on how much."}
+     ]
+    },
+    {
+     "prompt": "A pasture has less grass every year because the climate is getting drier. The herders have not added any cows.",
+     "options": [
+      {"text": "Yes", "feedback": "Nobody is taking more here: the grass is shrinking because of the climate, so the tragedy of the commons is not the thing to explain it."},
+      {"text": "No", "correct": true, "feedback": "Nobody is taking more. The grass is shrinking because of the climate, so the tragedy of the commons is not the thing to explain it."}
+     ]
+    }
+   ],
+   "reveal": "Ask first whether something is running low because someone is using more, or because it can't replenish itself. If a resource is shrinking because of pollution or climate, with nobody taking more, then the tragedy of the commons is not the thing to explain it."
+  },
+  {
+   "kind": "choose",
+   "title": "A shared meeting room: what happens next?",
+   "text": "The last question moves to a company. First look at who gets the benefit when a team books a slot, and on whom the loss from squeezing out other teams falls.",
+   "ask": "Pick an answer. You can pick again if it is wrong.",
+   "question": 0
+  }
+ ]
+}

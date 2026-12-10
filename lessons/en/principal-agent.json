@@ -1,0 +1,127 @@
+{
+ "id": "principal-agent",
+ "vars": {"c": 2000, "g": 20000},
+ "steps": [
+  {
+   "kind": "choose",
+   "title": "The agent urges you to sell now",
+   "text": "You want to sell a home worth 1 million yuan and hire an agent to sell it for you, for a commission of 2% of the sale price. Someone offers 980,000, and the agent urges you: \"Sell now. Waiting won't get you much more.\" But wait another month, and it might sell for 1 million.",
+   "ask": "Of the extra 20,000, how much more would the agent himself get?",
+   "items": [{
+    "options": [
+     {"text": "20,000 yuan", "feedback": "20,000 yuan is the whole of the extra money. He takes only 2% of the sale price, and most of the extra goes to you."},
+     {"text": "2,000 yuan", "feedback": "2,000 yuan is a tenth of the 20,000. His commission is only 2%, far less than that."},
+     {"text": "400 yuan", "correct": true, "feedback": "2% of 20,000 is 400 yuan. Of the extra money, you'd get nearly 20,000."}
+    ]
+   }],
+   "reveal": "Of the extra 20,000, you'd get nearly 20,000, and he'd get only 400 yuan; but during that month, he might also miss out on other business. Someone acting for you has their own sums to do. This kind of relationship is called **principal and agent**: you are the principal, and the real estate agent is the agent."
+  },
+  {
+   "kind": "predict",
+   "title": "What share would make him wait?",
+   "text": "Whether the agent is willing to wait depends on what he gains or loses. Call the extra money from selling higher $g$, his share of it $s$, and the cost to him of waiting another month $c$ (missing out on another sale, for example). He'll wait only if $s\\times g>c$. In other words, his small share of the extra money has to outweigh his own loss.\n\nSuppose missing another sale means he earns 2,000 yuan less.",
+   "ask": "The extra money is 20,000. What share of it, at the least, would make him willing to wait? Drag to your guess first, then see the answer.",
+   "label": "Your guess: his share must be at least",
+   "unit": "%", "min": 0, "max": 50, "start": 2, "tolerance": 2,
+   "answer": "100*c/g",
+   "answerLabel": "Worked out",
+   "high": "With a share that big, his extra cut already more than covers the 2,000 yuan he'd lose by missing another sale.",
+   "low": "With a share that small, his extra cut doesn't cover the 2,000 yuan he'd lose by missing another sale.",
+   "reveal": "$2000\\div 20000=10\\%$. At a 10% share, his extra cut matches what he'd lose by missing another sale. On a 2% commission he gets only 400 yuan more, so pushing you to close the deal pays off for him."
+  },
+  {
+   "kind": "curve",
+   "title": "Lower his cost: will he wait then?",
+   "text": "In the figure, the solid line is his extra cut and the dashed line is his cost to wait a month. He'll wait only to the right of the point where the two lines cross. Right now his share is 2%, his extra cut is 400 yuan, and waiting a month costs him 2,000 yuan.",
+   "ask": "His share stays at 2%. Drag \"Cost to wait\" from 2,000 yuan down to 500 yuan.",
+   "figure": "card", "param": "c", "fixed": {"s": 2}, "start": 2000, "goal": 500, "table": [2000, 500],
+   "negative": {"Net gain if he waits": "Net loss if he waits"},
+   "reveal": "With the cost down to 500 yuan, his extra 400 yuan still doesn't cover it, and waiting a month still leaves him with a net loss. The trouble is the small share that comes to him: at 2%, an extra 20,000 on the sale brings him only 400 yuan more."
+  },
+  {
+   "kind": "curve",
+   "title": "What if his share goes up to 40%?",
+   "text": "To deal with interests that don't line up, change his sums. This time the cost stays at 2,000 yuan, and only his share changes.",
+   "ask": "Drag \"His share\" from 2% up to 40%.",
+   "figure": "card", "param": "s", "fixed": {"c": 2000}, "start": 2, "goal": 40, "table": [2, 10, 40],
+   "negative": {"Net gain if he waits": "Net loss if he waits"},
+   "reveal": "Make the commission 40% of the extra amount, and of the extra 20,000 he can get 8,000 yuan, more than the 2,000 he'd lose by missing another sale, so he'll be willing to wait with you. The same goes for a manager: he gets this year's bonus, while long-term losses fall on the shareholders. If the bonus is paid out over three years, and any part not yet paid is withheld when losses turn up during those three years, the consequences land back on the manager."
+  },
+  {
+   "kind": "choose",
+   "title": "Self-interest alone isn't enough",
+   "text": "The agent knows how many groups viewed the home this month and what each offered, while you only hear the one offer he passes on. When he says \"the market's cold,\" you have no way to check.",
+   "ask": "What would stop \"the market's cold\" from holding up?",
+   "items": [{
+    "options": [
+     {"text": "He explains in more detail", "feedback": "More detail doesn't help, because it is still him passing things on. You still can't see the offers he has in hand."},
+     {"text": "You can see every offer", "correct": true, "feedback": "If you could see every offer, his case for lowering the price wouldn't hold up."},
+     {"text": "He promises he's telling the truth", "feedback": "A promise is only his own guarantee. He is still the only one who can see the offers."}
+    ]
+   }],
+   "reveal": "Interests that don't line up aren't enough on their own for him to drift; you also have to be unable to see clearly what he's doing. It's the same between shareholders and managers. If shareholders checked every single decision, they could stop any drift; but checking costs time and money, so shareholders keep an eye on only the few things that matter most, such as where the money goes and the original records."
+  },
+  {
+   "kind": "fill",
+   "title": "Why was nobody guarding Enron's gate?",
+   "text": "From 1999, Andrew Fastow, chief financial officer of the American energy company Enron, did deals for Enron while also personally running several partnerships set up to do deals with Enron, and he was paid by those partnerships. When Enron wanted to move ugly assets and losses off its books, the buyer was often one of the partnerships he ran.",
+   "ask": "Using the real estate agent as a guide, fill in the two blanks in Fastow's column.",
+   "table": {"cols": ["Real estate agent", "Enron's Fastow"], "rows": [
+    {"label": "Acts for", "cells": ["You", "Enron's shareholders"]},
+    {"label": "His pay from the deal comes from", "cells": ["2% of the sale price", "?"]},
+    {"label": "Who deals with him for the principal", "cells": ["You, hearing only what he passes on", "?"]}
+   ]},
+   "items": [
+    {
+     "cell": [1, 1],
+     "prompt": "In these deals, where did Fastow's own pay come from?",
+     "options": [
+      {"text": "His salary from Enron", "feedback": "His salary is not what this blank asks about; it asks about his pay from these deals. He was paid by the partnerships he ran, on the other side of the deals."},
+      {"text": "The partnerships on the other side", "correct": true, "feedback": "He was paid by the partnerships he ran, and he personally took home more than 30 million dollars."},
+      {"text": "A bonus for Enron's rising share price", "feedback": "A share-price bonus is not what this blank asks about; it asks about his pay from these deals. He was paid by the partnerships he ran, on the other side of the deals."}
+     ]
+    },
+    {
+     "cell": [2, 1],
+     "prompt": "Who negotiated with him on Enron's side?",
+     "options": [
+      {"text": "Enron's board", "feedback": "Not the board: it agreed to the arrangement, but the people negotiating with him on Enron's side were his own subordinates."},
+      {"text": "His own subordinates", "correct": true, "feedback": "The people negotiating with him on Enron's side were his own subordinates."},
+      {"text": "Auditors who didn't answer to him", "feedback": "People who didn't answer to him were exactly what Enron lacked. The people negotiating with him were his own subordinates."}
+     ]
+    }
+   ],
+   "reveal": "The chief financial officer, who should have been guarding the gate for shareholders, was sitting on the other side of the deals, and only he could see the books clearly, so in effect nobody was guarding the gate at all. Enron's books looked good, but its debts were hidden in these deals, and shareholders couldn't see them in the financial statements. In December 2001, Enron filed for bankruptcy."
+  },
+  {
+   "kind": "choose",
+   "title": "When does this model not apply?",
+   "text": "The model works best for looking at people who make decisions for others while their interests don't fully match those of the people they act for, such as brokers, managers, doctors and lawyers.",
+   "ask": "First judge a small shop, then a project that failed.",
+   "items": [
+    {
+     "prompt": "An owner runs their own shop and minds it themselves. Will they drift away from the principal?",
+     "options": [
+      {"text": "Yes, they have their own sums too", "feedback": "Their own sums are the shop's sums. The principal and the agent are the same person."},
+      {"text": "No, principal and agent are the same person", "correct": true, "feedback": "The principal and the agent are the same person, so nobody drifts away from anybody."}
+     ]
+    },
+    {
+     "prompt": "A project you hired someone to do has failed. Can you conclude he was serving himself?",
+     "options": [
+      {"text": "Yes, failing shows he drifted", "feedback": "Failure doesn't show he was serving himself. Not being capable enough, or running into bad luck, also makes a project fail."},
+      {"text": "No, he may have lacked skill or had bad luck", "correct": true, "feedback": "When a project fails, it may also be because the agent wasn't capable enough or ran into bad luck; you can't work backward from that to say he was serving himself."}
+     ]
+    }
+   ],
+   "reveal": "When the principal and the agent are the same person, nobody drifts away from anybody; and when things go wrong, you can't work backward to say he was serving himself. Giving managers shares doesn't settle things once and for all either: however many shares he holds, he cares about more than the share price, including his own job and his personal risk."
+  },
+  {
+   "kind": "choose",
+   "title": "Now try it on a bubble tea shop",
+   "text": "The last question moves to a bubble tea shop. First look at the manager's sums, then at which step only he can see.",
+   "ask": "Pick an answer. You can pick again if it is wrong.",
+   "question": 0
+  }
+ ]
+}

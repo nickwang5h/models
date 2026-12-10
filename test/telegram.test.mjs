@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import { createServer } from 'node:http';
 import { execFile, execFileSync } from 'node:child_process';
 import { readFile } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
 import { createTodayJsonHandler } from '../src/handlers.mjs';
 import { today } from '../src/daily.mjs';
 
@@ -24,7 +25,7 @@ async function dryRuns(cards, dates) {
   await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
   const { port } = server.address();
   try {
-    const script = new URL('../ops/models-daily.py', import.meta.url).pathname;
+    const script = fileURLToPath(new URL('../ops/models-daily.py', import.meta.url));
     const outs = [];
     for (const date of dates) {
       outs.push(await new Promise((resolve, reject) => execFile('python3', ['-I', script, '--dry-run', '--date', date],

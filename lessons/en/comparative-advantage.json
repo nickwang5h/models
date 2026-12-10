@@ -1,0 +1,145 @@
+{
+ "id": "comparative-advantage",
+ "vars": {"w": 50},
+ "steps": [
+  {
+   "kind": "choose",
+   "title": "Better at both, so why buy cloth?",
+   "text": "Portugal can make cloth with fewer workers than England, and wine with fewer workers too. So why would it still buy cloth from England? The English economist David Ricardo answered with a set of sums.\n\nIn his setup, making a batch of cloth takes 100 people a year in England and 90 in Portugal; making a batch of wine takes 120 people in England and only 80 in Portugal.",
+   "ask": "Portugal is better than England at both. At which is it better by more?",
+   "items": [{
+    "options": [
+     {"text": "Cloth", "feedback": "Cloth is where Portugal's lead is small: it uses only 10 fewer people than England."},
+     {"text": "Wine", "correct": true, "feedback": "For wine Portugal uses 40 fewer people than England; for cloth, only 10 fewer."},
+     {"text": "About the same", "feedback": "The two leads are far apart: 10 fewer people for cloth, 40 fewer for wine."}
+    ]
+   }],
+   "reveal": "For cloth, Portugal uses only 10 fewer people than England, but for wine it uses 40 fewer, so its advantage lies mainly in wine."
+  },
+  {
+   "kind": "fill",
+   "title": "Swap jobs: how many people are saved?",
+   "text": "Ricardo has the two countries swap. Portugal puts 80 more people to making another batch of wine and trades it for a batch of English cloth. England puts 100 more people to weaving another batch of cloth and trades it for a batch of wine.",
+   "ask": "Fill in the two blanks in the table.",
+   "table": {"cols": ["Making it at home", "Making the other to trade", "Saved"], "rows": [
+    {"label": "Portugal wants cloth", "cells": ["90 people", "80 people", "?"]},
+    {"label": "England wants wine", "cells": ["120 people", "100 people", "?"]}
+   ]},
+   "items": [
+    {
+     "cell": [0, 2],
+     "prompt": "Weaving its own cloth takes Portugal 90 people. Making wine to trade for it takes only 80. How many people does it save?",
+     "options": [
+      {"text": "10 people", "correct": true, "feedback": "90 minus 80: Portugal saves a year's work for 10 people."},
+      {"text": "40 people", "feedback": "40 is how many fewer people Portugal uses than England for wine. Here you compare Portugal's own two routes to a batch of cloth."},
+      {"text": "0 people", "feedback": "It is not 0: Portugal is better at both, yet swapping still saves it work. 90 and 80 are 10 people apart."}
+     ]
+    },
+    {
+     "cell": [1, 2],
+     "prompt": "Making its own wine takes England 120 people. Weaving cloth to trade for it takes only 100. How many people does it save?",
+     "options": [
+      {"text": "0 people", "feedback": "It is not 0: England is worse at both, yet swapping still saves it work. 120 and 100 are 20 people apart."},
+      {"text": "20 people", "correct": true, "feedback": "120 minus 100: England saves 20 people."},
+      {"text": "120 people", "feedback": "120 is what England needs to make the wine itself. Trading for it still takes 100 people at the looms."}
+     ]
+    }
+   ],
+   "reveal": "Both countries end up with as much cloth and wine as before, yet both do less work. Even Portugal, better at both, should make only wine, where it's better by the most."
+  },
+  {
+   "kind": "fill",
+   "title": "You're faster. So who should clean?",
+   "text": "Now bring it home. You're a freelance illustrator who can earn 200 yuan an hour. Cleaning your place yourself takes 3 hours; a house cleaner takes 4. If he spent those 4 hours on other jobs, he'd earn only 50 yuan an hour.",
+   "ask": "Fill in what each of you gives up for one cleaning.",
+   "table": {"cols": ["Hours", "An hour elsewhere", "Given up"], "rows": [
+    {"label": "You", "cells": ["3 hours", "200 yuan", "?"]},
+    {"label": "Cleaner", "cells": ["4 hours", "50 yuan", "?"]}
+   ]},
+   "items": [
+    {
+     "cell": [0, 2],
+     "prompt": "Cleaning takes you 3 hours, and each hour could have gone to 200 yuan of work. How much do you give up?",
+     "options": [
+      {"text": "0 yuan", "feedback": "It is not 0: you pay nobody, but those 3 hours could have gone to paid work, and the work you turn down is what you give up."},
+      {"text": "200 yuan", "feedback": "200 yuan is only one hour of work. Cleaning takes 3 of your hours."},
+      {"text": "600 yuan", "correct": true, "feedback": "3 hours at 200 yuan an hour: you turn down 600 yuan of work."}
+     ]
+    },
+    {
+     "cell": [1, 2],
+     "prompt": "Cleaning takes the cleaner 4 hours, and each hour would earn him only 50 yuan at other jobs. How much does he give up?",
+     "options": [
+      {"text": "50 yuan", "feedback": "50 yuan is one hour of his. Cleaning takes 4 hours."},
+      {"text": "200 yuan", "correct": true, "feedback": "4 hours at 50 yuan an hour: he gives up only 200 yuan in all."},
+      {"text": "800 yuan", "feedback": "800 yuan prices his hours at your rate. At other jobs he'd earn only 50 yuan an hour."}
+     ]
+    }
+   ],
+   "reveal": "For one cleaning, you give up 600 yuan and the cleaner gives up only 200, so the job should be his, even though you're faster than he is. Illustration is the other way round: an hour of it is worth 200 yuan in your hands and only 50 in his. You're better than him at both, but at cleaning you're only a little faster, while at illustration you're 4 times better. So you take the commissions and he cleans. This is **comparative advantage**: it doesn't compare who works faster; it compares who gives up less."
+  },
+  {
+   "kind": "predict",
+   "title": "Pay him 320 yuan: how much do you save?",
+   "text": "You hand the cleaning to the cleaner and pay him 320 yuan. Doing it yourself would mean turning down 600 yuan of work.",
+   "ask": "How many yuan do you save compared with cleaning yourself? Drag to your guess first, then see the answer.",
+   "label": "Your guess: you save",
+   "unit": " yuan", "min": 0, "max": 600, "start": 300, "tolerance": 10,
+   "answer": "600-320",
+   "answerLabel": "Worked out",
+   "high": "The 320 yuan you pay him is money really spent, so it comes out of the 600.",
+   "low": "You pay 320 yuan, but the 3 hours you'd have spent cleaning go to work that brings in 600.",
+   "reveal": "You save 280 yuan. In those 4 hours the cleaner would earn only 200 yuan at other jobs, so with your 320 he earns 120 yuan more than he would there. Both sides gain."
+  },
+  {
+   "kind": "choose",
+   "title": "What if he asks for 700 yuan?",
+   "text": "The cleaner could earn 200 yuan doing other work in those 4 hours; doing it yourself costs you 600. Now he asks for 700.",
+   "ask": "Is there a deal?",
+   "items": [{
+    "options": [
+     {"text": "Yes: the cleaning should be his anyway", "feedback": "The cleaning is his only at a price that works. 700 yuan is more than it costs you to do it yourself, so you'd rather do it."},
+     {"text": "No: you'll do it yourself", "correct": true, "feedback": "700 yuan is more than the 600 it costs you to do it yourself, so you pick up the rag and do it yourself."},
+     {"text": "Yes: he earns 500 yuan more", "feedback": "He would like to earn more, but paying 700 yuan leaves you 100 worse off than cleaning yourself, so you won't agree."}
+    ]
+   }],
+   "reveal": "As long as the price lands between 200 yuan and 600 yuan, both sides gain. The two are 400 yuan apart, and paying 320 means you get 280 of it and he gets 120. The price doesn't have to be money either; it can be a rate of one thing for another. Ricardo's two countries traded a batch of wine for a batch of cloth, and both used fewer workers than making everything themselves."
+  },
+  {
+   "kind": "tune",
+   "title": "What if his pay elsewhere goes up?",
+   "text": "Doing it yourself still costs you 600 yuan. The whole bar is that 600: one part is what the cleaner gives up to clean, and the green part is the money the two of you can share.",
+   "ask": "Drag the cleaner's hourly pay elsewhere from 50 yuan to 150 yuan.",
+   "param": {"id": "w", "label": "Cleaner's hourly pay elsewhere", "min": 50, "max": 150, "step": 50, "unit": " yuan"},
+   "parts": [
+    {"label": "Money to share", "expr": "600-4*w", "tone": "accent", "unit": " yuan"},
+    {"label": "What he gives up to clean", "expr": "4*w", "tone": "mute", "unit": " yuan"}
+   ],
+   "headline": {"label": "Money to share", "expr": "600-4*w", "unit": " yuan"},
+   "goal": 150,
+   "table": [50, 150],
+   "reveal": "At 150 yuan an hour, 4 hours of cleaning means he gives up 600 yuan, the same as you. Now the most you'll pay is 600, and the least he'll take is 600; the 400 yuan in between has shrunk to zero. When the gap between what the two of you give up shrinks, so does the money to share."
+  },
+  {
+   "kind": "choose",
+   "title": "Handoffs take time: still outsource?",
+   "text": "You're faster than the outsourcing company at organizing documents, so by comparative advantage the work should be outsourced. But every handoff takes half an hour of explaining the background, and when the work comes back you have to check it all again yourself.",
+   "ask": "When should you do this work yourself?",
+   "items": [{
+    "options": [
+     {"text": "When you're faster than the outsourcing company", "feedback": "Speed doesn't settle who does the work. By comparative advantage you'd outsource even though you're faster; what matters is how much the handoffs eat up."},
+     {"text": "When each handoff plus checking takes more time than outsourcing saves", "correct": true, "feedback": "The handoffs and the checking have eaten up the time saved, so doing it yourself pays better."},
+     {"text": "When it's your first time working with the company", "feedback": "A first job together doesn't settle it; at most it makes the handoff take longer. What to work out is whether each handoff plus checking takes more time than outsourcing saves."}
+    ]
+   }],
+   "reveal": "Dividing up work only saves something when the work can be split apart, the results are easy to check, and the people can actually switch over. If handoffs and redoing work eat up the savings, or a skill has to be practiced every day to keep it, doing it yourself pays better. And more total output doesn't mean everyone is better off: a garment-factory worker who loses her job won't automatically find a new one just because cloth has become cheaper overall."
+  },
+  {
+   "kind": "choose",
+   "title": "Proposals and accounts: who does what?",
+   "text": "The last question moves to the office. First work out how much of one task each person gives up to do the other, then split the work.",
+   "ask": "Pick an answer. You can pick again if it is wrong.",
+   "question": 0
+  }
+ ]
+}

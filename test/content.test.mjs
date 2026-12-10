@@ -4,9 +4,10 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { validate } from '../src/render.mjs';
 
-const CONTENT = new URL('../content/', import.meta.url).pathname;
+const CONTENT = fileURLToPath(new URL('../content/', import.meta.url));
 
 async function load() {
   const index = JSON.parse(await readFile(join(CONTENT, 'index.json'), 'utf8'));

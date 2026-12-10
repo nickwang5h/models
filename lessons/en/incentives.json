@@ -1,0 +1,138 @@
+{
+ "id": "incentives",
+ "vars": {"h": 2.5},
+ "steps": [
+  {
+   "kind": "choose",
+   "title": "Why did the night shift keep running late?",
+   "text": "Every night, FedEx's packages had to be sorted at one central hub and loaded onto planes, but the night shift kept running late. The night workers were paid by the hour: every extra hour it dragged on meant an extra hour's pay.",
+   "ask": "Which fix stopped the night shift from dragging on?",
+   "items": [{
+    "options": [
+     {"text": "Lecture them again about finishing on time", "feedback": "Lecturing is something the company tried, and it didn't work. Every extra hour still meant an extra hour's pay."},
+     {"text": "Threaten to punish late finishes", "feedback": "Threatening is something the company tried too, and it didn't work either. Dragging it out still earned more."},
+     {"text": "Pay by the shift instead", "correct": true, "feedback": "Once the planes were loaded, the workers could go home, and dragging it out earned them nothing more. That worked."}
+    ]
+   }],
+   "reveal": "Paid by the hour, the later they ran, the more they earned; paid by the shift, loading the planes sooner meant going home sooner. Charlie Munger told this story in 1995 in his talk \"The Psychology of Human Misjudgment\" at Harvard, and said he had underestimated the power of incentives all his life. People do more of whatever a system rewards, whatever the system was meant for. That is what **incentives** do."
+  },
+  {
+   "kind": "predict",
+   "title": "Change the pay: how long does he take?",
+   "text": "Now something small at home. You pay someone 50 yuan an hour to clean the six windows in your home. He takes four hours, 200 yuan in all. Next time it is the same person and the same six windows, but you switch to 30 yuan a window.",
+   "ask": "How many hours does he take this time? Drag to your guess first, then see the answer.",
+   "label": "Your guess: he takes",
+   "unit": " hours", "min": 0, "max": 6, "start": 4, "step": 0.5, "tolerance": 0.25,
+   "answer": "2.5",
+   "answerLabel": "Actual",
+   "high": "Paid by the window, he gets the same money for those windows however long he takes, so every extra hour is a worse deal and he hurries to finish.",
+   "low": "He still has to get through all six windows one by one. What he skips is only the corners.",
+   "reveal": "He's done in two and a half hours, 180 yuan for all six, with water marks still left in the corners of the frames. Same person, same job: change how the pay is worked out, and both his speed and his care change with it."
+  },
+  {
+   "kind": "tune",
+   "title": "The longer he takes, which pay gives more?",
+   "text": "Same six windows. Paid by the window, he gets 180 yuan when they are done, however long it takes; paid by the hour, every extra hour brings him another 50 yuan. The green part of the bar is his pay by the hour, and the other part is his pay by the window.",
+   "ask": "Drag the time he takes from 2.5 hours to 4 hours.",
+   "param": {"id": "h", "label": "Time he takes", "min": 1, "max": 6, "step": 0.5, "unit": " hours"},
+   "parts": [
+    {"label": "Pay by the hour", "expr": "50*h", "tone": "accent", "unit": " yuan"},
+    {"label": "Pay by the window", "expr": "30*6", "tone": "mute", "unit": " yuan"}
+   ],
+   "headline": {"label": "By the hour pays more than by the window by", "negLabel": "By the hour pays less than by the window by", "expr": "50*h-30*6", "unit": " yuan"},
+   "goal": 4,
+   "table": [2.5, 4],
+   "reveal": "At 4 hours, pay by the hour comes to 200 yuan, more than the 180 yuan by the window. Paid by the hour, cleaning slowly earns more; paid by the window, taking longer earns nothing extra, and only cleaning fast pays off."
+  },
+  {
+   "kind": "fill",
+   "title": "Three ways to pay: what does each reward?",
+   "text": "You set a third rule: a window only counts once the owner has checked it. The table shows the same person cleaning the same six windows under each of the three ways to pay.",
+   "ask": "Fill in the three blanks in the table.",
+   "table": {"cols": ["Rewards", "How he cleans"], "rows": [
+    {"label": "50 yuan/hour", "cells": ["Time", "Takes 4 hours"]},
+    {"label": "30 yuan/window", "cells": ["?", "Done in 2.5 hours, marks in corners"]},
+    {"label": "Counts if checked", "cells": ["?", "?"]}
+   ]},
+   "items": [
+    {
+     "cell": [1, 0],
+     "prompt": "At 30 yuan a window, what does the rule reward?",
+     "options": [
+      {"text": "Window count", "correct": true, "feedback": "Paid by the window, a window counts as one whether or not it has water marks, so the corners get skipped."},
+      {"text": "Cleanness", "feedback": "The rule doesn't pay for cleanness: a window with water marks still counts as one."},
+      {"text": "Time", "feedback": "Time earns him nothing here: paid by the window, he gets 180 yuan however long he takes."}
+     ]
+    },
+    {
+     "cell": [2, 0],
+     "prompt": "A window only counts once it has been checked. Compared with 30 yuan a window, what does the rule reward in addition?",
+     "options": [
+      {"text": "Window count", "feedback": "Window count is what 30 yuan a window already rewarded. What is new is the check: a window with water marks earns nothing."},
+      {"text": "Cleanness", "correct": true, "feedback": "A window with water marks doesn't pass the check and earns nothing. This time the rule pays for cleanness."},
+      {"text": "Time", "feedback": "Time doesn't affect his pay. It depends only on how many windows pass the check."}
+     ]
+    },
+    {
+     "cell": [2, 1],
+     "prompt": "How does he clean this time?",
+     "options": [
+      {"text": "Leaves marks", "feedback": "Leaving marks no longer pays: a window with water marks doesn't pass the check, so cleaning it was wasted work."},
+      {"text": "Redoes corners", "correct": true, "feedback": "With the corners skipped, the window doesn't count, so he goes back and cleans the corners on his own."},
+      {"text": "Cleans slowly", "feedback": "Going slowly earns him nothing more. His pay depends only on how many windows pass the check."}
+     ]
+    }
+   ],
+   "reveal": "What you want is clean windows. When the rule rewards time, he cleans slowly; when it rewards the number of windows, he rushes through them; only when it rewards cleanness does he clean the corners. Whatever the rule rewards is where he puts his effort."
+  },
+  {
+   "kind": "choose",
+   "title": "Cash today, or maybe at year-end?",
+   "text": "Raise the rate from 30 yuan a window to 45, and he takes on a few more households. Now you can pay him 30 yuan on the spot that day, or tell him you'll give him 60 yuan at the end of the year if you feel like it.",
+   "ask": "Which one makes him work harder?",
+   "items": [{
+    "options": [
+     {"text": "30 yuan paid on the spot that day", "correct": true, "feedback": "The money reaches him that day. He believes in it, so he works for it."},
+     {"text": "60 yuan at year-end, if you feel like it", "feedback": "The 60 yuan is not believable: whether it comes at all is up to your mood, so he doesn't expect the money to reach him."},
+     {"text": "Both work equally well", "feedback": "The two are far from equally believable. He doesn't expect the year-end money to reach him, so he won't work harder for it."}
+    ]
+   }],
+   "reveal": "The bigger and more believable the reward, the harder people try. However high the rate, he has to believe the money will actually reach him. Fines are the same: a fine that's on the books but never enforced is one nobody takes seriously."
+  },
+  {
+   "kind": "choose",
+   "title": "The machine sets the pace: does pay help?",
+   "text": "Piece rates, commissions and pay per order work best when the workers decide for themselves how the job gets done and the results can be counted. The window cleaner decides for himself how fast he cleans. An assembly line is different: the machine speed is fixed.",
+   "ask": "If assembly-line workers are paid more, what happens to output?",
+   "items": [{
+    "options": [
+     {"text": "It speeds up", "feedback": "Output can't speed up: the workers may want to do more, but the machine speed is fixed and they can't go faster."},
+     {"text": "Hardly changes", "correct": true, "feedback": "The speed isn't in the workers' hands, so however much they want to do more, they can't go faster."},
+     {"text": "It slows down", "feedback": "Output doesn't slow down either. The machine speed is fixed and output follows the machine, with or without the extra pay."}
+    ]
+   }],
+   "reveal": "When the tools or the decisions aren't in the workers' hands, more money doesn't help. On an assembly line, however much the workers want to do more, they can't go faster than the machine."
+  },
+  {
+   "kind": "choose",
+   "title": "Pay people to give blood: what happens?",
+   "text": "Some things people do out of goodwill, such as giving blood. In an experiment from Sweden published in 2008, people who came in for a blood donor health check were paid 50 kronor.",
+   "ask": "Once they were paid, how did the share of women willing to give blood change?",
+   "items": [{
+    "options": [
+     {"text": "It rose a good deal", "feedback": "It did not rise: the money didn't bring people in. The share of women willing to give blood fell by almost half."},
+     {"text": "It hardly changed", "feedback": "It changed a lot. The share of women willing to give blood fell by almost half."},
+     {"text": "It fell by almost half", "correct": true, "feedback": "Giving blood was something they did out of goodwill. Once it was turned into money, fewer women were willing."}
+    ]
+   }],
+   "reveal": "Some things people do out of goodwill, and turning the motive into money can drive them away instead. Money is only one kind of reward, and adding it can push out the reward that was there before."
+  },
+  {
+   "kind": "choose",
+   "title": "Now a call center: judge it once more",
+   "text": "The last question moves to agents answering calls. First ask what the bonus counts, then ask what the least-effort way is for an agent to get the bonus under that rule.",
+   "ask": "Pick an answer. You can pick again if it is wrong.",
+   "question": 0
+  }
+ ]
+}
