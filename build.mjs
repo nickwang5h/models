@@ -8,6 +8,7 @@ import { timelinePage } from './src/timeline.mjs';
 import { dailyPick, dayText, utcDate } from './src/daily.mjs';
 import { checkTranslation } from './src/translation.mjs';
 import { existsSync } from 'node:fs';
+import { lessonLink, lessonPage, lessonProblems } from './src/lesson.mjs';
 
 const CONTENT = process.env.MODELS_CONTENT ?? 'content';
 const questionCounts = (set, ids) => Object.fromEntries(ids.map((id) => [id, set[id].use.questions.length]));
@@ -23,6 +24,17 @@ for (const name of await readdir(CONTENT)) {
   if (name.endsWith('.json') && name !== 'index.json') cards[name.slice(0, -5)] = JSON.parse(await readFile(join(CONTENT, name), 'utf8'));
 }
 const errors = validate(index, cards);
+// 一步步学 (docs/lessons.md): lessons/<id>.json, one per card that has a lesson.
+const LESSONS = process.env.MODELS_LESSONS ?? 'lessons';
+const lessons = {};
+if (existsSync(LESSONS)) for (const name of await readdir(LESSONS)) {
+  if (!name.endsWith('.json')) continue;
+  const lesson = JSON.parse(await readFile(join(LESSONS, name), 'utf8'));
+  if (lesson.id !== name.slice(0, -5)) errors.push(`lesson ${name}：文件名和 id（${lesson.id}）不一致`);
+  else if (!cards[lesson.id]) errors.push(`lesson ${name}：没有这张卡`);
+  else { lessons[lesson.id] = lesson; errors.push(...lessonProblems(lesson, cards[lesson.id])); }
+}
+const lessonOf = (id) => (lessons[id] ? lessonLink(lessons[id]) : null);
 if (errors.length) {
   console.error(errors.join('\n'));
   process.exit(1);
@@ -41,7 +53,9 @@ const total = order.length;
 // The first paint of the home page shows the build day's card; app.js redraws it for the reader's day.
 const date = utcDate();
 const today = { id: dailyPick(order, date).id, date };
-for (const id of order) await writeFile(join(DIST, 'm', `${id}.html`), cardPage(cards[id], { cards, index }));
+for (const id of order) await writeFile(join(DIST, 'm', `${id}.html`), cardPage(cards[id], { cards, index, lesson: lessonOf(id) }));
+await mkdir(join(DIST, 'learn'), { recursive: true });
+for (const id of Object.keys(lessons)) await writeFile(join(DIST, 'learn', `${id}.html`), lessonPage(lessons[id], cards[id], { index }));
 // Each figure on its own, for the home page when the reader's day has a different card than the build's.
 for (const id of order) if (cards[id].figure) await writeFile(join(DIST, 'fig', `${id}.json`), JSON.stringify(cards[id].figure));
 const figure = cards[today.id].figure ?? null;

@@ -187,7 +187,8 @@ const toc = (target, html, cls = '') => `<li><a href="#${target}" data-t="${targ
 // `siblings` are the cards of the same discipline in rank order, for the previous and next links. An English page
 // (`lang: 'en'`) takes the years from the Chinese card and index entry (`zh`), where they are written as dates.
 // `sim` is the line over the card's hands-on simulation (public/sims/list.mjs); null leaves the block out.
-export function cardPage(card, { cards, index, lang = 'zh', zh = null, sim = SIMS[card.id] ?? null }) {
+// `lesson` is {steps} when the card has a 一步步学 lesson at /learn/<id> (docs/lessons.md); null leaves the link out.
+export function cardPage(card, { cards, index, lang = 'zh', zh = null, sim = SIMS[card.id] ?? null, lesson = null }) {
   const t = T[lang];
   const at = (path) => href(lang, path);
   const USE_NAME = Object.fromEntries(uses(lang));
@@ -220,7 +221,7 @@ ${toc('s-quiz', `<span class="tq" aria-label="${t.questionsCount(use.questions.l
 <span class="ind"></span></ol></nav>
 <div class="body">
 <header class="head"><h1>${escape(card.name)}</h1><p class="en">${escape(card.en)}</p><p class="one">${escape(card.one_line)}</p>
-<a class="hq" href="#s-quiz" aria-label="${t.toQuestions}"><span class="tq" aria-hidden="true">${use.questions.map(() => '<i></i>').join('')}</span></a></header>
+${lesson ? `<p class="tolearn"><a href="/learn/${escape(card.id)}"><b>${t.learn}</b><span>${t.learnNote(lesson.steps)}</span><i aria-hidden="true">→</i></a></p>\n` : ''}<a class="hq" href="#s-quiz" aria-label="${t.toQuestions}"><span class="tq" aria-hidden="true">${use.questions.map(() => '<i></i>').join('')}</span></a></header>
 
 <section class="story" id="s-scene">
 <div class="col scene">${markdown(shallow.scene)}</div>
