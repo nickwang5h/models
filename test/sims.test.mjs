@@ -19,12 +19,13 @@ import * as lindy from '../public/sims/lindy-effect.mjs';
 import * as braess from '../public/sims/braess-paradox.mjs';
 import * as network from '../public/sims/network-effects.mjs';
 import * as risk from '../public/sims/absolute-vs-relative-risk.mjs';
+import * as cascades from '../public/sims/information-cascades.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('fourteen cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 14);
+test('fifteen cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 15);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -370,4 +371,58 @@ test('absolute vs relative risk: the same relative change is one person in a tho
   assert.equal(risk.num(66.08), '66.08');
   assert.equal(risk.num(1), '1');
   assert.equal(risk.num(0.75), '0.75');
+});
+
+test('information cascades: own tip inside a lead of one, the crowd from a lead of two', () => {
+  // the first person, and anyone at a tie or one behind, goes by the own tip and so gives it away
+  for (const lead of [-1, 0, 1]) for (const tip of [true, false]) assert.deepEqual(cascades.choose(lead, tip), { enter: tip, own: true });
+  // two tips ahead one way: follow, whatever the own tip says, and give nothing away
+  for (const tip of [true, false]) {
+    assert.deepEqual(cascades.choose(2, tip), { enter: true, own: false });
+    assert.deepEqual(cascades.choose(-2, tip), { enter: false, own: false });
+  }
+});
+
+test('information cascades: the card\'s queues', () => {
+  // two go in, the third goes in against a tip that says bad, and so does everyone after
+  const q = cascades.walk([true, true, false, false, false, false]);
+  assert.equal(q.start, 2);
+  assert.equal(q.side, true);
+  assert.ok(q.people.every((p) => p.enter));
+  assert.deepEqual(q.people.map((p) => p.against), [false, false, true, true, true, true]);
+  assert.equal(cascades.vote(q.people), -1);   // a show of hands would have said bad
+  // one each way is a tie: it starts over, and the third person's own tip counts again
+  const again = cascades.walk([true, false, false, false, true]);
+  assert.equal(again.start, 4);
+  assert.equal(again.side, false);
+  assert.deepEqual(again.people.map((p) => p.enter), [true, false, false, false, false]);
+  // nobody follows before two more tips have shown one way than the other
+  for (let seed = 1; seed <= 200; seed++) {
+    const run = cascades.queue(seed, seed % 2 === 0);
+    let lead = 0;
+    run.people.forEach((p, i) => {
+      assert.equal(p.own, Math.abs(lead) < 2, `seed ${seed}, person ${i + 1}`);
+      if (p.own) { assert.equal(p.enter, p.tip); lead += p.tip ? 1 : -1; } else assert.equal(p.enter, lead > 0);
+    });
+    if (run.start >= 0) assert.ok(run.start >= 2);
+  }
+});
+
+test('information cascades: one queue in five goes wrong; the first queue is one of them', () => {
+  assert.ok(Math.abs(cascades.wrongChance() - 1 / 5) < 1e-12);   // (1/9) / (1/9 + 4/9)
+  assert.ok(Math.abs((1 / 3) ** 2 - 1 / 9) < 1e-12 && Math.abs((2 / 3) ** 2 - 4 / 9) < 1e-12);
+  for (const good of [true, false]) {
+    const wrong = cascades.tally(20000, good, 5) / 20000;
+    assert.ok(Math.abs(wrong - 0.2) < 0.012, `${wrong}`);
+  }
+  // tips are right two times in three
+  const heard = cascades.tips(rng(9), true, 30000);
+  assert.ok(Math.abs(heard.filter(Boolean).length / 30000 - 2 / 3) < 0.01);
+  // the queue every reader sees first: a bad shop, all twenty go in, most tips said bad
+  const first = cascades.queue(cascades.SEED, false);
+  assert.equal(first.people.length, 20);
+  assert.equal(first.start, 2);
+  assert.ok(first.people.every((p) => p.enter));
+  assert.equal(first.people.filter((p) => !p.tip).length, 14);
+  assert.equal(cascades.vote(first.people), -1);
 });
