@@ -24,12 +24,13 @@ import * as matching from '../public/sims/stable-matching.mjs';
 import * as commons from '../public/sims/tragedy-of-commons.mjs';
 import * as luck from '../public/sims/luck-and-skill.mjs';
 import * as middle from '../public/sims/median-vs-mean.mjs';
+import * as redundancy from '../public/sims/redundancy.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('nineteen cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 19);
+test('twenty cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 20);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -559,4 +560,46 @@ test('median vs mean: the top earner moves the mean and never the median', () =>
   // the median times five does not give the total back
   assert.equal(middle.median(middle.PAY) * 5, 35000);
   assert.equal(middle.median([1, 2, 3, 4]), 2.5);
+});
+
+test('redundancy: each independent pump multiplies the chance again; a shared line puts a floor under it', () => {
+  // the card: 10% a pump gives 10%, 1%, 0.1%; 30% a pump gives 9% and 2.7%, more than two 10% pumps
+  near(redundancy.together(0.1, 1), 0.1, 1e-12);
+  near(redundancy.together(0.1, 2), 0.01, 1e-12);
+  near(redundancy.together(0.1, 3), 0.001, 1e-12);
+  near(redundancy.together(0.3, 2), 0.09, 1e-12);
+  near(redundancy.together(0.3, 3), 0.027, 1e-12);
+  assert.ok(redundancy.together(0.3, 3) > redundancy.together(0.1, 2));
+  // the alarm clocks: 1% of 1% is one morning in ten thousand
+  near(1 / redundancy.together(0.01, 2), 10000, 1e-6);
+  // on one power line the chance is at least the line's own, however many pumps
+  for (const n of [1, 2, 3, 10]) assert.ok(redundancy.shared(0.1, n) >= redundancy.LINE);
+  near(redundancy.shared(0.1, 3) - redundancy.LINE, 0.95 * 0.001, 1e-12);
+  near(redundancy.shared(0.1, 2, 0), redundancy.together(0.1, 2), 1e-12);
+});
+
+test('redundancy: the thousand periods follow the sums, and a pump only ever takes red squares away', () => {
+  // the same seed draws the same periods
+  assert.deepEqual(redundancy.draws(3, 50), redundancy.draws(3, 50));
+  const many = redundancy.draws(7, 200000);
+  for (const [p, n] of [[0.1, 1], [0.1, 2], [0.1, 3], [0.3, 2], [0.3, 3]]) {
+    near(redundancy.count(many, p, n).pumps / many.length, redundancy.together(p, n), 0.003, `${p} ${n}`);
+    const tied = redundancy.count(many, p, n, redundancy.LINE);
+    near((tied.pumps + tied.line) / many.length, redundancy.shared(p, n), 0.003, `${p} ${n} shared`);
+  }
+  const list = redundancy.draws(1);
+  assert.equal(list.length, 1000);
+  for (const p of [0.1, 0.3]) {
+    // a period dry with n + 1 pumps was dry with n; and one dry at 10% is dry at 30%
+    for (const d of list) for (const n of [1, 2]) if (redundancy.state(d, p, n + 1) === 'pumps') assert.equal(redundancy.state(d, p, n), 'pumps');
+    const c = [1, 2, 3].map((n) => redundancy.count(list, p, n));
+    assert.ok(c[0].pumps > c[1].pumps && c[1].pumps > c[2].pumps);
+    for (const x of c) assert.equal(x.pumps + x.line + x.ok, 1000);
+  }
+  // with the line, three pumps still leave about fifty dry periods in a thousand; without it, a handful at most
+  const tied = redundancy.count(list, 0.1, 3, redundancy.LINE);
+  assert.ok(tied.line >= 35 && tied.line <= 65, `${tied.line}`);
+  assert.ok(redundancy.count(list, 0.1, 3).pumps <= 5);
+  // the first picture: one pump, about a hundred red squares
+  near(redundancy.count(list, 0.1, 1).pumps, 100, 20);
 });
