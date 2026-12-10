@@ -38,6 +38,7 @@ npm run share     # 当天「今日一卡」的三张配图和一段文案：out
 | 路径 | 内容 |
 |---|---|
 | `content/` | 每张卡一个 JSON，外加 `index.json`（学科，以及每张卡的名次、核心或进阶、开场故事的一句话和年份） |
+| `lessons/` | 一步步学：把一张卡拆成几步、每步动一下手的课，一课一个 JSON，页面在 `/learn/<id>`，见 [docs/lessons.md](docs/lessons.md) |
 | `build.mjs` | 校验 `content/`，生成 `dist/`：卡片页、首页（每个学科再出一页，预先选好学科）、复习、订阅页、`ids.json`、`questions.json` |
 | `src/render.mjs` | 页面渲染（Markdown + KaTeX）和内容校验 `validate()` |
 | `src/shell.mjs` | 所有页面共用的头部和页脚 |
