@@ -1,0 +1,164 @@
+{
+ "id": "confirmation-bias",
+ "vars": {},
+ "steps": [
+  {
+   "kind": "predict",
+   "title": "What do you recall at the end of the month?",
+   "text": "You have a poor opinion of the new parcel pickup point that opened in your neighborhood. This month you collected 20 parcels there: 5 times you searched for ten minutes without finding yours, and 15 times you were out in a minute. You remember each of the 5 failures clearly; the 15 smooth trips you forget as soon as you're out the door, and by the end of the month you can recall only 3.",
+   "ask": "In your memory, what percent of the trips are failures? Drag to your guess first, then see the answer.",
+   "label": "Your guess: share of failures in memory",
+   "unit": "%", "min": 0, "max": 100, "start": 50, "tolerance": 5,
+   "answer": "100*5/(5+3)",
+   "answerLabel": "Worked out",
+   "high": "The 3 smooth trips are still in your memory too, so the 5 failures are only part of what you recall.",
+   "low": "Your memory holds 5 failures and only 3 smooth trips, so failures outnumber smooth trips.",
+   "reveal": "About 63%. Your memory holds only 5 failures and 3 smooth trips, so failures make up 5/8. In fact only 5 of the 20 trips failed, which is 25%. In your memory, failures outnumber smooth trips."
+  },
+  {
+   "kind": "curve",
+   "title": "What if you recalled every smooth trip?",
+   "text": "The solid line in the figure is the share of failures in your memory; the dashed line is the actual 25%. Across the bottom runs how many of the 15 smooth trips you still remember at the end of the month.",
+   "ask": "Drag \"Smooth recalled\" from 3 to 15.",
+   "figure": "card", "param": "s", "start": 3, "goal": 15, "table": [3, 15],
+   "reveal": "Remember all 15 smooth trips, and the share of failures in memory drops back to 25%, the same as the actual share. The whole gap comes from the trips you forgot, and they are all on one side. You start with \"this place is no good,\" the evidence that fits it stays, the evidence that doesn't quietly slips away, and what stays makes you even more sure. This is **confirmation bias**."
+  },
+  {
+   "kind": "choose",
+   "title": "Three yeses: is your guess right?",
+   "text": "Once you have a judgment, you tend to test it on cases you expect to pass. Try a puzzle. Someone says \"2, 4, 6\" fits a rule they have in mind. You name three numbers, and they answer yes or no. Your guess is \"each number is 2 more than the one before.\"",
+   "ask": "Guess first, then see how they answer.",
+   "items": [
+    {
+     "prompt": "You try 4, 6, 8: yes. You try 10, 12, 14: yes. You try 100, 102, 104: yes again. Is your guess right?",
+     "options": [
+      {"text": "Yes, it is right", "feedback": "Three yeses only show that these three sets fit their rule. A rule like \"any three numbers going up\" would say yes to all of them too."},
+      {"text": "Can't tell yet", "correct": true, "feedback": "All three sets go up. If the real rule were \"any three numbers going up,\" it would say yes to all three too."}
+     ]
+    },
+    {
+     "prompt": "The real rule is in fact \"any three numbers going up.\" Which set should you try next to tell it apart from your guess?",
+     "options": [
+      {"text": "20, 22, 24", "feedback": "This set can't tell them apart: each number is 2 more than the one before and the numbers go up, so both rules say yes."},
+      {"text": "1, 2, 9", "correct": true, "feedback": "1, 2, 9 goes up, but each number is not 2 more than the one before. Your guess says no, the real rule says yes."},
+      {"text": "6, 4, 2", "feedback": "This set can't tell them apart either: the numbers go down, so both rules say no."}
+     ]
+    },
+    {
+     "prompt": "You name 1, 2, 9, and they answer yes. What does that show?",
+     "options": [
+      {"text": "This set is an exception", "feedback": "A rule has no exceptions: it applies to every set. Your guess says this set should get a no, and it got a yes, so the guess doesn't hold."},
+      {"text": "Your guess is wrong", "correct": true, "feedback": "Your guess says no to this set, yet they answer yes. The moment they answer yes, your guess falls."},
+      {"text": "You need to try more sets", "feedback": "One set is enough. Your guess says this set should get a no, and it got a yes; trying more sets can't rescue the guess."}
+     ]
+    }
+   ],
+   "reveal": "Only numbers your guess would say no to can tell the two apart. When you try cases you expect to pass, every pass feels like one more check, but on a puzzle like this one, that kind of checking can't tell right from wrong. Peter Wason published this experiment in 1960. Many people tried only numbers that fit their own guess and found out very late that the real rule was any three numbers going up."
+  },
+  {
+   "kind": "choose",
+   "title": "The first filter is in the search box",
+   "text": "Once a judgment has taken shape, the evidence against you has to get through three filters: searching, reading and remembering. The first is searching. There is a plan you like, and you want to look it up online.",
+   "ask": "You search \"why this plan is good.\" What are most of the top results?",
+   "items": [{
+    "options": [
+     {"text": "Half for, half against", "feedback": "The results won't be balanced: the question already says \"why it is good,\" and that tilts them to one side."},
+     {"text": "Reasons it is good", "correct": true, "feedback": "The top results are almost all reasons it is good. You asked why it is good, and the answers follow the question."},
+     {"text": "Posts picking holes in it", "feedback": "Posts that pick holes in it won't reach the top: you asked why it is good."}
+    ]
+   }],
+   "reveal": "The way you ask the question tilts the answers. To read the other side, you have to search once more in the other direction."
+  },
+  {
+   "kind": "fill",
+   "title": "The second filter is in the reading",
+   "text": "The second filter is reading. Suppose you have 10 studies in hand: 6 support your plan and 4 go against it. Reading the ones against it, you pick at them point by point; reading the ones in favor, you don't pick at a single one.",
+   "ask": "Fill in the four blanks in the table.",
+   "table": {"cols": ["Studies", "Pick at one side", "Pick at both"], "rows": [{"label": "For", "cells": ["6", "?", "?"]}, {"label": "Against", "cells": ["4", "?", "?"]}]},
+   "items": [
+    {
+     "cell": [1, 1],
+     "prompt": "You pick at the 4 studies against your plan point by point and throw out 3. How many are left?",
+     "options": [
+      {"text": "1", "correct": true, "feedback": "Throw out 3 of the 4, and 1 is left."},
+      {"text": "3", "feedback": "3 is the number you threw out. What is left is the 4 minus those."},
+      {"text": "4", "feedback": "It is no longer 4: you threw out 3 of the studies against your plan."}
+     ]
+    },
+    {
+     "cell": [0, 1],
+     "prompt": "You don't pick at a single one of the 6 studies in favor. How many are left?",
+     "options": [
+      {"text": "2", "feedback": "2 would mean most of the studies in favor were thrown out, but you didn't pick at a single one on this side."},
+      {"text": "5", "feedback": "None was thrown out, so the studies in favor are not one fewer."},
+      {"text": "6", "correct": true, "feedback": "You didn't pick at a single one, so all 6 stay. On paper, the score goes from 6 for and 4 against to 6 for and 1 against."}
+     ]
+    },
+    {
+     "cell": [1, 2],
+     "prompt": "Now apply the same standard to both sides. You pick at the 4 studies against your plan as before. How many are left?",
+     "options": [
+      {"text": "0", "feedback": "The standard hasn't become stricter: it still throws out 3 of the studies against your plan and leaves one."},
+      {"text": "1", "correct": true, "feedback": "It still throws out 3 of the studies against your plan, and 1 is left."},
+      {"text": "4", "feedback": "The same standard still applies to the studies against your plan, and it still throws out 3."}
+     ]
+    },
+    {
+     "cell": [0, 2],
+     "prompt": "That standard threw out three quarters of the studies against you. Apply it to the 6 in favor: at the same rate, how many are left?",
+     "options": [
+      {"text": "6", "feedback": "6 is what is left when you don't pick at any. This time the same standard applies, and it throws out three quarters."},
+      {"text": "4", "feedback": "Leaving 4 throws out only a third. At the same rate, three quarters go."},
+      {"text": "One or two", "correct": true, "feedback": "A quarter of 6 is 1.5, so only one or two would be left."}
+     ]
+    }
+   ],
+   "reveal": "Pick only at the studies against you, and on paper the score goes from 6 for and 4 against to 6 for and 1 against. Apply the same standard to both sides, and the real score is one or two for and 1 against. The gap comes from using that standard on only one side."
+  },
+  {
+   "kind": "choose",
+   "title": "Why Darwin wrote it down at once",
+   "text": "The third filter is remembering, and it is the hardest to notice. Searching and reading at least took some effort; forgetting takes none. The 15 smooth trips to the pickup point were forgotten as soon as you were out the door.\n\nIn 1876, at 67, Darwin was writing his autobiography, and he set down a rule he had kept for many years: whenever he came across a published fact, a new observation or a new idea that went against his conclusions, he made a note of it, without fail and at once.",
+   "ask": "Why did he write it down at once?",
+   "items": [{
+    "options": [
+     {"text": "So nobody would publish it first", "feedback": "That was not the reason he gave. His reason came from his experience of his own memory."},
+     {"text": "His memory had always been poor", "feedback": "His point was not a poor memory in general: the two kinds of facts did not stick equally well, and the ones against him slipped away more easily than the ones in his favor."},
+     {"text": "Facts against him were easier to forget", "correct": true, "feedback": "His reason came from experience: facts and ideas that went against him slipped out of memory more easily than ones in his favor."}
+    ]
+   }],
+   "reveal": "He didn't expect his memory to be fair, so he never gave it the chance to pick and choose. In *On the Origin of Species*, published in 1859, he gave a whole chapter to the difficulties facing his own theory. In his autobiography he said that thanks to this habit, hardly any objection that others raised later was one he hadn't already noticed and tried to answer."
+  },
+  {
+   "kind": "choose",
+   "title": "When is it most likely to show up?",
+   "text": "Confirmation bias sometimes does a lot and sometimes does less. It depends on two things: whether your judgment has already taken shape, and whether you choose the evidence yourself.",
+   "ask": "Look at two cases and pick one answer for each.",
+   "items": [
+    {
+     "prompt": "In which of these cases does confirmation bias show up most easily?",
+     "options": [
+      {"text": "You lean only a little one way and research the matter", "feedback": "This is where it does less: your judgment only leans a little."},
+      {"text": "An interviewer has already made up his mind about a candidate and chooses the questions himself", "correct": true, "feedback": "His judgment has already taken shape, and he chooses what to ask himself. Both conditions are met."},
+      {"text": "Someone else gathers the full set of evidence and hands it to you", "feedback": "This is where it does less: someone else gathered the evidence, so you had no chance to choose it."}
+     ]
+    },
+    {
+     "prompt": "A coworker has read the material on both sides, and it is time to decide. He still says \"let's look for more evidence against it\" and puts the decision off again and again. Is he right?",
+     "options": [
+      {"text": "Yes: more evidence against it is safer", "feedback": "This is a misuse too. He has already looked for evidence against it, and putting the decision off again and again uses \"let's look for more evidence against it\" as a reason never to reach a conclusion."},
+      {"text": "No: this is a misuse too", "correct": true, "feedback": "The other way around, using \"let's look for more evidence against it\" as a reason never to reach a conclusion is also a misuse."}
+     ]
+    }
+   ],
+   "reveal": "Confirmation bias shows up most easily when your judgment has already taken shape and you choose the evidence yourself, as when you research something, interview someone or track down a fault. Looking for evidence in favor is not wrong in itself; the mistake is looking only on that side. And using \"let's look for more evidence against it\" as a reason never to reach a conclusion is also a misuse."
+  },
+  {
+   "kind": "choose",
+   "title": "Now, power cuts in a housing complex",
+   "text": "The last question leaves the pickup point behind. As with 2, 4, 6, first think about which check could come out against the suspicion.",
+   "ask": "Pick an answer. You can pick again if it is wrong.",
+   "question": 0
+  }
+ ]
+}
