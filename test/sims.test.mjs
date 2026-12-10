@@ -46,12 +46,13 @@ import * as hill from '../public/sims/local-optimum.mjs';
 import * as kelly from '../public/sims/kelly-criterion.mjs';
 import * as hotelling from '../public/sims/hotelling-competition.mjs';
 import * as delay from '../public/sims/time-delays.mjs';
+import * as explore from '../public/sims/explore-exploit.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('forty-one cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 41);
+test('forty-two cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 42);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -1457,4 +1458,60 @@ test('time delays: an order arrives two weeks on, and an empty shelf sells only 
   assert.deepEqual(st, { week: 4, stock: 0, next: 0, sold: 6 });
   assert.equal(delay.byGap({ stock: 40, next: 0 }), 0);
   assert.deepEqual(delay.span([]), null);
+});
+
+test('explore-exploit: the card’s numbers for one try', () => {
+  assert.equal(explore.COST, 10);
+  assert.equal(explore.CHANCE, 0.2);
+  assert.equal(explore.GAIN, 1);
+  assert.equal(explore.expectedGain(100), 20);   // 剩 100 顿，期望多得 20 元
+  assert.equal(explore.expectedGain(30), 6);     // 剩 30 顿只多得 6 元
+  assert.equal(explore.breakEven(), 50);         // 打平：10 / 0.2 = 50 顿
+  assert.ok(explore.net(100) > 0 && explore.net(30) < 0);
+  assert.equal(explore.net(50), 0);
+  assert.deepEqual(explore.MEALS, [100, 30]);
+});
+
+test('explore-exploit: the rule tries early and stops at break-even', () => {
+  const long = explore.rule(100);
+  assert.equal(long.length, 100);
+  assert.equal(long.filter(Boolean).length, 49);          // meals 1 to 49 leave more than 50 after them
+  assert.ok(long.slice(0, 49).every(Boolean) && long.slice(49).every((t) => !t));
+  assert.ok(explore.rule(30).every((t) => !t));           // 30 meals: never worth a try
+});
+
+test('explore-exploit: a round is counted against always going to the favorite', () => {
+  const never = explore.play(new Array(100).fill(false), explore.luck(1, 100));
+  assert.equal(never.total, 0);
+  // one find at the first meal: −10, then +1 at each of the 99 meals after
+  const first = explore.play([true, ...new Array(99).fill(false)], [true, ...new Array(99).fill(false)]);
+  assert.equal(first.total, 89);
+  assert.deepEqual(first.kinds.slice(0, 2), ['find', 'old']);
+  // the same find at the last meal is wasted: only the cost is left
+  const last = explore.play([...new Array(99).fill(false), true], new Array(100).fill(true));
+  assert.equal(last.total, -10);
+  // a dud costs 10 and changes nothing after
+  const dud = explore.play([true, false, false], [false, true, true]);
+  assert.deepEqual(dud.totals, [-10, -10, -10]);
+  // finds stack
+  assert.deepEqual(explore.play([true, true, false, false], [true, true, false, false]).totals, [-10, -19, -17, -15]);
+});
+
+test('explore-exploit: same seed, same luck; the rule pays on average over 100 meals and trying late does not', () => {
+  assert.deepEqual(explore.luck(7, 100), explore.luck(7, 100));
+  let ruleSum = 0; let lateSum = 0; let finds = 0;
+  const late = [...new Array(80).fill(false), ...new Array(20).fill(true)];
+  for (let seed = 1; seed <= 400; seed++) {
+    const lucky = explore.luck(seed, 100);
+    finds += lucky.filter(Boolean).length;
+    ruleSum += explore.play(explore.rule(100), lucky).total;
+    lateSum += explore.play(late, lucky).total;
+  }
+  assert.ok(Math.abs(finds / 40000 - 0.2) < 0.01);
+  // expected: the sum over meals 1..49 of 0.2 × (meals after) − 10 = 245
+  assert.ok(Math.abs(ruleSum / 400 - 245) < 30, `${ruleSum / 400}`);
+  assert.ok(lateSum / 400 < -100);
+  // the opening round shown on the page
+  const open = explore.play(explore.rule(100), explore.luck(explore.SEED, 100));
+  assert.ok(open.total > 0);
 });

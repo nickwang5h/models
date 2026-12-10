@@ -43,6 +43,7 @@ export const SIMS = {
   'kelly-criterion': { zh: '换每轮押几成，看同一批人一百轮后剩多少', en: "Change the share bet and see what the same gamblers end up with" },
   'hotelling-competition': { zh: '拖甲的摊子往中间挪，再让乙也挪一步', en: "Drag stall A toward the middle, then let B move too" },
   'time-delays': { zh: '你来订货：每周定一个订量，看库存冲多高', en: "You do the ordering: pick each week's order and watch the stock" },
+  'explore-exploit': { zh: '一顿一顿地选：去老地方，还是试一家新的', en: "Meal by meal, pick the favorite or try a new place" },
 };
 
 export const TRY = { zh: '动手试试', en: 'Try it' };
