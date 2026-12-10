@@ -461,7 +461,7 @@ h3{scroll-margin-top:24px}
 /* flow */
 .fg-n rect{fill:var(--paper);stroke:var(--ink3);stroke-width:1.2}
 .fg-n .fg-t{fill:var(--ink);font-size:14px;font-weight:500}
-.fg-s{fill:var(--ink3);font-size:12px}
+.fg-s{fill:var(--ink2);font-size:12px}
 .fg-n.fg-accent rect{fill:var(--accent-soft);stroke:var(--accent)}
 .fg-n.fg-accent .fg-t{fill:var(--accent)}
 .fg-n.fg-muted rect{fill:var(--block);stroke:var(--rule)}
@@ -491,7 +491,7 @@ h3{scroll-margin-top:24px}
 /* chart */
 .fc-g{stroke:var(--rule)}
 .fc-0{stroke:var(--ink3);stroke-opacity:.5}
-.fc-tk{fill:var(--ink3);font-size:12px}
+.fc-tk{fill:var(--ink2);font-size:12px}
 .fc-sm{font-size:11px}
 .fc-xs{font-size:10.5px}
 .fc-ax{fill:var(--ink2);font-size:12px}
@@ -637,7 +637,8 @@ h3{scroll-margin-top:24px}
 .later .steps li.born .d{color:var(--ink3);font-size:var(--fs-14)}
 .later .steps .d p{margin:0 0 .4em}
 .later .steps .who{font-weight:600;color:var(--ink)}
-.later .steps .src{font-size:var(--fs-13);color:var(--ink3);line-height:1.6}
+/* small print that carries facts (a source, a chart's scale) is --ink2: --ink3 at 12-13px was hard to read on Windows */
+.later .steps .src{font-size:var(--fs-13);color:var(--ink2);line-height:1.6}
 .toc .tl{color:var(--ink3);margin-right:2px}
 
 /* ---- 模型年谱 /timeline (src/timeline.mjs, timeline.js): every card with 「后来」 as one bar on a shared year axis ---- */
