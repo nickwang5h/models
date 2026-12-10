@@ -802,7 +802,58 @@ h3{scroll-margin-top:24px}
 .page .pn .pv{flex-direction:row;align-items:baseline;gap:8px;max-width:none}
 .page .pn .pv b{font-size:var(--fs-15);font-weight:500}
 
-@media (max-width:1180px){
+/* ---- a card on a desk: one reading column ----
+   Above phone width the card reads as an article. Every block of prose starts at the same left edge and runs the
+   same measure, 35 Chinese characters at 18px, in the same ink; what is wider than the measure (figures, the
+   questions) still starts at that edge. Grey blocks hang 28px into the margin so the text inside them stays on the
+   edge. Phones keep their own layout below. */
+@media (min-width:721px){
+  .page{--measure:39.5rem;--hang:28px;grid-template-columns:188px minmax(0,1fr);column-gap:56px}
+  .page .col,.page .head .one,.page .fig .fcap,.page .later .now,.page .later .steps,.page .ua,.page .ex3,.page .with{max-width:var(--measure)}
+  /* the prose itself: one size, one colour */
+  .page .scene p,.page .plain p,.page .why .main p,.page .uses dd,.page .ask li,.page .ex3 p:not(.f),.page .with .ws{font-size:var(--fs-18);line-height:1.8;color:var(--ink)}
+  .page .scene p+p,.page .plain p+p{margin-top:1em}
+  .page .why .main p{margin-bottom:1em}
+  .page .why .main p:last-child{margin-bottom:0}
+  /* why it works: the text on the column's edge, the origin a note in the margin beside it */
+  .page .why{margin-left:calc(-1 * var(--hang));padding:40px var(--hang) 44px;max-width:none;
+    grid-template-columns:minmax(0,var(--measure)) minmax(0,1fr);column-gap:36px}
+  .page .why .main{max-width:none}
+  .page .why h3{font-size:var(--fs-21);line-height:1.45;margin:2.4em 0 .6em;text-wrap:balance}
+  .page .why h3:first-child,.page .why .limits h3{margin-top:0}
+  .page .why .limits{margin-top:40px}
+  /* later: no indent of its own; years on the edge */
+  .page .later{padding:0}
+  .page .later .steps li{grid-template-columns:44px minmax(0,1fr);column-gap:20px}
+  .page .later .steps li::before,.page .later .steps li::after{left:56px}
+  .page .later .steps li::before{top:11px}
+  .page .later .steps li::after{top:24px}
+  .page .later .steps .y{text-align:left;padding-right:0;font-size:var(--fs-16)}
+  .page .later .steps .d{font-size:var(--fs-17);color:var(--ink)}
+  .page .later .steps li.born .d{font-size:var(--fs-14);color:var(--ink3)}
+  /* using it: the uses, the questions to ask, the examples and the pairs one under another */
+  .page .ua{grid-template-columns:minmax(0,1fr);gap:36px}
+  .page .ask{margin:0 calc(-1 * var(--hang));padding:6px var(--hang)}
+  .page .ex3{grid-template-columns:minmax(0,1fr);gap:0}
+  .page .ex3 article{padding:16px 0 26px}
+  .page .ex3 article+article{border-top:1px solid var(--rule)}
+  .page .ex3 article:last-child{padding-bottom:0}
+  .page .ex3 h4{font-size:var(--fs-21);line-height:1.45;margin:2px 0 8px}
+  .page .with a.w{grid-template-columns:minmax(0,1fr);gap:10px}
+  .page .stem{color:var(--ink)}
+  .page .fig .fcap{color:var(--ink2)}
+}
+/* narrower than the full page: the origin goes under the text, and the grey block is no wider than its text */
+@media (min-width:721px) and (max-width:1227px){
+  .page .why{grid-template-columns:minmax(0,1fr);max-width:calc(var(--measure) + 2 * var(--hang))}
+}
+/* Chinese prose is set flush on both edges, as in print: the characters are square, and a ragged edge comes only
+   from where punctuation and Latin happen to fall. An opening bracket at the start of a line gives up its blank half. */
+@media (min-width:721px){
+  html:not([lang="en"]) :is(.scene,.plain,.why .main,.ex3,.later .d) p:not(.src,.who,.f),html:not([lang="en"]) :is(.uses dd,.ask li span,.with .ws,.later .now){text-align:justify}
+}
+.scene,.plain,.why,.later,.tools,.head .one{text-spacing-trim:trim-start;text-autospace:normal}
+@media (max-width:1227px){
   .ua{grid-template-columns:1fr}
   .why{grid-template-columns:1fr}
   .origin{position:static;margin-top:40px;border-top:1px solid var(--rule);padding-top:24px}
