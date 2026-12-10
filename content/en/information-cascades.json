@@ -180,13 +180,13 @@
  "figure": {
   "kind": "flow",
   "layout": "right",
-  "title": "Two wrong tips at the start carry the whole queue",
-  "caption": "The shop is bad, and each tip is right two times in three. Look at the first two people: a tie starts over, so in the end one queue in five follows the wrong way.",
+  "title": "Two wrong starts carry the whole line",
+  "caption": "The restaurant is bad; each piece of news is right two times in three. Take the first two people: a tie starts over, so in the end one line in five goes wrong.",
   "nodes": [
    {
     "id": "s",
-    "label": "The first two tips",
-    "sub": "the shop is bad"
+    "label": "First two's news",
+    "sub": "the restaurant is bad"
    },
    {
     "id": "w",
@@ -209,7 +209,7 @@
    {
     "id": "in",
     "label": "Everyone goes in",
-    "sub": "later tips are buried",
+    "sub": "later news is buried",
     "tone": "warn"
    },
    {

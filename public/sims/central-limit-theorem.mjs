@@ -41,10 +41,10 @@ const W = {
     mean: '总和平均', wide: '宽度是一颗的', wideVal: (v, n) => `${v} 倍`, root: (n, v) => `照算是 ${v} 倍`, mid: (v) => `中间 ${v}`, should: '细线：掷得够多会堆成的形状',
     label: '横轴是骰子的总和，每掷一次在对应的那一列上加一格',
     say: (n, t, m, v) => `${n} 颗骰子掷了 ${t} 次，总和平均 ${m}，宽度是一颗的 ${v} 倍` },
-  en: { many: 'Dice added up', dice: (n) => `${n}`, one: 'Throw once', hundred: 'Throw 100', clear: 'Clear', times: 'Throws', timesVal: (n) => `${n}`,
-    mean: 'Average total', wide: 'Width vs one die', wideVal: (v) => `${v}×`, root: (n, v) => `expected ${v}×`, mid: (v) => `middle ${v}`, should: 'Line: the shape enough throws pile into',
-    label: 'Across: the total of the dice; each throw adds one square to its column',
-    say: (n, t, m, v) => `${n === 1 ? '1 die' : `${n} dice`}, ${t} throws: the totals average ${m} and are ${v} times as wide as one die` },
+  en: { many: 'Dice added up', dice: (n) => `${n}`, one: 'Roll once', hundred: 'Roll 100', clear: 'Clear', times: 'Rolls', timesVal: (n) => `${n}`,
+    mean: 'Average total', wide: 'Width vs one die', wideVal: (v) => `${v}×`, root: (n, v) => `expected ${v}×`, mid: (v) => `middle ${v}`, should: 'Line: the shape enough rolls pile into',
+    label: 'Across: the total of the dice; each roll adds one square to its column',
+    say: (n, t, m, v) => `${n === 1 ? '1 die' : `${n} dice`}, ${t} rolls: the totals average ${m} and are ${v} times as wide as one die` },
 };
 const one = (v) => String(Number(v.toFixed(1)));
 

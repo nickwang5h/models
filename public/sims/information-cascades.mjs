@@ -55,13 +55,13 @@ const W = {
     vote: '把消息摊开投票', vGood: '多数说好', vBad: '多数说不好', vTie: '打平', wrong: '1000 队里整队走错的',
     label: '一队二十个人：上面一排是各人私下听到的消息，下面一排是各人进没进店',
     say: (k, n, g, b) => `${k} 人里 ${n} 人进店；消息说好 ${g} 条，说不好 ${b} 条` },
-  en: { next: 'Next person', all: 'Finish', again: 'New queue', good: 'The shop is good', many: 'Run 1,000 queues',
-    isGood: 'A good shop', isBad: 'A bad shop', in: (n, k) => `${n} of ${k} go in`,
-    tip: 'What each privately heard', act: 'What each did', saysGood: 'Says good', saysBad: 'Says bad', enter: 'Went in', pass: 'Walked past', against: 'Went against own tip',
-    from: (k) => `From person ${k} on, everyone follows, whatever their tip`, none: 'Nobody is following yet',
-    vote: 'A show of hands on the tips', vGood: 'most say good', vBad: 'most say bad', vTie: 'a tie', wrong: 'Queues out of 1,000 that all go wrong',
-    label: 'A queue of twenty: the top row is what each privately heard, the bottom row whether each went in',
-    say: (k, n, g, b) => `${n} of ${k} go in; ${g} tips say good, ${b} say bad` },
+  en: { next: 'Next person', all: 'Finish', again: 'New line', good: 'The restaurant is good', many: 'Run 1,000 lines',
+    isGood: 'A good restaurant', isBad: 'A bad restaurant', in: (n, k) => `${n} of ${k} go in`,
+    tip: 'What each privately heard', act: 'What each did', saysGood: 'Says good', saysBad: 'Says bad', enter: 'Went in', pass: 'Walked past', against: 'Went against own news',
+    from: (k) => `From person ${k} on, everyone follows, whatever their news`, none: 'Nobody is following yet',
+    vote: 'A show of hands on the news', vGood: 'most say good', vBad: 'most say bad', vTie: 'a tie', wrong: 'Lines out of 1,000 that all go wrong',
+    label: 'A line of twenty: the top row is what each privately heard, the bottom row whether each went in',
+    say: (k, n, g, b) => `${n} of ${k} go in; ${g} heard good news, ${b} bad` },
 };
 
 export function mount(root, lang) {
