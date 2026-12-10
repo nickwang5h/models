@@ -26,12 +26,13 @@ import * as luck from '../public/sims/luck-and-skill.mjs';
 import * as middle from '../public/sims/median-vs-mean.mjs';
 import * as redundancy from '../public/sims/redundancy.mjs';
 import * as advantage from '../public/sims/comparative-advantage.mjs';
+import * as bottlenecks from '../public/sims/bottlenecks.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('twenty-one cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 21);
+test('twenty-two cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 22);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -638,4 +639,35 @@ test('comparative advantage: when he earns 150 elsewhere the room to share is go
   assert.equal(advantage.cleans(advantage.YOU, { hours: 4, rate: 150 }), null);
   // past that he gives up more than you do, and no price suits both
   for (let p = 0; p <= advantage.MAX; p += 20) assert.equal(advantage.deal(p, 200).ok, false, `${p}`);
+});
+
+test('bottlenecks: the slowest step sets the line, and speeding it up moves the bottleneck on', () => {
+  // folding 90, stapling 40, labeling 60: the line turns out 40 an hour, held up at the stapler
+  assert.deepEqual(bottlenecks.RATES, [90, 40, 60]);
+  assert.deepEqual(bottlenecks.line([90, 40, 60]), { out: 40, slow: [1] });
+  // a faster folding jig changes nothing
+  assert.equal(bottlenecks.line([120, 40, 60]).out, 40);
+  // a stapler that does 50 gives 50, one that does 60 gives 60, one that does 100 still 60: now labeling is slowest
+  assert.equal(bottlenecks.line([90, 50, 60]).out, 50);
+  assert.deepEqual(bottlenecks.line([90, 60, 60]), { out: 60, slow: [1, 2] });
+  assert.deepEqual(bottlenecks.line([90, 100, 60]), { out: 60, slow: [2] });
+});
+
+test('bottlenecks: the extra work piles up in front of the slow step', () => {
+  // an eight-hour day: 400 folded copies wait next to the stapler, and 320 come out
+  const day = bottlenecks.run([90, 40, 60], 8);
+  assert.deepEqual(day.passed, [720, 320, 320]);
+  assert.deepEqual(day.piles, [400, 0]);
+  assert.equal(day.out, 320);
+  // fold only 40 an hour (320 in the day) and the same 320 come out with nothing left lying about
+  assert.deepEqual(bottlenecks.run([40, 40, 60], 8), { passed: [320, 320, 320], piles: [0, 0], out: 320 });
+  // with the 100-an-hour stapler the pile moves: nothing waits for the stapler, 30 an hour wait for the labels
+  assert.deepEqual(bottlenecks.run([90, 100, 60], 1), { passed: [90, 90, 60], piles: [0, 30], out: 60 });
+  // every copy folded has come out or is waiting somewhere, and the line turns out its slowest step's rate
+  for (let a = 20; a <= 120; a += 10) for (let b = 20; b <= 120; b += 10) for (let c = 20; c <= 120; c += 10) {
+    const r = bottlenecks.run([a, b, c], 8);
+    assert.equal(r.out + r.piles[0] + r.piles[1], a * 8);
+    assert.equal(r.out, bottlenecks.line([a, b, c]).out * 8);
+    assert.ok(r.piles[0] >= 0 && r.piles[1] >= 0 && r.piles[0] / bottlenecks.SQUARE <= 80);
+  }
 });
