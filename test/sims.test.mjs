@@ -44,12 +44,13 @@ import * as supply from '../public/sims/supply-demand.mjs';
 import * as large from '../public/sims/law-of-large-numbers.mjs';
 import * as hill from '../public/sims/local-optimum.mjs';
 import * as kelly from '../public/sims/kelly-criterion.mjs';
+import * as hotelling from '../public/sims/hotelling-competition.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('thirty-nine cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 39);
+test('forty cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 40);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -1385,4 +1386,43 @@ test('kelly: a hundred real flips each, the same luck at every stake', () => {
   assert.ok(open.filter((v) => v > 1).length > kelly.OPEN / 2);
   assert.equal(kelly.median([3, 1, 2]), 2);
   assert.equal(kelly.median([4, 1, 2, 3]), 2.5);
+});
+
+test('hotelling: the card’s beach — half each at the quarters, 100 m toward the rival gains 50 m, the walk doubles', () => {
+  const { share, walk, START, LENGTH } = hotelling;
+  assert.deepEqual(START, [250, 750]);
+  assert.equal(LENGTH, 1000);
+  assert.equal(share(250, 750), 0.5);
+  assert.equal(share(750, 250), 0.5);
+  assert.equal(walk(250, 750), 125);
+  // A moves 100 m toward the middle: the halfway point moves 50 m, and those 50 m of beach change hands
+  assert.equal(share(350, 750) * LENGTH, 550);
+  assert.equal(share(750, 350) * LENGTH, 450);
+  // back to back in the middle: half each again, twice the walk
+  assert.equal(share(500, 500), 0.5);
+  assert.equal(walk(500, 500), 250);
+  // the two shares always make the whole beach, whichever side A is on
+  for (let a = 0; a <= 1000; a += 50) for (let b = 0; b <= 1000; b += 50) assert.ok(Math.abs(share(a, b) + share(b, a) - 1) < 1e-12, `${a} ${b}`);
+  // with the rival in the middle, retreating to one side only keeps a short stretch
+  assert.ok(share(100, 500) < share(450, 500));
+});
+
+test('hotelling: a step toward the rival always pays until they touch, and both end in the middle', () => {
+  const { reply, share, settle, REACH, GRID } = hotelling;
+  assert.equal(reply(750, 250), 650);                 // B’s first answer: as far toward A as it reaches
+  assert.equal(share(650, 250), 0.55);
+  assert.equal(reply(500, 500), 500);                 // together in the middle, a step aside hands beach to the other
+  assert.equal(reply(350, 300), 350);                 // already beside A on the long side: stays
+  assert.equal(reply(250, 300), 350);                 // on the short side: hops over to the long one
+  for (let a = 0; a <= 1000; a += GRID) for (let b = 0; b <= 1000; b += GRID) {
+    const to = reply(b, a);
+    assert.ok(Math.abs(to - b) <= REACH && to >= 0 && to <= 1000, `${a} ${b}`);
+    assert.ok(share(to, a) >= share(b, a), `${a} ${b}`);
+    assert.equal(to === b || share(to, a) > share(b, a), true, `${a} ${b}`);
+  }
+  const path = settle();
+  assert.deepEqual(path[0], [250, 750]);
+  assert.deepEqual(path.at(-1), [500, 500]);
+  // wherever they start, taking turns ends with both in the middle
+  for (const [a, b] of [[0, 1000], [100, 300], [900, 50], [500, 0]]) assert.deepEqual(settle(a, b).at(-1), [500, 500], `${a} ${b}`);
 });

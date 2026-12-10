@@ -41,6 +41,7 @@ export const SIMS = {
   'law-of-large-numbers': { zh: '先罚一场四个，再十个、一百个地罚下去', en: "Shoot a game of four, then keep going by tens and hundreds" },
   'local-optimum': { zh: '在雾里一步步走，先只往高处走，再试试先往下走', en: "Walk through the fog a step at a time: uphill only first, then try going down" },
   'kelly-criterion': { zh: '换每轮押几成，看同一批人一百轮后剩多少', en: "Change the share bet and see what the same gamblers end up with" },
+  'hotelling-competition': { zh: '拖甲的摊子往中间挪，再让乙也挪一步', en: "Drag stall A toward the middle, then let B move too" },
 };
 
 export const TRY = { zh: '动手试试', en: 'Try it' };
