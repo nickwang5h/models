@@ -278,7 +278,8 @@ a.e:hover .n{color:var(--accent)}
 
 /* 第一档：三栏，卡名大字，一句话全文，擅长的用途 */
 .b1{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px;row-gap:12px;padding-bottom:44px}
-.b1 a.e{padding:18px 20px 20px;margin:0 -20px}
+/* the hover and focus box stops 4px short of the next card's (the columns are 24px apart) */
+.b1 a.e{padding:18px 10px 20px;margin:0 -10px}
 .b1 .m{font-size:var(--fs-13);color:var(--ink3);letter-spacing:.01em}
 .b1 .m .r{font-size:var(--fs-15);font-weight:600;color:var(--ink);margin-right:8px}
 .b1 .n{font-size:var(--fs-32);line-height:1.25;letter-spacing:-.01em;margin-top:6px}
@@ -288,7 +289,7 @@ a.e:hover .n{color:var(--accent)}
 
 /* 第二档：四栏，卡名中字，一句话最多三行 */
 .b2{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:24px;row-gap:4px;padding:32px 0 36px}
-.b2 a.e{padding:14px 14px 16px;margin:0 -14px}
+.b2 a.e{padding:14px 10px 16px;margin:0 -10px}
 .b2 .m{font-size:var(--fs-12);color:var(--ink3)}
 .b2 .m .r{font-size:var(--fs-13);font-weight:600;color:var(--ink2);margin-right:6px}
 .b2 .n{font-size:var(--fs-21);line-height:1.35;margin-top:4px}
@@ -880,6 +881,8 @@ h3{scroll-margin-top:24px}
   .dt .nw{font-size:var(--fs-17);line-height:1.8}
   .tr p.dt{font-size:var(--fs-15);line-height:1.75}
   .qs .stem{color:var(--ink)}
+  /* a question's box on /today and /review: its text runs the same measure */
+  .plainpage .qs .q{max-width:calc(39.5rem + 58px)}
   html:not([lang="en"]) .day .dpart p{text-align:justify}
 }
 /* Chinese prose is set flush on both edges, as in print: the characters are square, and a ragged edge comes only
