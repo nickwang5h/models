@@ -15,6 +15,7 @@ export const SIMS = {
   'lindy-effect': { zh: '让书架过几年，再看书的底色', en: 'Let the years pass, then show what each book is made of' },
   'braess-paradox': { zh: '打开捷径，看大家怎么改道', en: 'Open the shortcut and watch the drivers switch' },
   'network-effects': { zh: '拖人数，看对子涨得多快；再只留一成有来往的', en: 'Drag the head count and watch the pairs pile up, then keep only the pairs that talk' },
+  'absolute-vs-relative-risk': { zh: '拖原来的人数，看同一个「降低 50%」换成了几格', en: 'Drag the starting number and count the squares the same "50% lower" moves' },
 };
 
 export const TRY = { zh: '动手试试', en: 'Try it' };

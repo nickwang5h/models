@@ -18,12 +18,13 @@ import * as winners from '../public/sims/winners-curse.mjs';
 import * as lindy from '../public/sims/lindy-effect.mjs';
 import * as braess from '../public/sims/braess-paradox.mjs';
 import * as network from '../public/sims/network-effects.mjs';
+import * as risk from '../public/sims/absolute-vs-relative-risk.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('thirteen cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 13);
+test('fourteen cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 14);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -329,4 +330,44 @@ test('Braess: 4000 cars settle at 65 minutes without the shortcut and 80 with it
     near(braess.average(braess.settle(x, true)), x / 50, 0.05);   // at 4500 the old routes tie with the shortcut
     assert.equal(braess.average(braess.settle(x, false)), 45 + x / 200);
   }
+});
+
+test('absolute vs relative risk: the same relative change is one person in a thousand or a hundred, by where it starts', () => {
+  // the card's supplement: 2 in 1,000 become 1; 50% lower is 0.1 of a percentage point, a thousand people for one spared
+  const c = risk.change(2, -0.5);
+  assert.equal(c.after, 1);
+  assert.equal(c.diff, -1);
+  near(c.points, -0.1, 1e-12);
+  near(c.nnt, 1000, 1e-9);
+  assert.deepEqual(risk.squares(2, -0.5), { both: 1, moved: 1, rest: 998 });
+  // 20% → 10% and 2 in 10,000 → 1 in 10,000 are both 50% lower; the absolute cuts are a thousand times apart
+  near(risk.relative(0.2, 0.1), -0.5, 1e-12);
+  near(risk.relative(0.0002, 0.0001), -0.5, 1e-12);
+  const big = risk.change(200, -0.5);
+  near(big.points, -10, 1e-12);
+  near(big.points / risk.change(0.2, -0.5).points, 1000, 1e-6);
+  assert.deepEqual(risk.squares(200, -0.5), { both: 100, moved: 100, rest: 800 });
+  // an absolute cut of 0.5 of a point: 200 people for one spared (2 in 100 down a quarter, the card's question)
+  const statin = risk.change(20, -0.25);
+  near(statin.points, -0.5, 1e-12);
+  near(statin.nnt, 200, 1e-9);
+  // bacon: 56 in 1,000 against 66 is about 18% higher, ten more people; a rise spares no one
+  near(risk.relative(56, 66), 0.18, 0.002);
+  const bacon = risk.change(56, 0.18);
+  near(bacon.diff, 10, 0.1);
+  assert.equal(bacon.nnt, null);
+  assert.deepEqual(risk.squares(56, 0.18), { both: 56, moved: 10, rest: 934 });
+  // the pill scare's "doubled": whatever the start, as many again
+  assert.equal(risk.change(1, 1, 7000).after, 2);
+  // the squares always add up to a thousand, and the moved ones are the rounded difference
+  for (let base = 1; base <= 200; base++) {
+    for (const rel of risk.CHANGES) {
+      const q = risk.squares(base, rel);
+      assert.equal(q.both + q.moved + q.rest, 1000, `${base} ${rel}`);
+      assert.ok(q.moved >= 0 && Math.abs(q.moved - Math.abs(risk.change(base, rel).diff)) <= 1, `${base} ${rel}`);
+    }
+  }
+  assert.equal(risk.num(66.08), '66.08');
+  assert.equal(risk.num(1), '1');
+  assert.equal(risk.num(0.75), '0.75');
 });
