@@ -1,0 +1,127 @@
+{
+ "id": "law-of-large-numbers",
+ "vars": {},
+ "steps": [
+  {
+   "kind": "choose",
+   "title": "After ten tosses, only 40% heads",
+   "text": "From 1940, the South African mathematician John Kerrich was held in an internment camp in German-occupied Denmark. He began tossing a coin and recording each toss. In the first ten tosses, heads came up only four times, a share of 40%.",
+   "ask": "Should he announce that the coin favors tails?",
+   "items": [{
+    "options": [
+     {"text": "Yes: 40% is a long way from half", "feedback": "Ten tosses are too few to say that. One more head would have put the share at half."},
+     {"text": "No: keep tossing first", "correct": true, "feedback": "Ten tosses are too few to tell whether a coin is lopsided. Kerrich did not announce anything; he kept tossing."},
+     {"text": "No: switch to another coin first", "feedback": "There is no reason to switch coins. Four heads in ten tosses doesn't show that anything is wrong with this one."}
+    ]
+   }],
+   "reveal": "He kept tossing. By 10,000 tosses, heads had come up 5,067 times, 50.67%. The share that stood at 40% after ten tosses had ended up close to half."
+  },
+  {
+   "kind": "curve",
+   "title": "One of four: has he got worse?",
+   "text": "Now to the basketball court. Suppose a player makes 70% of his free throws. In one game he makes one of four, only 25%.\n\nThe chart shows six equally good players shooting a season each. Each line is one player's running hit rate, and the line marked \"True hit rate\" sits at 70%.",
+   "ask": "Drag the number of free throws from 20 to 600.",
+   "figure": "card", "param": "shots", "fixed": {"p": 70}, "start": 20, "goal": 600, "table": [20, 600],
+   "reveal": "Early on, any share turns up; after a few hundred throws, the six lines crowd together. Over a season of 600 free throws, his rate will land within a few points of 70%. One of four is just too few throws, and nobody says he has got worse."
+  },
+  {
+   "kind": "fill",
+   "title": "How far does one extra head move it?",
+   "text": "Back to Kerrich's coin. The share of heads is the number of heads divided by the number of tosses. With few tries, one surprise can rewrite the share.",
+   "ask": "Fill in the two blanks in the table.",
+   "table": {"cols": ["Tosses", "One extra head moves the share by"], "rows": [{"label": "The first ten", "cells": ["10", "?"]}, {"label": "The full run", "cells": ["10,000", "?"]}]},
+   "items": [
+    {
+     "cell": [0, 1],
+     "prompt": "In ten tosses, heads go from four to five. How far does the share move?",
+     "options": [
+      {"text": "One percentage point", "feedback": "That is too small. One head is one toss in ten, so it moves the share by a tenth."},
+      {"text": "Ten percentage points", "correct": true, "feedback": "One head is one toss in ten, so one extra head moves the share by ten percentage points."},
+      {"text": "Fifty percentage points", "feedback": "Fifty is where the share ends up, not how far it moved. It started at 40%."}
+     ]
+    },
+    {
+     "cell": [1, 1],
+     "prompt": "And one extra head in 10,000 tosses?",
+     "options": [
+      {"text": "Ten percentage points", "feedback": "Ten percentage points is what happens with ten tosses. In 10,000 tosses one head is only one toss in 10,000."},
+      {"text": "One percentage point", "feedback": "That is a hundred times too big. In 10,000 tosses it takes a hundred extra heads to move the share by one percentage point."},
+      {"text": "0.01 points", "correct": true, "feedback": "One head is only one toss in 10,000, so it moves the share by only 0.01 points."}
+     ]
+    }
+   ],
+   "reveal": "Toss a coin ten times, and one extra head moves the share by ten percentage points; toss it 10,000 times, and it moves only 0.01 points. The more tosses there are, the less one surprise counts for in the share."
+  },
+  {
+   "kind": "predict",
+   "title": "A hundred tosses: how far off?",
+   "text": "Each surprise counts for less, but the surprises also pile up. A fair coin's true rate is half, and the share you actually get from tossing it is usually a little off from half. Call the size of that gap the **error**.",
+   "ask": "Toss a fair coin a hundred times. By how many percentage points is the share of heads typically off from half? Drag to your guess first, then see the answer.",
+   "label": "Your guess for the error",
+   "unit": " percentage points", "min": 0, "max": 30, "start": 0, "tolerance": 2,
+   "answer": "100*sqrt(0.25/100)",
+   "answerLabel": "Worked out",
+   "high": "Extra heads and missing heads don't all push the same way. Many of them cancel each other out.",
+   "low": "Extra heads and missing heads don't all cancel. When several go the same way, the gap adds up.",
+   "reveal": "About five percentage points. If something's true rate is $p$ and you try it $n$ times, the share you work out is typically off from $p$ by about $\\sqrt{p(1-p)/n}$. Toss a fair coin a hundred times: $\\sqrt{0.25/100}=0.05$. Toss it 10,000 times, and it is off by only half a point. $n$ sits under the square root, so you need four times as many tries to halve the error."
+  },
+  {
+   "kind": "choose",
+   "title": "Does anyone pay back the missing head?",
+   "text": "Kerrich got only four heads in his first ten tosses, one head short of half. Suppose the next 990 tosses came out exactly half and half.",
+   "ask": "After 1,000 tosses, what is the share of heads?",
+   "items": [{
+    "options": [
+     {"text": "50%", "feedback": "That would take one extra head later on to make up for the missing one. The next 990 tosses came out exactly half and half, so there is no extra head."},
+     {"text": "49.9%", "correct": true, "feedback": "There are 4+495=499 heads in all, and the share over 1,000 tosses is 49.9%."},
+     {"text": "40%", "feedback": "40% is the share for the first ten tosses only. The 990 tosses that came after, half and half, dilute it."}
+    ]
+   }],
+   "reveal": "Nobody paid back the missing head; it was just diluted by all the tosses that came after. The share settles, but nothing is making up the difference."
+  },
+  {
+   "kind": "choose",
+   "title": "Can you tell 1% from 2%?",
+   "text": "Now measure something rare, with a 1% chance. Try it a hundred times, and the typical swing in the share you work out is about one percentage point.",
+   "ask": "With only a hundred tries, can you tell 1% from 2%?",
+   "items": [{
+    "options": [
+     {"text": "Yes: 2% is twice 1%", "feedback": "Twice as much sounds like a big gap, but the typical swing is about one percentage point, as big as the 1% itself. Something that is truly 1% can easily come out as 2%."},
+     {"text": "No", "correct": true, "feedback": "The typical swing is about one percentage point, as big as the 1% itself, so you can't tell 1% from 2% at all."},
+     {"text": "Yes: a hundred tries is plenty", "feedback": "A hundred tries is not plenty for something this rare. Something with a 1% chance turns up only about once in a hundred tries."}
+    ]
+   }],
+   "reveal": "Only at 10,000 tries does the swing fall to 0.1 points, and the two can be told apart. The rarer the thing you're measuring, the more tries you need."
+  },
+  {
+   "kind": "choose",
+   "title": "What more tries can't wash out",
+   "text": "Counting tries tells you most when the repeats are independent and the rules don't change: tossing coins, rolling dice, a big batch of insurance policies that have nothing to do with each other. When either condition fails, or the sample itself is skewed, a big count doesn't help.",
+   "ask": "In each of these two cases, where does the trouble lie?",
+   "items": [
+    {
+     "prompt": "An online shop records a thousand clicks, all from one person. Do they count as a thousand customers?",
+     "options": [
+      {"text": "Yes: that is plenty of clicks", "feedback": "The count is big, but that is not enough. The clicks all come from one person, so they are not independent of each other."},
+      {"text": "No: the clicks are not independent", "correct": true, "feedback": "A thousand clicks from one person are not independent of each other, and they are not a thousand customers."}
+     ]
+    },
+    {
+     "prompt": "In 1936 the American magazine *The Literary Digest* got back about 2.4 million survey forms and still called the presidential election wrong. What went wrong?",
+     "options": [
+      {"text": "Too few survey forms", "feedback": "The number of forms was not the problem: 2.4 million is a lot. The sample was skewed, and no number of tries will wash that out."},
+      {"text": "Mailing list and repliers were unlike voters", "correct": true, "feedback": "Both its mailing list and the people who wrote back were different from voters as a whole, and about 2.4 million forms could not make up for that."}
+     ]
+    }
+   ],
+   "reveal": "If the sample is skewed, no number of tries will wash that out. The same goes when the rules change: if the records from before and after a site redesign are mixed together, what you estimate is a blend of the two periods."
+  },
+  {
+   "kind": "choose",
+   "title": "Now judge a pharmacy ranking",
+   "text": "The last question moves to pharmacies. When you see a percentage, first ask how many tries it was worked out from.",
+   "ask": "Pick an answer. You can pick again if it is wrong.",
+   "question": 0
+  }
+ ]
+}
