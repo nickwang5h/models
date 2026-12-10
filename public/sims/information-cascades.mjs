@@ -58,7 +58,7 @@ const W = {
   en: { next: 'Next person', all: 'Finish', again: 'New queue', good: 'The shop is good', many: 'Run 1,000 queues',
     isGood: 'A good shop', isBad: 'A bad shop', in: (n, k) => `${n} of ${k} go in`,
     tip: 'What each privately heard', act: 'What each did', saysGood: 'Says good', saysBad: 'Says bad', enter: 'Went in', pass: 'Walked past', against: 'Went against own tip',
-    from: (k) => `From person ${k} on, everyone follows whatever they heard`, none: 'Nobody is following yet',
+    from: (k) => `From person ${k} on, everyone follows, whatever their tip`, none: 'Nobody is following yet',
     vote: 'A show of hands on the tips', vGood: 'most say good', vBad: 'most say bad', vTie: 'a tie', wrong: 'Queues out of 1,000 that all go wrong',
     label: 'A queue of twenty: the top row is what each privately heard, the bottom row whether each went in',
     say: (k, n, g, b) => `${n} of ${k} go in; ${g} tips say good, ${b} say bad` },

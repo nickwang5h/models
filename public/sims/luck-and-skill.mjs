@@ -33,8 +33,8 @@ const W = {
     say: (f, n, a, b, e) => `${f}，打了 ${n} 场：强的一方赢 ${a} 场，弱的一方赢 ${b} 场；照算强的一方该赢 ${e}` },
   en: { edge: 'Stronger side wins each game', format: 'Games in a match', formats: { 1: '1 game', 3: 'Best of 3', 5: 'Best of 5', 7: 'Best of 7', 31: 'Best of 31' },
     one: 'Play one match', many: 'Play 100 more', title: (f, n, k) => `${f} · the weaker side won ${k} of ${n}`, strong: 'Stronger side won', weak: 'Weaker side won', unit: '',
-    exact: 'By the maths, the stronger wins', note: 'An assumption of this demo: “Best of 31” is an extra setting added here; the card stops at best of 7', last: 'The match just played', label: 'A hundred matches, one square each: green when the stronger side won, red when the weaker side did',
-    say: (f, n, a, b, e) => `${f}, ${n} matches: the stronger side won ${a}, the weaker side ${b}; by the maths the stronger side wins ${e}` },
+    exact: 'By the math, the stronger wins', note: 'An assumption of this demo: “Best of 31” is an extra setting added here; the card stops at best of 7', last: 'The match just played', label: 'A hundred matches, one square each: green when the stronger side won, red when the weaker side did',
+    say: (f, n, a, b, e) => `${f}, ${n} matches: the stronger side won ${a}, the weaker side ${b}; by the math the stronger side wins ${e}` },
 };
 const pc = (v) => `${Math.round(v * 100)}%`;
 

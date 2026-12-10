@@ -42,9 +42,9 @@ const W = {
     label: '横轴是骰子的总和，每掷一次在对应的那一列上加一格',
     say: (n, t, m, v) => `${n} 颗骰子掷了 ${t} 次，总和平均 ${m}，宽度是一颗的 ${v} 倍` },
   en: { many: 'Dice added up', dice: (n) => `${n}`, one: 'Throw once', hundred: 'Throw 100', clear: 'Clear', times: 'Throws', timesVal: (n) => `${n}`,
-    mean: 'Average total', wide: 'Width, in single dice', wideVal: (v) => `${v}×`, root: (n, v) => `expected ${v}×`, mid: (v) => `middle ${v}`, should: 'Line: the shape enough throws pile into',
+    mean: 'Average total', wide: 'Width vs one die', wideVal: (v) => `${v}×`, root: (n, v) => `expected ${v}×`, mid: (v) => `middle ${v}`, should: 'Line: the shape enough throws pile into',
     label: 'Across: the total of the dice; each throw adds one square to its column',
-    say: (n, t, m, v) => `${n} dice, ${t} throws: the totals average ${m} and are ${v} times as wide as one die` },
+    say: (n, t, m, v) => `${n === 1 ? '1 die' : `${n} dice`}, ${t} throws: the totals average ${m} and are ${v} times as wide as one die` },
 };
 const one = (v) => String(Number(v.toFixed(1)));
 

@@ -40,9 +40,9 @@ const W = {
     say: (a, b, r, d, p) => `一千人里从 ${a} 个变成 ${b} 个，相对${r}，绝对${d}，${p} 个百分点` },
   en: { base: 'Ill to begin with, per 1,000', unit: (n) => `${n}`, rel: 'Change in risk', label: 'A thousand people, one square each',
     both: 'Ill either way', was: 'Ill before', spared: 'Spared', added: 'Added', line: 'Per 1,000', to: (a, b, ap) => `${a} → ${ap ? 'about ' : ''}${b}`, about: 'about ',
-    relWord: 'Relative', abs: 'Absolute', absVal: (d, down, ap) => (d === 0 ? `less than 1 ${down ? 'fewer' : 'more'}` : `${ap ? 'about ' : ''}${Math.abs(d)} ${down ? 'fewer' : 'more'}`), pts: (p) => `${p} points`,
+    relWord: 'Relative', abs: 'Absolute', absVal: (d, down, ap) => (d === 0 ? `less than 1 ${down ? 'fewer' : 'more'}` : `${ap ? 'about ' : ''}${Math.abs(d)} ${down ? 'fewer' : 'more'}`), pts: (p) => `${p} ${/(^| )1$/.test(p) ? 'point' : 'points'}`,
     nnt: 'People per one spared', nntVal: (v) => `${v}`,
-    say: (a, b, r, d, p) => `From ${a} to ${b} in 1,000: ${r} in relative terms, ${d}, ${p} percentage points` },
+    say: (a, b, r, d, p) => `From ${a} to ${b} in 1,000: ${r} in relative terms, ${d}, ${p} percentage ${/(^| )1$/.test(p) ? 'point' : 'points'}` },
 };
 
 export function mount(root, lang) {
@@ -73,7 +73,7 @@ export function mount(root, lang) {
     // whole people when the difference is at least one; the exact fraction of a point when it rounds to nothing
     const points = (v.approx && v.diff !== 0 ? w.about : '') + num(Math.abs(v.diff !== 0 ? v.diff / 10 : c.points));
     const abs = w.absVal(v.diff, down, v.approx);
-    const nnt = c.nnt == null ? null : (Number.isInteger(c.nnt) ? '' : w.about) + Math.round(c.nnt).toLocaleString('en-US');
+    const nnt = c.nnt == null ? null : (Number.isInteger(c.nnt) ? '' : w.about) + (lang === 'zh' ? String(Math.round(c.nnt)) : Math.round(c.nnt).toLocaleString('en-US'));
     put(read,
       h('span', {}, w.line, h('b', { text: w.to(base, v.after, v.approx) })),
       h('span', {}, w.relWord, h('b', { text: sign(rel) })),
