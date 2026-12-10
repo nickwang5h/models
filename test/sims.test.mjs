@@ -42,12 +42,13 @@ import * as berkson from '../public/sims/selection-bias-berkson.mjs';
 import * as pricing from '../public/sims/price-discrimination.mjs';
 import * as supply from '../public/sims/supply-demand.mjs';
 import * as large from '../public/sims/law-of-large-numbers.mjs';
+import * as hill from '../public/sims/local-optimum.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('thirty-seven cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 37);
+test('thirty-eight cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 38);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -1295,4 +1296,33 @@ test('large numbers: over many shooters the early shares scatter and the seasonâ
   assert.ok(at(4).some((v) => v <= 0.25) && at(4).some((v) => v === 1));
   assert.ok(at(600).every((v) => Math.abs(v - 0.7) < 0.07));
   for (const seed of large.OTHERS) assert.ok(Math.abs(large.shares(large.throws(seed))[599] - 0.7) < 0.06);
+});
+
+test('local optimum: the ground is the cardâ€™s 30-metre mound, 20-metre dip and 80-metre mountain', () => {
+  assert.equal(Math.round(hill.height(hill.MOUND)), 30);
+  assert.equal(Math.round(hill.height(hill.MOUNTAIN)), 80);
+  assert.equal(Math.round(hill.dip()), 20);
+  // nowhere is higher than the mountain top, and the mound is a top of its own
+  for (let k = 0; k <= hill.LAST; k++) assert.ok(hill.height(k) <= hill.height(hill.MOUNTAIN), `${k}`);
+  assert.ok(hill.height(hill.MOUND - 1) < hill.height(hill.MOUND) && hill.height(hill.MOUND + 1) < hill.height(hill.MOUND));
+});
+
+test('local optimum: stepping only uphill stops on the mound; past the valley it reaches the mountain', () => {
+  assert.deepEqual(hill.greedy(0), [0, 1, 2, 3]);
+  assert.equal(hill.stops(0), hill.MOUND);
+  assert.equal(hill.uphill(hill.MOUND), null);
+  assert.equal(hill.uphill(hill.MOUNTAIN), null);
+  // every step of an uphill walk is higher than the last
+  for (let start = 0; start <= hill.LAST; start++) {
+    const path = hill.greedy(start);
+    for (let i = 1; i < path.length; i++) assert.ok(hill.height(path[i]) > hill.height(path[i - 1]), `${start}`);
+    assert.ok([hill.MOUND, hill.MOUNTAIN].includes(path.at(-1)), `${start} ends on a top`);
+  }
+  // which top you reach depends on where you set out: the mound from this side of the valley, the mountain from the other
+  assert.equal(hill.stops(8), hill.MOUND);
+  assert.equal(hill.stops(11), hill.MOUNTAIN);
+  assert.equal(hill.stops(hill.LAST), hill.MOUNTAIN);
+  // the way from the mound to the mountain goes down before it goes up
+  assert.ok(hill.height(hill.MOUND + 1) < hill.height(hill.MOUND));
+  assert.equal(Math.round(hill.dip(hill.MOUNTAIN, hill.MOUND)), 70);
 });
