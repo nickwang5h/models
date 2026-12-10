@@ -173,5 +173,58 @@
     ]
    }
   ]
+ },
+ "figure": {
+  "kind": "demo",
+  "title": "Lessons didn't change; fans got faster to make",
+  "caption": "The teacher always gives one lesson an hour. Drag how long the factory takes to double its output: the faster it doubles, the more fans a lesson is worth.",
+  "x": {
+   "label": "Years on",
+   "min": 0,
+   "max": 48
+  },
+  "y": {
+   "label": "Fans one lesson is worth",
+   "min": 0
+  },
+  "params": [
+   {
+    "id": "d",
+    "label": "Doubles every",
+    "min": 12,
+    "max": 48,
+    "step": 6,
+    "value": 24,
+    "unit": " yr"
+   }
+  ],
+  "series": [
+   {
+    "name": "Piano lesson",
+    "expr": "2^(x/d)",
+    "tone": "accent"
+   }
+  ],
+  "marks": [
+   {
+    "x": 24,
+    "y": "2^(24/d)",
+    "text": "Year 24"
+   }
+  ],
+  "readouts": [
+   {
+    "label": "A lesson, year 24",
+    "expr": "2^(24/d)",
+    "unit": " fans",
+    "digits": 1
+   },
+   {
+    "label": "Lessons' hours, yr 24",
+    "expr": "2^(24/d)/(1+2^(24/d))*100",
+    "unit": "%",
+    "digits": 0
+   }
+  ]
  }
 }
