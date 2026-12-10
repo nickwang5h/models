@@ -110,6 +110,9 @@ main:focus{outline:none}
 }
 @media (min-width:721px) and (max-width:800px){
   html[lang="en"] .bar nav .count{display:none}
+  /* with the lessons' link the English bar is one item longer: the dumpling keeps its picture and its aria-label */
+  html[lang="en"] .bar .tip.hd .tl{display:none}
+  html[lang="en"] .bar .tip.hd{padding:0 12px}
 }
 
 /* support: the one filled pill in the top bar, and the line at the end of a card */
