@@ -41,12 +41,13 @@ import * as nash from '../public/sims/nash-equilibrium.mjs';
 import * as berkson from '../public/sims/selection-bias-berkson.mjs';
 import * as pricing from '../public/sims/price-discrimination.mjs';
 import * as supply from '../public/sims/supply-demand.mjs';
+import * as large from '../public/sims/law-of-large-numbers.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('thirty-six cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 36);
+test('thirty-seven cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 37);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -1252,4 +1253,46 @@ test('supply and demand: both shocks end at 12 yuan, one selling 140 and the oth
     assert.equal(n.sold + n.short, n.want);
     assert.equal(n.sold + n.left, n.make);
   }
+});
+
+test('large numbers: the card’s shooter, game and season', () => {
+  assert.equal(large.RATE, 0.7);
+  assert.equal(large.GAME, 4);
+  assert.equal(large.SEASON, 600);
+  // the card's formula: a fair coin is off by about five points after 100 tosses and half a point after 10,000
+  assert.ok(Math.abs(large.typical(100, 0.5) - 0.05) < 1e-12);
+  assert.ok(Math.abs(large.typical(10000, 0.5) - 0.005) < 1e-12);
+  // four times the tries halve the error
+  assert.ok(Math.abs(large.typical(400) * 2 - large.typical(100)) < 1e-12);
+  // a 1% event over 100 tries swings by about a point, over 10,000 by a tenth of one
+  assert.ok(Math.abs(large.typical(100, 0.01) - 0.01) < 0.0006);
+  assert.ok(Math.abs(large.typical(10000, 0.01) - 0.001) < 0.00006);
+});
+
+test('large numbers: the first shooter opens one of four and ends the season within a few points of 70%', () => {
+  const list = large.throws(large.SEED);
+  assert.equal(list.length, 600);
+  assert.ok(list.every((v) => v === 0 || v === 1));
+  assert.deepEqual(large.throws(large.SEED), list);
+  const makes = large.made(list);
+  const run = large.shares(list);
+  assert.equal(makes[3], 1);                 // the card's game: one of four, 25%
+  assert.equal(run[3], 0.25);
+  assert.equal(makes[599], 410);
+  assert.ok(Math.abs(run[599] - 0.7) < 0.03);
+  // the share closes in while the count drifts further from 70% of the throws: nothing is paid back
+  assert.ok(Math.abs(run[599] - 0.7) < Math.abs(run[99] - 0.7) && Math.abs(run[99] - 0.7) < Math.abs(run[3] - 0.7));
+  assert.ok(Math.abs(large.gap(makes[599], 600)) > Math.abs(large.gap(makes[3], 4)));
+  assert.ok(Math.abs(large.gap(makes[599], 600) + 10) < 1e-9);
+  assert.equal(large.gap(7, 10), 0);
+});
+
+test('large numbers: over many shooters the early shares scatter and the season’s do not', () => {
+  const seeds = Array.from({ length: 200 }, (_, k) => 1000 + k);
+  const at = (n) => seeds.map((seed) => large.shares(large.throws(seed))[n - 1]);
+  const spread = (list) => { const m = list.reduce((a, b) => a + b, 0) / list.length; return Math.sqrt(list.reduce((a, b) => a + (b - m) ** 2, 0) / list.length); };
+  for (const n of [10, 100, 600]) assert.ok(Math.abs(spread(at(n)) - large.typical(n)) < 0.3 * large.typical(n), `${n}`);
+  assert.ok(at(4).some((v) => v <= 0.25) && at(4).some((v) => v === 1));
+  assert.ok(at(600).every((v) => Math.abs(v - 0.7) < 0.07));
+  for (const seed of large.OTHERS) assert.ok(Math.abs(large.shares(large.throws(seed))[599] - 0.7) < 0.06);
 });

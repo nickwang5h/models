@@ -38,6 +38,7 @@ export const SIMS = {
   'selection-bias-berkson': { zh: '换你见得到哪几格的人，看好看和好相处怎么绑到一起', en: "Change which boxes of people you get to meet and watch a link appear" },
   'price-discrimination': { zh: '先拖一个价，看最多收多少；再分两档，放一位朋友冒充学生', en: "Drag one price and see the most it takes, then try two tiers and let a friend pose as a student" },
   'supply-demand': { zh: '拖价牌定个价，看是有人空手走还是面剩下；再让价牌自己走', en: "Drag the price sign and see who goes without or what is left over, then let it move itself" },
+  'law-of-large-numbers': { zh: '先罚一场四个，再十个、一百个地罚下去', en: "Shoot a game of four, then keep going by tens and hundreds" },
 };
 
 export const TRY = { zh: '动手试试', en: 'Try it' };
