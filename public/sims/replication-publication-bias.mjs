@@ -42,7 +42,7 @@ const W = {
     label: 'A number line: each dot is the effect one lab measured; those past the bar are published, the rest go in the drawer',
     say: (n, p, pm, am, open) => `${n} labs, ${p} published${pm == null ? '' : `; published effects average ${pm}`}${open ? `; all studies average ${am}` : ''}` },
 };
-const two = (v) => (Math.abs(v) < 0.005 ? '0.00' : v.toFixed(2));
+const two = (v) => (Math.abs(v) < 0.005 ? '0.00' : v.toFixed(2).replace('-', '−'));
 
 export function mount(root, lang) {
   const w = W[lang];
