@@ -29,12 +29,13 @@ import * as advantage from '../public/sims/comparative-advantage.mjs';
 import * as bottlenecks from '../public/sims/bottlenecks.mjs';
 import * as replication from '../public/sims/replication-publication-bias.mjs';
 import * as clt from '../public/sims/central-limit-theorem.mjs';
+import * as liquidity from '../public/sims/liquidity.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('twenty-four cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 24);
+test('twenty-five cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 25);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -762,4 +763,46 @@ test('central limit theorem: the total gets wider with the square root of the co
   }
   // the same seed throws the same dice
   assert.deepEqual(clt.throws(2, 100, rng(13)), clt.throws(2, 100, rng(13)));
+});
+
+test('liquidity: selling eats the card\'s buy orders from the highest bid down', () => {
+  assert.deepEqual(liquidity.BOOK, [[99, 50], [95, 50], [90, 100]]);
+  const fifty = liquidity.sell(50);
+  assert.equal(fifty.avg, 99);                       // 只卖 50 股，每股拿 99 元
+  assert.equal(fifty.short, 0);
+  const hundred = liquidity.sell(100);
+  assert.equal(hundred.avg, 97);                     // 卖 100 股，均价 97 元
+  assert.equal(hundred.last, 95);
+  const all = liquidity.sell(200);
+  assert.equal(all.cash, 18700);                     // 共拿到 18700 元
+  assert.equal(all.avg, 93.5);                       // 均价 93.5 元
+  assert.equal(all.short, 1100);                     // 少拿 1100 元
+  assert.equal(all.shortEach, 5.5);                  // 每股少 5.5 元
+  assert.equal(all.last, 90);
+  assert.deepEqual(all.fills.map((f) => f.taken), [50, 50, 100]);
+  assert.equal(all.unsold, 0);
+  assert.ok(Math.abs(liquidity.sell(150).avg - 94.67) < 0.005);   // the card's chart point
+  let last = Infinity;
+  for (let n = liquidity.STEP; n <= liquidity.MAX; n += liquidity.STEP) {
+    const r = liquidity.sell(n);
+    assert.ok(r.avg <= last, 'the average never rises as more is sold');
+    assert.equal(r.fills.reduce((sum, f) => sum + f.taken, 0), n);
+    last = r.avg;
+  }
+});
+
+test('liquidity: fifty a day all go at 99; after other sellers only the 90 orders are left', () => {
+  const slow = liquidity.overDays(200);
+  assert.equal(slow.days, 4);                        // 分四天卖
+  assert.equal(slow.cash, 19800);                    // 全按 99 元成交
+  assert.equal(slow.short, 0);
+  assert.equal(liquidity.overDays(120).days, 3);
+  assert.deepEqual(liquidity.overDays(120).fills.map((f) => f.taken), [50, 50, 20, 0]);
+  assert.deepEqual(liquidity.CROWD, [[90, 100]]);    // 轮到你时只剩 90 元
+  const late = liquidity.crowd(200);
+  assert.equal(late.sold, 100);
+  assert.equal(late.unsold, 100);
+  assert.equal(late.avg, 90);
+  assert.equal(late.shortEach, 9);
+  assert.equal(liquidity.crowd(60).unsold, 0);
 });
