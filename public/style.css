@@ -96,6 +96,18 @@ main:focus{outline:none}
 .theme:hover{background:var(--hover);color:var(--ink)}
 .theme svg{width:18px;height:18px}
 
+/* between phone width and a full desk the bar stays on one line: nothing in it wraps, and the count of cards and
+   disciplines beside the name, which the home page says again, steps aside */
+.mark,.bar nav a{white-space:nowrap}
+@media (min-width:721px) and (max-width:960px){
+  .mark small{display:none}
+  .bar nav{gap:16px}
+  .bar .tip.hd{margin:0 4px 0 6px}
+}
+@media (min-width:721px) and (max-width:800px){
+  html[lang="en"] .bar nav .count{display:none}
+}
+
 /* support: the one filled pill in the top bar, and the line at the end of a card */
 .tip{display:inline-flex;align-items:center;gap:7px;min-height:34px;padding:0 15px 0 12px;border-radius:999px;flex:none;white-space:nowrap;
   background:var(--accent);color:var(--paper);font-weight:600;font-size:var(--fs-14);line-height:1;letter-spacing:.01em;
@@ -847,12 +859,23 @@ h3{scroll-margin-top:24px}
 @media (min-width:721px) and (max-width:1227px){
   .page .why{grid-template-columns:minmax(0,1fr);max-width:calc(var(--measure) + 2 * var(--hang))}
 }
+/* the same reading column on the other pages: the day's page, the home page's lead, a row's detail on the timeline */
+@media (min-width:721px){
+  .day .dpart p,.lead .today .ex,.lead .today .one,.plainpage>.one,.tr p.dt,.dt .nw{max-width:39.5rem}
+  .day .dpart p,.lead .today .ex{font-size:var(--fs-18);line-height:1.8;color:var(--ink)}
+  .day .dpart h2{font-size:var(--fs-21);line-height:1.45;margin-bottom:.5em}
+  .day .dpart{margin-top:40px}
+  .dt .nw{font-size:var(--fs-17);line-height:1.8}
+  .tr p.dt{font-size:var(--fs-15);line-height:1.75}
+  .qs .stem{color:var(--ink)}
+  html:not([lang="en"]) .day .dpart p{text-align:justify}
+}
 /* Chinese prose is set flush on both edges, as in print: the characters are square, and a ragged edge comes only
    from where punctuation and Latin happen to fall. An opening bracket at the start of a line gives up its blank half. */
 @media (min-width:721px){
   html:not([lang="en"]) :is(.scene,.plain,.why .main,.ex3,.later .d) p:not(.src,.who,.f),html:not([lang="en"]) :is(.uses dd,.ask li span,.with .ws,.later .now){text-align:justify}
 }
-.scene,.plain,.why,.later,.tools,.head .one{text-spacing-trim:trim-start;text-autospace:normal}
+.scene,.plain,.why,.later,.tools,.head .one,.day .dpart,.today .ex,.today .one,.qs{text-spacing-trim:trim-start;text-autospace:normal}
 @media (max-width:1227px){
   .ua{grid-template-columns:1fr}
   .why{grid-template-columns:1fr}
