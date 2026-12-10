@@ -175,5 +175,37 @@
     ]
    }
   ]
+ },
+ "figure": {
+  "kind": "chart",
+  "type": "hbar",
+  "title": "Seen thousands of times, drawn wrong by 44%",
+  "caption": "Of people who rarely ride, 44% drew the chain wrong, and 36% still picked a wrong chain with four drawings in front of them. Among regular cyclists, only 6%.",
+  "categories": [
+   "Rarely ride: draw",
+   "Rarely ride: pick",
+   "Cyclists: draw"
+  ],
+  "y": {
+   "label": "Got the chain wrong",
+   "unit": "%",
+   "min": 0,
+   "max": 50
+  },
+  "series": [
+   {
+    "name": "Got the chain wrong",
+    "values": [
+     44,
+     36,
+     6
+    ],
+    "tones": [
+     "warn",
+     "warn",
+     "muted"
+    ]
+   }
+  ]
  }
 }
