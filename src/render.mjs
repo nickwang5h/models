@@ -36,7 +36,9 @@ export function markdown(text, { inline = false, output = 'html' } = {}) {
     return `@@M${pieces.length - 1}@@`;
   });
   const html = inline ? md.parseInline(held) : md.parse(held);
-  return html.replace(/@@M(\d+)@@/g, (_, n) => pieces[Number(n)]);
+  // "**一句。** 下一句": the space after the bold sentence is a Markdown habit, not Chinese; in justified text it is
+  // stretched into a hole. Drop it when the bold part ends in full-width punctuation.
+  return html.replace(/([。！？；，：、」』）])<\/strong>[ \t]+/g, '$1</strong>').replace(/@@M(\d+)@@/g, (_, n) => pieces[Number(n)]);
 }
 
 const USE_KEYS = USES.map(([key]) => key);
