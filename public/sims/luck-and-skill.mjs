@@ -29,11 +29,11 @@ export const strongWins = (list) => list.filter((m) => m.a > m.b).length;
 const W = {
   zh: { edge: '强的一方每局赢', format: '一场打几局', formats: { 1: '一局', 3: '三局两胜', 5: '五局三胜', 7: '七局四胜', 31: '31 局 16 胜' },
     one: '打一场', many: '再打 100 场', title: (f, n, k) => `${f} · ${n} 场里弱的一方赢了 ${k} 场`, strong: '强的一方赢', weak: '弱的一方赢', unit: ' 场',
-    exact: '照算，强的一方该赢', last: '刚打的这场', label: '一百场比赛，一格一场：绿的是强的一方赢，红的是弱的一方赢',
+    exact: '照算，强的一方该赢', note: '演示假设：「31 局 16 胜」是这里另加的一档，卡上只讲到七局四胜', last: '刚打的这场', label: '一百场比赛，一格一场：绿的是强的一方赢，红的是弱的一方赢',
     say: (f, n, a, b, e) => `${f}，打了 ${n} 场：强的一方赢 ${a} 场，弱的一方赢 ${b} 场；照算强的一方该赢 ${e}` },
   en: { edge: 'Stronger side wins each game', format: 'Games in a match', formats: { 1: '1 game', 3: 'Best of 3', 5: 'Best of 5', 7: 'Best of 7', 31: 'Best of 31' },
     one: 'Play one match', many: 'Play 100 more', title: (f, n, k) => `${f} · the weaker side won ${k} of ${n}`, strong: 'Stronger side won', weak: 'Weaker side won', unit: '',
-    exact: 'By the maths, the stronger wins', last: 'The match just played', label: 'A hundred matches, one square each: green when the stronger side won, red when the weaker side did',
+    exact: 'By the maths, the stronger wins', note: 'An assumption of this demo: “Best of 31” is an extra setting added here; the card stops at best of 7', last: 'The match just played', label: 'A hundred matches, one square each: green when the stronger side won, red when the weaker side did',
     say: (f, n, a, b, e) => `${f}, ${n} matches: the stronger side won ${a}, the weaker side ${b}; by the maths the stronger side wins ${e}` },
 };
 const pc = (v) => `${Math.round(v * 100)}%`;
@@ -81,6 +81,7 @@ export function mount(root, lang) {
       key('f-warn', w.weak, `${b}${w.unit}`, 'warn'),
       h('span', {}, w.exact, h('b', { text: e })),
       list.length < MATCHES && last ? h('span', {}, w.last, h('b', { text: `${last.a} : ${last.b}` })) : null,
+      n === 31 ? h('span', {}, w.note) : null,
     );
     say.say(w.say(w.formats[n], list.length, a, b, e));
   }
