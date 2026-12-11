@@ -47,13 +47,15 @@ export function settle(a = START[0], b = START[1], limit = 100) {
 const W = {
   zh: { a: '甲', b: '乙', title: (x, y) => `甲的客人 ${x} · 乙的客人 ${y}`, at: (n, v) => `${n} ${v} 米`, m: (v) => `${v} 米`, ends: ['0', '500 米', '1 公里'],
     move: '乙也挪一步', reset: '回到开头', mine: '甲的客人', theirs: '乙的客人', walk: '游客平均要走', first: '开头各站四分之一处时是 125 米',
-    stay: '乙不动：挪到哪儿都不多一个客人，轮到你', trail: '每挪一次记一行，往下是后来', hint: '拖甲的摊子，再让乙挪',
+    stay: '乙不动：挪到哪儿都不多一个客人，轮到你',
+    jump: '乙贴着你停下了。把甲拖到乙的另一侧、人多的那一头，再让乙挪：两家会一跳一跳挤到正中', middle: '两家都在正中，各分一半：谁再挪都只会少', trail: '每挪一次记一行，往下是后来', hint: '拖甲的摊子，再让乙挪',
     note: '演示假设：位置按 50 米一格，乙一步最多挪 100 米，挑够得着的地方里客人最多的；站在同一处算各分一半。',
     label: '一公里的沙滩：甲、乙两个摊子，颜色分出各自的客人', knob: '甲的位置',
     say: (a, b, x, y, w) => `甲在 ${a} 米，乙在 ${b} 米：甲的客人 ${x}，乙的客人 ${y}，游客平均要走 ${w} 米` },
   en: { a: 'A', b: 'B', title: (x, y) => `A’s customers ${x} · B’s ${y}`, at: (n, v) => `${n} ${v} m`, m: (v) => `${v} m`, ends: ['0', '500 m', '1 km'],
     move: 'B moves too', reset: 'Back to the start', mine: 'A’s customers', theirs: 'B’s customers', walk: 'Average walk', first: 'It was 125 m at the start, each a quarter of the way in',
-    stay: 'B stays put: no spot in reach wins more customers. Your turn', trail: 'One row per move, later ones lower', hint: 'Drag A’s stall, then let B move',
+    stay: 'B stays put: no spot in reach wins more customers. Your turn',
+    jump: 'B has stopped right beside you. Drag A to B’s other side, the longer stretch, then let B move: jump by jump the two end up in the middle', middle: 'Both are in the middle with half each: a move by either only loses customers', trail: 'One row per move, later ones lower', hint: 'Drag A’s stall, then let B move',
     note: 'Assumptions of this demo: spots are 50 m apart, B moves at most 100 m a step, to the spot in reach with the most customers; on the same spot they split evenly.',
     label: 'A one-kilometre beach: stalls A and B, shaded by whose customers are whose', knob: 'A’s position',
     say: (a, b, x, y, w) => `A at ${a} m, B at ${b} m: A’s customers ${x}, B’s ${y}, average walk ${w} m` },
@@ -134,7 +136,8 @@ export function mount(root, lang) {
       key('f-ink2', w.theirs, pc(theirs)),
       h('span', {}, w.walk, h('b', { text: w.m(far) })),
       h('span', {}, w.first),
-      stuck ? h('span', { class: 'warn' }, w.stay) : null,
+      stuck && a === LENGTH / 2 && b === LENGTH / 2 ? h('span', { class: 'acc' }, w.middle) : stuck ? h('span', { class: 'warn' }, w.stay) : null,
+      stuck && mine < 0.5 && Math.abs(a - b) <= GRID ? h('span', {}, w.jump) : null,
       h('span', {}, w.note));
     say.say(w.say(a, b, pc(mine), pc(theirs), far));
   }
