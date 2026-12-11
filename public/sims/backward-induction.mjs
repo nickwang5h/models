@@ -59,7 +59,7 @@ const W = {
     lost: '页面数到 30，页面赢。', won: '你数到 30，你赢了。', score: (a, b) => `你赢 ${a} 局 · 页面赢 ${b} 局`,
     marks: (n, all) => `圈出的 ${n} 个数是从 30 倒着推出来的：数到其中一个，对手数几个，你都能补到下一个。往前一条条试，数法有 ${all} 种。`,
     weak: '演示的设定：页面够不着圈出的数时，只数 1 个。',
-    say: (a, b) => `你数到 ${a}，页面数到 ${b}`, start: (b) => `页面先数到 ${b}`, num: (n) => n.toLocaleString('en-US') },
+    say: (a, b) => `你数到 ${a}，页面数到 ${b}`, start: (b) => `页面先数到 ${b}`, num: (n) => String(n) },   // the Chinese cards write numbers without separators
   en: { label: 'The numbers 1 to 30 in a block, yours and the page\'s in two colors', rule: 'Take turns counting on by 1 or 2 numbers; whoever says 30 wins',
     first: 'Who counts first', you: 'You first', page: 'Page first', one: 'Count 1', two: 'Count 2', mark: 'Mark the stops to reach', again: 'New game',
     mine: 'Yours', its: 'The page\'s', at: 'Count is at', none: 'Not started: your turn', turn: 'Your turn',
