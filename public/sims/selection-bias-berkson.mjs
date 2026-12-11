@@ -35,7 +35,7 @@ const W = {
     label: '一百个人分四格，每格 25 人：好看不好看、好相处不好相处；见不到的格子是淡的',
     say: (m, a, b, v) => `你见到 ${m} 人。好看的人里好相处的占 ${a}，不好看的人里占 ${b}。${v}` },
   en: { who: 'Who you meet', all: 'Everyone', bar: 'One of the two is enough', kinds: { both: 'Both', looks: 'Only good-looking', nice: 'Only easygoing', neither: 'Neither' }, pick: 'Or pick the boxes you get to meet',
-    rows: ['Good-looking', 'Not'], cols: ['Easygoing', 'Not easygoing'], met: 'You meet', people: (n) => `${n}`,
+    rows: ['Good-looking', ['Not', 'good-looking']], cols: ['Easygoing', 'Not easygoing'], met: 'You meet', people: (n) => `${n}`,
     looks: 'Easygoing, among the good-looking', plain: 'Easygoing, among the others', of: (a, b) => `${a} of ${b}`, none: 'you meet none',
     verdict: { harder: 'Good-looking now seems less easygoing', easier: 'Good-looking now seems more easygoing', same: 'Same on both sides: no link', none: 'One side is empty: nothing to compare' },
     truth: 'Among the hundred the two are unrelated: 25 in each box',
@@ -63,7 +63,10 @@ export function mount(root, lang) {
   }
   svg.append(
     ...w.cols.map((t, c) => s('text', { x: X0 + c * (CW + GAP) + CW / 2, y: 15, class: 'mid t-mut', text: t })),
-    ...w.rows.map((t, r) => s('text', { x: X0 - 8, y: Y0 + r * (CH + GAP) + CH / 2 + 4, class: 'end t-mut', text: t })),
+    // a label too long for the margin comes as two lines
+    ...w.rows.map((t, r) => (Array.isArray(t)
+      ? s('text', { class: 'end t-mut' }, ...t.map((line, k) => s('tspan', { x: X0 - 8, y: Y0 + r * (CH + GAP) + CH / 2 + 4 + (k - (t.length - 1) / 2) * 14, text: line })))
+      : s('text', { x: X0 - 8, y: Y0 + r * (CH + GAP) + CH / 2 + 4, class: 'end t-mut', text: t }))),
   );
 
   const read = h('div', { class: 'rd' });
