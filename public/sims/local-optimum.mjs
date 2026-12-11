@@ -33,7 +33,7 @@ const W = {
   zh: { label: '雾里的一段山路：只画出你走到过的地方旁边的地面', left: '往左一步', right: '往右一步', up: '只往高处走', lift: '掀开雾', again: '重来',
     you: '你的位置', at: (k, v) => `第 ${k} 步，高 ${v} 米`, now: '现在高度', best: '到过最高', down: '最多往下走过', unit: (v) => `${v} 米`, fog: '雾里看不见',
     mound: '小土包顶 30 米', mountain: '大山顶 80 米',
-    start: '每一步都往高处走，看能走到哪',
+    start: '每一步都往高处走，看能走到哪', scale: (v) => `${v} 米`, lead: ['你在起点，只看得见脚边。', '往右一步试试，或按「只往高处走」'],
     stuck: '前后都是下坡：困在 30 米的小土包上', valley: '正在往下走：照「只往高处走」的规矩，到不了这里',
     top: (d) => `到了 80 米的大山顶，中间先往下走了 ${d} 米`, climbing: '还能往高处走', edge: '这头没有路了',
     note: '演示假设：坡的形状照卡上那张图画，一步多远是这里定的；卡上只说了 30 米、80 米和中间要往下走二十米。',
@@ -41,7 +41,7 @@ const W = {
   en: { label: 'A stretch of hillside in fog: only the ground next to where you have stood is drawn', left: 'Step left', right: 'Step right', up: 'Only go uphill', lift: 'Lift the fog', again: 'Start over',
     you: 'Where you are', at: (k, v) => `step ${k}, ${v} m up`, now: 'Height now', best: 'Highest reached', down: 'Furthest down from your highest', unit: (v) => `${v} m`, fog: 'hidden in fog',
     mound: 'Mound top, 30 m', mountain: 'Mountain top, 80 m',
-    start: 'Step uphill every time and see where you get',
+    start: 'Step uphill every time and see where you get', scale: (v) => `${v} m`, lead: ['At the start you see only the ground at your feet.', 'Step right, or press “Only go uphill”.'],
     stuck: 'Downhill in front and behind: stuck on the 30 m mound', valley: 'Going down: the uphill-only rule never gets here',
     top: (d) => `On the 80 m mountain top, after going down ${d} m first`, climbing: 'You can still go higher', edge: 'No path this way',
     note: 'An assumption of this demo: the slopes follow the card’s figure and the length of a step is set here; the card gives only 30 m, 80 m and the twenty meters down in between.',
@@ -71,7 +71,13 @@ export function mount(root, lang) {
   const moundText = s('text', { x: x(MOUND), y: y(30) - 22, class: 'mid t-mut', text: w.mound });
   const mountainText = s('text', { x: x(MOUNTAIN), y: y(80) - 8, class: 'mid t-mut', text: w.mountain });
   const walker = s('circle', { r: 8, class: 'handle' });
-  svg.append(whole, wholeLine, seen, seenLine, s('line', { x1: X0, x2: X1, y1: BASE, y2: BASE, class: 'k-mut thin' }),
+  // a height scale across the fog, and a line of guidance until the first step
+  const scale = [30, 60].flatMap((v) => [
+    s('line', { x1: X0, x2: X1, y1: y(v), y2: y(v), class: 'k-rule thin' }),
+    s('text', { x: X1, y: y(v) - 4, class: 'end t-mut', text: w.scale(v) }),
+  ]);
+  const lead = s('text', {}, ...w.lead.map((line, k) => s('tspan', { x: X0, y: 12 + 15 * k, text: line })));
+  svg.append(...scale, lead, whole, wholeLine, seen, seenLine, s('line', { x1: X0, x2: X1, y1: BASE, y2: BASE, class: 'k-mut thin' }),
     bestLine, fogText, moundText, mountainText, walker);
 
   const read = h('div', { class: 'rd' });
@@ -92,7 +98,8 @@ export function mount(root, lang) {
   knob(walker, w.you, { min: 0, max: LAST, get: () => at, set: go, text: (k) => w.at(k, m(height(k))) });
 
   function draw() {
-    const a = Math.max(0, lo - 1); const b = Math.min(LAST, hi + 1);
+    const a = Math.max(0, lo - 2); const b = Math.min(LAST, hi + 2);   // two steps of ground show either side
+    lead.style.display = at === 0 && hi === 0 && !lifted ? '' : 'none';
     const v = height(at);
     whole.style.display = lifted ? '' : 'none';
     wholeLine.style.display = lifted ? '' : 'none';
