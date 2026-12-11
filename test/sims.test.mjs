@@ -47,12 +47,13 @@ import * as kelly from '../public/sims/kelly-criterion.mjs';
 import * as hotelling from '../public/sims/hotelling-competition.mjs';
 import * as delay from '../public/sims/time-delays.mjs';
 import * as explore from '../public/sims/explore-exploit.mjs';
+import * as critical from '../public/sims/critical-mass.mjs';
 import { cardPage } from '../src/render.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.abs(a - b) <= tol, `${msg ?? ''} ${a} is not within ${tol} of ${b}`);
 
-test('forty-two cards carry a simulation; each card and module exists, with both languages', async () => {
-  assert.equal(Object.keys(SIMS).length, 42);
+test('forty-three cards carry a simulation; each card and module exists, with both languages', async () => {
+  assert.equal(Object.keys(SIMS).length, 43);
   for (const [id, line] of Object.entries(SIMS)) {
     assert.ok(existsSync(`content/${id}.json`), id);
     assert.ok(existsSync(`public/sims/${id}.mjs`), id);
@@ -1514,4 +1515,62 @@ test('explore-exploit: same seed, same luck; the rule pays on average over 100 m
   // the opening round shown on the page
   const open = explore.play(explore.rule(100), explore.luck(explore.SEED, 100));
   assert.ok(open.total > 0);
+});
+
+test('critical mass: the averaged chain gives the card’s 80, 64 and 120, 144, and 500 in all at 0.8', () => {
+  assert.deepEqual(critical.RATES, [0.8, 1, 1.2]);
+  assert.equal(Math.round(critical.expected(critical.START, 0.8, 1)), 80);
+  assert.equal(Math.round(critical.expected(critical.START, 0.8, 2)), 64);
+  assert.equal(Math.round(critical.expected(critical.START, 1.2, 1)), 120);
+  assert.equal(Math.round(critical.expected(critical.START, 1.2, 2)), 144);
+  assert.equal(critical.expected(critical.START, 1, 10), 100);
+  assert.equal(Math.round(critical.total(100, 0.8)), 500);
+  assert.equal(Math.round(critical.total(50, 0.9)), 500);
+});
+
+test('critical mass: one person tells nobody, one or two, and the average is the chosen number', () => {
+  for (const r of critical.RATES) {
+    const rand = critical.rng(3);
+    let sum = 0;
+    const N = 20000;
+    for (let k = 0; k < N; k++) {
+      const n = critical.forwards(rand, r);
+      assert.ok(n >= 0 && n <= critical.FRIENDS && Number.isInteger(n));
+      sum += n;
+    }
+    assert.ok(Math.abs(sum / N - r) < 0.03, `${r}: ${sum / N}`);
+  }
+});
+
+test('critical mass: below 1 every message dies; above 1 a real share takes off, as the sum says', () => {
+  const run = (r, n, seed) => { const rand = critical.rng(seed); return Array.from({ length: n }, () => critical.message(rand, r)); };
+  const low = critical.tally(run(0.8, 3000, 5));
+  assert.equal(low.off, 0);
+  assert.equal(low.died, 3000);
+  assert.equal(critical.dieOut(0.8), 1);
+  assert.equal(critical.dieOut(1), 1);
+  assert.ok(Math.abs(critical.dieOut(1.2) - 4 / 9) < 1e-12);
+  const high = critical.tally(run(1.2, 3000, 5));
+  assert.equal(high.died + high.off, 3000);
+  assert.ok(Math.abs(high.died / 3000 - critical.dieOut(1.2)) < 0.04, `${high.died}`);
+  assert.ok(high.off / 3000 > 0.5);
+  // a message is a list of rounds from one person; it ends on its last non-empty round or on the round that reached the cap
+  for (const m of run(1.2, 300, 9)) {
+    assert.equal(m.rounds[0], 1);
+    assert.ok(m.rounds.every((n) => n > 0));
+    assert.equal(m.off, m.rounds[m.rounds.length - 1] >= critical.CAP);
+    assert.ok(m.rounds.slice(0, -1).every((n) => n < critical.CAP));
+  }
+  // the same seed gives the same messages
+  assert.deepEqual(run(1.2, 20, 11), run(1.2, 20, 11));
+});
+
+test('critical mass: across many messages, rounds 1 and 2 come out at the card’s averages per hundred', () => {
+  for (const [r, a, b] of [[0.8, 80, 64], [1.2, 120, 144]]) {
+    const rand = critical.rng(21);
+    const N = 20000;
+    const t = critical.tally(Array.from({ length: N }, () => critical.message(rand, r)));
+    assert.ok(Math.abs((t.round1 / N) * 100 - a) < 3, `${r}: ${(t.round1 / N) * 100}`);
+    assert.ok(Math.abs((t.round2 / N) * 100 - b) < 5, `${r}: ${(t.round2 / N) * 100}`);
+  }
 });

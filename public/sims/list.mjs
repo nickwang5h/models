@@ -44,6 +44,7 @@ export const SIMS = {
   'hotelling-competition': { zh: '拖甲的摊子往中间挪，再让乙也挪一步', en: "Drag stall A toward the middle, then let B move too" },
   'time-delays': { zh: '你来订货：每周定一个订量，看库存冲多高', en: "You do the ordering: pick each week's order and watch the stock" },
   'explore-exploit': { zh: '一顿一顿地选：去老地方，还是试一家新的', en: "Meal by meal, pick the favorite or try a new place" },
+  'critical-mass': { zh: '一条一条地发，看平均转 1.2 个的消息有多少照样断掉', en: "Send messages one at a time and see how many still die at 1.2 each" },
 };
 
 export const TRY = { zh: '动手试试', en: 'Try it' };
