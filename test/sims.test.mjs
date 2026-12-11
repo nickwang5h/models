@@ -1574,3 +1574,16 @@ test('critical mass: across many messages, rounds 1 and 2 come out at the cardâ€
     assert.ok(Math.abs((t.round2 / N) * 100 - b) < 5, `${r}: ${(t.round2 / N) * 100}`);
   }
 });
+
+test('critical mass: a long message is drawn as its first and last rounds with the middle counted', () => {
+  const short = [1, 2, 1, 1];
+  assert.deepEqual(critical.fold(short), short.map((n) => ({ n })));
+  const long = [1, 2, 3, 2, 1, 1, ...Array.from({ length: 300 }, (_, i) => 1 + (i % 4)), 2, 1, 1, 1, 1, 1];
+  const rows = critical.fold(long);
+  assert.equal(rows.length, critical.ROWS);
+  assert.deepEqual(rows.slice(0, critical.EDGE).map((x) => x.n), long.slice(0, critical.EDGE));
+  assert.deepEqual(rows[critical.EDGE], { skip: 300, lo: 1, hi: 4 });
+  assert.deepEqual(rows.slice(-critical.EDGE).map((x) => x.n), long.slice(-critical.EDGE));
+  // every round is either drawn or counted in the middle
+  assert.equal(rows.reduce((a, x) => a + (x.skip ?? 1), 0), long.length);
+});

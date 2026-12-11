@@ -50,14 +50,14 @@ export function tally(list) {
 }
 
 const W = {
-  zh: { rate: '每人平均转给', each: (v) => `${v} 个`, one: '发一条', many: '发一百条', rows: '一行一轮，一个点一个人', strip: '最近 20 条各传了几轮',
+  zh: { rate: '每人平均转给', each: (v) => `${v} 个`, one: '发一条', many: '发一百条', rows: '一行一轮，一个点一个人', skip: (k, lo, hi) => `⋯ 中间 ${k} 轮，每轮 ${lo === hi ? lo : `${lo}–${hi}`} 人 ⋯`, strip: '最近 20 条各传了几轮',
     died: '断了', off: '传开了', unit: ' 条', people: (n) => `${n} 人`,
     thisDied: (k, n) => (k === 0 ? '这条没人转，当场断了' : `这条传了 ${k} 轮就断了，一共 ${n} 人收到`), thisOff: (k) => `这条到第 ${k} 轮过了 ${CAP} 人，传开了`,
     sent: (n) => `一共发了 ${n} 条`, picked: '画的是其中一条：', per: '每 100 条合起来，第 1、2 轮', perVal: (a, b) => `${a}、${b} 人`, avg: (a, b) => `照平均算是 ${a}、${b}`, wait: '发满一百条，再和卡上的平均数比',
     note: (c) => `演示假设：每个收到的人有 ${FRIENDS} 个朋友，各有 ${c} 的机会被转到；哪一轮到了 ${CAP} 人就算传开，不再往下画。`,
     label: '一条消息一轮轮传下去：一行是一轮，一个点是一个收到的人；下面一排是最近二十条消息各传了几轮',
     say: (t, d, o) => `${t}。一共 ${d + o} 条，断了 ${d} 条，传开 ${o} 条` },
-  en: { rate: 'Each passes it to, on average', each: (v) => `${v}`, one: 'Send one', many: 'Send 100', rows: 'One row a round, one dot a person', strip: 'Last 20 messages: rounds each lasted',
+  en: { rate: 'Each passes it to, on average', each: (v) => `${v}`, one: 'Send one', many: 'Send 100', rows: 'One row a round, one dot a person', skip: (k, lo, hi) => `⋯ ${k} rounds between, ${lo === hi ? lo : `${lo}–${hi}`} people each ⋯`, strip: 'Last 20 messages: rounds each lasted',
     died: 'Died out', off: 'Took off', unit: '', people: (n) => `${n}`,
     thisDied: (k, n) => (k === 0 ? 'nobody passed this one on' : `this one died after ${k} round${k === 1 ? '' : 's'}, reaching ${n} people in all`), thisOff: (k) => `this one passed ${CAP} people in round ${k} and took off`,
     sent: (n) => `${n} message${n === 1 ? '' : 's'} sent`, picked: 'Drawn here, one of them: ', per: 'Per 100, rounds 1 & 2', perVal: (a, b) => `${a}, ${b}`, avg: (a, b) => `averages say ${a}, ${b}`, wait: 'Send a hundred to compare with the card’s averages',
@@ -65,6 +65,19 @@ const W = {
     label: 'One message passed on round by round: a row is a round, a dot is a person reached; the strip below shows how many rounds each of the last twenty messages lasted',
     say: (t, d, o) => `${t}. ${d + o} sent: ${d} died out, ${o} took off` },
 };
+// The rows to draw for one message: every round while they fit, else the first and last EDGE rounds with one entry
+// between them for the rounds left out and the fewest and most people any of those had.
+export const ROWS = 13;
+export const EDGE = 6;
+export function fold(rounds) {
+  if (rounds.length <= ROWS) return rounds.map((n) => ({ n }));
+  const mid = rounds.slice(EDGE, -EDGE);
+  return [
+    ...rounds.slice(0, EDGE).map((n) => ({ n })),
+    { skip: mid.length, lo: Math.min(...mid), hi: Math.max(...mid) },
+    ...rounds.slice(-EDGE).map((n) => ({ n })),
+  ];
+}
 const SEED = 117;
 const KEEP = 20;
 
@@ -115,17 +128,22 @@ export function mount(root, lang) {
   function draw() {
     const m = list[shown];
     const tone = m.off ? 'f-acc' : 'f-mut';
-    const gap = Math.min(13, (BOTTOM - TOP) / Math.max(1, m.rounds.length - 1));
+    // A message can hang on for hundreds of rounds (at 1 above all). Past what the height can hold as separate rows,
+    // the first and last few are drawn and the middle is one line saying how many rounds it stands for.
+    const slots = fold(m.rounds);
+    const gap = Math.min(13, (BOTTOM - TOP) / Math.max(1, slots.length - 1));
     const every = Math.ceil(11 / gap);   // how often a row can carry its number without crowding
-    rows.replaceChildren(...m.rounds.flatMap((n, k) => {
+    rows.replaceChildren(...slots.flatMap((slot, k) => {
       const y = TOP + k * gap;
+      if (slot.skip) return [s('text', { x: MID, y: (y + 4).toFixed(1), class: 'mid t-mut', text: w.skip(slot.skip, slot.lo, slot.hi) })];
+      const n = slot.n;
       const shown = Math.min(n, CAP);
       const pitch = Math.min(7, WIDE / shown);
       const rad = Math.min(2.6, pitch / 2 - 0.15, gap / 2 - 0.2);
       const x0 = MID - ((shown - 1) * pitch) / 2;
       const dots = Array.from({ length: shown }, (_, i) => s('circle', { cx: (x0 + i * pitch).toFixed(1), cy: y.toFixed(1), r: Math.max(0.7, rad).toFixed(2), class: tone }));
-      const last = k === m.rounds.length - 1;
-      const num = last || k % every === 0 && m.rounds.length - 1 - k >= every ? s('text', { x: 360, y: (y + 4).toFixed(1), class: `end ${last ? (m.off ? 't-acc' : 't-warn') : 't-mut'}`, text: last ? w.people(n) : String(n) }) : null;
+      const last = k === slots.length - 1;
+      const num = last || k % every === 0 && slots.length - 1 - k >= every ? s('text', { x: 360, y: (y + 4).toFixed(1), class: `end ${last ? (m.off ? 't-acc' : 't-warn') : 't-mut'}`, text: last ? w.people(n) : String(n) }) : null;
       return [...dots, num].filter(Boolean);
     }));
 

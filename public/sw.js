@@ -1,6 +1,6 @@
 // Offline use and "add to home screen". Pages come fresh from the network when it answers in time, else from the copy kept here;
 // after install every card is fetched in the background, so the whole lattice reads offline. Progress stays in localStorage.
-const CACHE = 'models-v17';
+const CACHE = 'models-v18';
 const SHELL = ['/', '/style.css', '/app.js', '/progress.mjs', '/quiz.mjs', '/display.mjs', '/keys.mjs', '/list.mjs', '/daily.mjs', '/figure.mjs', '/figs.js', '/i18n.mjs', '/questions.json', '/qn.json', '/ids.json', '/review', '/icon.svg', '/timeline', '/timeline.js', '/timeline.mjs',
   // the cards' hands-on simulations (public/sims/list.mjs), so they play offline too
   '/sims.js', '/sims/kit.mjs', ...['compounding', 'survivorship-bias', 'repeated-games', 'network-effects', 'feedback-loops', 'regression-to-mean', 'base-rate', 'entropy', 'half-life',
