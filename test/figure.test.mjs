@@ -130,3 +130,54 @@ test('bar charts draw reference lines; mark words stay off the line they label',
   // the line rises to the upper right, so the label goes below right or above left of the point, never above right
   assert.ok(!(Number(x) > Number(cx) && Number(y) < Number(cy)));
 });
+
+test('a flow gives an edge between two nodes of one layer room for its arrow and words', () => {
+  const net = { kind: 'flow', title: '路网', nodes: [{ id: 'A', label: 'A' }, { id: 'B', label: 'B', layer: 1 }, { id: 'C', label: 'C', layer: 1 }, { id: 'D', label: 'D', layer: 2 }],
+    edges: [{ from: 'A', to: 'B' }, { from: 'A', to: 'C' }, { from: 'B', to: 'D' }, { from: 'C', to: 'D' }] };
+  const height = (spec) => Number(figureSvg(spec).match(/viewBox="[^"]* ([\d.]+)"/)[1]);
+  const shortcut = { ...net, edges: [...net.edges, { from: 'B', to: 'C', label: '捷径 0 分钟', tone: 'warn' }] };
+  assert.deepEqual(figureProblems(shortcut), []);
+  assert.ok(height(shortcut) >= height(net) + 38, 'B and C move apart');
+  assert.match(figureSvg(shortcut), /捷径 0 分钟/);
+});
+
+test('a schematic chart draws its axes without numbers and must say so in its caption', () => {
+  const curve = { kind: 'chart', schematic: true, title: '先升后降', caption: '示意图，轴上不标数。', x: { label: '剂量', min: 0, max: 10 }, y: { label: '好处', min: -5, max: 5 },
+    series: [{ name: '', points: [[0, 0], [3, 4], [6, 0], [9, -4]] }], marks: [{ y: 0, text: '不练时' }] };
+  assert.deepEqual(figureProblems(curve), []);
+  for (const size of ['wide', 'narrow']) {
+    const svg = figureSvg(curve, { size });
+    assert.doesNotMatch(svg, /class="fc-tk"/, 'no tick numbers');
+    assert.match(svg, /剂量/);
+    assert.match(svg, /不练时/);
+  }
+  assert.match(figureProblems({ ...curve, caption: undefined }).join(), /caption/);
+  assert.match(figureProblems({ ...curve, type: 'bar', categories: ['a', 'b'], series: [{ name: 'n', values: [1, 2] }] }).join(), /schematic/);
+});
+
+test('x ticks with a long unit do not run together on a phone: the unit stays on the last one', () => {
+  const chart = { kind: 'chart', title: 'Raise', x: { label: 'Raise', unit: ' yuan', min: 2000, max: 10000 }, y: { label: 'Net' }, series: [{ name: 'Net', points: [[2000, 5], [10000, 1]] }] };
+  const labels = (svg) => [...svg.matchAll(/class="fc-tk"[^>]*text-anchor="middle"[^>]*>([^<]*)</g)].map((m) => m[1]);
+  const narrow = labels(figureSvg(chart, { size: 'narrow' }));
+  assert.equal(narrow.filter((l) => l.includes('yuan')).length, 1);
+  assert.ok(narrow.at(-1).includes('yuan'));
+  // a short unit that fits is left on every tick
+  const yuan = labels(figureSvg({ ...chart, x: { ...chart.x, unit: '元' } }, { size: 'narrow' }));
+  assert.ok(yuan.length > 1 && yuan.every((l) => l.endsWith('元')));
+});
+
+test('a board draws two kinds of pieces, marks the capitals, and names them in a key', () => {
+  const board = { kind: 'board', title: '搬家前后', boards: [{ label: '搬家前', rows: ['abA.', 'b.ab', 'aBba', '.aab'] }, { label: '搬家后', rows: ['aab.', 'a.bb', 'aabb', '.abb'] }], legend: { a: '甲', b: '乙', marked: '想搬' } };
+  assert.deepEqual(figureProblems(board), []);
+  for (const size of ['wide', 'narrow']) {
+    const svg = figureSvg(board, { size });
+    assert.equal(svg.match(/class="fbd-x"/g).length, 3, 'two marked squares and the key');
+    assert.equal(svg.match(/<circle class="fbd-a"/g).length, 13 + 1);
+    assert.match(svg, /搬家前/);
+    const [, , w] = svg.match(/viewBox="([^"]+)"/)[1].split(' ').map(Number);
+    assert.ok(w <= (size === 'narrow' ? 344 : 684));
+  }
+  assert.match(figureProblems({ ...board, boards: [{ label: '坏', rows: ['abc.', 'abab', 'abab', 'abab'] }] }).join(), /只认/);
+  assert.match(figureProblems({ ...board, boards: [board.boards[0], { label: '小', rows: ['abab', 'abab', 'abab', 'abab', 'abab'] }] }).join(), /一样大/);
+  assert.match(figureProblems({ ...board, legend: { a: '甲' } }).join(), /legend/);
+});

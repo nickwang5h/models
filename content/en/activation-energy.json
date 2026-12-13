@@ -165,65 +165,251 @@
   ]
  },
  "figure": {
-  "kind": "demo",
-  "title": "Higher slope, bigger speed-up from 10 degrees",
-  "caption": "Across: temperature. Up: times faster than at 300 K. Raise the barrier and the curve turns up more steeply: +10 degrees gives 1.9× at 50 kJ, 3.6× at 100 kJ.",
+  "kind": "chart",
+  "schematic": true,
+  "title": "Up a rise first; past the top, heat pours out",
+  "caption": "A sketch, no numbers on the axes. Left: wood and air. Right: smoke and ash, far lower. The rise above the start is the activation energy.",
   "x": {
-   "label": "Temperature (kelvin)",
-   "min": 290,
-   "max": 320
+   "label": "How far the reaction has gone →",
+   "min": 0,
+   "max": 100
   },
   "y": {
-   "label": "Rate vs. at 300 K",
-   "unit": "×",
-   "min": 0
+   "label": "Energy",
+   "min": 0,
+   "max": 112
   },
-  "params": [
-   {
-    "id": "a",
-    "label": "Barrier, per mol",
-    "min": 20,
-    "max": 100,
-    "step": 10,
-    "value": 50,
-    "unit": " kJ"
-   }
-  ],
   "series": [
    {
-    "name": "Your barrier",
-    "expr": "exp(a*1000/8.314*(1/300-1/x))",
+    "name": "",
+    "points": [
+     [
+      0,
+      55
+     ],
+     [
+      2,
+      55
+     ],
+     [
+      4,
+      55
+     ],
+     [
+      6,
+      55
+     ],
+     [
+      8,
+      55
+     ],
+     [
+      10,
+      55
+     ],
+     [
+      12,
+      55
+     ],
+     [
+      14,
+      55.6
+     ],
+     [
+      16,
+      57.2
+     ],
+     [
+      18,
+      59.9
+     ],
+     [
+      20,
+      63.5
+     ],
+     [
+      22,
+      67.7
+     ],
+     [
+      24,
+      72.5
+     ],
+     [
+      26,
+      77.5
+     ],
+     [
+      28,
+      82.5
+     ],
+     [
+      30,
+      87.3
+     ],
+     [
+      32,
+      91.5
+     ],
+     [
+      34,
+      95.1
+     ],
+     [
+      36,
+      97.8
+     ],
+     [
+      38,
+      99.4
+     ],
+     [
+      40,
+      100
+     ],
+     [
+      42,
+      99.5
+     ],
+     [
+      44,
+      98
+     ],
+     [
+      46,
+      95.6
+     ],
+     [
+      48,
+      92.4
+     ],
+     [
+      50,
+      88.3
+     ],
+     [
+      52,
+      83.4
+     ],
+     [
+      54,
+      78
+     ],
+     [
+      56,
+      72.1
+     ],
+     [
+      58,
+      65.8
+     ],
+     [
+      60,
+      59.3
+     ],
+     [
+      62,
+      52.7
+     ],
+     [
+      64,
+      46.2
+     ],
+     [
+      66,
+      39.9
+     ],
+     [
+      68,
+      34
+     ],
+     [
+      70,
+      28.6
+     ],
+     [
+      72,
+      23.7
+     ],
+     [
+      74,
+      19.6
+     ],
+     [
+      76,
+      16.4
+     ],
+     [
+      78,
+      14
+     ],
+     [
+      80,
+      12.5
+     ],
+     [
+      82,
+      12
+     ],
+     [
+      84,
+      12
+     ],
+     [
+      86,
+      12
+     ],
+     [
+      88,
+      12
+     ],
+     [
+      90,
+      12
+     ],
+     [
+      92,
+      12
+     ],
+     [
+      94,
+      12
+     ],
+     [
+      96,
+      12
+     ],
+     [
+      98,
+      12
+     ],
+     [
+      100,
+      12
+     ]
+    ],
     "tone": "accent"
-   },
-   {
-    "name": "Barrier 50 kJ",
-    "expr": "exp(50*1000/8.314*(1/300-1/x))",
-    "tone": "muted",
-    "dashed": true
    }
   ],
   "marks": [
    {
-    "x": 310,
-    "text": "+10 degrees"
+    "y": 55,
+    "text": "Starting height"
    },
    {
-    "y": 1,
-    "text": "Rate at 300 K"
-   }
-  ],
-  "readouts": [
-   {
-    "label": "Speed-up at +10°",
-    "expr": "exp(a*1000/8.314*(1/300-1/310))",
-    "unit": "×",
-    "digits": 1
+    "x": 6,
+    "y": 55,
+    "text": "Wood and air"
    },
    {
-    "label": "Speed-up at +20°",
-    "expr": "exp(a*1000/8.314*(1/300-1/320))",
-    "unit": "×",
-    "digits": 1
+    "x": 40,
+    "y": 100,
+    "text": "Top of the rise"
+   },
+   {
+    "x": 94,
+    "y": 12,
+    "text": "Smoke and ash"
    }
   ]
  }

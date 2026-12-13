@@ -191,35 +191,35 @@
   "nodes": [
    {
     "id": "n",
-    "label": "New competitors",
-    "sub": "A workshop is cheap to open",
+    "label": "New entrants",
+    "sub": "Cheap to set up",
     "layer": 0
    },
    {
     "id": "p",
     "label": "Suppliers",
-    "sub": "One bean co-op: +0.2",
+    "sub": "Beans: +0.2 yuan",
     "tone": "warn",
     "layer": 1
    },
    {
     "id": "r",
     "label": "Rivals",
-    "sub": "Three, machines idle",
+    "sub": "Three, idle",
     "tone": "accent",
     "layer": 1
    },
    {
     "id": "b",
     "label": "Buyers",
-    "sub": "Supermarkets: −0.3",
+    "sub": "Chains: −0.3 yuan",
     "tone": "warn",
     "layer": 1
    },
    {
     "id": "s",
     "label": "Substitutes",
-    "sub": "Shoppers switch to eggs",
+    "sub": "Eggs instead",
     "layer": 2
    }
   ],

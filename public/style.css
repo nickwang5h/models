@@ -490,6 +490,8 @@ h3{scroll-margin-top:24px}
 .fgd-c.fg-warn .fgd-t{fill:var(--wrong)}
 .fgd-c.fg-muted .fgd-t{fill:var(--ink3)}
 /* chart */
+.fig-board .fb{display:flex;justify-content:center;padding:20px 18px}
+.fbd-f{fill:var(--block)}.fbd-a{fill:var(--accent)}.fbd-b{fill:var(--paper);stroke:var(--ink2);stroke-width:1.3}.fbd-x{fill:var(--wrong-soft);stroke:var(--wrong);stroke-width:.8}
 .fc-g{stroke:var(--rule)}
 .fc-0{stroke:var(--ink3);stroke-opacity:.5}
 .fc-tk{fill:var(--ink2);font-size:12px}

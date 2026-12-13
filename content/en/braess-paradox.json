@@ -175,59 +175,58 @@
   ]
  },
  "figure": {
-  "kind": "demo",
+  "kind": "flow",
+  "layout": "right",
   "title": "A shortcut turns a 65-minute trip into 80",
-  "caption": "At 4,000 cars an hour. The lines cross at 3,000: with fewer cars the shortcut helps, with more everyone is slower. Drag the cars to see each network's minutes.",
-  "x": {
-   "label": "Cars per hour, A to D",
-   "min": 1000,
-   "max": 4500
-  },
-  "y": {
-   "label": "Time per trip",
-   "unit": " min",
-   "min": 0,
-   "max": 100
-  },
-  "params": [
+  "caption": "4,000 cars an hour, A to D. Split evenly: 20 + 45 = 65 minutes each. Add the red B→C and all drive A→B→C→D: 40 + 40 = 80.",
+  "nodes": [
    {
-    "id": "cars",
-    "label": "Cars per hour",
-    "min": 1000,
-    "max": 4500,
-    "step": 500,
-    "value": 4000
+    "id": "A",
+    "label": "A: start",
+    "sub": "4,000 cars an hour"
+   },
+   {
+    "id": "B",
+    "label": "B",
+    "layer": 1
+   },
+   {
+    "id": "C",
+    "label": "C",
+    "layer": 1
+   },
+   {
+    "id": "D",
+    "label": "D: arrive",
+    "layer": 2
    }
   ],
-  "series": [
+  "edges": [
    {
-    "name": "With shortcut",
-    "expr": "x/50",
+    "from": "A",
+    "to": "B",
+    "label": "1 min/100 cars"
+   },
+   {
+    "from": "A",
+    "to": "C",
+    "label": "45 min"
+   },
+   {
+    "from": "B",
+    "to": "D",
+    "label": "45 min"
+   },
+   {
+    "from": "C",
+    "to": "D",
+    "label": "1 min/100 cars"
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": "Shortcut: 0 min",
     "tone": "warn"
-   },
-   {
-    "name": "No shortcut",
-    "expr": "45 + x/200",
-    "tone": "ink"
-   }
-  ],
-  "marks": [
-   {
-    "x": "cars"
-   }
-  ],
-  "readouts": [
-   {
-    "label": "No shortcut",
-    "expr": "45 + cars/200",
-    "unit": " minutes",
-    "digits": 0
-   },
-   {
-    "label": "With shortcut",
-    "expr": "cars/50",
-    "unit": " minutes",
-    "digits": 0
    }
   ]
  }

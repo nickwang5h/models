@@ -171,73 +171,41 @@
   ]
  },
  "figure": {
-  "kind": "demo",
-  "title": "Your share lands halfway between the two orders",
-  "caption": "Together you earn 10,000 yuan; your friend alone earns 0. One order gives you one dashed line or the other; the average sits halfway. Drag what you earn alone.",
-  "x": {
-   "label": "What you earn alone (yuan)",
-   "min": 0,
-   "max": 8000
-  },
-  "y": {
-   "label": "Your cut",
-   "unit": " yuan",
-   "min": 0,
-   "max": 10000
-  },
-  "params": [
-   {
-    "id": "s",
-    "label": "You earn alone",
-    "min": 0,
-    "max": 8000,
-    "step": 500,
-    "value": 6000,
-    "unit": " yuan"
-   }
+  "kind": "grid",
+  "title": "Average both orders: you 8,000, friend 2,000",
+  "caption": "Alone you earn 6,000 yuan, your friend 0; together 10,000. A cell is what the total gains when that person joins. Order is chance, so average.",
+  "rowLabel": "Order",
+  "colLabel": "Added on joining (yuan)",
+  "rows": [
+   "You first",
+   "Friend first",
+   "Average"
   ],
-  "series": [
-   {
-    "name": "Friend first: you get",
-    "expr": "10000",
-    "tone": "muted",
-    "dashed": true
-   },
-   {
-    "name": "You first: you get",
-    "expr": "x",
-    "tone": "muted",
-    "dashed": true
-   },
-   {
-    "name": "Avg: your share",
-    "expr": "(x+10000)/2",
-    "tone": "accent"
-   },
-   {
-    "name": "Avg: friend's share",
-    "expr": "(10000-x)/2",
-    "tone": "ink"
-   }
+  "cols": [
+   "You",
+   "Friend"
   ],
-  "marks": [
-   {
-    "x": "s"
-   }
-  ],
-  "readouts": [
-   {
-    "label": "You get",
-    "expr": "(s+10000)/2",
-    "unit": " yuan",
-    "digits": 0
-   },
-   {
-    "label": "Friend gets",
-    "expr": "(10000-s)/2",
-    "unit": " yuan",
-    "digits": 0
-   }
+  "cells": [
+   [
+    "6,000",
+    "4,000"
+   ],
+   [
+    "10,000",
+    "0"
+   ],
+   [
+    {
+     "text": "8,000",
+     "sub": "Your share",
+     "tone": "accent"
+    },
+    {
+     "text": "2,000",
+     "sub": "Friend's share",
+     "tone": "accent"
+    }
+   ]
   ]
  }
 }

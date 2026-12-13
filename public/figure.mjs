@@ -311,24 +311,30 @@ function layered(spec, dir) {
   const labelW = Math.max(0, ...spec.edges.filter((e) => e.label).map((e) => textWidth(e.label, 12)));
   const GAP_L = dir === 'right' ? Math.max(48, labelW + 36) : 46;
   const GAP_N = dir === 'right' ? 18 : 16;
+  // an edge between two nodes of one layer (a shortcut across a road network) needs room for its arrow and words
+  const gaps = rows.map((r, l) => {
+    const across = spec.edges.filter((e) => layer[e.from] === l && layer[e.to] === l);
+    if (!across.length) return GAP_N;
+    return dir === 'right' ? (across.some((e) => e.label) ? 58 : 36) : Math.max(30, ...across.filter((e) => e.label).map((e) => textWidth(e.label, 12) + 40));
+  });
   if (dir === 'right') {
     let x = 0;
-    const heights = rows.map((r) => r.reduce((s, id) => s + size[id].h, 0) + GAP_N * (r.length - 1));
+    const heights = rows.map((r, l) => r.reduce((s, id) => s + size[id].h, 0) + gaps[l] * (r.length - 1));
     const H = Math.max(...heights);
     rows.forEach((r, l) => {
       const w = Math.max(...r.map((id) => size[id].w));
       let y = (H - heights[l]) / 2;
-      for (const id of r) { box[id] = { ...size[id], x: x + w / 2, y: y + size[id].h / 2 }; y += size[id].h + GAP_N; }
+      for (const id of r) { box[id] = { ...size[id], x: x + w / 2, y: y + size[id].h / 2 }; y += size[id].h + gaps[l]; }
       x += w + GAP_L;
     });
   } else {
     let y = 0;
-    const widths = rows.map((r) => r.reduce((s, id) => s + size[id].w, 0) + GAP_N * (r.length - 1));
+    const widths = rows.map((r, l) => r.reduce((s, id) => s + size[id].w, 0) + gaps[l] * (r.length - 1));
     const W = Math.max(...widths);
     rows.forEach((r, l) => {
       const h = Math.max(...r.map((id) => size[id].h));
       let x = (W - widths[l]) / 2;
-      for (const id of r) { box[id] = { ...size[id], x: x + size[id].w / 2, y: y + h / 2 }; x += size[id].w + GAP_N; }
+      for (const id of r) { box[id] = { ...size[id], x: x + size[id].w / 2, y: y + h / 2 }; x += size[id].w + gaps[l]; }
       y += h + GAP_L;
     });
   }
@@ -459,6 +465,46 @@ function gridSvg(spec) {
   return { svg: g, width: W, height: H };
 }
 
+// ---------- board ----------
+// One or two square boards of two kinds of pieces, for a model that plays out on a checkerboard (Schelling's
+// neighbourhoods). A row is a string: a and b are the two kinds, a dot is an empty square, and a capital marks a piece
+// the caption talks about (one that wants to move).
+function boardSvg(spec, size) {
+  const boards = spec.boards;
+  const cols = boards[0].rows[0].length; const rows = boards[0].rows.length;
+  const total = size === 'narrow' ? 340 : 680;
+  const gap = size === 'narrow' ? 16 : 44;
+  const cell = Math.max(4, Math.min(22, Math.floor((total - gap * (boards.length - 1)) / (cols * boards.length))));
+  const side = cell * cols;
+  const top = 26;
+  const W = side * boards.length + gap * (boards.length - 1);
+  const r = cell * 0.36;
+  let g = '';
+  boards.forEach((b, n) => {
+    const x0 = n * (side + gap);
+    g += txt(x0 + side / 2, 14, b.label, 'fgd-h', 'middle');
+    g += `<rect class="fbd-f" x="${x0}" y="${top}" width="${side}" height="${cell * rows}" rx="4"/>`;
+    b.rows.forEach((row, i) => [...row].forEach((ch, j) => {
+      if (ch === '.') return;
+      const cx = x0 + j * cell + cell / 2; const cy = top + i * cell + cell / 2;
+      if (ch === 'A' || ch === 'B') g += `<rect class="fbd-x" x="${t1(cx - cell / 2 + 0.5)}" y="${t1(cy - cell / 2 + 0.5)}" width="${cell - 1}" height="${cell - 1}" rx="2"/>`;
+      g += `<circle class="fbd-${ch.toLowerCase()}" cx="${t1(cx)}" cy="${t1(cy)}" r="${t1(r)}"/>`;
+    }));
+  });
+  // the key under the boards: the two kinds, and what a marked square means
+  const key = [['a', spec.legend.a], ['b', spec.legend.b], ...(spec.legend.marked ? [['x', spec.legend.marked]] : [])];
+  const ky = top + cell * rows + 22;
+  const kw = key.reduce((sum, [, word]) => sum + textWidth(word, 12) + 40, -22);
+  let kx = Math.max(0, (W - kw) / 2);
+  for (const [k, word] of key) {
+    if (k === 'x') g += `<rect class="fbd-x" x="${t1(kx - 7)}" y="${ky - 11}" width="14" height="14" rx="2"/>`;
+    else g += `<circle class="fbd-${k}" cx="${t1(kx)}" cy="${ky - 4}" r="5"/>`;
+    g += txt(kx + 11, ky, word, 'fc-tk');
+    kx += textWidth(word, 12) + 40;
+  }
+  return { svg: g, width: Math.max(W, kw), height: ky + 8 };
+}
+
 // ---------- chart ----------
 const SERIES_TONES = ['accent', 'ink', 'muted', 'warn'];
 
@@ -480,7 +526,9 @@ function chartSvg(spec, data, W, H) {
   const xlo = typeof x.min === 'number' ? x.min : data.xmin ?? Math.min(...all.map((p) => p[0]));
   const xhi = typeof x.max === 'number' ? x.max : data.xmax ?? Math.max(...all.map((p) => p[0]));
   const fmtY = (v) => formatNumber(v, { unit: y.unit ?? '', format: y.format, step: yt.step });
-  const tickW = Math.max(...yt.values.map((v) => textWidth(fmtY(v), 12)));
+  // a schematic chart is a shape with no scale: the axes are drawn, their numbers are not
+  const bare = spec.schematic === true;
+  const tickW = bare ? 0 : Math.max(...yt.values.map((v) => textWidth(fmtY(v), 12)));
   // the end of each line carries its name (no legend), so the right margin fits the longest name
   const ends = data.series.filter((s) => s.name && s.points.length && s.label !== false);
   const endW = ends.length ? Math.min(narrow ? 110 : 170, Math.max(...ends.map((s) => textWidth(s.name, 12))) + 16) : 12;
@@ -492,19 +540,23 @@ function chartSvg(spec, data, W, H) {
   const sy = (v) => H - B - ((H - T - B) * (v - ylo)) / (yhi - ylo);
   const yClamp = (v) => Math.max(T - 4, Math.min(H - B + 4, sy(v)));
   let g = '';
-  for (const v of yt.values) {
+  if (bare) g += `<path class="fc-g fc-0" fill="none" d="M${L} ${T}V${t1(H - B)}H${t1(W - R)}"/>`;
+  else for (const v of yt.values) {
     if (v < ylo - 1e-9 || v > yhi + 1e-9) continue;
     g += `<line class="fc-g${v === 0 ? ' fc-0' : ''}" x1="${L}" x2="${t1(W - R)}" y1="${t1(sy(v))}" y2="${t1(sy(v))}"/>`;
     g += txt(L - 8, sy(v) + 4, fmtY(v), 'fc-tk', 'end');
   }
-  const xticks = x.ticks ?? ticks(xlo, xhi, narrow ? 4 : 6).values;
   const xstep = x.ticks ? 0 : ticks(xlo, xhi, narrow ? 4 : 6).step;
-  for (const v of xticks) {
-    const val = typeof v === 'object' ? v.at : v;
-    const label = typeof v === 'object' ? v.label : formatNumber(val, { unit: x.unit ?? '', format: x.format, step: xstep });
-    if (val < xlo - 1e-9 || val > xhi + 1e-9) continue;
-    g += txt(sx(val), H - B + 18, label, 'fc-tk', 'middle');
-  }
+  const xLabel = (v, unit) => (typeof v === 'object' ? v.label : formatNumber(v, { unit, format: x.format, step: xstep }));
+  const xAt = (v) => (typeof v === 'object' ? v.at : v);
+  let xticks = bare ? [] : (x.ticks ?? ticks(xlo, xhi, narrow ? 4 : 6).values).filter((v) => xAt(v) >= xlo - 1e-9 && xAt(v) <= xhi + 1e-9);
+  let xlabels = xticks.map((v) => xLabel(v, x.unit ?? ''));
+  const crowded = (labels, at) => labels.some((l, k) => k > 0 && sx(xAt(at[k])) - sx(xAt(at[k - 1])) < (textWidth(l, 12) + textWidth(labels[k - 1], 12)) / 2 + 8);
+  // a long unit on every tick runs the numbers together (2000 yuan6000 yuan): keep it on the last one only,
+  // and if they still touch, on every other tick
+  if (!x.ticks && x.unit && crowded(xlabels, xticks)) xlabels = xticks.map((v, k) => xLabel(v, k === xticks.length - 1 ? x.unit : ''));
+  if (crowded(xlabels, xticks)) { const keep = (k) => (xticks.length - 1 - k) % 2 === 0; xlabels = xlabels.filter((_, k) => keep(k)); xticks = xticks.filter((_, k) => keep(k)); }
+  xticks.forEach((v, k) => { g += txt(sx(xAt(v)), H - B + 18, xlabels[k], 'fc-tk', 'middle'); });
   if (x.label) g += txt((L + W - R) / 2, H - 8, x.label, 'fc-ax', 'middle');
   if (y.label) g += txt(0, 14, y.label, 'fc-ax');
   const path = (pts) => `M${pts.map((p) => `${t1(sx(p[0]))} ${t1(yClamp(p[1]))}`).join('L')}`;
@@ -746,6 +798,10 @@ export function figureSvg(spec, { size = 'wide', values, seed = 1 } = {}) {
     const f = gridSvg(spec);
     return `<svg class="fg" viewBox="-4 -4 ${t1(f.width + 8)} ${t1(f.height + 8)}" width="${t1(Math.min(f.width + 8, size === 'narrow' ? 360 : 760))}" role="img" aria-label="${label}" style="max-width:100%;height:auto">${f.svg}</svg>`;
   }
+  if (spec.kind === 'board') {
+    const f = boardSvg(spec, size);
+    return `<svg class="fg" viewBox="-2 -2 ${t1(f.width + 4)} ${t1(f.height + 4)}" width="${t1(f.width + 4)}" role="img" aria-label="${label}" style="max-width:100%;height:auto">${f.svg}</svg>`;
+  }
   const W = size === 'narrow' ? 340 : 680;
   const auto = spec.type === 'hbar' ? 24 + (spec.categories?.length ?? 2) * (spec.series?.length > 1 ? 64 : 46) + ((spec.series?.length ?? 1) > 1 ? 30 : 0) : (size === 'narrow' ? 240 : 300);
   const H = spec.height ? Math.round(spec.height * (size === 'narrow' ? 0.82 : 1)) : auto;
@@ -779,7 +835,7 @@ const short = (s, n) => typeof s === 'string' && s.trim() !== '' && textWidth(s,
 export function figureProblems(spec) {
   const out = [];
   if (!spec || typeof spec !== 'object') return ['figure 要是一个对象'];
-  if (!['flow', 'grid', 'chart', 'demo'].includes(spec.kind)) return [`figure.kind ${spec.kind} 不认识（flow、grid、chart、demo）`];
+  if (!['flow', 'grid', 'chart', 'demo', 'board'].includes(spec.kind)) return [`figure.kind ${spec.kind} 不认识（flow、grid、chart、demo、board）`];
   if (!short(spec.title, 28)) out.push('figure.title 要有，最多 28 个字');
   if (spec.caption != null && !short(spec.caption, 90)) out.push('figure.caption 最多 90 个字');
   if (spec.kind === 'flow') {
@@ -821,8 +877,26 @@ export function figureProblems(spec) {
       if (c.tone != null && !TONES.has(c.tone)) out.push(`grid 的格子「${c.text}」的 tone ${c.tone} 不认识`);
     }
   }
+  if (spec.kind === 'board') {
+    const boards = spec.boards ?? [];
+    if (!Array.isArray(boards) || boards.length < 1 || boards.length > 2) out.push('board 要 1–2 个棋盘');
+    const shape = (b) => (Array.isArray(b?.rows) && b.rows.every((r) => typeof r === 'string') ? `${b.rows.length}×${b.rows[0]?.length}` : '');
+    for (const b of Array.isArray(boards) ? boards : []) {
+      if (!short(b?.label, 12)) out.push('棋盘的 label 要有，最多 12 个字');
+      const rows = Array.isArray(b?.rows) ? b.rows : [];
+      if (rows.length < 4 || rows.length > 30 || rows.some((r) => typeof r !== 'string' || r.length !== rows[0].length || r.length < 4 || r.length > 30)) out.push(`棋盘「${b?.label}」要 4–30 行，每行一样长（4–30 格）`);
+      else if (rows.some((r) => /[^abAB.]/.test(r))) out.push(`棋盘「${b?.label}」的格子只认 a、b、A、B 和 .`);
+      if (shape(b) !== shape(boards[0])) out.push('两个棋盘要一样大');
+    }
+    if (!short(spec.legend?.a, 10) || !short(spec.legend?.b, 10)) out.push('board.legend 要写 a 和 b 各是什么，最多 10 个字');
+    if (spec.legend?.marked != null && !short(spec.legend.marked, 12)) out.push('board.legend.marked 最多 12 个字');
+  }
   if (spec.kind === 'chart' || spec.kind === 'demo') {
     const type = spec.type ?? 'line';
+    if (spec.schematic != null) {
+      if (spec.schematic !== true || spec.kind !== 'chart' || type !== 'line') out.push('schematic 只用在折线 chart 上，写 true');
+      if (!spec.caption) out.push('示意图要有 caption，写明这是示意');
+    }
     if (!['line', 'bar', 'hbar'].includes(type)) out.push(`figure.type ${type} 不认识（line、bar、hbar）`);
     if (spec.kind === 'demo' && type !== 'line') out.push('demo 只画折线');
     const series = spec.series ?? [];

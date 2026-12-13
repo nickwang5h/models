@@ -176,31 +176,31 @@
   "nodes": [
    {
     "id": "now",
-    "label": "Thursday: 3 paths",
-    "sub": "30% chance of rain"
+    "label": "Thursday",
+    "sub": "30% rain"
    },
    {
     "id": "a",
     "label": "Book now",
-    "sub": "Lose 400 yuan",
+    "sub": "Lose 400",
     "tone": "muted"
    },
    {
     "id": "b",
     "label": "Don't book",
-    "sub": "Lose 450 on average",
+    "sub": "Lose 450 avg",
     "tone": "muted"
    },
    {
     "id": "c",
-    "label": "Wait till Friday",
-    "sub": "Lose 210 on average",
+    "label": "Wait till Fri",
+    "sub": "Lose 210 avg",
     "tone": "accent"
    },
    {
     "id": "b1",
     "label": "Rain",
-    "sub": "Food wasted: lose 1,500",
+    "sub": "Lose 1,500",
     "tone": "warn"
    },
    {
@@ -210,12 +210,12 @@
    },
    {
     "id": "c1",
-    "label": "Says rain: book",
-    "sub": "Lose 700 yuan"
+    "label": "Rain: book",
+    "sub": "Lose 700"
    },
    {
     "id": "c2",
-    "label": "Says dry: don't book",
+    "label": "Dry: don't",
     "sub": "Lose 0"
    }
   ],

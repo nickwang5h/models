@@ -174,59 +174,58 @@
   ]
  },
  "figure": {
-  "kind": "demo",
+  "kind": "flow",
+  "layout": "right",
   "title": "修了捷径，每人从 65 分钟变成 80 分钟",
-  "caption": "每小时 4000 辆车时如此。两条线在 3000 辆处交叉：车少时捷径帮忙，车多时人人更慢。拖动车数，看两种路网各要几分钟。",
-  "x": {
-   "label": "每小时从 A 到 D 的车数",
-   "min": 1000,
-   "max": 4500
-  },
-  "y": {
-   "label": "每人耗时",
-   "unit": " 分",
-   "min": 0,
-   "max": 100
-  },
-  "params": [
+  "caption": "每小时 4000 辆车从 A 到 D。各走一半时，每人 20＋45＝65 分钟。加上红色的 B→C，人人改走 A→B→C→D，两段会堵的路各挤 4000 辆，每人 40＋40＝80 分钟。",
+  "nodes": [
    {
-    "id": "cars",
-    "label": "每小时车数",
-    "min": 1000,
-    "max": 4500,
-    "step": 500,
-    "value": 4000
+    "id": "A",
+    "label": "A 出发",
+    "sub": "每小时 4000 辆"
+   },
+   {
+    "id": "B",
+    "label": "B",
+    "layer": 1
+   },
+   {
+    "id": "C",
+    "label": "C",
+    "layer": 1
+   },
+   {
+    "id": "D",
+    "label": "D 到达",
+    "layer": 2
    }
   ],
-  "series": [
+  "edges": [
    {
-    "name": "有捷径",
-    "expr": "x/50",
+    "from": "A",
+    "to": "B",
+    "label": "每百辆 1 分钟"
+   },
+   {
+    "from": "A",
+    "to": "C",
+    "label": "固定 45 分钟"
+   },
+   {
+    "from": "B",
+    "to": "D",
+    "label": "固定 45 分钟"
+   },
+   {
+    "from": "C",
+    "to": "D",
+    "label": "每百辆 1 分钟"
+   },
+   {
+    "from": "B",
+    "to": "C",
+    "label": "捷径 0 分钟",
     "tone": "warn"
-   },
-   {
-    "name": "没有捷径",
-    "expr": "45 + x/200",
-    "tone": "ink"
-   }
-  ],
-  "marks": [
-   {
-    "x": "cars"
-   }
-  ],
-  "readouts": [
-   {
-    "label": "没有捷径",
-    "expr": "45 + cars/200",
-    "unit": " 分钟",
-    "digits": 0
-   },
-   {
-    "label": "有捷径",
-    "expr": "cars/50",
-    "unit": " 分钟",
-    "digits": 0
    }
   ]
  }

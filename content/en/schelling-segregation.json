@@ -177,54 +177,57 @@
   ]
  },
  "figure": {
-  "kind": "flow",
-  "layout": "loop",
-  "title": "One move pushes the next family out",
-  "caption": "Go round the arrows: each family wants only 30% of its dialect nearby, but one leaving drops old neighbors below 30%, so they move, and the area splits in two.",
-  "center": "On and on",
-  "centerSub": "Two dialect zones",
-  "nodes": [
+  "kind": "board",
+  "title": "Each wants just 30% alike; they end up in blocks",
+  "caption": "Left: random mix; red marks the 37 with under 30% of their kind nearby. Right: after moving until none wants to. Alike nearby: 50% to 72%.",
+  "boards": [
    {
-    "id": "a",
-    "label": "Under 30% own dialect",
-    "tone": "warn"
+    "label": "Before: a random mix",
+    "rows": [
+     "abbaaaaaaaaBaabb",
+     "aAbaaa.aabbaabbA",
+     "Bbbbbbabbbba.bAb",
+     "aaAb.bAbbbaabbbb",
+     "aBaBaabbba.Baa.A",
+     "Baaaab.bba.aa.B.",
+     "aabbbb.A.ba.BaaB",
+     "abbAbAbaBaa.baaa",
+     "bbb.abbABaBbbbba",
+     "b.bbb..baaabAbbb",
+     "abbaaabaaabbaabb",
+     "aaaaabAbBabbaBAb",
+     "aaBb.bbb.aabba.b",
+     "aaAbbaAa..Babbab",
+     "aBbba.Bbaaaabaab",
+     "aaaaBa.AbBa..Bab"
+    ]
    },
    {
-    "id": "b",
-    "label": "Moves where it's 30%"
-   },
-   {
-    "id": "c",
-    "label": "Old street: one fewer",
-    "sub": "New street: one more",
-    "tone": "accent"
-   },
-   {
-    "id": "d",
-    "label": "Old neighbors < 30%",
-    "sub": "Were just content",
-    "tone": "warn"
+    "label": "After the moves",
+    "rows": [
+     ".bbaaaaaaaaaaabb",
+     ".bbaaaaaabbaabbb",
+     "abbbbbabbbbabbbb",
+     "aaabbb.bbbaabbbb",
+     "a.aaa.bbb.aaaabb",
+     "aaaaabbbba.aaa.a",
+     "aabbbb..aaaaaaaa",
+     "abbbbbb..aaabaaa",
+     "bbb..bbb.aabbbba",
+     "bbbbbbbbaaabbbbb",
+     "abbaabb.aabbaabb",
+     "aaaaabbbbabbaaab",
+     "aaab.bbbbaabbaab",
+     "aabbb.b.baaab.ab",
+     "a.bb.babaaaa.aab",
+     "aa.bbaaa.aaaa.ab"
+    ]
    }
   ],
-  "edges": [
-   {
-    "from": "a",
-    "to": "b",
-    "label": "Unhappy"
-   },
-   {
-    "from": "b",
-    "to": "c"
-   },
-   {
-    "from": "c",
-    "to": "d"
-   },
-   {
-    "from": "d",
-    "to": "a",
-    "label": "Their turn"
-   }
-  ]
+  "legend": {
+   "a": "One dialect",
+   "b": "The other",
+   "marked": "Wants to move"
+  }
  }
 }

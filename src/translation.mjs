@@ -23,7 +23,7 @@ function strings(value, path = '', out = [], skip = new Set()) {
 }
 
 // The parts of a figure that are drawing, not words: they must not change in translation.
-const FIGURE_WORDS = new Set(['title', 'caption', 'label', 'sub', 'text', 'name', 'unit', 'rowLabel', 'colLabel', 'center', 'centerSub']);
+const FIGURE_WORDS = new Set(['title', 'caption', 'label', 'sub', 'text', 'name', 'unit', 'rowLabel', 'colLabel', 'center', 'centerSub', 'legend']);
 function figureShape(value, key = '') {
   if (Array.isArray(value)) return value.map((v) => figureShape(v, key));
   if (value && typeof value === 'object') return Object.fromEntries(Object.entries(value).filter(([k]) => !FIGURE_WORDS.has(k) && k !== 'format').map(([k, v]) => [k, figureShape(v, k)]));

@@ -185,15 +185,15 @@
   "title": "More buyers raise the price; the stall makes more",
   "caption": "The price settles where the lines cross. Drag \"Extra customers\": price and servings rise together. Drag \"Extra cost each\": the price rises too, but servings fall.",
   "x": {
-   "label": "Price per serving",
-   "unit": " yuan",
-   "min": 6,
-   "max": 14
+   "label": "Servings a night",
+   "min": 80,
+   "max": 180
   },
   "y": {
-   "label": "Servings a night",
-   "min": 0,
-   "max": 220
+   "label": "Price per serving",
+   "unit": " yuan",
+   "min": 4,
+   "max": 20
   },
   "params": [
    {
@@ -218,19 +218,19 @@
   "series": [
    {
     "name": "Customers want",
-    "expr": "220-10*x+a",
+    "expr": "(220+a-x)/10",
     "tone": "accent"
    },
    {
     "name": "Stall will make",
-    "expr": "10*x-10*c+20",
+    "expr": "(x+10*c-20)/10",
     "tone": "ink"
    }
   ],
   "marks": [
    {
-    "x": "10+a/20+c/2",
-    "y": "120+a/2-5*c",
+    "x": "120+a/2-5*c",
+    "y": "10+a/20+c/2",
     "text": "The price stops here"
    }
   ],

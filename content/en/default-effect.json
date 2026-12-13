@@ -171,83 +171,38 @@
   ]
  },
  "figure": {
-  "kind": "flow",
-  "layout": "right",
-  "title": "Three reasons keep people put; the setter decides",
-  "caption": "Left to right: hassle, taking it as advice and fear of blame all keep people on the pre-ticked ringback tone; once enough don't act, the default's setter decides.",
-  "nodes": [
+  "kind": "chart",
+  "type": "hbar",
+  "title": "Flip the default and consent differs severalfold",
+  "caption": "Top: registered organ-donor consent in two countries, differing in whether no form means yes. Bottom: an online test, one click to switch.",
+  "categories": [
+   "Germany: opt in",
+   "Austria: opt out",
+   "Test: default no",
+   "Test: default yes"
+  ],
+  "y": {
+   "unit": "%",
+   "min": 0,
+   "max": 100
+  },
+  "series": [
    {
-    "id": "d",
-    "label": "Box pre-ticked",
-    "sub": "Ringback on",
-    "layer": 0
-   },
-   {
-    "id": "a",
-    "label": "Changing is work",
-    "sub": "Call, hold, wait",
-    "layer": 1
-   },
-   {
-    "id": "b",
-    "label": "Read as advice",
-    "sub": "Ticked, so normal",
-    "layer": 1
-   },
-   {
-    "id": "c",
-    "label": "Blame if wrong",
-    "sub": "Not acting is safe",
-    "layer": 1
-   },
-   {
-    "id": "s",
-    "label": "Stay on default",
-    "sub": "120 yuan gone",
-    "tone": "warn",
-    "layer": 2
-   },
-   {
-    "id": "r",
-    "label": "Setter decides",
-    "sub": "Germany 12%, Austria 99.98%",
-    "tone": "accent",
-    "layer": 3
+    "name": "Consent to donate",
+    "values": [
+     12,
+     99.98,
+     42,
+     82
+    ],
+    "tones": [
+     "muted",
+     "accent",
+     "muted",
+     "accent"
+    ]
    }
   ],
-  "edges": [
-   {
-    "from": "d",
-    "to": "a"
-   },
-   {
-    "from": "d",
-    "to": "b"
-   },
-   {
-    "from": "d",
-    "to": "c"
-   },
-   {
-    "from": "a",
-    "to": "s",
-    "label": "Delay"
-   },
-   {
-    "from": "b",
-    "to": "s",
-    "label": "Fine"
-   },
-   {
-    "from": "c",
-    "to": "s",
-    "label": "Afraid"
-   },
-   {
-    "from": "s",
-    "to": "r",
-    "label": "Add up"
-   }
-  ]
+  "digits": 2
  }
 }

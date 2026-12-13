@@ -176,54 +176,57 @@
   ]
  },
  "figure": {
-  "kind": "flow",
-  "layout": "loop",
-  "title": "一户搬走，又把下一户推出门",
-  "caption": "顺着箭头走一圈：每户只要三成同方言，可一户搬走就让旧邻居掉到三成以下，他们再搬，一圈圈转下去，街区分成两片。",
-  "center": "一轮轮搬下去",
-  "centerSub": "两种方言各占一片",
-  "nodes": [
+  "kind": "board",
+  "title": "每户只要三成同类，搬完却各占一片",
+  "caption": "左边随机混住，红格是身边同类不到三成、想搬的 37 户。右边是同一批人家照规则搬到没人想搬为止：身边的同类平均从 50% 涨到 72%。",
+  "boards": [
    {
-    "id": "a",
-    "label": "一户身边同方言不到三成",
-    "tone": "warn"
+    "label": "搬家前：随机混住",
+    "rows": [
+     "abbaaaaaaaaBaabb",
+     "aAbaaa.aabbaabbA",
+     "Bbbbbbabbbba.bAb",
+     "aaAb.bAbbbaabbbb",
+     "aBaBaabbba.Baa.A",
+     "Baaaab.bba.aa.B.",
+     "aabbbb.A.ba.BaaB",
+     "abbAbAbaBaa.baaa",
+     "bbb.abbABaBbbbba",
+     "b.bbb..baaabAbbb",
+     "abbaaabaaabbaabb",
+     "aaaaabAbBabbaBAb",
+     "aaBb.bbb.aabba.b",
+     "aaAbbaAa..Babbab",
+     "aBbba.Bbaaaabaab",
+     "aaaaBa.AbBa..Bab"
+    ]
    },
    {
-    "id": "b",
-    "label": "他搬去够三成的空房"
-   },
-   {
-    "id": "c",
-    "label": "旧街同方言少一户",
-    "sub": "新街同方言多一户",
-    "tone": "accent"
-   },
-   {
-    "id": "d",
-    "label": "旧邻居掉到三成以下",
-    "sub": "原本刚好满意",
-    "tone": "warn"
+    "label": "搬到没人想搬",
+    "rows": [
+     ".bbaaaaaaaaaaabb",
+     ".bbaaaaaabbaabbb",
+     "abbbbbabbbbabbbb",
+     "aaabbb.bbbaabbbb",
+     "a.aaa.bbb.aaaabb",
+     "aaaaabbbba.aaa.a",
+     "aabbbb..aaaaaaaa",
+     "abbbbbb..aaabaaa",
+     "bbb..bbb.aabbbba",
+     "bbbbbbbbaaabbbbb",
+     "abbaabb.aabbaabb",
+     "aaaaabbbbabbaaab",
+     "aaab.bbbbaabbaab",
+     "aabbb.b.baaab.ab",
+     "a.bb.babaaaa.aab",
+     "aa.bbaaa.aaaa.ab"
+    ]
    }
   ],
-  "edges": [
-   {
-    "from": "a",
-    "to": "b",
-    "label": "不满意"
-   },
-   {
-    "from": "b",
-    "to": "c"
-   },
-   {
-    "from": "c",
-    "to": "d"
-   },
-   {
-    "from": "d",
-    "to": "a",
-    "label": "轮到他"
-   }
-  ]
+  "legend": {
+   "a": "一种方言",
+   "b": "另一种方言",
+   "marked": "想搬的人家"
+  }
  }
 }

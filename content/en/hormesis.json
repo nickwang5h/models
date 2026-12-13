@@ -181,51 +181,227 @@
   ]
  },
  "figure": {
-  "kind": "flow",
-  "layout": "right",
+  "kind": "chart",
+  "schematic": true,
   "title": "Run more: stronger, then past a point, injured",
-  "caption": "For the same person, multiplying the distance turns stronger into injured. On the same plan, an older person just out of hospital is already at the injured end.",
-  "nodes": [
+  "caption": "A sketch, no numbers on the axes. Benefit rises, then falls; below the dotted line only harm is left. An older person just out of hospital sits further right.",
+  "x": {
+   "label": "Distance run each week →",
+   "min": 0,
+   "max": 90
+  },
+  "y": {
+   "label": "Fitter than not running",
+   "min": -50,
+   "max": 52
+  },
+  "series": [
    {
-    "id": "a",
-    "label": "No running",
-    "sub": "No need to adapt",
-    "tone": "muted"
-   },
-   {
-    "id": "b",
-    "label": "10 km a week",
-    "sub": "Repair > damage"
-   },
-   {
-    "id": "c",
-    "label": "40 km a week",
-    "sub": "Near the peak",
+    "name": "",
+    "points": [
+     [
+      0,
+      0
+     ],
+     [
+      2,
+      3.8
+     ],
+     [
+      4,
+      7.6
+     ],
+     [
+      6,
+      11.3
+     ],
+     [
+      8,
+      14.9
+     ],
+     [
+      10,
+      18.3
+     ],
+     [
+      12,
+      21.6
+     ],
+     [
+      14,
+      24.7
+     ],
+     [
+      16,
+      27.6
+     ],
+     [
+      18,
+      30.2
+     ],
+     [
+      20,
+      32.6
+     ],
+     [
+      22,
+      34.6
+     ],
+     [
+      24,
+      36.4
+     ],
+     [
+      26,
+      37.8
+     ],
+     [
+      28,
+      38.9
+     ],
+     [
+      30,
+      39.6
+     ],
+     [
+      32,
+      40
+     ],
+     [
+      34,
+      40
+     ],
+     [
+      36,
+      39.6
+     ],
+     [
+      38,
+      38.9
+     ],
+     [
+      40,
+      37.8
+     ],
+     [
+      42,
+      36.4
+     ],
+     [
+      44,
+      34.6
+     ],
+     [
+      46,
+      32.6
+     ],
+     [
+      48,
+      30.2
+     ],
+     [
+      50,
+      27.6
+     ],
+     [
+      52,
+      24.7
+     ],
+     [
+      54,
+      21.6
+     ],
+     [
+      56,
+      18.3
+     ],
+     [
+      58,
+      14.9
+     ],
+     [
+      60,
+      11.3
+     ],
+     [
+      62,
+      7.6
+     ],
+     [
+      64,
+      3.8
+     ],
+     [
+      66,
+      0
+     ],
+     [
+      68,
+      -3.8
+     ],
+     [
+      70,
+      -7.6
+     ],
+     [
+      72,
+      -11.4
+     ],
+     [
+      74,
+      -15.2
+     ],
+     [
+      76,
+      -19
+     ],
+     [
+      78,
+      -22.8
+     ],
+     [
+      80,
+      -26.6
+     ],
+     [
+      82,
+      -30.4
+     ],
+     [
+      84,
+      -34.2
+     ],
+     [
+      86,
+      -38
+     ],
+     [
+      88,
+      -41.8
+     ]
+    ],
     "tone": "accent"
-   },
-   {
-    "id": "d",
-    "label": "80 km, no rest",
-    "sub": "Tendinitis",
-    "tone": "warn"
    }
   ],
-  "edges": [
+  "marks": [
    {
-    "from": "a",
-    "to": "b",
-    "label": "More"
+    "y": 0,
+    "text": "Level when not running"
    },
    {
-    "from": "b",
-    "to": "c",
-    "label": "More"
+    "x": 10,
+    "y": 18.3,
+    "text": "10 km a week"
    },
    {
-    "from": "c",
-    "to": "d",
-    "label": "More",
-    "tone": "warn"
+    "x": 40,
+    "y": 37.8,
+    "text": "40 km: near the top"
+   },
+   {
+    "x": 80,
+    "y": -26.6,
+    "text": "80 km, no rest days"
    }
   ]
  }
