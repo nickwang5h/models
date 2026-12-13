@@ -168,73 +168,89 @@
   ]
  },
  "figure": {
-  "kind": "demo",
-  "title": "下雨概率不到 57%，等到周五都最省",
-  "caption": "拖动下雨概率：三成时，等到周五平均亏 210 元，三条路里最少。超过 57%，等一天反而比周四就订的 400 元亏得多，该早订。",
-  "x": {
-   "label": "下雨的概率",
-   "unit": "%",
-   "min": 0,
-   "max": 100
-  },
-  "y": {
-   "label": "平均亏多少",
-   "unit": "元",
-   "min": 0,
-   "max": 1500
-  },
-  "params": [
+  "kind": "flow",
+  "layout": "right",
+  "title": "从树梢往回算，等到周五平均只亏 210 元",
+  "caption": "先算最右边：周五报雨就订，亏 700；不报雨不订，亏 0。再按三成、七成求平均，写回中间一列。三条路里等到周五亏得最少。",
+  "nodes": [
    {
-    "id": "p",
-    "label": "下雨概率",
-    "min": 0,
-    "max": 100,
-    "step": 5,
-    "value": 30,
-    "unit": "%"
-   }
-  ],
-  "series": [
+    "id": "now",
+    "label": "周四：三条路",
+    "sub": "预报三成会下雨"
+   },
    {
-    "name": "周四就订",
-    "expr": "400",
+    "id": "a",
+    "label": "现在就订",
+    "sub": "亏 400 元",
     "tone": "muted"
    },
    {
-    "name": "不订",
-    "expr": "x/100*1500",
-    "tone": "ink",
-    "dashed": true
+    "id": "b",
+    "label": "不订",
+    "sub": "平均亏 450 元",
+    "tone": "muted"
    },
    {
-    "name": "等到周五",
-    "expr": "x/100*700",
+    "id": "c",
+    "label": "等到周五",
+    "sub": "平均亏 210 元",
     "tone": "accent"
-   }
-  ],
-  "marks": [
-   {
-    "x": "p"
-   }
-  ],
-  "readouts": [
-   {
-    "label": "等到周五平均亏",
-    "expr": "p/100*700",
-    "unit": "元",
-    "digits": 0
    },
    {
-    "label": "周四就订亏",
-    "expr": "400",
-    "unit": "元",
-    "digits": 0
+    "id": "b1",
+    "label": "下雨",
+    "sub": "白搭食材，亏 1500 元",
+    "tone": "warn"
    },
    {
-    "label": "不订平均亏",
-    "expr": "p/100*1500",
-    "unit": "元",
-    "digits": 0
+    "id": "b2",
+    "label": "不下雨",
+    "sub": "亏 0 元"
+   },
+   {
+    "id": "c1",
+    "label": "报雨：临时订",
+    "sub": "亏 700 元"
+   },
+   {
+    "id": "c2",
+    "label": "不报雨：不订",
+    "sub": "亏 0 元"
+   }
+  ],
+  "edges": [
+   {
+    "from": "now",
+    "to": "a"
+   },
+   {
+    "from": "now",
+    "to": "b"
+   },
+   {
+    "from": "now",
+    "to": "c",
+    "tone": "accent"
+   },
+   {
+    "from": "b",
+    "to": "b1",
+    "label": "三成"
+   },
+   {
+    "from": "b",
+    "to": "b2",
+    "label": "七成"
+   },
+   {
+    "from": "c",
+    "to": "c1",
+    "label": "三成"
+   },
+   {
+    "from": "c",
+    "to": "c2",
+    "label": "七成"
    }
   ]
  }

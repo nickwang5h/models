@@ -175,18 +175,16 @@
  "figure": {
   "kind": "demo",
   "title": "A 1,000 loss counts double: it takes a 2,000 win",
-  "caption": "Even odds: win X yuan or lose 1,000. In money, a 1,000 win is even; if losses count double, a 1,500 win still feels negative. Drag the multiple to move the even point.",
+  "caption": "Right of zero is gain, left is loss. The line bends at zero, steeper for losses: losing 1,000 counts as −2,000, so it takes a 2,000 win. Drag to change the bend.",
   "x": {
-   "label": "Amount won (yuan)",
-   "min": 0,
-   "max": 3000,
-   "step": 100
+   "label": "Lose ← money (yuan) → gain",
+   "min": -1500,
+   "max": 3000
   },
   "y": {
-   "label": "How it feels",
-   "unit": " yuan",
-   "min": -3000,
-   "max": 2000
+   "label": "How it weighs",
+   "min": -4500,
+   "max": 3000
   },
   "params": [
    {
@@ -201,12 +199,12 @@
   "series": [
    {
     "name": "How it feels",
-    "expr": "x - L*1000",
+    "expr": "x >= 0 ? x : L*x",
     "tone": "accent"
    },
    {
     "name": "In money",
-    "expr": "x - 1000",
+    "expr": "x",
     "tone": "muted",
     "dashed": true
    }
@@ -216,21 +214,28 @@
     "y": 0
    },
    {
+    "x": 0
+   },
+   {
+    "x": -1000,
+    "y": "-L*1000",
+    "text": "Lose 1,000"
+   },
+   {
     "x": "L*1000",
-    "y": 0,
-    "text": "Feels even"
+    "y": "L*1000",
+    "text": "The win that offsets it"
    }
   ],
   "readouts": [
    {
-    "label": "Win to feel even",
-    "expr": "L*1000",
-    "unit": " yuan",
+    "label": "A 1,000 loss feels like",
+    "expr": "-L*1000",
     "digits": 0
    },
    {
-    "label": "Feeling at a 1,500 win",
-    "expr": "1500 - L*1000",
+    "label": "Win to offset it",
+    "expr": "L*1000",
     "unit": " yuan",
     "digits": 0
    }

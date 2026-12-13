@@ -175,41 +175,42 @@
   ]
  },
  "figure": {
-  "kind": "demo",
-  "title": "Cut the lone slacker's gain, and trust pays",
-  "x": {
-   "label": "Your trust that colleague tries",
-   "unit": "%",
-   "min": 0,
-   "max": 100
-  },
-  "y": {
-   "label": "Your average score",
-   "min": 0,
-   "max": 5
-  },
-  "params": [
-   {
-    "id": "t",
-    "label": "Slack alone gets",
-    "min": 1,
-    "max": 5,
-    "step": 1,
-    "value": 5
-   }
+  "kind": "grid",
+  "title": "Whatever the neighbor does, cutting pays you more",
+  "caption": "A day's earnings, yours first. Neighbor at 10: cutting gets you 90, not 60. Neighbor cuts: 40, not 20. Both reason alike and end bottom right, 20 worse off.",
+  "rowLabel": "You",
+  "colLabel": "Neighbor",
+  "rows": [
+   "Charge 10",
+   "Cut to 8"
   ],
-  "series": [
-   {
-    "name": "You try",
-    "expr": "3*x/100",
-    "tone": "accent"
-   },
-   {
-    "name": "You slack",
-    "expr": "t*x/100 + (1 - x/100)",
-    "tone": "warn"
-   }
+  "cols": [
+   "Charge 10",
+   "Cut to 8"
   ],
-  "caption": "At 5, \"You slack\" lies above \"You try\" all the way: slack, trust or not. Drag to 2 and they cross at 50%: trust your colleague over half, and trying pays more."
+  "cells": [
+   [
+    {
+     "text": "60, 60",
+     "sub": "Better for both",
+     "tone": "accent"
+    },
+    {
+     "text": "20, 90",
+     "sub": "You hold out: only 20"
+    }
+   ],
+   [
+    {
+     "text": "90, 20",
+     "sub": "You cut alone: 30 more"
+    },
+    {
+     "text": "40, 40",
+     "sub": "Both cut and stay here",
+     "tone": "warn"
+    }
+   ]
+  ]
  }
 }

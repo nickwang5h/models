@@ -185,42 +185,62 @@
   ]
  },
  "figure": {
-  "kind": "chart",
-  "type": "bar",
-  "title": "Squeezed from both ends, a block earns 0.5 yuan",
-  "caption": "Left per block: the supermarkets take 0.3 yuan, pricier beans 0.2 more. The line is the old 1 yuan; rivals, new workshops and eggs keep you from getting back to it.",
-  "categories": [
-   "At first",
-   "After supermarket cut",
-   "After bean price rise"
-  ],
-  "y": {
-   "label": "Profit per block",
-   "unit": " yuan",
-   "min": 0,
-   "max": 1.2,
-   "step": 0.2
-  },
-  "series": [
+  "kind": "flow",
+  "title": "Two forces take 0.5 yuan; three block a price rise",
+  "caption": "You and rivals in the middle, four forces around. Buyers and the supplier take 0.5 of your 1 yuan; rivals, new workshops and eggs stop you raising the price.",
+  "nodes": [
    {
-    "name": "Left per block",
-    "values": [
-     1,
-     0.7,
-     0.5
-    ],
-    "tones": [
-     "ink",
-     "muted",
-     "warn"
-    ]
+    "id": "n",
+    "label": "New competitors",
+    "sub": "A workshop is cheap to open",
+    "layer": 0
+   },
+   {
+    "id": "p",
+    "label": "Suppliers",
+    "sub": "One bean co-op: +0.2",
+    "tone": "warn",
+    "layer": 1
+   },
+   {
+    "id": "r",
+    "label": "Rivals",
+    "sub": "Three, machines idle",
+    "tone": "accent",
+    "layer": 1
+   },
+   {
+    "id": "b",
+    "label": "Buyers",
+    "sub": "Supermarkets: −0.3",
+    "tone": "warn",
+    "layer": 1
+   },
+   {
+    "id": "s",
+    "label": "Substitutes",
+    "sub": "Shoppers switch to eggs",
+    "layer": 2
    }
   ],
-  "marks": [
+  "edges": [
    {
-    "y": 1,
-    "text": "Can't price back up to here"
+    "from": "n",
+    "to": "r"
+   },
+   {
+    "from": "p",
+    "to": "r"
+   },
+   {
+    "from": "b",
+    "to": "r"
+   },
+   {
+    "from": "s",
+    "to": "r"
    }
-  ]
+  ],
+  "layout": "down"
  }
 }

@@ -164,70 +164,52 @@
   ]
  },
  "figure": {
-  "kind": "demo",
-  "title": "Who wins overall depends on shots at the line",
-  "caption": "The x-axis is your friend's free throws. His total runs up the slope, yours is flat; they cross between 27 and 28. Drag \"Your free throws\" to move the flat line.",
-  "x": {
-   "label": "Friend's free throws",
-   "min": 0,
-   "max": 100
-  },
-  "y": {
-   "label": "Rate over 100 shots",
-   "unit": "%",
-   "min": 0,
-   "max": 100
-  },
-  "params": [
-   {
-    "id": "a",
-    "label": "Your free throws",
-    "min": 0,
-    "max": 100,
-    "step": 1,
-    "value": 10,
-    "unit": " shots"
-   },
-   {
-    "id": "b",
-    "label": "His free throws",
-    "min": 0,
-    "max": 100,
-    "step": 1,
-    "value": 80,
-    "unit": " shots"
-   }
+  "kind": "grid",
+  "title": "You win in both spots, yet your friend wins overall",
+  "caption": "Column by column you lead at both spots, yet trail in total. See the small print: he took 80 shots from the easy spot, you took 90 from the hard one.",
+  "rowLabel": "Shooter",
+  "colLabel": "Where",
+  "rows": [
+   "You",
+   "Friend"
   ],
-  "series": [
-   {
-    "name": "Friend's overall rate",
-    "expr": "30+0.55*x",
-    "tone": "ink"
-   },
-   {
-    "name": "Your overall rate",
-    "expr": "40+0.5*a",
-    "tone": "accent"
-   }
+  "cols": [
+   "Free-throw line",
+   "Three-point line",
+   "Total"
   ],
-  "marks": [
-   {
-    "x": "b"
-   }
-  ],
-  "readouts": [
-   {
-    "label": "Your overall rate",
-    "expr": "40+0.5*a",
-    "unit": "%",
-    "digits": 1
-   },
-   {
-    "label": "Friend's overall rate",
-    "expr": "30+0.55*b",
-    "unit": "%",
-    "digits": 1
-   }
+  "cells": [
+   [
+    {
+     "text": "90%",
+     "sub": "9 of 10",
+     "tone": "accent"
+    },
+    {
+     "text": "40%",
+     "sub": "36 of 90",
+     "tone": "accent"
+    },
+    {
+     "text": "45%",
+     "sub": "45 of 100"
+    }
+   ],
+   [
+    {
+     "text": "85%",
+     "sub": "68 of 80"
+    },
+    {
+     "text": "30%",
+     "sub": "6 of 20"
+    },
+    {
+     "text": "74%",
+     "sub": "74 of 100",
+     "tone": "warn"
+    }
+   ]
   ]
  }
 }

@@ -169,73 +169,89 @@
   ]
  },
  "figure": {
-  "kind": "demo",
-  "title": "Below 57% rain, waiting till Friday is cheapest",
-  "caption": "Drag the rain chance: at 30%, waiting loses 210 yuan on average, the least of the three. Above 57%, it loses more than booking on Thursday for 400; book early.",
-  "x": {
-   "label": "Chance of rain",
-   "unit": "%",
-   "min": 0,
-   "max": 100
-  },
-  "y": {
-   "label": "Average loss",
-   "unit": " yuan",
-   "min": 0,
-   "max": 1500
-  },
-  "params": [
+  "kind": "flow",
+  "layout": "right",
+  "title": "Work back from the tips: waiting loses just 210",
+  "caption": "Start at the right: Friday says rain, you book and lose 700; says dry, you lose 0. Average by 30% and 70%, write it back in the middle. Waiting loses least.",
+  "nodes": [
    {
-    "id": "p",
-    "label": "Chance of rain",
-    "min": 0,
-    "max": 100,
-    "step": 5,
-    "value": 30,
-    "unit": "%"
-   }
-  ],
-  "series": [
+    "id": "now",
+    "label": "Thursday: 3 paths",
+    "sub": "30% chance of rain"
+   },
    {
-    "name": "Book Thursday",
-    "expr": "400",
+    "id": "a",
+    "label": "Book now",
+    "sub": "Lose 400 yuan",
     "tone": "muted"
    },
    {
-    "name": "Don't book",
-    "expr": "x/100*1500",
-    "tone": "ink",
-    "dashed": true
+    "id": "b",
+    "label": "Don't book",
+    "sub": "Lose 450 on average",
+    "tone": "muted"
    },
    {
-    "name": "Wait for Friday",
-    "expr": "x/100*700",
+    "id": "c",
+    "label": "Wait till Friday",
+    "sub": "Lose 210 on average",
     "tone": "accent"
-   }
-  ],
-  "marks": [
-   {
-    "x": "p"
-   }
-  ],
-  "readouts": [
-   {
-    "label": "Wait: avg. loss",
-    "expr": "p/100*700",
-    "unit": " yuan",
-    "digits": 0
    },
    {
-    "label": "Thursday: loss",
-    "expr": "400",
-    "unit": " yuan",
-    "digits": 0
+    "id": "b1",
+    "label": "Rain",
+    "sub": "Food wasted: lose 1,500",
+    "tone": "warn"
    },
    {
-    "label": "No tent: avg. loss",
-    "expr": "p/100*1500",
-    "unit": " yuan",
-    "digits": 0
+    "id": "b2",
+    "label": "No rain",
+    "sub": "Lose 0"
+   },
+   {
+    "id": "c1",
+    "label": "Says rain: book",
+    "sub": "Lose 700 yuan"
+   },
+   {
+    "id": "c2",
+    "label": "Says dry: don't book",
+    "sub": "Lose 0"
+   }
+  ],
+  "edges": [
+   {
+    "from": "now",
+    "to": "a"
+   },
+   {
+    "from": "now",
+    "to": "b"
+   },
+   {
+    "from": "now",
+    "to": "c",
+    "tone": "accent"
+   },
+   {
+    "from": "b",
+    "to": "b1",
+    "label": "30%"
+   },
+   {
+    "from": "b",
+    "to": "b2",
+    "label": "70%"
+   },
+   {
+    "from": "c",
+    "to": "c1",
+    "label": "30%"
+   },
+   {
+    "from": "c",
+    "to": "c2",
+    "label": "70%"
    }
   ]
  }

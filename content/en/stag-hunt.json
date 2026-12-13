@@ -175,64 +175,44 @@
   ]
  },
  "figure": {
-  "kind": "demo",
-  "title": "Only past 75% sure he'll go is the climb worth it",
-  "caption": "Both go: 4 each. Alone: 0. Sleep: a sure 3. Drag the sleep-in score to move the bar; raise the alone score (say, breakfast at the foot of the hill) to lower it.",
-  "x": {
-   "label": "How sure he'll go",
-   "unit": "%",
-   "min": 0,
-   "max": 100
-  },
-  "y": {
-   "label": "Score",
-   "min": 0,
-   "max": 5
-  },
-  "params": [
-   {
-    "id": "s",
-    "label": "Sleep-in score",
-    "min": 2,
-    "max": 3.6,
-    "step": 0.2,
-    "value": 3
-   },
-   {
-    "id": "l",
-    "label": "Alone score",
-    "min": 0,
-    "max": 2,
-    "step": 0.5,
-    "value": 0
-   }
+  "kind": "grid",
+  "title": "Both going is best; both sleeping holds too",
+  "caption": "Yours first. He goes: going gets 4, sleeping 3. He sleeps: going gets 0, sleeping 3. In either green cell, switching alone loses, so climb only if over 75% sure he'll go.",
+  "rowLabel": "You",
+  "colLabel": "Friend",
+  "rows": [
+   "Go",
+   "Sleep in"
   ],
-  "series": [
-   {
-    "name": "Climb",
-    "expr": "l+(4-l)*x/100",
-    "tone": "accent"
-   },
-   {
-    "name": "Sleep at home",
-    "expr": "s",
-    "tone": "muted",
-    "dashed": true
-   }
+  "cols": [
+   "Go",
+   "Sleep in"
   ],
-  "marks": [
-   {
-    "x": "(s-l)/(4-l)*100",
-    "text": "The bar"
-   }
-  ],
-  "readouts": [
-   {
-    "label": "Sureness needed",
-    "expr": "(s-l)/(4-l)*100",
-    "unit": "%",
-    "digits": 0
-   }
+  "cells": [
+   [
+    {
+     "text": "4, 4",
+     "sub": "Sunrise together",
+     "tone": "accent"
+    },
+    {
+     "text": "0, 3",
+     "sub": "You, alone in the cold",
+     "tone": "warn"
+    }
+   ],
+   [
+    {
+     "text": "3, 0",
+     "sub": "Friend alone in the cold",
+     "tone": "warn"
+    },
+    {
+     "text": "3, 3",
+     "sub": "Both sleep; it holds too",
+     "tone": "accent"
+    }
+   ]
   ]
  }
 }

@@ -114,7 +114,7 @@
     ]
    },
    "param": "t", "start": 5, "goal": 2, "table": [5, 2],
-   "reveal": "Drag to 2, and the two lines cross at 50%. When your colleague tries, slacking gets you only 2, less than the 3 for trying; when your colleague slacks, slacking gets you 1, still more than the 0 for trying. Trust your colleague over half, and trying pays more."
+   "reveal": "Drag to 2, and the two lines cross where you are half sure. When your colleague tries, slacking gets you only 2, less than the 3 for trying; when your colleague slacks, slacking gets you 1, still more than the 0 for trying. Trust your colleague over half, and trying pays more."
   },
   {
    "kind": "choose",

@@ -10,8 +10,8 @@
 
 有两种版式，`src/og.mjs` 的 `LAYOUT` 决定用哪一种：
 
-- `plain`（现在用的）：只有上面这些字，名字最大。
-- `figure`：右边放卡片自己的图（用手机上那一版，字相对大些），左边的字相应小一号。缩到聊天软件里的大小时，图里的字认不出，只看得出是曲线、表格还是流程。
+- `plain`：只有上面这些字，名字最大。
+- `figure`（现在用的，2026-12-13 定）：右边放卡片自己的图（用手机上那一版，字相对大些），左边的字相应小一号。缩到聊天软件里的大小时，图里的字认不出，只看得出是曲线、表格还是流程。
 
 不是卡片的页面没有另写文案：图上的名字和一句话直接取自该页的 `<title>` 和 `description`，所以图和链接预览里的文字说的是同一件事。
 
@@ -32,7 +32,7 @@
 ## 改版式以后怎么看
 
 ```sh
-MODELS_OG_LAYOUT=figure npm run build   # 换一种版式看
+MODELS_OG_LAYOUT=plain npm run build   # 换一种版式看
 open dist/og/m/entropy.png dist/og/m/selection-bias-berkson.png dist/og/en/m/quasi-experiments.png dist/og/en/m/information-cascades.png
 ```
 

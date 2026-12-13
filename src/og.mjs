@@ -5,7 +5,7 @@ import { storyYear } from './render.mjs';
 import { imagePath } from './shell.mjs';
 
 // 'plain' is the card's head alone; 'figure' sets the card's own figure beside it.
-export const LAYOUT = process.env.MODELS_OG_LAYOUT ?? 'plain';
+export const LAYOUT = process.env.MODELS_OG_LAYOUT ?? 'figure';
 const SITE = { zh: '思维模型', en: 'Mental Models' };
 const HOST = { zh: 'models.wuhua.app', en: 'models.wuhua.app/en' };
 const BOX = [470, 300];   // the room a figure has on the picture
