@@ -2,6 +2,8 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { markdown, validate, cardPage, homePage, listData, lede, reviewPage, storyYear } from '../src/render.mjs';
 import { bands, band, matches } from '../public/list.mjs';
+import { shareImages } from '../src/shell.mjs';
+import { cardJob, pageJob } from '../src/og.mjs';
 
 const question = (right = 0) => ({
   stem: '你把分红全部再投入。', question: '二十年后会怎样？', explain: '再投入的分红变成新本金。',
@@ -231,12 +233,47 @@ test('every page says what it is when shared: canonical address, Open Graph and 
   assert.match(card, /<link rel="canonical" href="https:\/\/models\.wuhua\.app\/m\/a">/);
   assert.match(card, /<meta property="og:type" content="article">/);
   assert.match(card, /<meta property="og:url" content="https:\/\/models\.wuhua\.app\/m\/a">/);
-  assert.match(card, /<meta property="og:image" content="https:\/\/models\.wuhua\.app\/og\.png">/);
+  // a card names its own picture (docs/share-images.md), by absolute address, and says in words what is on it
+  assert.match(card, /<meta property="og:image" content="https:\/\/models\.wuhua\.app\/og\/m\/a\.png">/);
+  assert.match(card, /<meta property="og:image:alt" content="复利：一句话 &lt;b&gt;">/);
   assert.match(card, /<meta name="twitter:card" content="summary_large_image">/);
+  assert.match(card, /<meta name="twitter:image" content="https:\/\/models\.wuhua\.app\/og\/m\/a\.png">/);
+  assert.match(card, /<meta name="twitter:title" content="复利 · 思维模型">/);
   const review = reviewPage(3, index.disciplines, 'en');
   assert.match(review, /<meta property="og:type" content="website">/);
-  assert.match(review, /<meta property="og:image" content="https:\/\/models\.wuhua\.app\/og-en\.png">/);
+  assert.match(review, /<meta property="og:image" content="https:\/\/models\.wuhua\.app\/og\/en\/review\.png">/);
   assert.match(review, /<meta property="og:locale" content="en_US">/);
+  // the home page keeps the site's image, and so does every page of a build made without pictures
+  const home = homePage(index, listData(index, all), { today: { id: 'a', date: '2026-01-01' } });
+  assert.match(home, /<meta property="og:image" content="https:\/\/models\.wuhua\.app\/og\.png">/);
+  shareImages(false);
+  try {
+    assert.match(cardPage(all.a, { cards: all, index }), /<meta property="og:image" content="https:\/\/models\.wuhua\.app\/og\.png">/);
+    assert.match(reviewPage(3, index.disciplines, 'en'), /<meta name="twitter:image" content="https:\/\/models\.wuhua\.app\/og-en\.png">/);
+  } finally { shareImages(true); }
+});
+
+test('a share picture carries the words its page opens with', () => {
+  const all = cards();
+  const plain = cardJob(all.a, { index, layout: 'plain' });
+  assert.equal(plain.out, 'og/m/a.png');
+  assert.deepEqual(plain.data.crumbs, ['思维模型', '数学与统计']);
+  assert.equal(plain.data.name, '复利');
+  assert.equal(plain.data.sub, 'Compounding');
+  assert.equal(plain.data.line, '一句话 <b>');
+  assert.equal(plain.data.year, '1790');
+  assert.equal(plain.data.figure, null);
+  assert.equal(cardJob(all.a, { index, lang: 'en', layout: 'plain' }).out, 'og/en/m/a.png');
+  // a page that is not a card: its own title and description, the middle of the title as the section
+  const lesson = pageJob('learn/a', '<title>复利 · 一步步学 · 思维模型</title>\n<meta name="description" content="8 步学会复利：&quot;动一下手&quot;。">');
+  assert.equal(lesson.out, 'og/learn/a.png');
+  assert.deepEqual(lesson.data.crumbs, ['思维模型', '一步步学']);
+  assert.equal(lesson.data.name, '复利');
+  assert.equal(lesson.data.line, '8 步学会复利："动一下手"。');
+  const review = pageJob('review', reviewPage(3, index.disciplines, 'en'), 'en');
+  assert.equal(review.out, 'og/en/review.png');
+  assert.equal(review.data.name, 'Review');
+  assert.deepEqual(review.data.crumbs, ['Mental Models']);
 });
 
 test('crawlers get a robots file, a sitemap naming both languages, and a real page for unknown addresses', async () => {

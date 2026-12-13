@@ -61,11 +61,22 @@ const tabs = (tab, lang) => `<nav class="tabs" aria-label="${T[lang].mainNav}">$
 // `total` is the number of cards, shown in the top bar until the reader has read some. `head` goes at the end of <head>.
 // `lang` is the page's language and `path` its address without the /en prefix, so each page links to its other half.
 // `own` is for a page with no other-language half (/today, /subscribe): its address, used as the canonical one.
-export function shell({ title, description, body, total, math = false, script = '', report = reportUrl(), tab = 'today', head = '', lang = 'zh', path = '/', own = null }) {
+// Share images (docs/share-images.md). A page names its own picture by key ('m/anchoring', 'learn', 'd/math'): the build
+// draws it into dist/og/. Without a key, or in a build made without pictures (shareImages(false)), a page names the
+// site's one image, public/og.png.
+const share = { on: true };
+export const shareImages = (on) => { share.on = on; };
+export const imagePath = (lang, key) => `og/${lang === 'en' ? 'en/' : ''}${key}.png`;
+
+// `image` is the key of the page's share picture and `imageAlt` what it says, for a reader who cannot see it.
+export function shell({ title, description, body, total, math = false, script = '', report = reportUrl(), tab = 'today', head = '', lang = 'zh', path = '/', own = null, image = null, imageAlt = null }) {
   const t = T[lang];
   const other = t.other;
   const alt = (l) => `${SITE}${href(l, path)}`;
   const here = (p) => (p === path && !own ? ' aria-current="page"' : '');
+  const own_image = image && share.on;
+  const picture = `${SITE}/${own_image ? imagePath(lang, image) : lang === 'en' ? 'og-en.png' : 'og.png'}`;
+  const pictureAlt = escape(own_image && imageAlt ? imageAlt : t.site);
   return `<!doctype html>
 <html lang="${lang === 'en' ? 'en' : 'zh-CN'}">
 <head>
@@ -81,11 +92,16 @@ export function shell({ title, description, body, total, math = false, script = 
 <meta property="og:description" content="${escape(description)}">
 <meta property="og:url" content="${own ? SITE + own : alt(lang)}">
 <meta property="og:locale" content="${lang === 'en' ? 'en_US' : 'zh_CN'}">
-<meta property="og:image" content="${SITE}/${lang === 'en' ? 'og-en.png' : 'og.png'}">
+<meta property="og:image" content="${picture}">
+<meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="${t.site}">
+<meta property="og:image:alt" content="${pictureAlt}">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${escape(title)}">
+<meta name="twitter:description" content="${escape(description)}">
+<meta name="twitter:image" content="${picture}">
+<meta name="twitter:image:alt" content="${pictureAlt}">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#141619" media="(prefers-color-scheme: dark)">
 <meta name="mobile-web-app-capable" content="yes">

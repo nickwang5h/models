@@ -1,0 +1,78 @@
+<!doctype html>
+<!-- A page's share image (1200×630): scripts/og-cards.mjs opens this once in headless Chrome, calls draw() with each
+     page's words and screenshots it. The colours, faces and the figure's styles are the site's own (/style.css), in the
+     light theme. Two layouts: "plain" is the card's head; "figure" sets the card's figure beside it. -->
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/fonts/noto-sc/noto-sc.css">
+<style>
+html,body{margin:0;padding:0;min-height:0;width:1200px;height:630px;overflow:hidden;background:var(--paper);color:var(--ink);font-size:16px;line-height:1.3;letter-spacing:0}
+.og{position:relative;width:1200px;height:630px;box-sizing:border-box;padding:62px 76px 56px;display:flex;flex-direction:column}
+.og::after{content:"";position:absolute;inset:28px;border:1px solid var(--rule);pointer-events:none}
+.o-top{margin:0;padding:0;border:0;position:static;display:flex;justify-content:space-between;align-items:baseline;font-size:26px;color:var(--ink3);font-weight:500}
+.o-top .o-sep{margin:0 .5em;color:var(--rule)}
+.o-top .o-year{color:var(--accent);font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.o-mid{flex:1;min-height:0;display:flex;align-items:center;gap:48px;margin:18px 0 26px}
+.o-words{flex:1;min-width:0}
+h1{margin:0;font-weight:700;line-height:1.12;letter-spacing:-.01em;text-wrap:balance;overflow-wrap:break-word}
+html[lang=en] h1{letter-spacing:-.02em}
+.o-sub{margin:.28em 0 0;padding:0;border:0;color:var(--ink3);font-weight:400;line-height:1.25}
+.o-one{margin:.75em 0 0;font-weight:600;line-height:1.42;color:var(--ink);text-wrap:balance}
+.o-foot{margin:0;padding:0;border:0;display:flex;align-items:center;gap:14px;font-size:24px;font-weight:600;letter-spacing:.06em;color:var(--ink3)}
+.o-foot svg{width:40px;height:40px;flex:none}
+.o-foot .o-kind{margin-left:auto;font-weight:500;letter-spacing:0}
+/* the figure layout: the words keep the left, the card's own figure the right */
+.o-pic{flex:none;width:500px;display:none}
+.og.o-figure .o-pic{display:block}
+.o-pic .fig{margin:0;max-width:none}
+.o-pic .fig .fh{font-size:21px;margin:0 0 12px;padding-left:12px;line-height:1.4;font-weight:500}
+.o-pic .fig .fb{padding:14px;display:flex;justify-content:center;align-items:center;height:330px;box-sizing:border-box}
+/* a figure is drawn as large as its box allows: a small table or a short flow is scaled up, a chart fills the width */
+.o-pic .fig .fb svg,.o-pic .fig .fb svg.fc{width:100%!important;height:100%!important;max-width:none!important;max-height:none;margin:0}
+</style>
+</head>
+<body>
+<div class="og" id="og">
+<div class="o-top"><span id="crumbs"></span><span class="o-year" id="year"></span></div>
+<div class="o-mid">
+<div class="o-words"><h1 id="name"></h1><p class="o-sub" id="sub"></p><p class="o-one" id="one"></p></div>
+<div class="o-pic" id="pic"></div>
+</div>
+<div class="o-foot"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0e6b56"/><g stroke="#ffffff" stroke-width="4" stroke-linecap="round"><path d="M18 14v36M32 14v36M46 14v36M12 22h40M12 42h40"/></g></svg><span id="site"></span><span class="o-kind" id="kind"></span></div>
+</div>
+<script>
+const $ = (id) => document.getElementById(id);
+const text = (id, value) => { $(id).textContent = value ?? ''; $(id).hidden = !value; };
+// The name is set as large as fits: on one line when it can be, on up to `lines` when it cannot. The one-line
+// definition then takes the largest size at which the block still fits its box.
+function fit(el, sizes, ok) { for (const size of sizes) { el.style.fontSize = `${size}px`; if (ok(size)) return size; } return sizes.at(-1); }
+const lines = (el) => Math.round(el.getBoundingClientRect().height / parseFloat(getComputedStyle(el).lineHeight));
+const range = (from, to, step) => Array.from({ length: Math.floor((from - to) / step) + 1 }, (_, i) => from - i * step);
+async function draw(d) {
+  document.documentElement.lang = d.lang === 'en' ? 'en' : 'zh-CN';
+  const figure = d.layout === 'figure' && d.figure;
+  $('og').className = `og ${figure ? 'o-figure' : 'o-plain'}`;
+  $('crumbs').innerHTML = '';
+  d.crumbs.forEach((c, i) => { if (i) $('crumbs').insertAdjacentHTML('beforeend', '<span class="o-sep">/</span>'); $('crumbs').append(c); });
+  text('year', d.year); text('name', d.name); text('sub', d.sub); text('one', d.line); text('site', d.site); text('kind', d.kind);
+  $('pic').innerHTML = figure ? `<figure class="fig fig-${d.figure.kind}"><figcaption class="fh"></figcaption><div class="fb">${d.figure.svg}</div></figure>` : '';
+  if (figure) $('pic').querySelector('.fh').textContent = d.figure.title;
+  await document.fonts.ready;
+  const name = $('name'); const sub = $('sub'); const one = $('one'); const mid = document.querySelector('.o-mid'); const words = document.querySelector('.o-words');
+  const room = () => words.scrollHeight <= mid.clientHeight + 1 && name.scrollWidth <= words.clientWidth + 1;
+  one.style.fontSize = figure ? '28px' : '34px';
+  const max = figure ? 104 : 160;
+  // one line first; a name too long for one line at a readable size takes two (three beside a figure)
+  let size = fit(name, range(max, figure ? 64 : 88, 4), () => lines(name) === 1 && room());
+  if (lines(name) > 1 || !room()) size = fit(name, range(figure ? 76 : 104, 44, 4), () => lines(name) <= (figure ? 3 : 2) && room());
+  sub.style.fontSize = `${Math.max(26, Math.min(40, Math.round(size * 0.3)))}px`;
+  // the definition on one line when it fits at a size that still reads small; otherwise on two even lines (three beside a figure)
+  const single = fit(one, range(44, 36, 2), () => lines(one) === 1 && room());
+  if (figure || lines(one) > 1 || !room()) fit(one, range(figure ? 34 : 40, 26, 2), () => lines(one) <= (figure ? 3 : 2) && room());
+  return { name: size, one: parseFloat(one.style.fontSize), nameLines: lines(name), fits: room() && document.querySelector('.o-foot').getBoundingClientRect().bottom <= 602 };
+}
+</script>
+</body>
+</html>

@@ -242,7 +242,7 @@ export function lessonsPage(lessons, cards, { index, lang = 'zh' }) {
 <header class="lhead"><h1>${w.name}</h1><p class="one">${w.listLead(ids.length)}</p></header>
 <ol class="llist">${ids.map((id) => { const card = cards[id]; const n = lessons[id].steps.length; return `<li><a href="${at(`/learn/${escape(id)}`)}" data-lesson-id="${escape(id)}" data-steps="${n}"><span class="ld0">${escape(subject[card.discipline] ?? '')}</span><b>${escape(card.name)}</b><span class="lo">${escape(card.one_line)}</span><span class="lp" data-progress>${w.listSteps(n)}</span></a></li>`; }).join('\n')}</ol>
 </div>`;
-  return shell({ title: w.listTitle, description: w.listDescription(ids.length), body, total: index.cards.length, script: '<script type="module" src="/lessons.js"></script>', tab: null, lang, path: '/learn' });
+  return shell({ title: w.listTitle, description: w.listDescription(ids.length), body, total: index.cards.length, script: '<script type="module" src="/lessons.js"></script>', tab: null, lang, path: '/learn', image: 'learn', imageAlt: w.listTitle });
 }
 
 // What a card page needs to link to its lesson.
@@ -289,5 +289,5 @@ ${steps.join('\n')}
   const head = `<script>document.documentElement.classList.add('lsjs'); setTimeout(function () { if (!window.lessonOn) document.documentElement.classList.remove('lsjs'); }, 4000);</script>
 <link rel="modulepreload" href="/lesson.js"><link rel="modulepreload" href="/lesson.mjs"><link rel="modulepreload" href="/figure.mjs">
 `;
-  return shell({ title: w.title(card.name), description: w.description(card.name, total), body, total: index.cards.length, math, script: '<script type="module" src="/lesson.js"></script>', report: reportUrl(card.id), tab: null, head, lang, ...(both ? { path: `/learn/${card.id}` } : { path: `/m/${card.id}`, own: href(lang, `/learn/${card.id}`) }) });
+  return shell({ title: w.title(card.name), description: w.description(card.name, total), body, total: index.cards.length, math, script: '<script type="module" src="/lesson.js"></script>', report: reportUrl(card.id), tab: null, head, lang, image: `learn/${card.id}`, imageAlt: w.title(card.name), ...(both ? { path: `/learn/${card.id}` } : { path: `/m/${card.id}`, own: href(lang, `/learn/${card.id}`) }) });
 }

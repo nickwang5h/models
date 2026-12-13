@@ -20,3 +20,5 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run build
+        env:
+          MODELS_OG: 'off'   # the share images need Chrome and are checked by eye; the pages are built the same

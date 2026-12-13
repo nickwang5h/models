@@ -15,7 +15,7 @@
 ```sh
 npm ci
 npm test          # node:test：渲染、内容格式、今日一卡、订阅、Telegram 脚本
-npm run build     # content/ → dist/
+npm run build     # content/ → dist/（本机有 Chrome 时顺带画各页的分享图，见 docs/share-images.md）
 npx wrangler pages dev dist   # 本地预览，包括 functions/ 里的 /today、/feed.xml 和 /api/*
 ```
 

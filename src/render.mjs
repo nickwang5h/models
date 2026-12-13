@@ -280,7 +280,7 @@ ${lang === 'zh' ? `${subAfter('card')}\n` : ''}${tipAfter(lang, { last: !next })
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',
     itemListElement: crumbs.map(([name, path], n) => ({ '@type': 'ListItem', position: n + 1, name, item: `${SITE}${path}` })),
   }).replace(/</g, '\\u003c')}</script>\n`;
-  return shell({ title: t.cardTitle(card.name), description: card.one_line, body, total: index.cards.length, math, script, report: reportUrl(card.id), tab: null, head, lang, path: `/m/${card.id}` });
+  return shell({ title: t.cardTitle(card.name), description: card.one_line, body, total: index.cards.length, math, script, report: reportUrl(card.id), tab: null, head, lang, path: `/m/${card.id}`, image: `m/${card.id}`, imageAlt: `${card.name}：${card.one_line}` });
 }
 
 // A card's hands-on simulation, after the opening story. It needs scripts, so it stays hidden until /sims.js fills it.
@@ -325,7 +325,7 @@ ${lang === 'zh' ? `<div data-mail hidden><h2>每天一张，发到邮箱</h2>
   const what = discipline ? t.disciplineTitle(title[discipline]) : t.homeTitle;
   // A discipline's page describes itself, so search results don't show thirteen pages with the home page's line.
   const description = discipline && !random ? t.disciplineDescription(index.disciplines.find((d) => d.id === discipline).title, list.filter((c) => c.discipline === discipline).length) : t.homeDescription(list.length);
-  return shell({ title: what, description, body, total: list.length, tab: discipline ? 'find' : 'today', lang, path: random ? '/random' : discipline ? `/d/${discipline}` : '/' });
+  return shell({ title: what, description, body, total: list.length, tab: discipline ? 'find' : 'today', lang, path: random ? '/random' : discipline ? `/d/${discipline}` : '/', image: discipline && !random ? `d/${discipline}` : null, imageAlt: what });
 }
 
 // `disciplines` name each question's discipline in the phone layout (one question a screen, app.js); `counts` is how
@@ -348,7 +348,7 @@ qs.sort(function (x, y) { return x.rank - y.rank || x.at - y.at || x.o - y.o; })
 var seen = {}; qs.forEach(function (q) { if (seen[q.id] || Object.keys(seen).length >= 3) return; seen[q.id] = 1; var l = document.createElement('link'); l.rel = 'preload'; l.as = 'fetch'; l.crossOrigin = 'anonymous'; l.href = '${href(lang, '/q/')}' + q.id + '.json'; document.head.appendChild(l); });
 })(); } catch (e) {}</script>
 `;
-  return shell({ title: t.reviewTitle, description: t.reviewDescription, body, total, tab: 'review', lang, path: '/review', head });
+  return shell({ title: t.reviewTitle, description: t.reviewDescription, body, total, tab: 'review', lang, path: '/review', head, image: 'review', imageAlt: t.reviewTitle });
 }
 
 // What an unknown address gets. Cloudflare Pages serves it with status 404; without it every unknown address answered

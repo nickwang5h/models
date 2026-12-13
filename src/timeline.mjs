@@ -45,7 +45,7 @@ ${rows}
 <p class="tln">${escape(t.timelineDone(items.length, total))}${items.length && early ? `${lang === 'en' ? ' ' : ''}${t.timelineEarly}` : ''}</p>
 ${chart}
 </section>`;
-  return shell({ title: t.timelineTitle, description: t.timelineDescription, body, total, tab: 'timeline', lang, path: '/timeline',
+  return shell({ title: t.timelineTitle, description: t.timelineDescription, body, total, tab: 'timeline', lang, path: '/timeline', image: 'timeline', imageAlt: t.timelineTitle,
     math: items.some((item) => /\$/.test(cards[item.id].later.now)),
     script: items.length ? '<script type="module" src="/timeline.js"></script>' : '' });
 }
