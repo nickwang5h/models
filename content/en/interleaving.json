@@ -1,0 +1,217 @@
+{
+ "id": "interleaving",
+ "name": "Interleaved Practice",
+ "en": "交错练习",
+ "discipline": "psychology",
+ "one_line": "Mix several kinds of problems in practice, miss more now, and score better a week later.",
+ "story": "Students learning painters' styles got 61% right with mixed paintings and 35% with grouped ones, yet most thought grouping worked better",
+ "shallow": {
+  "scene": "In 2008, Kornell and Bjork at the University of California, Los Angeles asked 120 college students to learn to recognize painters. There were twelve little-known painters, with six landscapes each. For six of the painters, all six paintings by one were shown before moving on to the next; for the other six, the paintings were shuffled and shown mixed together.\n\nAfterward, the students had to say who had painted new pictures they had never seen. For the six painters they had seen mixed, they got 61% right on average; for the six they had seen in a run, only 35%. Of the 120 students, 78% were more accurate on the mixed half. But when asked which way of viewing taught them better, 78% likewise said that seeing them in a run was at least as good.",
+  "plain": "You're at driving school, practicing backing into a parking bay, parallel parking and hill starts. Blocked practice means spending a whole afternoon only backing into the bay; by the tenth try it goes smoothly. Interleaved practice means rotating the three: back into the bay once, then parallel park, then a hill start, and each time you first have to think, \"Which set of moves is this one?\" Rotating, you stumble all day, and you feel you haven't got any of them down. On test day, the examiner points at one at random. The person who practiced in blocks has to pause and recall; the person who rotated knows at a glance which set to use, because every round of practice involved making that choice."
+ },
+ "deep": {
+  "mechanism": "### Blocked practice picks the move for you\n\nIn 2007, Rohrer and Taylor taught college students to work out the volume of four kinds of solids, each with its own formula. One group did the problems in blocks by type: after a lesson on wedges, four wedge problems right away. The other group did the same problems, only with the four kinds shuffled. In the blocked group, each problem showed at a glance which formula to use, and they got 89% right in practice; the shuffled group got only 60%. A week later came a test with the problems mixed together. The shuffled group got 63% right, the blocked group only 20%. The blocked group had practiced plugging numbers into a formula but had never practiced recognizing which formula a problem needed.\n\n### Side by side, the differences show\n\nWhen two painters' styles are close, seeing their pictures one right after the other makes the difference jump out; seen twenty paintings apart, all that's left is an impression. So the more alike the kinds of things are, the more interleaving helps: similar math problems, painters with similar styles, skin rashes that look alike. When the kinds aren't alike to begin with, such as a list of words with unrelated meanings, there's nothing to tell apart, and shuffling the order barely helps.\n\n### Practice under changing conditions, and you can do it under new ones\n\nIn 1978, Kerr and Booth had 8-year-old children throw beanbags at a target on the floor while blindfolded, telling them after each throw where it landed. One group practiced only from 3 feet. The other alternated between 2 feet and 4 feet and never threw from 3 feet. After 12 weeks both groups were tested from 3 feet, and the group that had alternated actually threw more accurately.",
+  "origin": "In 1979, Shea and Morgan found that when several movements were practiced in random order, people learned more slowly at the time but remembered better ten days later; this is called the contextual interference effect. In 1994 Bjork named this kind of practice, harder at the time but better learned afterward, \"desirable difficulties.\" In 2007 Rohrer and Taylor applied it to math problems, and in 2008 Kornell and Bjork ran the painting experiment from the opening.",
+  "limits": "Interleaving helps most when the kinds are easy to confuse and, when you use them, nobody tells you which kind you're facing: several similar math problems, several medical cases that look alike, several kinds of shots that come at you fast. When you're just starting and can't yet do any of the kinds, first practice each one on its own a few times to build a base, then mix them. It is not the same as reviewing a few days apart: interleaving trains you to tell which kind something is, while remembering for a long time depends on spacing. People who love making study schedules can go wrong another way, by rotating completely unrelated subjects, half an hour of a foreign language, half an hour of guitar. That's just switching between subjects; it doesn't train telling things apart."
+ },
+ "later": {
+  "born": 1979,
+  "status": "refined",
+  "now": "Once each of several easily confused kinds of problems or movements has a base, rotating them in practice gives clearly better results on a later test. For unrelated material that needs no telling apart, shuffling the order has no clear benefit; remembering it still depends on testing yourself with time in between.",
+  "steps": [
+   {
+    "year": 2012,
+    "who": "Kang, Pashler",
+    "text": "They pulled apart two things in the painting experiment: paintings by the same painter being far apart, and paintings by different painters sitting next to each other. Only spreading them out in time, without putting different painters side by side, did no good; putting them side by side is what made recognition accurate. The benefit of interleaving comes mainly from contrast, not from spacing, and this is exactly where it parts ways with the spacing effect.",
+    "src": "Kang & Pashler 2012, Applied Cognitive Psychology 26(1):97–103"
+   },
+   {
+    "year": 2014,
+    "who": "Rohrer, Dedrick, Burgess",
+    "text": "They ran it for nine weeks in real seventh-grade math classes: 140 students, the same problems, some assigned in blocks and some interleaved. In an unannounced test two weeks later, students got 72% right on the problems learned interleaved and 38% on those learned in blocks. These kinds of problems didn't look alike on the surface, yet interleaving still helped, which suggests it also helps students tie each kind of problem firmly to its method.",
+    "src": "Rohrer, Dedrick & Burgess 2014, Psychonomic Bulletin & Review 21(5):1323–1330"
+   },
+   {
+    "year": 2019,
+    "who": "Brunmair, Richter",
+    "text": "They pooled 59 studies. Overall, interleaving has a medium-sized benefit, an effect size of about 0.42. It was largest for recognizing paintings, about 0.67, and smaller for math problems, about 0.34; there was no clear conclusion for expository texts or for tasting. In a few studies that used words as material, where people had to learn pronunciation rules or work out new categories, blocking actually did better, about −0.39; this finding can't be carried straight over to ordinary vocabulary learning. The more alike the kinds are to each other, and the more the items within each kind vary, the more interleaving helps.",
+    "src": "Brunmair & Richter 2019, Psychological Bulletin 145(11):1029–1052"
+   },
+   {
+    "year": 2020,
+    "who": "Rohrer, Dedrick, Hartwig, Cheung",
+    "text": "This time it was a preregistered randomized controlled trial in 54 seventh-grade classes. For four months, half the classes did interleaved homework and half did blocked homework; at the end, all did one interleaved review, followed by an unannounced test. The interleaved classes averaged 61%, the blocked classes 38%. The effect stayed large across dozens of ordinary classes taught by ordinary teachers.",
+    "src": "Rohrer, Dedrick, Hartwig & Cheung 2020, Journal of Educational Psychology 112(1):40–52"
+   }
+  ]
+ },
+ "use": {
+  "uses": [
+   {
+    "use": "design",
+    "text": "For a final-exam review, shuffle problems from five chapters into one set, and for each problem first write down which chapter's method it needs, then start working it."
+   },
+   {
+    "use": "predict",
+    "text": "Homework where each section practices only one kind of problem, with 90% right, will drop a long way on a test that mixes the problems, because the test doesn't tell you which kind each one is."
+   },
+   {
+    "use": "explain",
+    "text": "After a coach switches to mixed practice, the players' success rate that day drops and they complain it feels rough. That's because practice now has an extra step, recognizing which move to use, and that is exactly the step a match calls for."
+   }
+  ],
+  "examples": [
+   {
+    "field": "Sports",
+    "title": "Fastballs, curveballs, changeups",
+    "text": "In 1994, Hall and colleagues had a college baseball team take two extra batting sessions a week for six weeks. One group hit a run of fastballs each session, then a run of curveballs, then a run of changeups; for the other group, the three kinds of pitches were thrown in random order. When batting was tested after six weeks, the group that practiced mixed had improved more."
+   },
+   {
+    "field": "Medicine",
+    "title": "Three heart rhythms, mixed",
+    "text": "You're learning to read ECGs, the tracings of the heart's rhythm, and need to tell apart atrial fibrillation, atrial flutter and supraventricular tachycardia. You used to study one kind a day, looking at twenty tracings of the same kind, and it got easier and easier. You switch to drawing all three at random, naming the kind on each before turning over the answer. In the first few days you get almost half wrong. Two weeks later, when a colleague hands you one out of the blue, you can point to the stretch where it differs from the other two."
+   },
+   {
+    "field": "Language",
+    "title": "Two past tenses",
+    "text": "You're learning Spanish and keep mixing up its two past tenses. The textbook teaches one and gives a page of practice, then teaches the other and gives another page, and you get both pages right. You cut up the sentences from both pages yourself, shuffle them, and decide for each one which tense it needs. On the first pass you get a third wrong, and nearly all the mistakes are the same kind: an ongoing background described as a one-time action."
+   }
+  ],
+  "ask": [
+   "In this set of practice, do I have to work out for myself which kind each problem is before I do it?",
+   "Which two kinds do I mix up most? Have I ever practiced them side by side?",
+   "Can I already do each kind on its own? For any kind I can't, practice it alone a few times first."
+  ],
+  "with": [
+   {
+    "id": "spacing-retrieval",
+    "sees": "Both break practice up, but they take care of different things. The spacing effect wants time between two practices of the same material; to remember for a long time, leave a few days in between. Interleaving wants similar kinds to show up next to each other, so that each time you first recognize which kind it is. With only one evening left, spacing can't stretch out much time, but interleaving still trains telling things apart; for memorizing a list of words that aren't alike, spacing still works, while interleaving does little good."
+   },
+   {
+    "id": "deliberate-practice",
+    "sees": "Deliberate practice says to pull out a weakness and drill it on its own; interleaved practice says to mix several kinds together. The advice points in opposite directions. It depends on where you're stuck: if you can't do one kind at all, practice it alone until you can; if you can do every kind but use the wrong one as soon as they're mixed, practice them mixed."
+   },
+   {
+    "id": "illusion-of-explanatory-depth",
+    "sees": "The smoothness of blocked practice is the same thing as the feeling that you understand: you get everything right as you go, so you think you've learned it. The illusion of explanatory depth has you try to explain it out loud; interleaved practice has you do it without knowing the problem type. Both separate \"looks like I know it\" from \"really know it.\""
+   }
+  ],
+  "questions": [
+   {
+    "stem": "You have a statistics exam covering four statistical tests. You've been to the lectures and worked the examples for each. There are two weeks left, and the exam won't tell you which test each question needs.",
+    "question": "With two weeks left, which way of practicing is most likely to get you a good score?",
+    "explain": "The exam doesn't say which test to use, so the hardest step in the exam room is understanding the question and picking the right method. You can already do each method. If you keep working in blocks by type, you just use whichever test the section is about, and you never once practice that step. Shuffle the four kinds of problems and decide which test each needs before calculating, and every problem is one more practice of that choice; with the kinds appearing next to each other, the differences are easier to see too.",
+    "options": [
+     {
+      "text": "Focus on one test each day, doing twenty problems of the same kind in a row, one round every four days.",
+      "correct": false,
+      "feedback": "Doing the same kind in a row, you know which test to use without deciding, so the hardest step in the exam never gets practiced."
+     },
+     {
+      "text": "Shuffle problems for all four tests into one set, and for each write down which test it needs before calculating.",
+      "correct": true,
+      "feedback": "Every problem makes you first recognize which test to use, which is exactly the step no one will prompt you on in the exam."
+     },
+     {
+      "text": "Read the worked solutions for all four tests over and over until you understand every step.",
+      "correct": false,
+      "feedback": "In a worked solution the method is already written out; understanding it is not the same as recognizing on your own which one to use."
+     },
+     {
+      "text": "Practice only the hardest test, and leave the other three alone since you already know them.",
+      "correct": false,
+      "feedback": "Practicing just one, you never have to choose between them; the exam mixes all four, and the hard part is telling them apart."
+     }
+    ]
+   },
+   {
+    "stem": "A badminton coach used to have players practice one shot for a whole session: one session just clears, one session just drop shots. This month the coach switched to feeding clears, drops and smashes in random order. After two weeks, the players' success rate in practice has fallen from 85% to 65%, and several say it feels rough and want to go back.",
+    "question": "How should the coach judge whether the new way works?",
+    "explain": "With random feeds, players have to watch each incoming shuttle and decide which shot to play before they hit. That's an extra step, so the success rate in the moment naturally drops. In a match the opponent won't announce the next shot, and that step is exactly what's needed. The success rate in practice measures how smooth it feels at the time; it can't measure whether they'll still play the right shots a few days later, against shuttles that come mixed. So wait a while, test once with random feeds, and then compare the two ways of practicing.",
+    "options": [
+     {
+      "text": "The success rate fell twenty percentage points, so the new way teaches worse and they should go back.",
+      "correct": false,
+      "feedback": "The lower success rate in the moment comes from the extra decision; it measures how smooth practice feels, not how much was learned."
+     },
+     {
+      "text": "The players feel it's rough, so the method doesn't suit them and the coach should go by how they feel.",
+      "correct": false,
+      "feedback": "Mixed practice always feels harder and less effective at the time; how it feels and later results often point opposite ways."
+     },
+     {
+      "text": "Keep the new way, but add half an hour to each session to bring the success rate back to 85%.",
+      "correct": false,
+      "feedback": "The success rate in the moment isn't the number to watch in the first place; extra practice that brings it back doesn't show how much was learned either."
+     },
+     {
+      "text": "After a week or two, test once with random feeds and compare which way of practicing hits more accurately.",
+      "correct": true,
+      "feedback": "Shots in a match come mixed, so only a test with mixed shots, after some time has passed, measures how much was learned."
+     }
+    ]
+   },
+   {
+    "stem": "You need to memorize 200 technical terms with unrelated meanings, each paired with a definition. A friend says that when studying math he found mixed practice worked much better, and suggests you shuffle the order of your word list too.",
+    "question": "For memorizing these 200 terms, which view is most accurate?",
+    "explain": "Mixed practice helps because similar kinds sit next to each other, which forces you to work out which kind each one is every time. These 200 terms have unrelated meanings, so there's no step of recognizing the kind and picking the method; shuffling the order leaves nothing to tell apart. For memorizing scattered items like these, what works is closing the list every few days and recalling on your own. So the effort belongs in the spacing of reviews and in self-testing; whether the list is in order hardly matters.",
+    "options": [
+     {
+      "text": "The order makes little difference; put the effort into testing yourself every few days.",
+      "correct": true,
+      "feedback": "Scattered terms have no kinds to tell apart; what makes them stick is spacing out the time and recalling with the book closed."
+     },
+     {
+      "text": "Shuffling the order will improve memory a lot here too, and the more shuffled the better.",
+      "correct": false,
+      "feedback": "The benefit of mixed practice comes from similar kinds appearing together and forcing you to tell them apart; terms with unrelated meanings have nothing to tell apart."
+     },
+     {
+      "text": "Memorize them in alphabetical blocks; shuffling only makes them harder to remember.",
+      "correct": false,
+      "feedback": "Alphabetical order doesn't make the words easier to remember; for words like these, the order itself isn't what matters."
+     },
+     {
+      "text": "First group the 200 terms by difficulty, then go over the hard ones twenty times in a row.",
+      "correct": false,
+      "feedback": "Going over them twenty times in a row makes them feel familiar right afterward, but a few days later they're the ones you forget most; what you need is to recall them after time has passed."
+     }
+    ]
+   }
+  ]
+ },
+ "figure": {
+  "kind": "chart",
+  "type": "bar",
+  "title": "Blocked leads in practice, mixed 3× a week later",
+  "caption": "Rohrer and Taylor, 2007: students found volumes of four solids, same problems, grouped by type or shuffled. The test a week later mixed all types.",
+  "categories": [
+   "In practice",
+   "Test a week later"
+  ],
+  "y": {
+   "label": "Share correct",
+   "unit": "%",
+   "min": 0,
+   "max": 100
+  },
+  "series": [
+   {
+    "name": "Blocked by type",
+    "values": [
+     89,
+     20
+    ],
+    "tone": "muted"
+   },
+   {
+    "name": "Shuffled",
+    "values": [
+     60,
+     63
+    ],
+    "tone": "accent"
+   }
+  ]
+ }
+}

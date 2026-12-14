@@ -1,0 +1,212 @@
+{
+ "id": "deliberate-practice",
+ "name": "Deliberate Practice",
+ "en": "刻意练习",
+ "discipline": "psychology",
+ "one_line": "Work on the small part you still get wrong, fix it again and again, and you keep improving.",
+ "story": "At a Berlin music academy, the best violin students had practiced alone about 7,400 hours by age 18, the future music teachers about 3,400",
+ "shallow": {
+  "scene": "In 1993 the psychologist Anders Ericsson and two colleagues published a study. They asked professors at a music academy in Berlin to pick two tiers of violin students: a \"best\" tier, likely to become international soloists, and a \"good\" tier. They also brought in students from the same school's music education program, who would go on to become music teachers. Each of the three groups had ten people.\n\nEach student estimated how many hours a week they had practiced in each year since they first started playing, and also kept a diary for one week. All three groups agreed that what mattered most for getting better was practicing alone. The difference was in how much they had done. By age 18, the best group had practiced alone for about 7,400 hours on average, the good group about 5,300, and the future teachers about 3,400.",
+  "plain": "You play basketball twice a week and have done for three years, but you still make only five free throws out of ten. In a game you only take a few free throws, and when you miss one, the game moves on and nobody tells you why you missed. Deliberate practice is a different way to practice. Every day you shoot just a hundred free throws, and for each one you note whether it went left, right, short or long. Whichever kind of miss happens most, you spend the next week fixing only that. Suppose most of them are short, and you find it's because your elbow isn't coming up as you release. So you slow down and practice raising your elbow. Practicing this way is tiring and you miss a lot, but your free-throw percentage climbs week by week. In those three years of games, you were using skills you already had; these hundred free throws work on the one spot you can't do yet."
+ },
+ "deep": {
+  "mechanism": "### Set the goal just out of reach\n\nTake those hundred free throws again. If you aim at a close-in distance where you already make nine out of ten, you hardly ever miss, so there is little to fix. If you step back beyond the three-point line and make one in ten, the misses have no pattern, so you can't see what to change. At the free-throw line, a distance you can reach but often miss, every miss points to one specific flaw. That is why deliberate practice starts by picking a small goal just beyond your current level, and moves one step further out once you've got it.\n\n### Know what went wrong after every shot\n\nIf you see the ball fall short right after you shoot, you can raise your elbow a little on the next one. If you only check your percentage at the end of the month, the thousands of shots that month can't be corrected. Knowing \"it missed\" isn't enough, either; you need to know whether it was short or off to one side. When there is no teacher, recording video and watching it back, or noting the direction of each shot as above, fills in this step.\n\n### You can't keep this up for long each day\n\nPractice that stays on your weak spots, where you keep failing, is exhausting. In Ericsson's study, even the top students spent less than four hours a day practicing like this, split into several sessions, often with a nap in between. If you stretch practice from two hours to six, most of the extra time turns into repeating things without paying attention.",
+  "origin": "In 1993 Ericsson, Krampe and Tesch-Römer published the violin study in *Psychological Review* and proposed deliberate practice: practice designed by a teacher, aimed at weak spots, with immediate feedback, and needing full concentration. In 2008 Malcolm Gladwell turned it into \"the 10,000-hour rule\" in his book *Outliers*. Ericsson later pushed back many times: 10,000 hours was just the average for the best group by age 20, and how you practice matters more than how long.",
+  "limits": "Deliberate practice works best for skills with fixed rules, where you can see right away whether you got it right: musical instruments, chess, sports, typing. For things like picking stocks or leading a team, the results take months to show and are mixed with luck, so it's hard to know after each attempt whether you got it right, and this way of practicing can't be set up. At the very top level, practicing more no longer separates people; talent, how early they started and their coaches all play a part. People who love building learning systems can also go wrong another way. They spend their time making plans, choosing materials and filling in tracking sheets, and the records keep looking better while the minutes spent struggling with their weak spots stay the same."
+ },
+ "later": {
+  "born": 1993,
+  "status": "disputed",
+  "now": "Practicing your weak spots and seeing right away what you got wrong is still a way to keep improving. But hours of practice explain only part of the gap between people, and \"put in 10,000 hours and you'll be an expert\" doesn't hold up.",
+  "steps": [
+   {
+    "year": 2014,
+    "who": "Macnamara, Hambrick, Oswald",
+    "text": "They pooled studies from many fields on how amount of practice relates to performance. The share of differences in performance that practice could explain was about 26% in games, 21% in music, 18% in sports, 4% in education, and less than 1% in professions. These are the figures from the 2014 paper. In 2018 the authors published a correction, and after fixing the statistical method the figures for each field changed slightly. The conclusion stayed the same: practice matters, but it explains far less of the gap than had been claimed.",
+    "src": "Macnamara, Hambrick & Oswald 2014, Psychological Science 25(8):1608–1618; Corrigendum 2018, Psychological Science 29(7):1202–1204"
+   },
+   {
+    "year": 2016,
+    "who": "Macnamara, Moreau, Hambrick",
+    "text": "They pooled studies on sports alone. Among amateur and lower-level athletes, those who practiced more performed better; among elite athletes, amount of practice hardly told who was stronger. The higher up you go, the less hours of practice explain.",
+    "src": "Macnamara, Moreau & Hambrick 2016, Perspectives on Psychological Science 11(3):333–350"
+   },
+   {
+    "year": 2019,
+    "who": "Macnamara, Maitra",
+    "text": "They redid the violin study following the 1993 method, and kept the people doing the ratings and the interviews unaware of each other's information. The group that practiced least had about 6,000 hours by age 20, while the \"good\" and \"best\" groups were both around 11,000 hours and couldn't be told apart. Amount of practice was still related to skill, but much less than in the original study, and practice designed by a teacher didn't explain any more of the differences than practicing alone.",
+    "src": "Macnamara & Maitra 2019, Royal Society Open Science 6(8):190327"
+   },
+   {
+    "year": 2019,
+    "who": "Ericsson, Harwell",
+    "text": "Ericsson replied that these reviews counted things like taking lessons and training with a team as deliberate practice. What he meant was the kind a teacher designs for one person, aimed at weak spots, with immediate feedback. Measured that broadly, he said, the effect was bound to be diluted. The two sides still disagree about what counts as deliberate practice.",
+    "src": "Ericsson & Harwell 2019, Frontiers in Psychology 10:2396"
+   }
+  ]
+ },
+ "use": {
+  "uses": [
+   {
+    "use": "design",
+    "text": "Coaching a new hire on sales calls: instead of letting them make real calls all day and hope for the best, start each day by picking the weakest moment from their recordings, such as the first line after being turned down, and have them practice it twenty times with a colleague playing the customer, with feedback right after each try."
+   },
+   {
+    "use": "predict",
+    "text": "Two people each practice guitar six hours a week. One plays songs from start to finish; the other picks the two bars where they get stuck, plays them slowly and listens back to recordings. Six months later, the second has improved more."
+   },
+   {
+    "use": "act",
+    "text": "When months of practice show no progress, record yourself practicing, count which spot goes wrong most often, and practice only that next week."
+   }
+  ],
+  "examples": [
+   {
+    "field": "Writing",
+    "title": "Franklin takes essays apart",
+    "text": "In his autobiography, Benjamin Franklin described how he practiced writing as a teenager. He took an essay from *The Spectator* magazine, jotted down the gist of each sentence, and set it aside for a few days. Then he wrote the essay himself from his notes and compared it with the original sentence by sentence, found where his writing fell short, and fixed it. He also shuffled his notes out of order to force himself to practice arranging paragraphs."
+   },
+   {
+    "field": "Medicine",
+    "title": "Diagnose first, then check the answer",
+    "text": "You are a radiology resident. Each week you pull 20 old scans that already have confirmed diagnoses, cover the reports, write your own diagnosis first, and then check the answers. For the ones you got wrong, you sort them into missed it, misread it, and didn't know enough. After a month you find that missing things is the most common, so the next month you practice one fixed order for reading scans."
+   },
+   {
+    "field": "Public speaking",
+    "title": "Fix just one habit",
+    "text": "You give a client a presentation once a month and record each one. When you watch it back, you count only one thing: how many times you say \"and then.\" The first time it's 46. Before the next presentation, you practice the first three minutes ten times in front of your phone, counting each time, and stop only when it's down to 5 or fewer. In the second month's recording, the count is 12."
+   }
+  ],
+  "ask": [
+   "In this hour, how many minutes am I spending on the spot I still can't do well?",
+   "Each time I try, how soon do I know whether it was right? Who or what tells me where it went wrong?",
+   "This week, which took more time: making plans and organizing notes, or struggling through practice on my weak spots?"
+  ],
+  "with": [
+   {
+    "id": "luck-and-skill",
+    "sees": "Deliberate practice uses the result of each attempt to change what you do; luck and skill warns that when luck plays a big part, one result says nothing about whether you were right. With free throws or typing speed, the result is trustworthy on the spot, so you can just adjust to it. With cards or stock picking, winning one hand may be luck, and changing what you do because of it pushes you further off course. Then all you can do is check whether the method itself is sound, and look at results only after many tries."
+   },
+   {
+    "id": "goodharts-law",
+    "sees": "Once hours of practice become the goal, people game them: time spent staring blankly at sheet music counts too, the tracking sheet fills up, and the weak spots stay exactly as they were. Goodhart's law describes this very split between a measure and its purpose. So don't count how many hours you practiced; count how many fewer times a particular flaw showed up this week."
+   },
+   {
+    "id": "automaticity-plateau",
+    "sees": "Being so practiced you don't have to think is where many people stop improving. Automaticity and plateaus explains why they stop: the movement runs on its old track, and nothing pushes it to get better. Deliberate practice is the way out: pick a level of difficulty where you'll make mistakes, and start thinking about that small piece again."
+   }
+  ],
+  "questions": [
+   {
+    "stem": "You're learning a piano piece. Every day you play it from start to finish three times, and every time you stumble at bar 30, then keep going. Two weeks later, you still stumble at bar 30.",
+    "question": "How should you practice next to be most likely to get bar 30 right?",
+    "explain": "Playing from the start three times a day means bar 30 gets touched only three times a day, and each time you stumble you just carry on. That's only three tries a day, with no fixing when you go wrong. If you take that short passage out on its own, slow it down until you can play it right, and then speed up bit by bit once it's right, it gets played dozens of times in one session, and every mistake tells you right away which note was wrong. When the repetitions are concentrated on the weak spot and every one shows right or wrong, that spot finally gets fixed.",
+    "options": [
+     {
+      "text": "Play it from start to finish six times a day instead of three.",
+      "correct": false,
+      "feedback": "More run-throughs put most of the time into passages you already know. Bar 30 gets just three more tries a day, and you still carry on past it when you stumble."
+     },
+     {
+      "text": "Switch to a new piece and come back to this one later.",
+      "correct": false,
+      "feedback": "Switching pieces avoids the place where you stumble. When you come back it's still there, and it hasn't been practiced once."
+     },
+     {
+      "text": "Practice only bars 28 to 32, slowly until right, then faster.",
+      "correct": true,
+      "feedback": "The practice is concentrated on the weak spot, slowed down so each try is clearly right or wrong, and mistakes are fixed at once. That is how this spot gets fixed."
+     },
+     {
+      "text": "Listen to a recording by a great pianist several times a day to learn how this passage should sound.",
+      "correct": false,
+      "feedback": "Listening tells you how it should go, but your fingers get no practice. The stumble at bar 30 is in your hands, not your ears."
+     }
+    ]
+   },
+   {
+    "stem": "A friend has started short-term stock trading and wants to improve the way one practices an instrument. After each trade they check the next day whether the stock went up or down. If it went up, they note what they did and do it more; if it went down, they stop doing what they did.",
+    "question": "What is the biggest problem with practicing this way?",
+    "explain": "When you play a wrong note on the violin, you hear it right away, so the result directly reflects what you did. In short-term trading, whether a stock goes up or down the next day is mostly decided by random swings in the market that day. A sound method can still lose, and a bad one can still win. Using results like that as right or wrong means adjusting what you do to luck, and the more you practice the more muddled it gets. For things like this, you first check the method itself, such as whether you wrote down a clear reason for buying and whether you stuck to your stop-loss, and look at gains and losses only after many trades.",
+    "options": [
+     {
+      "text": "They make too few trades; they should make more each day to collect enough feedback.",
+      "correct": false,
+      "feedback": "Each trade's gain or loss is still mostly luck. The more trades they make, the more often they change their method to fit luck."
+     },
+     {
+      "text": "The next day's move is mostly luck, so treating it as right or wrong means changing the method to fit luck.",
+      "correct": true,
+      "feedback": "When luck makes up most of the result, a single result isn't feedback on the method, and changing course because of it only makes things more muddled."
+     },
+     {
+      "text": "They should wait a week instead of a day before looking at the result.",
+      "correct": false,
+      "feedback": "Even over a week, one trade's result is still driven by luck, and a single trade still can't tell whether the method was right."
+     },
+     {
+      "text": "They should first find an expert short-term trader and copy what that trader does.",
+      "correct": false,
+      "feedback": "An expert's record may itself be mixed with luck. The problem is using a single gain or loss as feedback, and that doesn't go away no matter who you learn from."
+     }
+    ]
+   },
+   {
+    "stem": "You've been learning guitar for three months and built a practice system you're very happy with. Each day's practice is logged in a spreadsheet automatically, totaled by song and technique, and it can even draw a curve of your weekly hours. The sheet shows 60 hours so far, but when you play the F barre chord, two strings still sound muffled.",
+    "question": "How should you plan next week to be most likely to get the F chord ringing clearly?",
+    "explain": "Of those 60 hours, the minutes actually spent on the F chord are probably few. The spreadsheet records total time and can't show whether the weak spot got practiced. A muffled F chord means your index finger isn't pressing down firmly enough or another finger is touching a string. You need to press the chord, hear right away which string is muffled, adjust your hand and press again. So next week, start each day with fifteen minutes on that chord alone, pick each string one by one after every try, and note which ones are muffled. Record only that, and watch whether the muffled strings become fewer.",
+    "options": [
+     {
+      "text": "Add a \"chord clarity\" column to the spreadsheet and score yourself after each day's practice.",
+      "correct": false,
+      "feedback": "One more column of records doesn't change how you practice; the time spent really working on the F chord each day doesn't grow."
+     },
+     {
+      "text": "Raise the daily target from 40 minutes to 60, making up any shortfall at the weekend.",
+      "correct": false,
+      "feedback": "More time, but the extra will mostly go to songs you already know, and nobody deals with the two muffled strings."
+     },
+     {
+      "text": "Switch to a practice app that recognizes chords automatically, so the records are more accurate.",
+      "correct": false,
+      "feedback": "A new tool changes the records. The F chord will ring only by pressing it again and again and adjusting your hand by ear."
+     },
+     {
+      "text": "Start each day with 15 minutes on F alone, noting which strings are muffled.",
+      "correct": true,
+      "feedback": "The practice lands on the weak spot, and every try tells you right away which string is muffled, so you have something to go on when adjusting your hand."
+     }
+    ]
+   }
+  ]
+ },
+ "figure": {
+  "kind": "chart",
+  "type": "hbar",
+  "title": "Best by 18: double future teachers' hours",
+  "caption": "Ericsson's 1993 violin study, ten per group; self-estimated hours of practice alone. A 2019 redo could not tell best from good.",
+  "categories": [
+   "Best group",
+   "Good group",
+   "Future teachers"
+  ],
+  "y": {
+   "label": "Hours alone by 18"
+  },
+  "series": [
+   {
+    "name": "Hours",
+    "values": [
+     7410,
+     5301,
+     3420
+    ],
+    "tones": [
+     "accent",
+     "ink",
+     "muted"
+    ]
+   }
+  ]
+ }
+}

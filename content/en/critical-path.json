@@ -1,0 +1,292 @@
+{
+ "id": "critical-path",
+ "name": "Critical Path",
+ "en": "关键路径",
+ "discipline": "business",
+ "one_line": "When several jobs run at once, the longest chain decides when you finish",
+ "story": "DuPont's Louisville plant plans its maintenance shutdowns around only the longest chain of back-to-back jobs, and the average shutdown drops from 125 hours to 93",
+ "shallow": {
+  "scene": "DuPont's plant in Louisville, Kentucky, made an intermediate chemical used for neoprene rubber. The material could explode on its own, so the plant could hardly be repaired while it was running, and all maintenance had to wait for a shutdown. Every hour of shutdown was an hour of lost output, and there were many such shutdowns a year.\n\nIn March 1959, a few of the plant's process and work-standards staff finished trying out a new way of scheduling. They listed every job a shutdown needed, marked how long each took and which other jobs had to be finished first, and then found the longest chain of jobs running back to back. They found that only about a tenth of the jobs in a shutdown actually held up how long it took; all the rest had room to spare. Scheduling this way, the average shutdown fell from 125 hours to 93.",
+  "plain": "You're making dinner at home and want to eat at six. Marinating the meat takes 20 minutes, roasting it takes 60, and resting it after it comes out takes 10. These three steps come one after another, 90 minutes in all, and they are this meal's critical path. Preheating the oven takes 15 minutes and can happen while the meat marinates. Cooking the rice takes 40 minutes, and washing, cutting and stir-frying the vegetables takes 25; both can be done while the meat roasts. So you have to start marinating by 4:30 at the latest, and every minute late on this line makes dinner a minute late. Starting the rice half an hour late doesn't matter, because it has 50 minutes to spare."
+ },
+ "deep": {
+  "mechanism": "### The finish time depends on the longest chain, not the total\n\nTake the same dinner. The seven jobs add up to 170 minutes, but you don't need 170 minutes, because many of them can be done at the same time. What actually sets the time you eat is the longest line of jobs where each one waits for the one before: marinate, roast, rest, 90 minutes. To find it, work forward from the start. The earliest each job can begin depends on whichever of the jobs before it finishes last.\n\n### Jobs off the critical path have room to spare\n\nThe rice takes 40 minutes, 50 short of 90, and those 50 minutes are its room to spare, also called float. Washing and stir-frying the vegetables has 65 minutes of float, and preheating the oven only 5, because the oven has to be hot before the marinating is done. Running late within the float doesn't change when you eat. Start the stir-fry half an hour late and dinner is still at six. Start it 70 minutes late, and that is 5 minutes past its float: the stir-fry line becomes the longest one, and dinner is 5 minutes late too.\n\n### Shorten the critical path and the next line takes its place\n\nIf you want to eat earlier, only shortening jobs on the critical path helps. Cut the meat into small pieces so the roast takes 30 minutes instead of 60, and the longest line becomes 60 minutes. Cut the roast to 10 minutes and this line is only 40 minutes, as long as the rice. To go any faster, you'd first have to shorten the rice as well.",
+  "origin": "From late 1956, Walker of DuPont's engineering department and Kelley of Remington Rand worked together on using a UNIVAC computer to schedule engineering projects. In 1959 the two presented \"Critical-Path Planning and Scheduling\" at the Eastern Joint Computer Conference in the United States, and the Louisville shutdowns were the trial reported in the paper. At almost the same time, the US Navy developed PERT, the Program Evaluation and Review Technique, for its Polaris missile project. It gave each job three time estimates: optimistic, most likely and pessimistic.",
+  "limits": "The critical path works best when the jobs and their order can be listed in advance and each job's length can be estimated: putting up a building, a maintenance shutdown, running a trade show. In a research project that changes as it goes, the network itself keeps changing, so the path you work out is only a draft. It also assumes there are enough people and equipment. If two jobs \"done at the same time\" need the same oven or the same person, they can't be done at the same time, and the real schedule is longer than the calculated one. A common way it goes wrong is watching only the critical path and putting off the jobs with float again and again. Once the float is used up, that job becomes the new critical path."
+ },
+ "later": {
+  "born": 1959,
+  "status": "refined",
+  "now": "Listing the jobs and their order and finding the longest chain is still the first step in scheduling a project. Then count in the people and equipment the jobs share, and keep one buffer at the end of the whole project; that is more reliable than adding spare time to each job separately.",
+  "steps": [
+   {
+    "year": 1959,
+    "who": "Malcolm, Roseboom, Clark, Fazar",
+    "text": "They published PERT for the Polaris missile project. Each job gets three time estimates, which give an average and a spread, and from those you estimate how likely the whole project is to finish on time. From then on, the critical path gave more than a finish date; it could also say how much to trust that date.",
+    "src": "Malcolm, Roseboom, Clark & Fazar 1959, Operations Research 7(5):646–669"
+   },
+   {
+    "year": 1964,
+    "who": "MacCrimmon, Ryavec",
+    "text": "They showed that PERT, by estimating the finish time from only one critical path, consistently estimates too early. When several paths of nearly the same length meet at the end, the whole project is late if any one of them is late. So the chance of finishing on time is lower than the one worked out from a single path.",
+    "src": "MacCrimmon & Ryavec 1964, Operations Research 12(1):16–37"
+   },
+   {
+    "year": 1997,
+    "who": "Goldratt",
+    "text": "In *Critical Chain* he counted clashes over people and equipment into the path. If two jobs need the same person, they can't run side by side, and the longest chain has to be reworked around those resources. He also argued for cutting the spare time built into each job and pooling it into one buffer at the end of the project, because spare time kept by each job tends to get eaten up by delays and dawdling.",
+    "src": "Goldratt 1997, Critical Chain, North River Press"
+   }
+  ]
+ },
+ "use": {
+  "uses": [
+   {
+    "use": "predict",
+    "text": "In a renovation, the plumbing and wiring, tiling, carpentry and painting follow one after another, 40 days in all; custom kitchen cabinets take 30 days and can be made at the same time. From this you can work out the earliest day the job can finish, and the latest day the cabinets must be ordered."
+   },
+   {
+    "use": "act",
+    "text": "When a project has to be delivered early, put extra people and money only on the critical path, and don't rush the jobs that have room to spare."
+   },
+   {
+    "use": "communicate",
+    "text": "Explain to your boss why working overtime to rush the design drafts won't help: the design isn't on the critical path, and what everyone is waiting for is the supplier's quote."
+   }
+  ],
+  "examples": [
+   {
+    "field": "Motor racing",
+    "title": "The tire change in a pit stop",
+    "text": "When a Formula One car comes into the pits, about twenty mechanics get to work at once: each of the four wheels has its own crew, and there are people at the front and back to lift the car. The four wheels are changed at the same time, so the length of the stop is decided by the slowest wheel. If the nut on one wheel sticks for a second, the car has to stay a second longer, however fast the other three wheels are changed."
+   },
+   {
+    "field": "Software",
+    "title": "Waiting on one interface",
+    "text": "You lead a team building a new version, and three groups start at once: the interface, the back end and testing. Laying out the schedule, you find that the back end's payment connection has to wait for a partner company to issue a key, and applying for the key takes three weeks. That line is the longest. You get someone to apply for the key on day one, and it doesn't matter if the interface is finished two days late."
+   },
+   {
+    "field": "Medicine",
+    "title": "Turning over an operating room",
+    "text": "You run a hospital's operating rooms. Between two operations the room has to be cleaned and disinfected, the instruments changed, the next patient brought in and anesthesia prepared. These steps used to happen one after another. You change it so the instruments are prepared while the last operation is being stitched up, the next patient has the anesthesia assessment in the room next door, and is wheeled in as soon as the cleaning is done. The longest line becomes the cleaning and disinfecting, and the turnover time gets noticeably shorter."
+   }
+  ],
+  "ask": [
+   "Once I list every job and \"who it has to wait for,\" which jobs make up the longest chain, and how long do they take together?",
+   "Is the thing I'm rushing right now on the longest chain? How much room to spare does it have?",
+   "Are there two jobs that seem to run at the same time but actually need the same person or the same piece of equipment?"
+  ],
+  "with": [
+   {
+    "id": "bottlenecks",
+    "sees": "A bottleneck is about how much a production line that repeats every day turns out per hour; the critical path is about the day a one-off project finishes. Both say \"the slowest spot decides the whole,\" but they govern different things: a factory's daily output depends on its bottleneck, and its big once-a-year overhaul depends on the critical path."
+   },
+   {
+    "id": "planning-fallacy",
+    "sees": "The planning fallacy says the estimate for each job tends to be too optimistic. The critical path adds these estimates end to end, so the errors add up too. When several nearly longest paths meet at the end, any one of them running late counts, so the whole project is more likely to run late than any single job."
+   },
+   {
+    "id": "task-switching",
+    "sees": "The critical path encourages running side by side whatever can run side by side; switching costs are a reminder that when one person does two things at once, every switch takes time to get back into the work. Given to different people, the jobs really run side by side. When one person shuttles between them, the float you calculated gets eaten up by the switching, and doing them one at a time can actually be faster."
+   }
+  ],
+  "questions": [
+   {
+    "stem": "A renovation schedule: demolition 3 days, then plumbing and wiring 7 days, then tiling 10 days, and finally installing cabinets and fixtures 4 days, one after another. The custom cabinets are ordered on the first day of work, the maker needs 15 days, and they can only be installed once they arrive. The owner wants the whole job done 5 days sooner.",
+    "question": "Which of these finishes 5 days sooner for the least money?",
+    "explain": "Demolition, plumbing and wiring, tiling and installation run back to back, 24 days in all; this is the longest chain. Installation starts on day 20 and the cabinets arrive on day 15, so they have 5 days to spare. So tiling is what to shorten. Add a second tiling crew and 10 days become 5; installation now starts on day 15, just as the cabinets arrive, and the whole job takes 19 days. Rushing the cabinets isn't on the longest chain, so getting them early doesn't help. Cutting all four jobs by a fifth saves only 4.8 days in total, and means paying for extra people everywhere.",
+    "options": [
+     {
+      "text": "Pay the cabinet maker to rush the order, from 15 days to 10.",
+      "correct": false,
+      "feedback": "The cabinets already have 5 days to spare and aren't on the longest chain. However early they arrive, installation still has to wait for the tiling to finish."
+     },
+     {
+      "text": "Have two crews do the demolition at once, from 3 days to 2.",
+      "correct": false,
+      "feedback": "That saves only 1 day, far from the 5 needed. Demolition is on the longest chain, but there's too little of it to cut."
+     },
+     {
+      "text": "Add a second tiling crew, from 10 days to 5.",
+      "correct": true,
+      "feedback": "Tiling is on the longest chain. Cut 5 days from it and the cabinets arrive just in time, so the whole job goes from 24 days to 19."
+     },
+     {
+      "text": "Add people to every job and cut each one by a fifth.",
+      "correct": false,
+      "feedback": "Cutting all four by a fifth saves only 4.8 days in total, not the 5 needed, and means paying for extra people everywhere."
+     }
+    ]
+   },
+   {
+    "stem": "You're running a trade show project. Printing the brochures isn't on the longest chain, and the schedule shows it has 6 days to spare. The colleague in charge thinks there's no hurry and works on other things first, and in the end the brochures reach the printer 8 days later than planned.",
+    "question": "What does this do to the show's opening date?",
+    "explain": "The brochures had 6 days to spare, which means that if they were up to 6 days late, the opening date wouldn't be affected. Now they're 8 days late. The first 6 days are absorbed by the float, but the extra 2 days have nowhere to go. The brochure line is now 2 days longer than the old longest line, so it becomes the new critical path, and the opening is pushed back 2 days.",
+    "options": [
+     {
+      "text": "The opening is pushed back 2 days, and the brochures become the longest chain.",
+      "correct": true,
+      "feedback": "8 days late minus 6 days of float leaves 2 extra days, and this line becomes the new critical path."
+     },
+     {
+      "text": "The opening is pushed back 8 days, the same as the delay.",
+      "correct": false,
+      "feedback": "The 6 days of float absorb part of it first; only the 2 days beyond the float push back the opening."
+     },
+     {
+      "text": "No effect, because the brochures aren't on the longest chain.",
+      "correct": false,
+      "feedback": "The float was only 6 days and the delay is 8, so the extra 2 days make this line the longest one."
+     },
+     {
+      "text": "Hard to say; it depends on how the other jobs are going.",
+      "correct": false,
+      "feedback": "The float already tells you how late it can be: 8 days late with 6 days of float, so the extra 2 days push the opening straight back."
+     }
+    ]
+   },
+   {
+    "stem": "A workshop is overhauling two machines over the weekend. On the schedule, hoisting machine A takes 6 hours and hoisting machine B takes 5 hours. The two don't depend on each other, so they're drawn on two parallel lines, and the schedule says the hoisting will be done in 6 hours. The workshop has only one overhead crane.",
+    "question": "How long is the hoisting most likely to take in reality?",
+    "explain": "The schedule draws the two hoisting jobs side by side because neither has to wait for the other. But both need the one overhead crane, and the crane can lift only one machine at a time, so in reality they have to be done one after the other: at least 6 plus 5, 11 hours. A schedule that looks only at which jobs must come before which, and not at the equipment and people they share, comes out too short.",
+    "options": [
+     {
+      "text": "6 hours: the two run side by side, so take the longer one.",
+      "correct": false,
+      "feedback": "Running side by side requires each job to have its own equipment. With only one crane, the two hoisting jobs can't be done at once."
+     },
+     {
+      "text": "At least 11 hours: both need the one crane, so they have to go one after the other.",
+      "correct": true,
+      "feedback": "Sharing one crane, the two jobs have to wait in line, so the real longest chain is the two added together."
+     },
+     {
+      "text": "5 hours: hoist the shorter one first, and the longer one can then run alongside.",
+      "correct": false,
+      "feedback": "It doesn't matter which goes first. The crane can lift only one machine at a time, so the longer job has to wait until the shorter one is done."
+     },
+     {
+      "text": "About 8 hours: the two will slow each other down a bit, but mostly still run side by side.",
+      "correct": false,
+      "feedback": "With only one crane, the two can't be hoisted at the same time at all. It isn't a matter of slowing each other down a little."
+     }
+    ]
+   }
+  ]
+ },
+ "figure": {
+  "kind": "flow",
+  "layout": "right",
+  "title": "The longest line, 90 minutes, sets dinner time",
+  "caption": "Boxes are tasks with minutes; arrows mean waiting. Red is the critical path: marinate, roast, rest. Rice and stir-fry have tens of minutes to spare.",
+  "nodes": [
+   {
+    "id": "s",
+    "label": "Start",
+    "layer": 0
+   },
+   {
+    "id": "m",
+    "label": "Marinate 20 min",
+    "tone": "accent",
+    "layer": 1
+   },
+   {
+    "id": "o",
+    "label": "Preheat 15 min",
+    "sub": "Float 5 min",
+    "layer": 1
+   },
+   {
+    "id": "r",
+    "label": "Rice 40 min",
+    "sub": "Float 50 min",
+    "tone": "muted",
+    "layer": 1
+   },
+   {
+    "id": "c",
+    "label": "Prep veg 15 min",
+    "sub": "Float 65 min",
+    "tone": "muted",
+    "layer": 1
+   },
+   {
+    "id": "b",
+    "label": "Roast 60 min",
+    "tone": "accent",
+    "layer": 2
+   },
+   {
+    "id": "f",
+    "label": "Stir-fry 10 min",
+    "sub": "Float 65 min",
+    "tone": "muted",
+    "layer": 2
+   },
+   {
+    "id": "w",
+    "label": "Rest 10 min",
+    "tone": "accent",
+    "layer": 3
+   },
+   {
+    "id": "e",
+    "label": "Dinner",
+    "sub": "At minute 90",
+    "tone": "accent",
+    "layer": 4
+   }
+  ],
+  "edges": [
+   {
+    "from": "s",
+    "to": "m",
+    "tone": "accent"
+   },
+   {
+    "from": "s",
+    "to": "o"
+   },
+   {
+    "from": "s",
+    "to": "r"
+   },
+   {
+    "from": "s",
+    "to": "c"
+   },
+   {
+    "from": "m",
+    "to": "b",
+    "tone": "accent"
+   },
+   {
+    "from": "o",
+    "to": "b"
+   },
+   {
+    "from": "c",
+    "to": "f"
+   },
+   {
+    "from": "b",
+    "to": "w",
+    "tone": "accent"
+   },
+   {
+    "from": "w",
+    "to": "e",
+    "tone": "accent"
+   },
+   {
+    "from": "r",
+    "to": "e"
+   },
+   {
+    "from": "f",
+    "to": "e"
+   }
+  ]
+ }
+}

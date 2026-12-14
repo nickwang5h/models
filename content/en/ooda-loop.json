@@ -1,0 +1,231 @@
+{
+ "id": "ooda-loop",
+ "name": "OODA Loop",
+ "en": "OODA 循环",
+ "discipline": "thinking",
+ "one_line": "Look, size it up, decide, act, faster than your rival, but size it up right first.",
+ "story": "Boyd puzzles over the Korean War: the MiG-15 climbs faster, yet the F-86 wins by seeing farther and switching moves faster",
+ "shallow": {
+  "scene": "In the mid-1950s, US Air Force pilot John Boyd was an instructor at the fighter weapons school in Nevada. According to his biography, he kept a standing bet with students and fellow pilots: each mock dogfight would start with the other pilot on his tail, the worst position to be in, and within forty seconds he would turn it around and be on theirs. If he failed, he paid forty dollars. His colleagues called him \"Forty-Second Boyd.\" In 1960 he wrote up air combat maneuvers as the *Aerial Attack Study*, which became an Air Force tactics manual.\n\nLater he looked back at the Korean War. The Soviet-built MiG-15 climbed faster and flew higher, yet the American F-86 came out ahead. The reasons he found were two things easy to overlook: the F-86's bubble canopy let the pilot see farther, and its hydraulic controls let the plane switch from one maneuver to the next faster.",
+  "plain": "You're driving at rush hour, and up ahead two lanes merge into one. First you look: cars in the left lane come one after another, and the right lane has a gap. Then you size it up: is the gap big enough, and will the car behind speed up? Then you decide to merge, and finally you act, signaling and turning the wheel. Once your car moves, the traffic has changed, and you look again. This round is the OODA loop: observe, orient (size things up), decide, act, named from the first letters of the four English words. When two cars go for the same gap, the one that goes round faster and sizes things up more accurately gets there first; by the time the slower driver makes up their mind, the situation in front of them is no longer the one they saw."
+ },
+ "deep": {
+  "mechanism": "### Go round faster, and your rival is always dealing with a situation that's out of date\n\nTwo online stores sell the same insulated mug. Store A checks its sales and its rival's prices once a week and changes its price and main photo that same week; Store B only adjusts after a monthly meeting. Each time A makes a change, by the time B sees it, A has changed three more times. Every move B makes is aimed at the A of a month ago, so whatever it changes, it is half a step behind. If B also switches to once a week, the two are back at the same pace, and the contest becomes who reads the situation better.\n\n### Orienting is the center of the loop\n\nIn the diagram Boyd later drew, the orient step is the biggest. The experience and old views you bring to a new situation decide what you see and what you miss, and also which moves you make without thinking. An experienced driver sees at a glance that a car is about to cut in, because their orientation holds thousands of similar scenes. Two people can see the same thing, orient differently, and make opposite decisions.\n\n### Orient wrong, and the faster you go round, the faster you go wrong\n\nStore B reads A's price cut as \"they want a price war,\" so it cuts too, every week. In fact A is clearing out the old model; the new one comes out next week at a higher price than before. B is not slow at all, but each round piles more onto a wrong reading, and it loses more than when it was slow. What needs to change is the reading: look at what A is doing about new products, and ask regular customers why they switched to A.",
+  "origin": "From around 1976, Boyd explained this loop again and again in a lecture called *Patterns of Conflict*. His audience was mostly military officers and congressional staff, and a single session could run for hours. He published almost nothing formally in his lifetime; the ideas spread mainly through his slides and his talks. In 1995, in his last briefing, *The Essence of Winning and Losing*, he drew the full diagram: orientation sits in the middle, experience, cultural tradition and new information all flow into it, and it in turn directs observation and action.",
+  "limits": "OODA fits best in back-and-forth contests where the situation changes fast: dogfights, ball games, negotiations, competing with a rival for the same customers. For work with no opponent and a situation that barely changes, such as putting up a building from blueprints, going round more often gains nothing, and following the plan is safer. Nor can the Korean War air combat record serve as solid proof of it: the US Air Force reported a kill ratio of about ten to one at the time, and later research comparing both sides' records put it much lower. A common distortion is to boil it down to \"faster is better,\" but what Boyd cared about most was the orient step."
+ },
+ "later": {
+  "born": 1976,
+  "status": "refined",
+  "now": "Going round faster than a rival is still useful, but today OODA is taught orientation first. Constantly correcting your view with new information matters more than simply being fast.",
+  "steps": [
+   {
+    "year": 1995,
+    "who": "Boyd",
+    "text": "In his last briefing he drew the full OODA diagram. Orientation is not one of four steps but the center. It decides what observation looks at, in familiar situations it can skip deciding and direct action straight away, and the results of action flow back into observation. The popular four-box circle leaves all of this out.",
+    "src": "Boyd 1995, The Essence of Winning and Losing (briefing slides)"
+   },
+   {
+    "year": 2007,
+    "who": "Osinga",
+    "text": "He read through all of the briefings Boyd left behind and pointed out that OODA is not mainly about who goes round faster. It is about who can correct their understanding faster as things change, so that the opponent's understanding can't keep up. Boyd drew on ideas from the philosophy of science, systems theory and evolution, and speed is only one part of this theory of learning and adapting.",
+    "src": "Osinga 2007, Science, Strategy and War: The Strategic Theory of John Boyd, Routledge"
+   },
+   {
+    "year": 2013,
+    "who": "Dildy and Thompson",
+    "text": "They compared American and Soviet records to re-estimate the Korean War air combat results. F-86s shot down MiG-15s at a ratio of about 5.6 to 1, not the roughly ten to one claimed at the time. Against two elite Soviet fighter divisions the ratio was only about 1.4 to 1; against other MiG pilots it was about 9 to 1. The kill ratio depended heavily on who the opponent was, pilot experience and training mattered a great deal, and the record can't all be credited to cockpit visibility and hydraulic controls.",
+    "src": "Dildy & Thompson 2013, F-86 Sabre vs MiG-15: Korea 1950–53, Osprey"
+   }
+  ]
+ },
+ "use": {
+  "uses": [
+   {
+    "use": "predict",
+    "text": "Of two companies going after the same customers, one checks its data weekly and adjusts that same week, the other only moves after a quarterly meeting; the first has often changed its approach before the second has even reacted."
+   },
+   {
+    "use": "design",
+    "text": "In the process for tracking down a live system failure, cut the steps between \"an alert is seen\" and \"someone makes a call,\" and give the call to the person closest to the problem who knows the system best."
+   },
+   {
+    "use": "act",
+    "text": "When a rival's move makes no sense to you, stop and fix your reading first: find out why they did it, then decide how to respond."
+   }
+  ],
+  "examples": [
+   {
+    "field": "Retail",
+    "title": "New stock every few weeks",
+    "text": "The Spanish clothing brand Zara is a favorite business school example. Design and most production are kept not far from headquarters, stores report every week on what is selling well or badly, and a new item goes from design to shelf in just a few weeks. Traditional brands order by season, more than half a year ahead; by the time they can tell what is in fashion this year, Zara has already adjusted several rounds to match."
+   },
+   {
+    "field": "Emergency medicine",
+    "title": "Say what you see first",
+    "text": "You lead an emergency resuscitation team. Team members used to each watch the monitors and act on their own, and often two people gave the same drug at once. You changed the rule: every two minutes, everyone stops for three seconds while one person states the current heart rate, blood pressure and their reading of the situation, and the team confirms before acting. For the first few times people complained it was slow; a month later, in resuscitations of the same kind of patient, a drug was never given twice again."
+   },
+   {
+    "field": "Sports",
+    "title": "Look, then change tactics",
+    "text": "You coach badminton doubles. Whenever your players fall behind in a match, they rush to speed up, and they make more mistakes. You have them do it differently: after losing three points in a row, call a timeout, first spell out how the opponents won those points, for example by aiming at the backhand rear court, and then set positions for the next game. In later matches, they won back more games from behind."
+   }
+  ],
+  "ask": [
+   "The reading I'm relying on now: when did it form, and based on what? Has the situation changed since?",
+   "From seeing a change to actually acting, which step does it get stuck on, and for how many days?",
+   "Which of my rival's recent moves surprised me? What did my reading fail to account for?"
+  ],
+  "with": [
+   {
+    "id": "one-way-two-way-doors",
+    "sees": "OODA urges you to go round faster than your rival; one-way doors remind you that some decisions can't be undone once made, so slow down and think them through. Both are right. Changing a price, rewriting copy or trying a new approach are two-way doors: mistakes can be fixed, so go round fast and try many rounds. Signing a ten-year lease or cutting a product line are one-way doors: going fast only means going wrong fast, so spend an extra week getting the reading right."
+   },
+   {
+    "id": "confirmation-bias",
+    "sees": "Orientation is the center of OODA, and confirmation bias is the most common flaw in it: seeing only the information that supports what you already believe. Once Store B decided its rival wanted a price war, every later price cut became evidence, and news of new products went unseen. However fast you go round, all that comes in is what you wanted to see."
+   },
+   {
+    "id": "feedback-loops",
+    "sees": "OODA is itself a loop: action changes the situation, and the situation flows back into observation. Feedback loops tell you to look at the delays in the loop. If it takes a month from acting to seeing the result, you can only go round twelve times a year; shortening that delay will put you ahead more than straining to decide faster."
+   }
+  ],
+  "questions": [
+   {
+    "stem": "A big company finds that a new feature launched by a startup has taken some of its customers. The big company decides to build its own version, and after approval, review and scheduling, it launches six months later. During those six months, the startup ships a new version every two weeks.",
+    "question": "Once the big company's feature launches, what is the most likely situation?",
+    "explain": "For the big company, one round from seeing the rival, to sizing it up, to deciding, to launching takes six months; the startup goes round in two weeks and changed its product a dozen or more times in six months. What the big company copied is the feature as it was six months ago; by launch, the rival has moved several steps ahead, and customers compare against the rival as it is now. So it most likely still can't catch up. The problem is that its loop is too slow, not that its copy isn't close enough.",
+    "options": [
+     {
+      "text": "The big company has more resources and builds a more complete feature, so customers come back.",
+      "correct": false,
+      "feedback": "However complete it is, it copies the rival's version from six months ago, and by launch the rival has changed it a dozen or more times."
+     },
+     {
+      "text": "The big company built what the rival looked like six months ago, and the rival has moved on several rounds.",
+      "correct": true,
+      "feedback": "The rival goes round every two weeks and the big company every six months, so each of its moves is aimed at an outdated situation."
+     },
+     {
+      "text": "Shipping every two weeks will soon wear the startup out, so the big company only has to wait.",
+      "correct": false,
+      "feedback": "Every two weeks is this company's normal pace. Waiting for the rival to slip up means handing over the initiative."
+     },
+     {
+      "text": "Now the two have the same feature, so the contest turns to price, and customers go to whoever is cheaper.",
+      "correct": false,
+      "feedback": "The features are not the same. The rival changed many more times in those six months; the big company only caught up with an old version."
+     }
+    ]
+   },
+   {
+    "stem": "The new general manager of a bookstore chain believes in speed. Every week there's a meeting, and whenever a store's sales are seen to drop, a price promotion is decided on the spot. In six months there have been dozens of adjustments, and sales at the stores keep falling. Then a store manager notices that every store with falling sales has a new neighborhood library nearby.",
+    "question": "Which step should this bookstore chain change most?",
+    "explain": "The general manager goes round once a week, which is not slow, but he read every sales drop as a price problem, so every decision was a price cut. The real cause is the free libraries that opened nearby, which mean fewer people come to the store, and cutting prices does nothing about that. The data seen was right; the mistake was in the reading. First correct the reading, find out what has happened around the stores with falling sales, and then work out a response, such as holding reading events or switching to selling stationery and coffee.",
+    "options": [
+     {
+      "text": "Meet every day instead of every week, to react even faster.",
+      "correct": false,
+      "feedback": "The reading is wrong, so going round faster just means making more wrong decisions. Slowness isn't the problem."
+     },
+     {
+      "text": "Put up more big sales-data screens, to see each store's numbers hour by hour in finer detail.",
+      "correct": false,
+      "feedback": "However fine the data, it still gets read as a price problem. What's missing is a reading of the cause, not more numbers."
+     },
+     {
+      "text": "Stop the price cuts and let each store decide what to do, with headquarters staying out of it.",
+      "correct": false,
+      "feedback": "Handing down the decision still leaves each store not knowing why sales fell, so they won't necessarily do better."
+     },
+     {
+      "text": "First find out why customers stopped coming, correct the reading of the cause, then decide what to do.",
+      "correct": true,
+      "feedback": "The mistake was reading every drop as a price problem. Only once the reading is right can the decisions after it be useful."
+     }
+    ]
+   },
+   {
+    "stem": "You manage a long-term investment for retirement twenty years from now, and you currently rebalance stocks and bonds once a year according to plan. A coworker just took a course on OODA and suggests you check the market and adjust every day instead, saying, \"You have to go round faster than the market to win.\"",
+    "question": "Which view of this suggestion is most accurate?",
+    "explain": "OODA is about out-pacing an opponent who reacts to what you do: go round faster and the opponent is always dealing with an outdated situation. A retirement investment has no such opponent. The market won't fail to react because you adjust quickly, and day-to-day ups and downs are mostly random. Adjusting every day only adds trading fees and makes it easy to be swept along by short-term swings into buying high and selling low. Here, adjusting rarely and according to plan is safer.",
+    "options": [
+     {
+      "text": "The suggestion is right: the more often you look and the faster you move, the higher the return.",
+      "correct": false,
+      "feedback": "The market isn't an opponent your speed can throw off balance. Daily ups and downs are mostly random, and moving often just adds fees."
+     },
+     {
+      "text": "The suggestion is right, but daily is too often, and adjusting weekly would be better.",
+      "correct": false,
+      "feedback": "Adjusting weekly is still chasing short-term swings. The problem isn't the exact frequency but that there's no opponent here to get ahead of."
+     },
+     {
+      "text": "It's wrong: there's no opponent here racing to respond to you, so adjusting regularly to plan is safer.",
+      "correct": true,
+      "feedback": "The benefit of being faster comes from an opponent who can't keep up. A long-term investment has no such opponent, and adjusting often only adds cost and noise."
+     },
+     {
+      "text": "The suggestion is wrong, and once you set the mix of an investment you should never adjust it again.",
+      "correct": false,
+      "feedback": "Never adjusting has problems too, because price moves pull the mix away from the plan. The thing to do is adjust regularly according to plan."
+     }
+    ]
+   }
+  ]
+ },
+ "figure": {
+  "kind": "flow",
+  "layout": "right",
+  "title": "Orient sits in the middle and steers the rest",
+  "caption": "After Boyd's 1995 diagram. Orienting blends new information with experience, steers what you observe and, when familiar, acts directly. Action feeds back.",
+  "nodes": [
+   {
+    "id": "o",
+    "label": "Observe",
+    "sub": "What's new outside"
+   },
+   {
+    "id": "r",
+    "label": "Orient",
+    "sub": "Past, culture, views",
+    "tone": "accent"
+   },
+   {
+    "id": "d",
+    "label": "Decide"
+   },
+   {
+    "id": "a",
+    "label": "Act"
+   }
+  ],
+  "edges": [
+   {
+    "from": "o",
+    "to": "r"
+   },
+   {
+    "from": "r",
+    "to": "d"
+   },
+   {
+    "from": "d",
+    "to": "a"
+   },
+   {
+    "from": "a",
+    "to": "o",
+    "label": "Changes it",
+    "tone": "muted"
+   },
+   {
+    "from": "r",
+    "to": "o",
+    "label": "Sets focus",
+    "dashed": true,
+    "tone": "accent"
+   }
+  ]
+ }
+}

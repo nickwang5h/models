@@ -1,0 +1,229 @@
+{
+ "id": "wip-limits",
+ "name": "Small Batches and WIP Limits",
+ "en": "小批量与在制品上限",
+ "discipline": "systems",
+ "one_line": "Start fewer things at once and each one finishes sooner, with no less done overall.",
+ "story": "A Microsoft maintenance team caps how much development and testing work is in progress at once, and delivery drops from over five months to about two weeks",
+ "shallow": {
+  "scene": "In 2004, a small Microsoft team that maintained internal systems was known across the company for being slow. Change requests from the business side took more than five months on average to be delivered, and the backlog kept piling up. The team was in Hyderabad, India, and most of the people making requests were in Seattle, thirteen hours away.\n\nThe team's manager, Dragos Dumitriu, and the consultant David Anderson first changed the rule for starting work. Development and testing, the two stages, each got a cap on how many items could be in progress at once. Only when one item was finished did the next one get pulled from the queue of requests; no more starting each request as soon as it arrived. They also dropped the time-consuming effort estimates made before each request began, and later adjusted the staffing and added a few people. In the end, a request took about two weeks on average to deliver, and the share delivered by the promised date rose to 98%.",
+  "plain": "You run a shoe repair shop, and you alone can fix 4 pairs a day. You take every pair that comes in and open each one up to have a look, so the shop slowly fills with 40 pairs half taken apart. These are the work in progress. A pair takes 10 days on average from being opened to being handed back, because 40 pairs are ahead of it and only 4 get finished each day. Then you set a cap on work in progress: at most 4 pairs opened at once, and any extras are written down and left as they are. You still fix 4 pairs a day, but each pair now takes just one day from being opened to being handed back. Customers in the queue still have to wait, but their shoes haven't been taken apart, urgent ones can go first, and anyone who can't wait knows right away how many days it will be."
+ },
+ "deep": {
+  "mechanism": "### The more you have going at once, the longer each one drags\n\nTake the same shoe repair shop. The average number of days a pair takes from being opened to being handed back equals the number of opened pairs in the shop divided by the number of pairs finished each day: 40 pairs at 4 a day is 10 days; 4 pairs at 4 a day is 1 day. This relationship is called Little's Law, and it holds as long as the shop doesn't overflow over the long run. The number finished each day hasn't changed, so the only way to shorten each pair's time is to open fewer. If you take in 5 pairs a day, one more than you finish, the pile of opened shoes grows by one pair a day. After a month there are 30 more pairs, and each pair's time stretches by more than 7 days.\n\n### The more work spread out, the slower it goes and the more mistakes slip in\n\nWith 40 pairs open at once, you switch back and forth between this pair and that one all day, hunting for parts and trying to remember how far each one got, and each switch costs a bit of effort. Big batches also let mistakes hide longer. Say a batch of soles gets the wrong glue: if you find out only after all 40 pairs are glued, all 40 have to be redone. If you do only 4 at a time, you find out the next day and redo just 4. Small batches tell you sooner whether you're doing it right.\n\n### A cap forces you to finish before you start\n\nOnce the cap is full, starting something new means finishing an old item first, or telling the newcomer, \"You'll have to wait.\" Whichever stage is always full puts the problem in plain sight. If stitching is always backed up, that's where to add people or a new machine first.",
+  "origin": "Starting in 1953, Taiichi Ohno tried out kanban in Toyota's machining shop: an earlier stage made only as many parts as the next stage took away, which held the number of half-finished parts in the shop to a fixed count. In 1961 John Little proved the relationship between work in progress, output rate and the time items spend in the system. From the 2000s, Anderson and others brought kanban to software teams, giving each column of work stages a cap.",
+  "limits": "Caps work best when items flow one by one through several stages and starting is easy but finishing is hard: repairs, software development, approvals, translation. Work where every batch carries a big fixed cost is different. A truck costs about the same to carry one box as twenty, so batches there should be bigger, and the size is a trade-off between each batch's fixed cost and the waiting. Set the cap too low, and when one stage gets stuck, everything downstream sits idle. A common way it goes wrong: a kanban board goes up on the wall, everything that comes in still gets started, and the \"In progress\" column just keeps getting longer."
+ },
+ "later": {
+  "born": 1953,
+  "status": "holds",
+  "now": "Starting less, finishing first, and capping how many items are in progress at once is still a way to shorten delivery time without adding people. How high to set the cap depends on keeping the next stage from sitting idle.",
+  "steps": [
+   {
+    "year": 1961,
+    "who": "Little",
+    "text": "Little proved that as long as a system is stable over the long run, the average number of items in it equals the number coming in each day times the average days each one stays, under almost any conditions. From then on, \"start less and deliver faster\" could be worked out directly: with the number finished each day unchanged, halving the work in progress halves each item's time in the system.",
+    "src": "Little 1961, Operations Research 9(3):383–387"
+   },
+   {
+    "year": 2009,
+    "who": "Reinertsen",
+    "text": "Reinertsen carried the factory's batch-size math over to product development. Designs, documents and code piled up undelivered are invisible, but like stock in a warehouse they cost money, and the more piles up, the later problems are found. Batch size should sit at the lowest point between each batch's fixed cost and the cost of waiting, and most teams' batches are far bigger than that point.",
+    "src": "Reinertsen 2009, The Principles of Product Development Flow, Celeritas"
+   },
+   {
+    "year": 2018,
+    "who": "Forsgren, Humble and Kim",
+    "text": "They analyzed more than 23,000 survey responses from over 2,000 organizations across four years. Teams that released small batches of changes at a time, and released often, got from commit to production faster, and their changes caused failures less often. Speed and stability tended to show up together rather than as a trade-off; this is a correlation in survey data, not cause and effect shown by an experiment.",
+    "src": "Forsgren, Humble & Kim 2018, Accelerate, IT Revolution Press"
+   }
+  ]
+ },
+ "use": {
+  "uses": [
+   {
+    "use": "predict",
+    "text": "A team finishes 5 items a week and has 30 open at once, so a new item, taken in queue order, will take about 6 weeks to deliver."
+   },
+   {
+    "use": "design",
+    "text": "Give each column on the team's task board a cap: at most 3 items in development, at most 2 in testing. When testing is full, developers help with testing instead of starting something new."
+   },
+   {
+    "use": "act",
+    "text": "When you have too much on your plate and everything is dragging, stop starting new things and finish the few that are closest to done."
+   }
+  ],
+  "examples": [
+   {
+    "field": "Auto repair",
+    "title": "Cars in all six bays",
+    "text": "You're the manager at a car repair shop. All six bays are full every day, yet every car takes three or four days to hand back. You look around and find that half the cars, once taken apart, are waiting for parts. You change the rule: a car whose parts haven't arrived doesn't go into a bay and waits in the yard instead; a car in a bay is finished that day before the next one comes in. A week later, most cars that went into a bay were handed back the same day."
+   },
+   {
+    "field": "Learning",
+    "title": "Five online courses, all at chapter three",
+    "text": "You signed up for five online courses at once and got to chapter three in each. You switch to a different one every evening, and picking up where you left off means leafing through your notes for ages first. You set yourself a cap: only two courses open at a time, and a new one starts only when one is finished. You finished the first course in six weeks; courses like it used to drag on for three months."
+   },
+   {
+    "field": "Translation",
+    "title": "Hand in one chapter first",
+    "text": "You've taken on translating a book, and you used to finish the whole thing before handing it to the editor. This time you hand in each chapter as soon as it's done. After reading the first chapter, the editor points out that your translation of a technical term doesn't match the publisher's style guide, and you fix one chapter. If you'd found out after translating the whole book, you'd have had to fix thirty."
+   }
+  ],
+  "ask": [
+   "How many things do I have open at once? How many can I finish a week? Divide one by the other: how long will the new one wait?",
+   "Which items are closest to done? Finish them before starting anything new.",
+   "Which stage is always full? Put the cap there, and the problem shows itself."
+  ],
+  "with": [
+   {
+    "id": "economies-of-scale",
+    "sees": "Economies of scale say the more you make at once, the lower the cost per item, and push you toward big batches; a cap on work in progress pushes you toward small ones. Both are right; it depends on how big each batch's fixed cost is. If setting up a mold takes a whole day, save up a full batch before you run it. If revising a document costs almost nothing to set up, do one and hand in one, and find problems sooner."
+   },
+   {
+    "id": "task-switching",
+    "sees": "With ten things open at once, you switch back and forth among the ten, and every switch means picking up again where you stopped last time. A cap on work in progress cuts how many things are spread out, and the number of switches drops with it; part of why delivery speeds up is the effort saved on those switches."
+   },
+   {
+    "id": "bottlenecks",
+    "sees": "Bottlenecks say the output of a whole line is set by its slowest stage. Once every stage has a cap, the cap in front of the slowest stage fills up first and the stages upstream have to stop. You can see at a glance where the bottleneck is, without waiting until half-finished work fills the room."
+   }
+  ],
+  "questions": [
+   {
+    "stem": "You take over a technical support team. Its five people can close 8 tickets a week, they have 48 tickets open at once, and each person rotates among several tickets. Your boss wants every ticket closed within two weeks of someone picking it up, and you can't add people.",
+    "question": "Which of these is the most direct fix?",
+    "explain": "The team closes 8 a week and has 48 open at once, so a ticket takes 48 divided by 8, about 6 weeks, from pickup to close. With the same people, the number closed each week is hard to raise much; what you can change is how many are open at once. So stop opening new tickets first and finish the ones closest to done, bringing the open count down to about 16. Then pickup to close is 16 divided by 8, about two weeks. Tickets not yet picked up still have to queue; cutting customers' total wait takes taking on fewer tickets or working faster.",
+    "options": [
+     {
+      "text": "Have each person handle a few more tickets at once, so new ones get started the moment they arrive.",
+      "correct": false,
+      "feedback": "With more open at once, each ticket drags on longer from pickup to close, and people have to switch among even more tickets."
+     },
+     {
+      "text": "Stop opening new tickets, bring the open count down to about 16, and open one only when one is closed.",
+      "correct": true,
+      "feedback": "Closing 8 a week with 16 open at once, each ticket takes about two weeks from pickup to close."
+     },
+     {
+      "text": "Have everyone work overtime for a week and clear a batch of the backlog in one go.",
+      "correct": false,
+      "feedback": "The rule for starting work hasn't changed, so the batch cleared by overtime will soon be filled again by newly opened tickets."
+     },
+     {
+      "text": "Mark every new ticket as urgent and put it ahead of all the old ones.",
+      "correct": false,
+      "feedback": "Jumping the queue makes new tickets faster and old ones slower. There are still 48 open at once, and soon everything is urgent."
+     }
+    ]
+   },
+   {
+    "stem": "A factory makes a plastic casing. It used to make 1,000 per batch and inspect them all once the batch was done. Then it switched to 50 per batch, inspecting each batch as soon as it was done. Over six months, the number of casings scrapped for being the wrong size fell by more than half, with the same workers and machines.",
+    "question": "What is the most likely reason scrap went down?",
+    "explain": "Once a mold or setting drifts off, every casing it makes is out of spec. With 1,000 per batch and inspection at the end, the drift isn't found until all 1,000 are made, and the whole batch is scrapped. With 50 per batch, inspection catches it after at most 50, the machine is stopped and adjusted, and the rest come out fine. Smaller batches bring problems to light sooner, so one mistake spoils fewer items.",
+    "options": [
+     {
+      "text": "With smaller batches, workers feel every batch matters and work more carefully.",
+      "correct": false,
+      "feedback": "The workers are the same, and the scrap here is from size errors. Those come from the mold and settings, and care alone can't stop them."
+     },
+     {
+      "text": "Making only 50 per batch keeps the machines from overheating and wearing out.",
+      "correct": false,
+      "feedback": "The machines' total daily output barely changed, so the wear is about the same; what changed is how often inspection happens."
+     },
+     {
+      "text": "When something drifts off, inspection catches it after at most 50 casings.",
+      "correct": true,
+      "feedback": "With an inspection every 50, a drift spoils at most 50, instead of going unnoticed until all 1,000 are made."
+     },
+     {
+      "text": "Raw materials bought in small batches are fresher and more consistent.",
+      "correct": false,
+      "feedback": "What changed is the batch size for production and inspection; how the raw materials are bought didn't change."
+     }
+    ]
+   },
+   {
+    "stem": "You run shipping for an online store. The dedicated truck from the warehouse to customers' city charges by the trip, and carrying 1 box costs about the same as carrying 30. A new coworker has heard that small batches speed up delivery and suggests sending a separate truck for every order as it comes in.",
+    "question": "What should you make of this suggestion?",
+    "explain": "Small batches help because problems are found sooner and nothing sits stuck in the middle, but that depends on each batch having a small fixed cost. Here the cost of each truck trip is almost fixed. A trip with only 1 box puts the whole fare on one order, so costs go up dozens of times, and the customer gets the box only a few hours sooner. Batch size is a trade-off between each trip's fixed cost and the waiting, for example one or two trips a day at set times, leaving once the load is gathered.",
+    "options": [
+     {
+      "text": "It's wrong; trade off the fixed fare against waiting, for example one or two trips a day at set times.",
+      "correct": true,
+      "feedback": "When each trip carries a fixed cost, batch size has to balance the fare against customers' waiting; smaller isn't always better."
+     },
+     {
+      "text": "It's wrong; you should wait for a full truck of 30 boxes, however many days that takes.",
+      "correct": false,
+      "feedback": "Always waiting for a full load means customers wait several days when orders are few, and the cost of waiting counts too."
+     },
+     {
+      "text": "It's right; the smaller the batch the better, and a truck per order delivers fastest.",
+      "correct": false,
+      "feedback": "Each trip's fare is almost fixed, so one order per trip multiplies shipping costs dozens of times, just to arrive a few hours sooner."
+     },
+     {
+      "text": "It's right; customer satisfaction matters most, so higher shipping costs are worth it.",
+      "correct": false,
+      "feedback": "Paying dozens of times more in shipping so customers get their boxes a few hours sooner is usually not worth it."
+     }
+    ]
+   }
+  ]
+ },
+ "figure": {
+  "kind": "demo",
+  "title": "Take in a bit more and the wait keeps growing",
+  "caption": "The shop fixes 4 pairs a day. The vertical gap is shoes still open; the horizontal gap, days from opening to return. Drag intake above 4: the lines spread.",
+  "x": {
+   "label": "Day",
+   "min": 0,
+   "max": 20
+  },
+  "y": {
+   "label": "Total pairs",
+   "min": 0,
+   "max": 160
+  },
+  "params": [
+   {
+    "id": "a",
+    "label": "Daily intake",
+    "min": 4,
+    "max": 8,
+    "step": 1,
+    "value": 6,
+    "unit": " pairs"
+   }
+  ],
+  "series": [
+   {
+    "name": "Taken in",
+    "expr": "a*x",
+    "tone": "ink"
+   },
+   {
+    "name": "Fixed",
+    "expr": "4*max(0, x-1)",
+    "tone": "accent"
+   }
+  ],
+  "readouts": [
+   {
+    "label": "Open on day 20",
+    "expr": "20*a-76",
+    "unit": " pairs",
+    "digits": 0
+   },
+   {
+    "label": "New pair waits",
+    "expr": "(20*a-76)/4",
+    "unit": " days",
+    "digits": 0
+   }
+  ]
+ }
+}

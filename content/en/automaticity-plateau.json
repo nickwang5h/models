@@ -1,0 +1,376 @@
+{
+ "id": "automaticity-plateau",
+ "name": "Automaticity and the OK Plateau",
+ "en": "自动化与平台期",
+ "discipline": "psychology",
+ "one_line": "Once a skill needs no thought it gets easy, and you often stop at good enough.",
+ "story": "Indiana University studies telegraphers learning to receive, and the curve shoots up, stays flat for months, then climbs again once words come without thinking",
+ "shallow": {
+  "scene": "In March 1893, Noble Harter at the Indiana University psychology lab began studying how people learn to send and receive telegraph messages. He and his adviser, William Lowe Bryan, regularly tested how many words a minute the trainees could take down by ear, and plotted the results as curves.\n\nThe receiving curve was strange. It shot up for the first few months, then stayed almost flat for months on end, like a tableland, and then suddenly shot up again. During the flat months, the trainees spent nearly all their attention on single words. Once the words were so familiar they needed no thought, the trainees began taking in a whole string of words at once, and one jumped from 18 words a minute to 25.\n\nIn 1899 the two of them wrote that most telegraphers are led by the code all their lives and can only copy it out word for word, and that it takes ten years to become a seasoned press telegrapher.",
+  "plain": "In your first month learning to type, you look down to find every key, manage a dozen or so words a minute, and your shoulders ache. Six months later your fingers find the keys on their own, you think about the next sentence while you type, and you do sixty words a minute. When a movement is so practiced that it needs no attention, and your attention is freed for other things, psychologists call it automaticity. But from this point on, many people's speed stays put for years. Sixty is good enough, your fingers take the same old route every day, nobody pushes them to go faster, and nothing ever makes you notice you could be faster. The journalist Joshua Foer called this state of stopping at good enough the \"OK plateau.\""
+ },
+ "deep": {
+  "mechanism": "### Learning a skill takes three stages\n\nIn your first week learning to drive a stick shift, you recite each gear change in your head: ease off the gas, press the clutch, move the stick, lift the clutch slowly, and the car still lurches. This is the cognitive stage. You do it by thinking through the rules, so you are slow and make lots of mistakes. A month later the lurches are fewer, but on a hill you still need your full attention; this is the associative stage. A year later you can change gear while chatting; this is the autonomous stage. The movement has been handed over to habit and no longer takes up attention.\n\n### Skill comes from packing parts into chunks\n\nPsychologists showed chess players a position from halfway through a real game, about 25 pieces, took it away after a few seconds, and asked them to set it up again. Masters got almost all of it right, about 93%; beginners placed only about 8 pieces correctly. With the same pieces scattered at random, masters and beginners alike placed only three or four. Masters don't have better memories than anyone else. They remember a common arrangement of a few pieces as one chunk, so at a glance they see a few chunks, not twenty-odd pieces. Automaticity comes about the same way. The parts are packed into chunks one at a time, and only once one chunk is familiar can attention move on to a bigger one.\n\n### Once you stop thinking about it, it stops changing\n\nIn the autonomous stage you repeat the movement every day, but nobody changes it anymore. To keep improving, you have to bring it back to the cognitive stage. When typing, set the beat 10% to 20% faster than is comfortable, force yourself to make mistakes, see which keys they happen on, and practice those keys. For someone stuck at sixty words a minute, a few weeks of this is what gets the sixty moving.",
+  "origin": "Bryan and Harter published their telegraph studies in *Psychological Review* in 1897 and 1899, drawing the plateaus on the practice curve. In 1967 Fitts and Posner, in *Human Performance*, divided learning a skill into three stages: cognitive, associative and autonomous. In 1973 Simon and Chase used chess-position experiments to show chunking. \"OK plateau\" is the term the journalist Joshua Foer used in 2011 in *Moonwalking with Einstein*; Foer got the explanation when consulting the psychologist Anders Ericsson.",
+  "limits": "The three stages fit best with skills whose movements and routines are fixed: typing, driving, playing an instrument, receiving telegraph messages. Work that needs judgment about a new situation every time, like seeing patients or leading a team, can also stall once you're experienced, but it's harder to see where. A flat line in your results doesn't always mean a plateau either. Sometimes you've just been practicing less lately; sometimes progress has been getting slower and slower all along without stopping. The opposite failure also happens: refusing to let anything become automatic. Someone who has played piano for years but still thinks out the fingering note by note spends all their attention on their fingers and can't play a phrase."
+ },
+ "later": {
+  "born": 1897,
+  "status": "refined",
+  "now": "That a skill done without thinking frees up attention still holds. To keep improving, deliberately bring back into thought the one small piece you want to change, for example by setting the beat a little faster than is comfortable. When your results go flat, first check whether your way of practicing has changed; progress may also just be too slow to see.",
+  "steps": [
+   {
+    "year": 1981,
+    "who": "Newell and Rosenbloom",
+    "text": "They pulled together practice data from rolling cigars, key-press reaction tasks, solving small puzzles and much more. The time needed to do a task once fell with the number of practice runs following a power law: fast at first, slower and slower later, but always falling. Many places that look like a stop are just progress too slow to see by eye.",
+    "src": "Newell & Rosenbloom 1981, in Anderson (ed.), Cognitive Skills and Their Acquisition, Erlbaum, 1–55"
+   },
+   {
+    "year": 1996,
+    "who": "Gobet and Simon",
+    "text": "They pulled the memory experiments on randomly placed chess positions together again and found that strong players still remember somewhat more than weak players with random positions, though the gap is much smaller than with real games. Chunking explains most of the experts' advantage, but not all of it.",
+    "src": "Gobet & Simon 1996, Psychonomic Bulletin & Review 3(2):159–163"
+   },
+   {
+    "year": 2005,
+    "who": "Choudhry, Fletcher and Soumerai",
+    "text": "They pulled together 62 studies of how doctors' years in practice relate to the quality of their care. 32 found that the longer doctors had practiced, the worse they did on every measure; 13 found that some measures got worse; only 1 found that every measure improved with years. Decades on the job are not decades of practice. In these studies, doctors with more years often scored lower, which may have to do with their knowledge not being kept up to date, but comparisons like these can't pin down the cause.",
+    "src": "Choudhry, Fletcher & Soumerai 2005, Annals of Internal Medicine 142(4):260–273"
+   }
+  ]
+ },
+ "use": {
+  "uses": [
+   {
+    "use": "explain",
+    "text": "A driver with twenty years behind the wheel isn't necessarily better than one with three: both reached the autonomous stage long ago, and their daily driving just maintains it."
+   },
+   {
+    "use": "design",
+    "text": "When teaching a new hire, break the work into small pieces and add the next piece only once one needs no thought; don't make them handle customers while operating the system on day one."
+   },
+   {
+    "use": "act",
+    "text": "When you've practiced for a long time and are stuck, turn the metronome up a notch and practice at a speed where you make mistakes, so the movement goes back to needing thought."
+   }
+  ],
+  "examples": [
+   {
+    "field": "Memory training",
+    "title": "Playing cards to a metronome",
+    "text": "The journalist Joshua Foer trained his memory for a book, and after a few months the time Foer needed to memorize a deck of cards got stuck at one number. Ericsson suggested using a metronome set faster than was comfortable, memorizing one card per beat, forcing mistakes, and then finding the few cards that always caused trouble. A few days later the time started coming down again, and in 2006 Foer won the USA Memory Championship."
+   },
+   {
+    "field": "Language",
+    "title": "An accent fluent for five years",
+    "text": "You've worked abroad for five years, and meetings, ordering food and arguing with your landlord are no problem. But when your coworkers listen to you, the few sounds and tenses you got wrong five years ago are still wrong in the same way today. Your everyday speech is good enough, the habits of your mouth get repeated every day, and nothing ever makes you stop and fix them."
+   },
+   {
+    "field": "Sports",
+    "title": "A handicap stuck for ten years",
+    "text": "You've played amateur golf for ten years, a round every weekend, and your handicap has stayed around 18. You break down your strokes for a month of rounds and find that six or seven strokes a round are lost on putts within three meters of the hole. From then on, you spend half your weekly practice time putting only three-meter putts, noting whether each one misses left or right."
+   }
+  ],
+  "ask": [
+   "When I do this now, am I still thinking about it? If it takes no thought at all, when did I last improve?",
+   "Can I set a target a little faster than comfortable, where I'll make mistakes, just to see where they happen?",
+   "In these weeks when my results have gone flat, what has changed in how I practice compared with before?"
+  ],
+  "with": [
+   {
+    "id": "deliberate-practice",
+    "sees": "Automaticity stops a movement from taking up attention, which is good while you're working; deliberate practice insists on bringing the movement back into thought, which is how practice leads to progress. The two pieces of advice are opposite, so use them at different times. In a match or on the job, let the familiar parts run on their own; in dedicated practice, deliberately make the one small piece you want to change need thought again."
+   },
+   {
+    "id": "local-optimum",
+    "sees": "A local optimum means climbing a small hill and stopping there. The OK plateau is similar: a step in any direction feels worse, so you stand still. Turning up the beat when you type gives you more typos that day; that is going downhill for a while so you can climb a higher hill."
+   },
+   {
+    "id": "diminishing-returns",
+    "sees": "Diminishing returns says each extra hour of practice brings less and less progress; you're still practicing, the gains are just smaller. The OK plateau is no longer practicing: you do it every day, but you're only repeating it. To tell the two apart, check whether your way of practicing has changed in the last few months."
+   }
+  ],
+  "questions": [
+   {
+    "stem": "You've been a barista at a café for three years, making over two hundred drinks a day. Your latte art has stayed steady at the level where you can pour hearts and leaves and customers think they look nice. You want to pour more complex designs, but for two years almost nothing has changed.",
+    "question": "What is most likely to get your latte art improving?",
+    "explain": "Of the two hundred drinks a day, everything you pour is the hearts and leaves that long ago stopped needing thought, and your wrist follows the same path; more cups just mean more repetition. To improve, the movement has to go back to needing thought. Pick a design you can't pour well yet, practice it on its own, photograph each cup and compare, and see whether the problem is the flow, the height or some step of the wrist. You'll fail on many cups while practicing, but every cup is being corrected.",
+    "options": [
+     {
+      "text": "Raise your output from two hundred drinks a day to three hundred, since practice makes perfect.",
+      "correct": false,
+      "feedback": "The extra hundred cups are still familiar hearts and leaves. The movement became automatic long ago, so more cups are just more repetition."
+     },
+     {
+      "text": "Set aside twenty minutes a day for one hard design, photographing each cup to compare and fix.",
+      "correct": true,
+      "feedback": "Picking a design you can't do yet and checking what went wrong on every cup puts the movement back into needing thought, and that's what moves you up."
+     },
+     {
+      "text": "This is a plateau, so keep working as usual and you'll break through after a few more months.",
+      "correct": false,
+      "feedback": "Working as usual means repeating what you already know. Two years without change shows it won't break through by itself."
+     },
+     {
+      "text": "Move to a busier café with more customers, where the pressure will force you to improve.",
+      "correct": false,
+      "feedback": "The busier the café, the more you'll have to pour your most familiar designs to keep up, leaving even less chance to practice the one you can't do."
+     }
+    ]
+   },
+   {
+    "stem": "At a logistics company, a veteran dispatcher glances at the big screen and knows in seconds where each truck should go; a new dispatcher has to check them one by one. Researchers show each of them a screenshot of the big screen for a few seconds, then ask them to mark the trucks' positions from memory. One time it's a real rush-hour screenshot; the other time it's the same number of trucks scattered at random across the map, in a way that would never happen in real life.",
+    "question": "What are the two results most likely to be?",
+    "explain": "The veteran can read the real screen in seconds because over the years they've seen the same traffic patterns countless times, so at a glance they see a few familiar situations, not dozens of trucks. On the real screenshot, they'll mark far more than the newcomer. With trucks scattered at random, there are no familiar patterns to recognize, so they have to remember trucks one by one just like the newcomer, and the advantage nearly disappears.",
+    "options": [
+     {
+      "text": "The veteran marks far more both times, because they simply have a better memory and reflexes.",
+      "correct": false,
+      "feedback": "If it came from a good memory, they should remember more on the random screenshot too. What they rely on is recognizing familiar patterns."
+     },
+     {
+      "text": "The newcomer marks more both times, because they have no preconceptions and look more carefully.",
+      "correct": false,
+      "feedback": "On the real screenshot the newcomer has to remember trucks one by one and can't hold many in a few seconds, while the veteran can remember a group of trucks as one chunk."
+     },
+     {
+      "text": "Both mark the same number both times, because nobody can remember many trucks in a few seconds.",
+      "correct": false,
+      "feedback": "On the real screenshot the veteran can remember familiar patterns as whole chunks, and a few seconds is enough to mark a lot."
+     },
+     {
+      "text": "On the real screenshot the veteran marks far more; on the random one they do about the same.",
+      "correct": true,
+      "feedback": "The veteran remembers chunks of familiar patterns. Randomly scattered trucks have no patterns to recognize, so the advantage is gone."
+     }
+    ]
+   },
+   {
+    "stem": "A coworker of yours has been driving for a year and heard that \"once you're practiced, you stop improving.\" So every time they drive, they silently recite each step of changing gear, signaling and checking the mirrors, saying this keeps them improving. Lately they've several times nearly missed a pedestrian who suddenly appeared.",
+    "question": "What's wrong with their approach?",
+    "explain": "Attention is limited while driving. Practiced movements like changing gear and signaling should be handed to habit, freeing attention to watch the road. By pulling every step back into thought, your coworker fills their attention with changing gear and has none left for a pedestrian who suddenly appears. To improve, they only need to pick the one small piece they want to change, like reversing into a parking space, and think it through during dedicated practice; on ordinary trips, the practiced parts should run on their own.",
+    "options": [
+     {
+      "text": "They aren't reciting enough and should add a step for checking the dashboard.",
+      "correct": false,
+      "feedback": "The more steps, the more their attention fills up, and the less room is left for watching the road."
+     },
+     {
+      "text": "The direction is right; it just needs a few more months to pay off.",
+      "correct": false,
+      "feedback": "Nearly missing pedestrians shows this is already crowding out the attention needed for the road. Keeping at it will only be more dangerous."
+     },
+     {
+      "text": "Practiced movements should be left to habit; only the small piece to change gets practiced on its own.",
+      "correct": true,
+      "feedback": "Only when practiced movements run automatically is attention free to watch the road; bring back into thought just the piece you want to change."
+     },
+     {
+      "text": "Driving doesn't need improving anyway, and thinking about nothing is safest.",
+      "correct": false,
+      "feedback": "You can improve at driving, just not by pulling every movement back into thought; pick the piece you want to change and practice it on its own."
+     }
+    ]
+   }
+  ]
+ },
+ "figure": {
+  "kind": "chart",
+  "schematic": true,
+  "title": "Text speed stalls while words still take thought",
+  "caption": "A sketch, no numbers on the axes, after Bryan and Harter's 1899 curve: once single words need no thought, whole-text speed climbs again.",
+  "x": {
+   "label": "Months →",
+   "min": 0,
+   "max": 100
+  },
+  "y": {
+   "label": "Words a minute",
+   "min": 0,
+   "max": 100
+  },
+  "series": [
+   {
+    "name": "Whole text",
+    "points": [
+     [
+      0,
+      2
+     ],
+     [
+      5,
+      12
+     ],
+     [
+      10,
+      21
+     ],
+     [
+      15,
+      28
+     ],
+     [
+      20,
+      33
+     ],
+     [
+      25,
+      36
+     ],
+     [
+      30,
+      38
+     ],
+     [
+      35,
+      39
+     ],
+     [
+      40,
+      40
+     ],
+     [
+      45,
+      41
+     ],
+     [
+      50,
+      42
+     ],
+     [
+      55,
+      45
+     ],
+     [
+      60,
+      53
+     ],
+     [
+      65,
+      63
+     ],
+     [
+      70,
+      72
+     ],
+     [
+      75,
+      79
+     ],
+     [
+      80,
+      84
+     ],
+     [
+      85,
+      87
+     ],
+     [
+      90,
+      89
+     ],
+     [
+      95,
+      91
+     ],
+     [
+      100,
+      92
+     ]
+    ],
+    "tone": "accent"
+   },
+   {
+    "name": "Lone words",
+    "points": [
+     [
+      0,
+      2
+     ],
+     [
+      5,
+      12
+     ],
+     [
+      10,
+      21
+     ],
+     [
+      15,
+      28
+     ],
+     [
+      20,
+      33
+     ],
+     [
+      25,
+      37
+     ],
+     [
+      30,
+      40
+     ],
+     [
+      35,
+      42
+     ],
+     [
+      40,
+      44
+     ],
+     [
+      45,
+      46
+     ],
+     [
+      50,
+      47
+     ],
+     [
+      55,
+      49
+     ],
+     [
+      60,
+      50
+     ],
+     [
+      65,
+      51
+     ],
+     [
+      70,
+      52
+     ],
+     [
+      75,
+      53
+     ],
+     [
+      80,
+      54
+     ],
+     [
+      85,
+      55
+     ],
+     [
+      90,
+      55
+     ],
+     [
+      95,
+      56
+     ],
+     [
+      100,
+      57
+     ]
+    ],
+    "tone": "muted",
+    "dashed": true
+   }
+  ]
+ }
+}

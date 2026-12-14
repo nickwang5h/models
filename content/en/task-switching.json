@@ -1,0 +1,222 @@
+{
+ "id": "task-switching",
+ "name": "Task-Switching Cost",
+ "en": "切换成本",
+ "discipline": "psychology",
+ "one_line": "Flipping between two tasks means getting back into each one, so it ends up slower",
+ "story": "In Rogers and Monsell's grid experiment, people knew a task switch was coming, yet the switch was still slower",
+ "shallow": {
+  "scene": "In 1995 the British psychologists Rogers and Monsell ran a very simple experiment. The screen showed a square split into four cells. Each time, a pair of characters such as \"G7\" appeared in one cell, and the position moved one cell clockwise each time. In the top two cells, people judged whether the letter was a vowel or a consonant; in the bottom two, whether the number was odd or even. So the task always changed every two turns: letter, letter, number, number, and so on.\n\nPeople knew exactly what they had to do next, yet on every turn where the task changed, they were clearly slower, and on the second turn of the same task they were fast again. Giving them more time to prepare between turns shrank the slowdown somewhat, but giving them even more did not get rid of it.",
+  "plain": "You are writing a report. Halfway through, your phone buzzes, you send a couple of replies, and then you go back to the report. Now you first have to pick up where you were and what you meant to say next, and that takes a good while. The time this costs is called the switching cost. Moving from one task to another, your mind has to swap in a different set of rules and material, and moving back means swapping again. Get interrupted ten times in a morning, and just getting back into each task eats up a lot of time. The unfinished part you left behind also stays on your mind, taking some of your attention even while you reply to messages."
+ },
+ "deep": {
+  "mechanism": "### Every switch means loading the rules again\n\nThe people in the grid experiment already knew the next turn was a number, yet the switch turn was still slower. That slowdown is the mind putting away the rule for letters and loading the rule for numbers. With more time to prepare, part of the rule can be loaded in advance; the rest only finishes loading once the number actually appears.\n\n### The unfinished task holds on to some attention\n\nWhen the half-written report is interrupted, you go off to reply to messages, but the report's next sentence is still on your mind. In 2009 the management scholar Leroy called this attention residue: if you switch away before wrapping up the first task, you do worse at the next one. Just finishing is not enough; people let go most easily when they finish the first task under time pressure.\n\n### Switching back and forth makes both tasks finish later\n\nA report and a slide deck each take 3 hours. Done one after the other, the report is ready at hour 3 and the slides at hour 6. If you switch every hour instead, and suppose each switch takes 10 minutes to get back into the task, there are five switches, so the report is not done until 5 hours 40 minutes and the slides slip to 6 hours 50 minutes. Switch every half hour instead, and the number of switches doubles, so both finish even later.",
+  "origin": "In 1927 the American psychologist Jersild had people work through long columns of arithmetic problems. One column used a single operation from top to bottom; another alternated between two operations. People were clearly slower on the alternating column, the first measured cost of switching. In 1995 Rogers and Monsell used a switch-every-two-turns design to separate the time cost of changing tasks itself from the cost of keeping two tasks in mind at once. In 2009 Leroy proposed attention residue.",
+  "limits": "The switching cost is clearest when both tasks take thought and each has its own set of rules: writing a report and answering email, or revising two different design drafts. A task that takes almost no thought, like folding laundry while listening to a podcast, costs almost nothing to switch. Gaps spent waiting don't count either. If the computer needs an hour to crunch data and you use that hour to sort receipts or make a call, you are switching while waiting, not while working. A common mistake is to treat frequent switching as being quick on your feet: eight windows open in one morning, everything touched, nothing finished."
+ },
+ "later": {
+  "born": 1927,
+  "status": "holds",
+  "now": "Changing tasks takes time, and leaving a task unfinished keeps part of your mind on it. Both hold up. When you can spend a whole stretch on one thing, do just that one thing; when you must switch, first note where you stopped and what comes next.",
+  "steps": [
+   {
+    "year": 1995,
+    "who": "Rogers, Monsell",
+    "text": "Using a rotation that switched tasks every two turns, they showed that changing tasks takes time in itself, not because the mind is holding two tasks at once. Preparing in advance removes part of the cost, but only down to a point; the rest can only be paid once the task actually begins.",
+    "src": "Rogers & Monsell 1995, Journal of Experimental Psychology: General 124(2):207–231"
+   },
+   {
+    "year": 2009,
+    "who": "Leroy",
+    "text": "She had people work on one task and then switch to a second, either before or after finishing the first. Those moved on before finishing were still thinking about the first task and did worse at the second. Merely finishing was not enough either; those who finished under time pressure let go best. The cost of switching is not only paid at the moment of the change; it follows people into the next task.",
+    "src": "Leroy 2009, Organizational Behavior and Human Decision Processes 109(2):168–181"
+   },
+   {
+    "year": 2017,
+    "who": "Wiradhany, Nieuwenstein",
+    "text": "A 2009 study said that people who often use several media at once are more easily distracted by irrelevant information, and this spread as the idea that multitasking trains people to be worse. They ran two replications, and only 5 of 14 tests were statistically significant in the expected direction. Pooling 39 effects, the link was weak, and after correcting for bias from small studies it was no longer significant. Paying a cost at the moment of switching is well established; the evidence that years of multitasking damage people does not hold up.",
+    "src": "Wiradhany & Nieuwenstein 2017, Attention, Perception, & Psychophysics 79(8):2620–2641"
+   },
+   {
+    "year": 2018,
+    "who": "Leroy, Glomb",
+    "text": "They found that when people were interrupted, spending a minute or two writing down \"where I am, what to do first when I come back\" left much less attention residue, and people also did better on the task that interrupted them. The cost can't be removed, but one very small action can keep it down.",
+    "src": "Leroy & Glomb 2018, Organization Science 29(3):380–397"
+   }
+  ]
+ },
+ "use": {
+  "uses": [
+   {
+    "use": "design",
+    "text": "When planning your week, put work that takes thought into solid blocks of two or three hours, and handle email and messages in two fixed slots each day."
+   },
+   {
+    "use": "explain",
+    "text": "When you are busy all day and finish nothing, count how many times you switched today: every switch takes a while to get back into the work."
+   },
+   {
+    "use": "act",
+    "text": "When you have to stop, first spend a minute writing down where you are and what comes next, then deal with whatever interrupted you."
+   }
+  ],
+  "examples": [
+   {
+    "field": "Medicine",
+    "title": "Called away while prescribing",
+    "text": "In 2014 Westbrook and colleagues followed 36 doctors in emergency departments for 120 hours, and published the results in 2018. While prescribing, doctors were interrupted an average of 9.4 times an hour. When interrupted while prescribing, clinical errors such as the wrong drug or the wrong dose happened about 2.8 times as often as without interruptions; prescribing while doing something else at the same time made errors in format and procedure about 1.9 times as common."
+   },
+   {
+    "field": "Software",
+    "title": "The 3 p.m. meeting",
+    "text": "You are a programmer with a half-hour meeting at 3 p.m. on your calendar. In the two hours from 1 to 3, it never feels worth starting that hard module, so you answer a few emails and fix two small bugs. You move the meeting to 11 a.m., which leaves a solid four hours in the afternoon, and you write the module in two days."
+   },
+   {
+    "field": "Home life",
+    "title": "One dish at a time",
+    "text": "You are cooking three dishes at home at once. While stir-frying one, you go off to chop the ingredients for the next, and the greens in the pan get overcooked. Next time you chop all the ingredients for all three dishes and set out the seasonings first, then cook them one by one, minding only that one pan while each dish cooks. You finish at about the same time, and nothing is burned."
+   }
+  ],
+  "ask": [
+   "How many times did I switch this morning? Which switches were someone interrupting me, and which did I make myself?",
+   "Before switching away, did I write down where I was and what comes next?",
+   "Is this switch filling a gap spent waiting, or am I dropping something I'm in the middle of thinking through?"
+  ],
+  "with": [
+   {
+    "id": "critical-path",
+    "sees": "The critical path tells you to run tasks in parallel where you can; the switching cost tells you to do them one at a time. The advice is opposite. Look at who does the work. Split among different people, parallel work really is parallel, and the project gets shorter. If it all falls on one person, going back and forth means getting back into each task every time, and doing them one at a time is often faster."
+   },
+   {
+    "id": "wip-limits",
+    "sees": "The more things you have open at once, the more often you switch. Set yourself a limit on work in progress, say only two things open at a time. That cuts down on switching and also gets each thing done sooner."
+   },
+   {
+    "id": "checklists",
+    "sees": "A checklist puts the steps on paper instead of relying on memory. Writing down \"where I am, what comes next\" when interrupted works the same way. When you come back, you carry on from that line on the paper, without spending effort thinking the whole thing through from the start."
+   }
+  ],
+  "questions": [
+   {
+    "stem": "A designer has three projects, each needing two full days of work. Her manager wants all three to make progress every day, so each day she works on one project in the morning, one in the afternoon and one in the evening, taking turns. Each time she changes projects, she spends a while going through files and finding her train of thought.",
+    "question": "Compared with finishing one project before starting the next, what happens?",
+    "explain": "One at a time, the first project is delivered on day 2, the second on day 4 and the third on day 6. Taking turns, all three move forward together, and each still needs two full days of work, so all three finish together around day 6. Changing projects two or three times a day, and spending time each time to find her train of thought, pushes things back even further. The earliest day the client gets anything moves from day 2 to after day 6.",
+    "options": [
+     {
+      "text": "All three projects will finish early, because each one moves forward every day.",
+      "correct": false,
+      "feedback": "Progress every day means the three projects are sharing the same amount of time. None of them goes faster, and changing projects costs extra time."
+     },
+     {
+      "text": "They will finish at exactly the same time, since the total work hasn't changed.",
+      "correct": false,
+      "feedback": "The time spent finding her train of thought at each change is extra, so the total is longer, and the first project is delivered much later."
+     },
+     {
+      "text": "Only the third project will be a little late; the first two won't be affected.",
+      "correct": false,
+      "feedback": "Taking turns moves all three projects forward together, so even the first one isn't done until around day 6."
+     },
+     {
+      "text": "All three will slip past day 6, and the first will be more than four days later than before.",
+      "correct": true,
+      "feedback": "Taking turns makes all three projects finish together at the end, plus the time spent finding her train of thought at each change."
+     }
+    ]
+   },
+   {
+    "stem": "You are writing a complicated data analysis and have only half sorted out your thinking when a colleague comes over: there's an urgent conference call starting in five minutes, and it will probably last half an hour.",
+    "question": "What is the most helpful way to use these five minutes for carrying on with the analysis afterward?",
+    "explain": "Called away before you finish, you keep the analysis's next step on your mind, get distracted during the meeting, and still need time afterward to pick up your thinking from the start. Spending a minute or two writing down how far you got and what next step you just had in mind lets you put the task down for now. When you come back half an hour later, you carry on from those few lines without thinking it all through again.",
+    "options": [
+     {
+      "text": "Make the most of the five minutes: write as much as you can and push ahead.",
+      "correct": false,
+      "feedback": "A few more lines still leave the analysis unfinished. It stays on your mind when you're called away, and when you come back you won't know where you stopped."
+     },
+     {
+      "text": "Spend a minute or two writing down where you are and what comes next, then go to the meeting.",
+      "correct": true,
+      "feedback": "Writing down where you stopped lets you put it down for now, and when you come back you carry on from there without starting your thinking over."
+     },
+     {
+      "text": "Leave all the windows open, so one look at the screen will bring it back.",
+      "correct": false,
+      "feedback": "The screen shows only what you've written. The idea you hadn't written yet isn't there, so you'll still have to think it up again."
+     },
+     {
+      "text": "Do nothing: half an hour is short, and you'll naturally remember.",
+      "correct": false,
+      "feedback": "A half-hour meeting is plenty to wash away your train of thought, and it will take a good while to pick it back up."
+     }
+    ]
+   },
+   {
+    "stem": "You are baking bread at home. Once the dough is kneaded, it needs an hour to rise, and it needs nothing from you during that time. You want to use the hour to answer a few work emails, but a family member warns you, \"Switching back and forth wastes the most time. Just focus on waiting for the bread.\"",
+    "question": "Which view of the warning is most accurate?",
+    "explain": "The switching cost comes up when both tasks take thought: the task you leave is still waiting for your thinking, and coming back means getting into it again. The dough needs nothing from you during the hour it rises. It doesn't take your attention, so answering email doesn't interrupt anything you're thinking through. This is doing something else in a gap spent waiting, and the cost is small. Just set an alarm and come back to check the dough when it goes off.",
+    "options": [
+     {
+      "text": "Answering email is fine. The dough needs nothing now, so this is a switch made in a gap spent waiting.",
+      "correct": true,
+      "feedback": "The switching cost comes up when both tasks take thought. Waiting for dough to rise takes no attention, so doing something else in the gap costs little."
+     },
+     {
+      "text": "The family member is right; you should watch the dough the whole time so it rises well.",
+      "correct": false,
+      "feedback": "The dough needs nothing from you during the hour it rises, and watching it doesn't make it rise any better."
+     },
+     {
+      "text": "Answering email is fine, but check the dough every five minutes so nothing goes wrong.",
+      "correct": false,
+      "feedback": "Checking every five minutes would interrupt the emails, which do take thought, a dozen or so times. That is exactly where switching costs come from."
+     },
+     {
+      "text": "The family member is right; doing two things is always slower than doing one.",
+      "correct": false,
+      "feedback": "The dough needs nothing from you while it rises, so answering email doesn't interrupt anything you're thinking through."
+     }
+    ]
+   }
+  ]
+ },
+ "figure": {
+  "kind": "grid",
+  "title": "The switch turn is always slow",
+  "caption": "Rogers and Monsell, 1995: pairs move through cells 1 to 4, letters on top, numbers below. People knew what came next; switch turns were still slower.",
+  "rowLabel": "Cells",
+  "colLabel": "Column",
+  "rows": [
+   "Top: letters",
+   "Bottom: numbers"
+  ],
+  "cols": [
+   "Left",
+   "Right"
+  ],
+  "cells": [
+   [
+    {
+     "text": "Turn 1",
+     "sub": "Switched: slow",
+     "tone": "warn"
+    },
+    {
+     "text": "Turn 2",
+     "sub": "Repeat: fast"
+    }
+   ],
+   [
+    {
+     "text": "Turn 4",
+     "sub": "Repeat: fast"
+    },
+    {
+     "text": "Turn 3",
+     "sub": "Switched: slow",
+     "tone": "warn"
+    }
+   ]
+  ]
+ }
+}
